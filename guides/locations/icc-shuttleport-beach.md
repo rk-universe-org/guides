@@ -16,7 +16,7 @@ Lizards around you never attack first, so take your time.
 ## Who's here
 
 - **Brandon Thorn** (935.8 x 760.5), a paramedic a little north of where you arrive. He
-  hands out your startup gear and your first quests.
+  hands out your startup gear and [your first quests](/guides/questlines/brandon-thorn).
 - **The ICC Bio Inspector** (835 x 755), further along the beach, with a cull and a hunt
   for the creatures' leaders.
 - **Adri Afeli** (900 x 840), near the Docks, who upgrades your startup weapon.
