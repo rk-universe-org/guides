@@ -3,7 +3,7 @@ type: quest
 description: Clear Swift Silvertails and Barking Chimeras off Frontier Bridge.
 parent: nascence-frontier
 era: [shadowlands]
-related: [datadiscs-dr-rosenblatt]
+related: [aban-garden-key, thrak-garden-key, datadiscs-dr-rosenblatt]
 ---
 
 # Joshua Falker's hunt
@@ -23,6 +23,14 @@ Joshua Falker is the first person you meet after crossing the bridge from Jobe R
 2. Then kill **10 Barking Chimeras**. Both kinds swarm all over Frontier Bridge.
 3. Report back to Joshua. Ask whether he needs more help, and he sends you on to
    Dr. Rosenblatt and his crew at Old Frontier (880 x 1570).
+
+## Do it with your garden key quest
+
+Take your garden key quest at the same time:
+[The Key to the Garden of Aban](/guides/quests/aban-garden-key) for clan, or
+[The Key to the Garden of Thrak](/guides/quests/thrak-garden-key) for omni. Joshua's
+Silvertails and Chimeras are the best source of the insignias it needs, so keep them as
+they drop.
 
 ![Swift Silvertail](images/joshua-falker/swift_silvertail.jpg)
 ![Barking Chimera](images/joshua-falker/barking_chimera.jpg)

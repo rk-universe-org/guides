@@ -23,6 +23,15 @@ of where to go next.
 ![Arriving from the Harbor portal on the abandoned structure](images/nascence/nascence_arrival.jpg)
 ![The portal back to Jobe Harbor, flat on the ground](images/nascence/portal_to_jobe_harbor.jpg)
 
+## First steps
+
+Cross the bridge from Jobe Research and take two quests together:
+[Joshua Falker's hunt](/guides/quests/joshua-falker) at Frontier Bridge and the key to
+your side's garden ([Garden of Aban](/guides/quests/aban-garden-key) for clan,
+[Garden of Thrak](/guides/quests/thrak-garden-key) for omni). The Swift Silvertails and
+Barking Chimeras you hunt for Joshua are the best source of the insignias the key quest
+needs.
+
 ## Map
 
 ![Map of Nascence with its areas named](images/nascence/nascense_map_s.jpg)
