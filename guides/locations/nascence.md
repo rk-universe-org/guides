@@ -59,6 +59,5 @@ the city shops sell.
 ## Ergo and the way to Elysium
 
 Ergo waits on the island furthest to the south-east (1428 x 196), with the portal to
-Elysium behind him. The portal needs an Insipid Ring, which he hands out after a trial;
-characters above a certain level may skip the trial. Our sources disagree on that level
-(40 or 50), so check his dialogue in game.
+Elysium behind him. The portal needs an Insipid Ring, which he hands out after a
+[trial](/guides/questlines/nascence-insipid-ring); characters above level 50 may skip it.
