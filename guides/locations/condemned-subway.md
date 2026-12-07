@@ -37,8 +37,8 @@ team is sure to land in the same one.
 ## Worth knowing
 
 - Creatures here drop **Weapon Data Fragments**, as they do in the Temple of Three Winds.
-  Each one is a point to spend at the -000 weapon terminals in ICC HQ, which sell -000
-  weapons and their upgrade kits.
+  Each one is a point to spend at the terminals in ICC HQ that sell
+  [-000 weapons](/guides/tradeskills/000-weapons) and their upgrade kits.
 - The four parts for the [Insipid Ring on Rubi-Ka](/guides/quests/insipid-ring-rubi-ka)
   drop from the subway's ordinary creatures.
 - [Elite - The Condemned Subway](/guides/missions/elite-the-condemned-subway), a daily
