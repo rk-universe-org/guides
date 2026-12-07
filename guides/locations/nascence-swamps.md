@@ -15,7 +15,7 @@ Hatchlings are everywhere, and the fights get harder, so a team helps.
 ## Silence
 
 The Redeemed hold Silence. Seeker Aban Kald-Nuir gives out quests at 1865 x 695, and the
-Redeemed fighters Len-Dosa, Cur-Beat and Or-Jerad patrol nearby along with
+Redeemed fighters Len-Dosa, Cur-Beat, Or-Farat and Or-Jerad patrol nearby along with
 several named Aban followers. Clan players get here fastest through the Garden of Aban's
 exit to Silence, where Ecclesiast Aban Fala stands. From the Garden of Thrak, the closest
 exit is Misty Dreams Border.

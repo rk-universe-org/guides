@@ -22,7 +22,8 @@ only one inside. A Weaver of Decay roams near Brawl.
 ![Prophet Yutt Thrak](images/nascence-wilds/03_prophet.jpg)
 ![Map of Brawl and Prophet Yutt Thrak's fortress](images/nascence-wilds/03_prophet_map.jpg)
 
-Unredeemed fighters such as Craig-Or, Calan-Cur and Barad-Or hold this part of the Wilds,
+Unredeemed fighters such as Craig-Or, Calan-Cur, Sun-Len, Barad-Or and Orad-Or hold this
+part of the Wilds,
 and named Thrak followers stand between 88 and 276 east and 827 and 1023 north. From the
 Garden of Aban, the nearest exits are Nascence Wilds and Two Mountains.
 
