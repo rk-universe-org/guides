@@ -1,0 +1,40 @@
+---
+type: location
+description: Brawl, Two Mountains and the Unredeemed strongholds, for characters from about level 30.
+parent: nascence
+era: [shadowlands]
+level: 30-50
+playfields: [Nascense Wilds]
+---
+
+# Nascence Wilds
+
+The Wilds are Unredeemed country and open up at about level 30, alongside the swamps. As
+there, a team makes life easier.
+
+## Brawl
+
+Avatar Urga-Pi Thrak hands out quests at 165 x 1060, and the Brawl statue is close by.
+Prophet Yutt Thrak keeps to the fortress next to the statue (288 x 1004.8), where he is the
+only one inside. A Weaver of Decay roams near Brawl.
+
+Unredeemed fighters such as Craig-Or, Calan-Cur and Barad-Or hold this part of the Wilds,
+and named Thrak followers stand between 88 and 276 east and 827 and 1023 north. From the
+Garden of Aban, the nearest exits are Nascence Wilds and Two Mountains.
+
+## Two Mountains
+
+Clan characters come here at about level 50 for the Hecklers. Croakers of Night gather on
+the way.
+
+## Other spots
+
+- **Cripplers of Growth** live towards the Wilds and inside Crippler Cave.
+- **The Unredeemed statue** has a three-headed dragon, the Lord of the Void, circling
+  nearby. It flies out of reach and is far beyond most characters.
+
+---
+
+Game information gathered from [AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide),
+[AO-Universe: Start-up Quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/start-up-quests)
+and [AO-Universe: Thrak Garden Key Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/thrak-garden-key-quest).
