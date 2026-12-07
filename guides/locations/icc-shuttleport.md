@@ -4,6 +4,7 @@ description: The island where new characters start, with first quests, gear and 
 era: [classic]
 level: 1-15
 playfields: [ICC Shuttleport]
+items: [160882, 160707, 160926, 136622, 136624]
 ---
 
 # ICC Shuttleport
@@ -42,6 +43,34 @@ and the level itself arrives at level 25 on the mainland.
 
 Nobody on the island sells health or nano kits. Instead, Brandon Thorn trades kits for
 Monster Parts, which nearly every creature drops.
+
+## Dyna bosses
+
+Seven creatures on the island are bosses: bigger, tougher versions of their kin with far
+more health and harder hits, and a chance at good loot.
+
+- On the Beach: [Slithercoil Deathscale](/guides/encounters/slithercoil-deathscale),
+  [Glitterflutter the Supa Hunter](/guides/encounters/glitterflutter-the-supa-hunter),
+  [Charclaw the Flaming Mudpuppy](/guides/encounters/charclaw-the-flaming-mudpuppy),
+  [Oozeskin the Slimy Swamp-walker](/guides/encounters/oozeskin-the-slimy-swamp-walker)
+  and [Ireshriek the Corrupted Roller](/guides/encounters/ireshriek-the-corrupted-roller).
+- On the Docks: the [Android Leader](/guides/encounters/icc-android-leader) and the
+  [Junk Bot Leader](/guides/encounters/icc-junk-bot-leader).
+
+They all share one loot table:
+
+- **Worth keeping:** Ring of Power rings (+1 to a few damage types for your weapons, not
+  your nanos), Ring of Luck rings (all defences or all offences), and armour: the
+  [Padded Love Pants](https://prk.tinkeringidiot.com/items/160882) for fixers, Organic
+  Combat Suits for martial artists, the
+  [Standard Bureaucrat Suit](https://prk.tinkeringidiot.com/items/160707) and the omni-only
+  [Senior Omni Intern-Op Coat](https://prk.tinkeringidiot.com/items/160926).
+- **For engineers:** [Notum Chip](https://prk.tinkeringidiot.com/items/136622) and
+  [Notum Fragment](https://prk.tinkeringidiot.com/items/136624), the parts for a
+  Solar-Powered Tinker Pistol.
+- **To sell:** pearls, Glow Art, Golden Spheres, Golden Bracers and a range of rings
+  (Pink, Golden, Snake, Thorns, Suffering, Marriage, Engagement, Toe and Flower). Some are
+  tradeskill parts on the mainland, but not at the island's low QLs.
 
 ## Playing with a friend
 

@@ -24,11 +24,11 @@ island's dyna bosses, much tougher than its kin, so don't attack by mistake.
 
 | Order | Leader | Where |
 | --- | --- | --- |
-| 1 | Slithercoil Deathscale (snake) | 998.9 x 780.9 |
-| 2 | Glitterflutter the Supa Hunter (leet) | 865.9 x 724.8 |
-| 3 | Charclaw the Flaming Mudpuppy (salamander) | 794.3 x 751.3 |
-| 4 | Oozeskin the Slimy Swamp-walker (malle) | 604.1 x 792.2 |
-| 5 | Ireshriek the Corrupted Roller (rollerrat) | 643.2 x 866.5 |
+| 1 | [Slithercoil Deathscale](/guides/encounters/slithercoil-deathscale) (snake) | 998.9 x 780.9 |
+| 2 | [Glitterflutter the Supa Hunter](/guides/encounters/glitterflutter-the-supa-hunter) (leet) | 865.9 x 724.8 |
+| 3 | [Charclaw the Flaming Mudpuppy](/guides/encounters/charclaw-the-flaming-mudpuppy) (salamander) | 794.3 x 751.3 |
+| 4 | [Oozeskin the Slimy Swamp-walker](/guides/encounters/oozeskin-the-slimy-swamp-walker) (malle) | 604.1 x 792.2 |
+| 5 | [Ireshriek the Corrupted Roller](/guides/encounters/ireshriek-the-corrupted-roller) (rollerrat) | 643.2 x 866.5 |
 
 ![Slithercoil Deathscale](images/icc-bio-inspector-leaders/snake_leader.jpg)
 ![Glitterflutter the Supa Hunter](images/icc-bio-inspector-leaders/leet_leader.jpg)

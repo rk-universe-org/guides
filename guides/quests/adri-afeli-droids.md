@@ -23,8 +23,10 @@ Both leaders are dyna bosses, far tougher than the droids around them.
 
 1. Kill 3 **Cargo Droids** on the Docks, around 900 x 900.
 2. Kill 3 **Waste Collectors**.
-3. Disable the **Android Leader** at 955.7 x 1025.3.
-4. Disable the **Junk Bot Leader** at 1022.1 x 1000.4.
+3. Disable the [Android Leader](/guides/encounters/icc-android-leader) at
+   955.7 x 1025.3.
+4. Disable the [Junk Bot Leader](/guides/encounters/icc-junk-bot-leader) at
+   1022.1 x 1000.4.
 5. Return to Adri.
 
 ![Cargo Droids](images/adri-afeli-droids/droids.jpg)
