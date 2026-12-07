@@ -23,7 +23,7 @@ problem with the same silvertails. Talk to both, then help the one you prefer.
 1. Find **Celeth-El, the Crystal Guardian** in a dark spot closed in by rock walls.
 2. A Silvertail Mare nearby is too loud for him, and he wants it dead. It is just outside
    his spot.
-3. Kill the **Silvertail Mare** and return to him. He reworks your bracer into the
+3. Kill the [Silvertail Mare](/guides/encounters/silvertail-mare) and return to him. He reworks your bracer into the
    [Scourged Bracer of Jobe](https://prk.tinkeringidiot.com/items/233804).
 4. The scourged bracer no longer counts for Drake's tests, so Drake hands you a new
    Bracer of Jobe when you report back.

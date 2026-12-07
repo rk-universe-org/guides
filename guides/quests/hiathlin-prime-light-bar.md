@@ -20,7 +20,7 @@ The Light Bar is a light source you wear on your back, and it only shines while 
 ## Steps
 
 1. Kill **5 Hiathlins**. They spread across Nascence Frontier.
-2. Then kill **1 Hiathlin Prime**. A couple of them stay near the zone line to Mil.
+2. Then kill 1 [Hiathlin Prime](/guides/encounters/hiathlin-prime). A couple of them stay near the zone line to Mil.
 3. A [Thigh of a Hiathlin Prime](https://prk.tinkeringidiot.com/items/259955) appears in
    your inventory. Bring it to Dr. Rosenblatt.
 
