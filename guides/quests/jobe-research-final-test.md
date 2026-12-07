@@ -27,8 +27,8 @@ related: [heckler-of-evolution]
 3. Show the device to Drake. He tells you a little of the story and gives you a Smart
    Backpack, which can't be traded (NODROP).
 
-![Delicate Metal Device](images/jobe-research-final-test/227248.png)
-![Smart Backpack](images/jobe-research-final-test/99661.png)
+![Delicate Metal Device](../icons/227248.png)
+![Smart Backpack](../icons/99661.png)
 
 With the tests behind you, head over the bridge into
 [Nascence](/guides/locations/nascence).

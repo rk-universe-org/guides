@@ -18,7 +18,7 @@ related: [molokhai]
 - **Bring back:** [Baby Molok Oil](https://prk.tinkeringidiot.com/items/234879)
 - **Reward:** the [Mark of the Menace](https://prk.tinkeringidiot.com/items/236654)
 
-![Fumigating Canister](images/baby-molok-oil/100304.png)
+![Fumigating Canister](../icons/100304.png)
 
 Before the ring itself, Ergo wants a favour for his Yuttos. Either of two Yuttos will do:
 
@@ -48,5 +48,5 @@ take whichever exit is closest to the Yuttos you want.
    the Menace; show it to him when you are ready for the
    [trial of passage](/guides/quests/trial-of-passage-nascence).
 
-![Baby Molok Oil](images/baby-molok-oil/100309.png)
-![Mark of the Menace](images/baby-molok-oil/151033.png)
+![Baby Molok Oil](../icons/100309.png)
+![Mark of the Menace](../icons/151033.png)

@@ -33,4 +33,4 @@ items: [223771]
 
 The Bracer of Strength adds 2 Strength and 5 health, plus experience and credits.
 
-![Bracer of Strength](images/test-of-strength/84047.png)
+![Bracer of Strength](../icons/84047.png)

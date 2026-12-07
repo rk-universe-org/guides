@@ -22,4 +22,4 @@ that suggests, and nasty nanos. Bring a team if you're unsure.
 - Three [Pellucid Crystals](https://prk.tinkeringidiot.com/items/234600) per kill, so one
   kill earns rings for three players.
 
-![Pellucid Crystal](images/nascence-menace/136595.png)
+![Pellucid Crystal](../icons/136595.png)

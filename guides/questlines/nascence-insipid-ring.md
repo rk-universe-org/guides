@@ -63,7 +63,7 @@ Each ring is meant for a group of professions:
 | [Insipid Ring for the Infantry Unit](https://prk.tinkeringidiot.com/items/225760) | Enforcer, Keeper, Martial Artist, Shade |
 | [Insipid Ring for the Support Unit](https://prk.tinkeringidiot.com/items/225759) | Adventurer, Doctor, Meta-Physicist |
 
-![An Insipid Ring](images/nascence-insipid-ring/84063.png)
+![An Insipid Ring](../icons/84063.png)
 
 Worn, the ring gives some bonuses. Its description lists the gates it works on: Condemned
 Subway, Temple of Three Winds, Camelot and Nascence.

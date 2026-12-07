@@ -24,7 +24,7 @@ items: [223773]
 3. With the imp busy, run in, talk to Sarah Willis and hand over the Supplies.
 4. Return to Drake.
 
-![The Supplies](images/test-of-intelligence/227291.png)
+![The Supplies](../icons/227291.png)
 ![Assistant Brad Willis](images/test-of-intelligence/assistant_brad_willis.jpg)
 ![Imp Disruptor](images/test-of-intelligence/imp_disruptor.jpg)
 ![Scientist Sarah Willis](images/test-of-intelligence/scientist_sarah_willis.jpg)

@@ -23,7 +23,7 @@ pick the key up and click it on an Aban statue. Until then, getting into the gar
 needs an insignia, so carry a few to avoid having to `/terminate` back. Unredeemed
 creatures deeper in the zone drop them too.
 
-![Insignia of Aban](images/aban-garden-key/227273.png)
+![Insignia of Aban](../icons/227273.png)
 
 ## Before you start
 
@@ -60,8 +60,8 @@ you as you walk in.
 4. Combine an Insignia of Aban with the Ancient Device to make the
    [Ancient Pattern Analyzer graced by the Faithful](https://prk.tinkeringidiot.com/items/214784).
 
-   ![Ancient Device](images/aban-garden-key/227242.png)
-   ![Ancient Pattern Analyzer graced by the Faithful](images/aban-garden-key/227251.png)
+   ![Ancient Device](../icons/227242.png)
+   ![Ancient Pattern Analyzer graced by the Faithful](../icons/227251.png)
 
 5. Leave by the exit to Frontier Bridge or to Old Frontier. Five or six **Dreaming
    Silvertails** wander a little north of the bridge.
@@ -75,4 +75,4 @@ you as you walk in.
 7. Return to Sipius Aban Lux-Wel and show him the Ancient Pattern Analyzer. He gives you
    the key.
 
-   ![The Key to the Garden of Aban](images/aban-garden-key/234662.png)
+   ![The Key to the Garden of Aban](../icons/234662.png)

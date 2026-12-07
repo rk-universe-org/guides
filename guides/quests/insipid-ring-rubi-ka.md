@@ -29,14 +29,14 @@ in Nascence after [his trial](/guides/questlines/nascence-insipid-ring).
    - [Copper Wire](https://prk.tinkeringidiot.com/items/234874)
    - [Small Power Supply](https://prk.tinkeringidiot.com/items/234877)
 
-   ![A Burnt Out Memory Chip](images/insipid-ring-rubi-ka/119135.png)
-   ![Circuit board](images/insipid-ring-rubi-ka/119133.png)
-   ![Copper Wire](images/insipid-ring-rubi-ka/151016.png)
-   ![Small Power Supply](images/insipid-ring-rubi-ka/234928.png)
+   ![A Burnt Out Memory Chip](../icons/119135.png)
+   ![Circuit board](../icons/119133.png)
+   ![Copper Wire](../icons/151016.png)
+   ![Small Power Supply](../icons/234928.png)
 
 3. Bring them to Ergo for your ring.
 
-   ![An Insipid Ring](images/insipid-ring-rubi-ka/84063.png)
+   ![An Insipid Ring](../icons/84063.png)
 
 To reach Elysium, use the ring on the portal behind Ergo in Nascence; see
 [Using the portal](/guides/questlines/nascence-insipid-ring#using-the-portal).

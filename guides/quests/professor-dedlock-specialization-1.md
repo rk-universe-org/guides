@@ -43,4 +43,4 @@ repeated, and he offers it only to characters who haven't handed in Specializati
 After the 30th kill, the book appears in your inventory. While hunting you may pick up
 loose chapters too.
 
-![The Mariner's Father](images/professor-dedlock-specialization-1/37931.png)
+![The Mariner's Father](../icons/37931.png)

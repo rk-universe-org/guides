@@ -30,7 +30,7 @@ problem with the same silvertails. Talk to both, then help the one you prefer.
 
 ![Celeth-El, the Crystal Guardian](images/test-of-psychic/celeth_el.jpg)
 ![Silvertail Mare](images/test-of-psychic/silvertail_mare.jpg)
-![Scourged Bracer of Jobe](images/test-of-psychic/227249.png)
+![Scourged Bracer of Jobe](../icons/227249.png)
 
 ## The Redeemed: El-Domo
 
@@ -45,4 +45,4 @@ problem with the same silvertails. Talk to both, then help the one you prefer.
 
 ![El-Domo, the Forest Ranger](images/test-of-psychic/el_domo.jpg)
 ![Young Silvertail](images/test-of-psychic/young_silvertail.jpg)
-![Ring of Enhanced Psychic](images/test-of-psychic/84059.png)
+![Ring of Enhanced Psychic](../icons/84059.png)

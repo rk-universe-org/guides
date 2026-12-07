@@ -21,7 +21,7 @@ related: [nascence-menace]
 - **Reward:** an [Insipid Ring](/guides/questlines/nascence-insipid-ring#the-rings) for
   your profession
 
-![Mark of the Menace](images/trial-of-passage-nascence/151033.png)
+![Mark of the Menace](../icons/151033.png)
 
 The Nascence Menace is a Heckler of about level 40, and much harder than its level
 suggests. If you aren't sure you can take it alone, bring a team: the mission key can be
@@ -38,8 +38,8 @@ copied for everyone, and each kill drops three crystals, enough for three rings.
 4. Bring the crystal and the mark back to Ergo for your ring.
 
 ![The blue circle into the vault](images/trial-of-passage-nascence/nascence_ergo_mission_entrance.jpg)
-![Pellucid Crystal](images/trial-of-passage-nascence/136595.png)
-![An Insipid Ring](images/trial-of-passage-nascence/84063.png)
+![Pellucid Crystal](../icons/136595.png)
+![An Insipid Ring](../icons/84063.png)
 
 The portal to Elysium is at the back of the same cave; see
 [Using the portal](/guides/questlines/nascence-insipid-ring#using-the-portal).

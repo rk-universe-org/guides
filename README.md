@@ -14,6 +14,8 @@ guides/                game guides, one topic per page
   toc.yaml             the guides' navigation and page order
   index.md             the guides' front page
   <type>/<slug>.md     one guide, filed by type (locations/, quests/, professions/, ...)
+  <type>/images/<slug>/  that guide's screenshots and maps
+  icons/<icon id>.png  item icons, one file per icon, shared by every guide
 ```
 
 `docs/` is published at `/docs` and `guides/` at `/guides`; a page's URL is its path
@@ -28,6 +30,9 @@ without `.md`.
 - Link to pages in the other folder with site URLs (`/docs/...`, `/guides/...`).
 - The site shows an "Edit this page" link to the page's file here.
 - Write guides from game facts in your own words. Don't copy text from other sites.
+- Item icons live once in `guides/icons/`, named by the item's icon id, with a transparent
+  background; link them as `../icons/<icon id>.png`. Never copy an icon into a page's
+  `images/` folder.
 
 ## Guide front matter
 

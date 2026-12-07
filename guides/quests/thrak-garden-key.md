@@ -23,7 +23,7 @@ pick the key up and click it on a Thrak statue. Until then, getting into the gar
 needs an insignia, so carry a few to avoid having to `/terminate` back. Redeemed
 creatures deeper in the zone drop them too.
 
-![Insignia of Thrak](images/thrak-garden-key/227285.png)
+![Insignia of Thrak](../icons/227285.png)
 
 ## Before you start
 
@@ -62,8 +62,8 @@ the air.
 4. Combine an Insignia of Thrak with the Ancient Device to make the
    [Ancient Pattern Analyzer favored by the Chosen One](https://prk.tinkeringidiot.com/items/214785).
 
-   ![Ancient Device](images/thrak-garden-key/227242.png)
-   ![Ancient Pattern Analyzer favored by the Chosen One](images/thrak-garden-key/227244.png)
+   ![Ancient Device](../icons/227242.png)
+   ![Ancient Pattern Analyzer favored by the Chosen One](../icons/227244.png)
 
 5. Leave by the exit to Frontier Bridge. **Dreaming Silvertails** wander a little north
    of the bridge.
@@ -76,4 +76,4 @@ the air.
 
 7. Return to Hypnagogic Urga-Lum Thrak and show him the analyzer to get the key.
 
-   ![The Key to the Garden of Thrak](images/thrak-garden-key/234674.png)
+   ![The Key to the Garden of Thrak](../icons/234674.png)
