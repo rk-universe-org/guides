@@ -19,7 +19,7 @@ items: [223773]
 
 1. Drake gives you the Supplies. Scientist Sarah Willis is in a cave east of Celeth-El's
    spot from the Test of Psychic.
-2. An **Imp Disruptor** guards the cave and can kill a fresh character before you reach
+2. An [Imp Disruptor](/guides/encounters/imp-disruptor) guards the cave and can kill a fresh character before you reach
    her. Talk to **Assistant Brad Willis** outside the cave first: he draws it away.
 3. With the imp busy, run in, talk to Sarah Willis and hand over the Supplies.
 4. Return to Drake.
