@@ -19,7 +19,8 @@ Lizards around you never attack first, so take your time.
   hands out your startup gear and [your first quests](/guides/questlines/brandon-thorn).
 - **The ICC Bio Inspector** (835 x 755), further along the beach, with
   [a cull and a hunt for the creatures' leaders](/guides/questlines/icc-bio-inspector).
-- **Adri Afeli** (900 x 840), near the Docks, who upgrades your startup weapon.
+- **Adri Afeli** (900 x 840), near the Docks, who
+  [upgrades your startup weapon](/guides/questlines/adri-afeli).
 
 ![Brandon Thorn](images/icc-shuttleport-beach/brandon.jpg)
 
