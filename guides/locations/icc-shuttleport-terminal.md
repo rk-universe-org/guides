@@ -19,7 +19,7 @@ for missions and gear.
 - **Manager Travis Molen** (927.5 x 887.3) has
   [missions for armour and shoulderpads](/guides/questlines/travis-molen).
 - **Antonio Stacklund** (933 x 873) sells weapons, Newcomer's Armor and his Adaptation
-  Factory for upgrading your startup weapon.
+  Factory for [upgrading your startup weapon](/guides/tradeskills/newcomer-weapon-upgrades).
 - **The faction recruiters** and the two faction vendors, for
   [choosing a side](/guides/gameplay/starting-a-faction).
 - **A nano terminal** sells a container of starter nano programs for each profession.

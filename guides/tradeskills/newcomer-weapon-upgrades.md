@@ -1,0 +1,60 @@
+---
+type: tradeskill
+description: Upgrade your ICC Shuttleport startup weapon with Antonio Stacklund's Adaptation Factory.
+era: [classic]
+level: 1-15
+items: [248306]
+related: [icc-shuttleport-terminal, adri-afeli-weapon-components]
+---
+
+# Newcomer weapon upgrades
+
+Every startup weapon from ICC Shuttleport has an upgraded version. You can make it
+yourself with Antonio Stacklund's Adaptation Factory, or get the same weapon from
+[Adri Afeli's quest](/guides/quests/adri-afeli-weapon-components) for five creature parts.
+
+Antonio stands near the Teleport Tower on the
+[Terminal](/guides/locations/icc-shuttleport-terminal) (933 x 873) and sells
+[Antonio's Adaptation Factory](https://prk.tinkeringidiot.com/items/248306).
+
+## How it works
+
+1. Kill the creature that drops your weapon's part (see the table).
+2. Use the part on the Adaptation Factory to make the adapted part.
+3. Use the adapted part on your startup weapon.
+
+The plain Solar-Powered Pistol only fits the right hand, but the Electrical Surge Pistol
+it becomes fits either hand, so the upgrade lets you carry two.
+
+## The upgrades
+
+| Startup weapon | Part (drops from) | Adapted part | Upgrade |
+| --- | --- | --- | --- |
+| Baseball Bat | [Reet Beak](https://prk.tinkeringidiot.com/items/248328) (Island Reets) | [Reet Beak Whistling Plug](https://prk.tinkeringidiot.com/items/248327) | [Wailing Bat](https://prk.tinkeringidiot.com/items/248341) |
+| Baseball Bat | [Power Supply](https://prk.tinkeringidiot.com/items/248307) (Cargo Droids) | [Adapted Power Supply](https://prk.tinkeringidiot.com/items/248308) | [Surge Baseball Bat](https://prk.tinkeringidiot.com/items/248355) |
+| Flimsy Hammer | [Malle Skull](https://prk.tinkeringidiot.com/items/248330) (Cliff Malles) | [Reinforced Hammer Head](https://prk.tinkeringidiot.com/items/248331) | [Balanced War Hammer](https://prk.tinkeringidiot.com/items/248353) |
+| Keeper Sword | [Swatch of Salamander Skin](https://prk.tinkeringidiot.com/items/248325) (Reef Salamanders) | [Salamander Skin Grip Tape](https://prk.tinkeringidiot.com/items/248326) | [Salamander Grip Sword](https://prk.tinkeringidiot.com/items/248352) |
+| Meta Shield | [Salamander Bile](https://prk.tinkeringidiot.com/items/248337) (Reef Salamanders) | [Bile Cartridge](https://prk.tinkeringidiot.com/items/248336) | [Caustic Meta Shield](https://prk.tinkeringidiot.com/items/248342) |
+| Solar Powered Submachine Gun | [Bone Plates](https://prk.tinkeringidiot.com/items/248310) (Cliff Malles) | [Bone Stock](https://prk.tinkeringidiot.com/items/248312) | [Stabilized Silent Spitter](https://prk.tinkeringidiot.com/items/248344) |
+| Solar-Powered Pistol or Solar-Powered Adventuring Pistol | [Power Supply](https://prk.tinkeringidiot.com/items/248307) (Cargo Droids) | [Adapted Power Supply](https://prk.tinkeringidiot.com/items/248308) | [Electrical Surge Pistol](https://prk.tinkeringidiot.com/items/248343) |
+| Solar-Powered Assault Rifle | [Fluid Sample](https://prk.tinkeringidiot.com/items/248315) (Waste Collectors) | [Chemical Tempering Fluid](https://prk.tinkeringidiot.com/items/248316) | [BO-18 (Blue Offset)](https://prk.tinkeringidiot.com/items/248347) |
+| Solar-Powered Energy Rifle | [Fuel Chamber](https://prk.tinkeringidiot.com/items/248319) (Waste Collectors) | [Resonating Chamber](https://prk.tinkeringidiot.com/items/248320) | [Wave Heated Plasma Gun](https://prk.tinkeringidiot.com/items/248349) |
+| Solar-Powered Grenade Launcher | [Compression Chamber](https://prk.tinkeringidiot.com/items/248334) (Waste Collectors) | [Pneumatic Compression Chamber](https://prk.tinkeringidiot.com/items/248335) | [Nizno's Bomb Thrower](https://prk.tinkeringidiot.com/items/248346) |
+| Solar-Powered Rifle | [Optical Enhancer](https://prk.tinkeringidiot.com/items/248318) (Cargo Droids) | [Recalibrated Scope Unit](https://prk.tinkeringidiot.com/items/248317) | [Cerset Zapper Rifle](https://prk.tinkeringidiot.com/items/248348) |
+| Solar-Powered Shotgun | [Stalker Limb](https://prk.tinkeringidiot.com/items/248314) (Tropical Stalkers) | [Polishing Tool](https://prk.tinkeringidiot.com/items/248313) | [Polished Eliminator](https://prk.tinkeringidiot.com/items/248345) |
+| Sturdy Shaolin Bow | [Rollerrat Intestines](https://prk.tinkeringidiot.com/items/248333) (Rollerrats) | [Gut Bowstring](https://prk.tinkeringidiot.com/items/248332) | [Shaolin Sporting Bow](https://prk.tinkeringidiot.com/items/248354) |
+| Tiny Dirk | [Venom Sample](https://prk.tinkeringidiot.com/items/248322) (Shore Snakes) | [Venom Cartridge](https://prk.tinkeringidiot.com/items/248321) | [Injector Dirk](https://prk.tinkeringidiot.com/items/248350) |
+| Tiny Sword | [Spinal Section](https://prk.tinkeringidiot.com/items/248323) (Beach Leets) | [Bone Cross Guard](https://prk.tinkeringidiot.com/items/248324) | [Leet Spine Sword](https://prk.tinkeringidiot.com/items/248351) |
+
+The Oak Bo that Antonio sells has no upgrade.
+
+## Other things the factory makes
+
+- [Salamander Vest](https://prk.tinkeringidiot.com/items/248373): a Gut Bowstring with a
+  Swatch of Salamander Skin.
+- [Poison Injector Bracelet](https://prk.tinkeringidiot.com/items/248375): a Venom
+  Cartridge with a Pneumatic Compression Chamber.
+- [Range Meter](https://prk.tinkeringidiot.com/items/248374): an Adapted Power Supply with
+  a Recalibrated Scope Unit.
+
+![Antonio's Adaptation Factory](../icons/205493.png)

@@ -31,24 +31,6 @@ Trade all five and your startup weapon to Adri.
 
 ## What your weapon becomes
 
-Adri's upgrade is the same one Antonio Stacklund's Adaptation Factory makes:
-
-| Startup weapon | Upgrade |
-| --- | --- |
-| Baseball Bat | [Wailing Bat](https://prk.tinkeringidiot.com/items/248341) or [Surge Baseball Bat](https://prk.tinkeringidiot.com/items/248355) |
-| Flimsy Hammer | [Balanced War Hammer](https://prk.tinkeringidiot.com/items/248353) |
-| Keeper Sword | [Salamander Grip Sword](https://prk.tinkeringidiot.com/items/248352) |
-| Meta Shield | [Caustic Meta Shield](https://prk.tinkeringidiot.com/items/248342) |
-| Solar Powered Submachine Gun | [Stabilized Silent Spitter](https://prk.tinkeringidiot.com/items/248344) |
-| Solar-Powered Pistol, Solar-Powered Adventuring Pistol | [Electrical Surge Pistol](https://prk.tinkeringidiot.com/items/248343) |
-| Solar-Powered Assault Rifle | [BO-18 (Blue Offset)](https://prk.tinkeringidiot.com/items/248347) |
-| Solar-Powered Energy Rifle | [Wave Heated Plasma Gun](https://prk.tinkeringidiot.com/items/248349) |
-| Solar-Powered Grenade Launcher | [Nizno's Bomb Thrower](https://prk.tinkeringidiot.com/items/248346) |
-| Solar-Powered Rifle | [Cerset Zapper Rifle](https://prk.tinkeringidiot.com/items/248348) |
-| Solar-Powered Shotgun | [Polished Eliminator](https://prk.tinkeringidiot.com/items/248345) |
-| Sturdy Shaolin Bow | [Shaolin Sporting Bow](https://prk.tinkeringidiot.com/items/248354) |
-| Tiny Dirk | [Injector Dirk](https://prk.tinkeringidiot.com/items/248350) |
-| Tiny Sword | [Leet Spine Sword](https://prk.tinkeringidiot.com/items/248351) |
-
-The Oak Bo has no upgrade. The plain Solar-Powered Pistol only fits the right hand, but
-the Electrical Surge Pistol fits either, so the upgrade lets you carry two.
+Adri's upgrade is the same one Antonio Stacklund's Adaptation Factory makes. See
+[Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades) for what each
+startup weapon becomes.
