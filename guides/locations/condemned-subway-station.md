@@ -13,8 +13,8 @@ Every Striker fights as a group: attack one and every Striker that can see you j
 the Strike Foreman included. Shadows fight the same way, and Slum Runners attack on sight.
 
 Below the upper level, a few dead ends branch off, one of them a corridor ending at a
-crashed train. The main way leads to a big room of tracks and platforms. The Strike
-Foreman holds a corridor above the station that links both sides.
+crashed train. The main way leads to a big room of tracks and platforms.
+[The Strike Foreman](/guides/encounters/the-strike-foreman) holds a corridor above the station that links both sides.
 
 Four tunnels leave the platforms. Three are dead ends with fleas or Slum Runners. The
 fourth leads through a door into a passage of Infectors and on to the spiral staircase

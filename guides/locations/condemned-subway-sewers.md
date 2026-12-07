@@ -27,11 +27,12 @@ the far side.
 - On both sides of the entry hallway are **Carbonrich Rocks** (QL 20 to 60), the raw
   material for nano crystals.
 - Turn right, past a Filth Flea, to find a half-hidden passage. Through its door are a
-  room of Slum Runners and a cave behind it, where **Eumenides** waits at the back. The
+  room of Slum Runners and a cave behind it, where [Eumenides](/guides/encounters/eumenides) waits at the back. The
   Slum Runners here come back quickly.
 - Across the trench are more cyborgs, the Bloodcreeper and a room of Shadows that
-  **Vergil Aeneid** wanders through. At the far end, Infectors guard the last room and
-  **Abmouth Supremus**.
+  [Vergil Aeneid](/guides/encounters/vergil-aeneid) wanders through. At the far end,
+  Infectors guard the last room and
+  [Abmouth Supremus](/guides/encounters/abmouth-supremus).
 
 ![A Carbonrich Rock by the entry hallway](images/condemned-subway-sewers/condemned_subway19-a.jpg)
 ![Another Carbonrich Rock](images/condemned-subway-sewers/condemned_subway20-a.jpg)
