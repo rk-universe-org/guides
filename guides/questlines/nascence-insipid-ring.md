@@ -14,6 +14,9 @@ Every Shadowlands zone has a portal to the next one, and Ergo stands beside each
 It is the same Ergo everywhere, showing up in a new place. To pass his portal you need an
 Insipid Ring, and in Nascence he hands one out after two quests.
 
+You can get the same ring on Rubi-Ka instead:
+[Insipid Ring on Rubi-Ka](/guides/quests/insipid-ring-rubi-ka).
+
 - **From:** Ergo, Nascence Guardian of Shadows (1428 x 196), on the island furthest to the
   south-east
 - **Reward:** an Insipid Ring for your profession
@@ -63,7 +66,7 @@ Each ring is meant for a group of professions:
 ![An Insipid Ring](images/nascence-insipid-ring/84063.png)
 
 Worn, the ring gives some bonuses. Its description lists the gates it works on: Condemned
-Subway, Temple of Three Winds, Camelot and Nascence. A quest on Rubi-Ka gives the same ring.
+Subway, Temple of Three Winds, Camelot and Nascence.
 
 ## Using the portal
 
