@@ -30,4 +30,4 @@ The quickest of the five tests.
 
 The nano crystal teaches you the map of Nascence.
 
-![Nano Crystal (Overview of Nascence)](images/test-of-sense/296645.png)
+![Nano Crystal (Overview of Nascence)](images/test-of-sense/12259.png)
