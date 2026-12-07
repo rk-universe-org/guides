@@ -37,9 +37,3 @@ the way.
 - **Cripplers of Growth** live towards the Wilds and inside Crippler Cave.
 - **The Unredeemed statue** has a three-headed dragon, the Lord of the Void, circling
   nearby. It flies out of reach and is far beyond most characters.
-
----
-
-Game information gathered from [AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide),
-[AO-Universe: Start-up Quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/start-up-quests)
-and [AO-Universe: Thrak Garden Key Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/thrak-garden-key-quest).

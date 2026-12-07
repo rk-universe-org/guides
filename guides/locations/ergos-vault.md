@@ -22,8 +22,3 @@ circle there.
 
 One floor of creatures around QL 35, and in one of the rooms the Nascence Menace, the
 target of the trial.
-
----
-
-Game information gathered from [AO-Universe: Insipid Ring Quest from Ergo](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/insipid-ring-quest-from-ergo)
-and [AO-Universe: Progression Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/progression-quest-3).

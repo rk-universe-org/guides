@@ -46,8 +46,3 @@ problem with the same silvertails. Talk to both, then help the one you prefer.
 ![El-Domo, the Forest Ranger](images/test-of-psychic/el_domo.jpg)
 ![Young Silvertail](images/test-of-psychic/young_silvertail.jpg)
 ![Ring of Enhanced Psychic](images/test-of-psychic/84059.png)
-
----
-
-Game information gathered from [AO-Universe: Shadowlands Starter Area Quests](https://www.ao-universe.com/guides/nostalgia/guides/nostalgic-guide---shadowlands-starter-area-quests)
-and Project Rubi-Ka's game data.

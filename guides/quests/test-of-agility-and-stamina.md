@@ -30,7 +30,3 @@ Three minutes is tight, so know the route before you take the test.
 ![Hungry Predator](images/test-of-agility-and-stamina/hungry_predator.jpg)
 ![Lurking Chimera](images/test-of-agility-and-stamina/lurking_chimera.jpg)
 ![Pond Dryad](images/test-of-agility-and-stamina/pond_dryad.jpg)
-
----
-
-Game information gathered from [AO-Universe: Shadowlands Starter Area Quests](https://www.ao-universe.com/guides/nostalgia/guides/nostalgic-guide---shadowlands-starter-area-quests).

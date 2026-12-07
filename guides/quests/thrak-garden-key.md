@@ -79,9 +79,3 @@ the air.
    try that.
 
    ![The Key to the Garden of Thrak](images/thrak-garden-key/234674.png)
-
----
-
-Game information gathered from [AO-Universe: Thrak Garden Key Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/thrak-garden-key-quest),
-[AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide)
-and Project Rubi-Ka's game data.

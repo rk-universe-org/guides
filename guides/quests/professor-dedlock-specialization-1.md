@@ -45,8 +45,3 @@ After the 30th kill, the book appears in your inventory. While hunting you may p
 loose chapters too.
 
 ![The Mariner's Father](images/professor-dedlock-specialization-1/300967.png)
-
----
-
-Game information gathered from [AO-Universe: Professor Dedlock Specialization 1 Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/professor-dedlock-specialization-1-quest)
-and Project Rubi-Ka's game data.

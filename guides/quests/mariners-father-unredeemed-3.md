@@ -22,9 +22,3 @@ Combine the new chapter with Chapters 1 - 2 to get
 [The Mariner's Father - Chapter 1 - 3](https://prk.tinkeringidiot.com/items/226261).
 
 ![Or-Farat](images/mariners-father-unredeemed-3/or_farat.jpg)
-
----
-
-Game information gathered from [AO-Universe: Start-up Quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/start-up-quests),
-[AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide)
-and Project Rubi-Ka's game data.

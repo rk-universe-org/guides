@@ -27,8 +27,3 @@ Wing Membrane it leaves you, and Urga-Pi Thrak rewards you with a Neglectful sym
 | Remur-Nefer (second disc) | [Neglectful Brain Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/219814) |
 
 Remur-Nefer has two discs. Hold both and one kill completes both missions.
-
----
-
-Game information gathered from [AO-Universe: Compact Message Datadiscs quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/compact-message-datadiscs-quests)
-and Project Rubi-Ka's game data.

@@ -30,8 +30,3 @@ The Unredeemed side has the same book from
 [Avatar Urga-Pi Thrak](/guides/questlines/mariners-father-unredeemed), and
 [Professor Dedlock](/guides/quests/professor-dedlock-specialization-1) offers a quicker
 route to the whole book.
-
----
-
-Game information gathered from [AO-Universe: Start-up Quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/start-up-quests)
-and Project Rubi-Ka's game data.

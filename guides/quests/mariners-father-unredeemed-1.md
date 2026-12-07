@@ -18,9 +18,3 @@ Len-Dosas fight around Silence, Nascence Swamps. Kill five, then find Watcher Ab
 Wei-Nuir at the coordinates above.
 
 ![Len-Dosa](images/mariners-father-unredeemed-1/len_dosa.jpg)
-
----
-
-Game information gathered from [AO-Universe: Start-up Quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/start-up-quests),
-[AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide)
-and Project Rubi-Ka's game data.

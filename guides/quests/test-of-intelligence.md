@@ -33,8 +33,3 @@ items: [223773]
 
 The Bonfire Kit builds a bonfire, so you can recover health and nano out in the field
 instead of walking back to town.
-
----
-
-Game information gathered from [AO-Universe: Shadowlands Starter Area Quests](https://www.ao-universe.com/guides/nostalgia/guides/nostalgic-guide---shadowlands-starter-area-quests)
-and Project Rubi-Ka's game data.

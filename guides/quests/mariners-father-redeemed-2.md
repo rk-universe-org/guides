@@ -21,9 +21,3 @@ Combine the new chapter with Chapter 1 to get
 [The Mariner's Father - Chapter 1 - 2](https://prk.tinkeringidiot.com/items/226260).
 
 ![Calan-Cur](images/mariners-father-redeemed-2/calan_cur.jpg)
-
----
-
-Game information gathered from [AO-Universe: Start-up Quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/start-up-quests),
-[AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide)
-and Project Rubi-Ka's game data.

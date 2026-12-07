@@ -28,9 +28,3 @@ related: [datadiscs-aban-kald-nuir, mariners-father-redeemed]
 He has more work for you: the Specialization 1 quest line
 [The Mariner's Father](/guides/questlines/mariners-father-redeemed), and the
 [Compact Message Datadiscs](/guides/quests/datadiscs-aban-kald-nuir) that Malah-Anas drop.
-
----
-
-Game information gathered from [AO-Universe: Start-up Quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/start-up-quests),
-[AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide)
-and Project Rubi-Ka's game data.

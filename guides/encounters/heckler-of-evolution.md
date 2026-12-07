@@ -20,8 +20,3 @@ than the creatures around it: come at level 10 or so.
 ## Drops
 
 - [Delicate Metal Device](https://prk.tinkeringidiot.com/items/223763), for the Final Test.
-
----
-
-Game information gathered from [AO-Universe: Shadowlands Starter Area Quests](https://www.ao-universe.com/guides/nostalgia/guides/nostalgic-guide---shadowlands-starter-area-quests)
-and Project Rubi-Ka's game data.

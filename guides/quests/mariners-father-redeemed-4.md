@@ -21,9 +21,3 @@ Combine the last chapter with Chapters 1 - 3 to complete
 [The Mariner's Father](https://prk.tinkeringidiot.com/items/226262) for Specialization 1.
 
 ![Barad-Or](images/mariners-father-redeemed-4/barador.jpg)
-
----
-
-Game information gathered from [AO-Universe: Start-up Quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/start-up-quests),
-[AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide)
-and Project Rubi-Ka's game data.

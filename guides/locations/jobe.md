@@ -43,8 +43,3 @@ inside the Independent Professionals Society building.
 
 Jobe has the regular shops. Out in Nascence, the Yuttos by Mil sell the same goods, so you
 don't have to come back for every top-up.
-
----
-
-Game information gathered from [AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide)
-and [AO-Universe: Professor Dedlock Specialization 1 Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/professor-dedlock-specialization-1-quest).

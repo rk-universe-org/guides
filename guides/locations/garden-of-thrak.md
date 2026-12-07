@@ -33,10 +33,3 @@ and so do the Redeemed creatures deeper in the zone.
 
 ![Hypnagogic Urga-Lum Thrak](images/garden-of-thrak/hypnagogic-urga-lum-thrak-2.jpg)
 ![Map of Hypnagogic Urga-Lum Thrak's spot in the garden](images/garden-of-thrak/04_hypnagogic_map.jpg)
-
----
-
-Game information gathered from [AO-Universe: Thrak Garden Key Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/thrak-garden-key-quest),
-[AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide),
-[AO-Universe: Start-up Quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/start-up-quests)
-and [AO-Universe: Insipid Ring Quest from Ergo](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/insipid-ring-quest-from-ergo).

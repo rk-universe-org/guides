@@ -26,8 +26,3 @@ Every time it dies, the next stage hatches in its place: Embryonic, Larval, Meta
 and finally Young Molokhai.
 
 ![An Embryonic Molokhai](images/molokhai-hives/molokhai.jpg)
-
----
-
-Game information gathered from [AO-Universe: Insipid Ring Quest from Ergo](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/insipid-ring-quest-from-ergo)
-and [AO-Universe: Progression Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/progression-quest-3).

@@ -76,9 +76,3 @@ you as you walk in.
    the key.
 
    ![The Key to the Garden of Aban](images/aban-garden-key/234662.png)
-
----
-
-Game information gathered from [AO-Universe: Aban Garden Key Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/aban-garden-key-quest),
-[AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide)
-and Project Rubi-Ka's game data.

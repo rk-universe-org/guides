@@ -58,8 +58,3 @@ tell you about insignias and the Shadowlands gardens.
 
 ![The bridge into Nascence](images/jobe-research/bridge_to_nascence.jpg)
 ![The Emissary of Jobe on the bridge](images/jobe-research/emissary_of_jobe.jpg)
-
----
-
-Game information gathered from [AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide)
-and [AO-Universe: Shadowlands Starter Area Quests](https://www.ao-universe.com/guides/nostalgia/guides/nostalgic-guide---shadowlands-starter-area-quests).

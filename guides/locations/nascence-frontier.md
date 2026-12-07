@@ -51,11 +51,3 @@ Two mini-bosses, The Lady and The Lord, also roam here and are far stronger than
 - **Papageno's Paradise** (650 x 1275) has Tempterus, and **Papagena's Paradise**
   (950 x 1270) has Hai-Tempterus.
 - **Frontier Border** has a garden exit for each faction, though not in the same spot.
-
----
-
-Game information gathered from [AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide),
-[AO-Universe: Start-up Quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/start-up-quests),
-[AO-Universe: Aban Garden Key Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/aban-garden-key-quest),
-[AO-Universe: Thrak Garden Key Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/thrak-garden-key-quest)
-and [AO-Universe: Professor Dedlock Specialization 1 Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/professor-dedlock-specialization-1-quest).

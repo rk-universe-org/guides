@@ -31,9 +31,3 @@ The Light Bar is a light source you wear on your back, and it only shines while 
 
 On live Anarchy Online the quest isn't offered above level 90, so high-level characters
 miss out on it. This hasn't been checked on Project Rubi-Ka yet.
-
----
-
-Game information gathered from [AO-Universe: Start-up Quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/start-up-quests),
-[AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide)
-and Project Rubi-Ka's game data.

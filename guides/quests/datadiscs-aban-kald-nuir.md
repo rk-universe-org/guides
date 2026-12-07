@@ -27,8 +27,3 @@ Seeker rewards you with a Neglectful symbiant.
 | Narunkt (second disc) | [Spinetooth Skin](https://prk.tinkeringidiot.com/items/259981) | [Neglectful Brain Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/219814) |
 
 Narunkt has two discs. Hold both and one kill completes both missions.
-
----
-
-Game information gathered from [AO-Universe: Compact Message Datadiscs quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/compact-message-datadiscs-quests)
-and Project Rubi-Ka's game data.

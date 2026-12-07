@@ -32,8 +32,3 @@ related: [heckler-of-evolution]
 
 With the tests behind you, head over the bridge into
 [Nascence](/guides/locations/nascence).
-
----
-
-Game information gathered from [AO-Universe: Shadowlands Starter Area Quests](https://www.ao-universe.com/guides/nostalgia/guides/nostalgic-guide---shadowlands-starter-area-quests)
-and Project Rubi-Ka's game data.

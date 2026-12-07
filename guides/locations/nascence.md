@@ -62,9 +62,3 @@ Ergo waits on the island furthest to the south-east (1428 x 196), with the porta
 Elysium behind him. The portal needs an Insipid Ring, which he hands out after a trial;
 characters above a certain level may skip the trial. Our sources disagree on that level
 (40 or 50), so check his dialogue in game.
-
----
-
-Game information gathered from [AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide),
-[AO-Universe: Insipid Ring Quest from Ergo](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/insipid-ring-quest-from-ergo)
-and [AO-Universe: Progression Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/progression-quest-3).

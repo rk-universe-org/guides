@@ -31,8 +31,3 @@ The quickest of the five tests.
 The nano crystal teaches you the map of Nascence.
 
 ![Nano Crystal (Overview of Nascence)](images/test-of-sense/296645.png)
-
----
-
-Game information gathered from [AO-Universe: Shadowlands Starter Area Quests](https://www.ao-universe.com/guides/nostalgia/guides/nostalgic-guide---shadowlands-starter-area-quests)
-and Project Rubi-Ka's game data.

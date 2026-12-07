@@ -35,10 +35,3 @@ Two Yuttos live here: The One Who Walks In Circles, who points travellers toward
 and Long Stare at Danger (1447 x 686).
 
 ![Long Stare at Danger, with a map of Misty Dreams Border](images/nascence-swamps/longstare.jpg)
-
----
-
-Game information gathered from [AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide),
-[AO-Universe: Start-up Quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/start-up-quests),
-[AO-Universe: Aban Garden Key Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/aban-garden-key-quest)
-and [AO-Universe: Progression Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/progression-quest-3).

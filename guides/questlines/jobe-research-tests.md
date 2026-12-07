@@ -26,8 +26,3 @@ straight back to Drake, which saves a lot of walking between tests.
 Five tests can be done in whatever order you like: Strength, Agility and Stamina, Sense,
 Psychic and Intelligence. Once those are done, Drake sets the Final Test. After it you are
 ready for Nascence.
-
----
-
-Game information gathered from [AO-Universe: Shadowlands Starter Area Quests](https://www.ao-universe.com/guides/nostalgia/guides/nostalgic-guide---shadowlands-starter-area-quests)
-and Project Rubi-Ka's game data.

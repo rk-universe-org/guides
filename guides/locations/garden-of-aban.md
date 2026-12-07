@@ -33,10 +33,3 @@ and so do the Unredeemed creatures deeper in the zone.
 - **Ecclesiast Aban Fala**, at the exit to Silence.
 
 ![Sipius Aban Lux-Wel by the teleporter statue](images/garden-of-aban/04_ecclesiast_aban_fala_in_aban_garden.jpg)
-
----
-
-Game information gathered from [AO-Universe: Aban Garden Key Quest](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/aban-garden-key-quest),
-[AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide),
-[AO-Universe: Start-up Quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/start-up-quests)
-and [AO-Universe: Insipid Ring Quest from Ergo](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/insipid-ring-quest-from-ergo).

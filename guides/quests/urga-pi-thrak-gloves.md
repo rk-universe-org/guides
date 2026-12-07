@@ -29,9 +29,3 @@ related: [datadiscs-urga-pi-thrak, mariners-father-unredeemed]
 He has more work for you: the Specialization 1 quest line
 [The Mariner's Father](/guides/questlines/mariners-father-unredeemed), and the
 [Compact Message Datadiscs](/guides/quests/datadiscs-urga-pi-thrak) that Croakers drop.
-
----
-
-Game information gathered from [AO-Universe: Start-up Quests](https://www.ao-universe.com/guides/shadowlands/quests-guides-2/nascence/start-up-quests),
-[AO-Universe: Nascence Guide](https://www.ao-universe.com/guides/shadowlands/location-guides-4/nascence-guide)
-and Project Rubi-Ka's game data.
