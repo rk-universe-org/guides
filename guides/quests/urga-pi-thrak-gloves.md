@@ -4,7 +4,7 @@ description: Thin out Cripplers of Growth and Croakers of Night for Avatar Urga-
 parent: nascence-wilds
 era: [shadowlands]
 items: [259958, 227024]
-related: [datadiscs-urga-pi-thrak]
+related: [datadiscs-urga-pi-thrak, mariners-father-unredeemed]
 ---
 
 # Avatar Urga-Pi Thrak's gloves
@@ -26,7 +26,8 @@ related: [datadiscs-urga-pi-thrak]
 ![Crippler of Growth](images/urga-pi-thrak-gloves/crippler_of_growth.jpg)
 ![Croaker of Night](images/urga-pi-thrak-gloves/croaker_of_night.jpg)
 
-He has more work for you: a Specialization 1 quest line, and the
+He has more work for you: the Specialization 1 quest line
+[The Mariner's Father](/guides/questlines/mariners-father-unredeemed), and the
 [Compact Message Datadiscs](/guides/quests/datadiscs-urga-pi-thrak) that Croakers drop.
 
 ---

@@ -4,7 +4,7 @@ description: Thin out Spinetooth Hatchlings and Malah-Anas for Seeker Aban Kald-
 parent: nascence-swamps
 era: [shadowlands]
 items: [259970, 227024]
-related: [datadiscs-aban-kald-nuir]
+related: [datadiscs-aban-kald-nuir, mariners-father-redeemed]
 ---
 
 # Seeker Aban Kald-Nuir's gloves
@@ -25,7 +25,8 @@ related: [datadiscs-aban-kald-nuir]
 ![Spinetooth Hatchling](images/aban-kald-nuir-gloves/spinetooth_hatchling.jpg)
 ![Malah-Ana](images/aban-kald-nuir-gloves/malah_ana.jpg)
 
-He has more work for you: a Specialization 1 quest line, and the
+He has more work for you: the Specialization 1 quest line
+[The Mariner's Father](/guides/questlines/mariners-father-redeemed), and the
 [Compact Message Datadiscs](/guides/quests/datadiscs-aban-kald-nuir) that Malah-Anas drop.
 
 ---
