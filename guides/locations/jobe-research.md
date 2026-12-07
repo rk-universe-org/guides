@@ -4,6 +4,7 @@ description: The training grounds where Shadowlands characters begin, open until
 parent: jobe
 era: [shadowlands]
 level: 1-50
+playfields: [Jobe Research]
 ---
 
 # Jobe Research

@@ -4,6 +4,7 @@ description: The Unredeemed garden of Nascence, with a save point and exits acro
 parent: nascence
 era: [shadowlands]
 faction: Omni
+playfields: [Garden of Thrak]
 ---
 
 # Garden of Thrak

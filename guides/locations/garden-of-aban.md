@@ -4,6 +4,7 @@ description: The Redeemed garden of Nascence, with a save point and exits across
 parent: nascence
 era: [shadowlands]
 faction: Clan
+playfields: [Garden of Aban]
 ---
 
 # Garden of Aban
