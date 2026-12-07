@@ -1,0 +1,12 @@
+---
+type: encounter
+description: A crippler boss in the Steppe of Despair, Nascence Wilds.
+parent: nascence-wilds
+era: [shadowlands]
+level: 28
+---
+
+# Blighter of Growth
+
+The Blighter of Growth is a level 28 crippler boss in the Steppe of Despair, at
+154 x 1589 in [Nascence Wilds](/guides/locations/nascence-wilds).
