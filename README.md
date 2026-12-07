@@ -1,0 +1,96 @@
+# Rubi-Ka Universe docs and guides
+
+The docs and guides published on [rk-universe.org](https://rk-universe.org), the fan site
+for Project Rubi-Ka. The site reads this repository from GitHub after every push to `main`
+and renders the Markdown; pages are never edited on the site itself.
+
+## Layout
+
+```text
+docs/                  installing, connecting, how Project Rubi-Ka differs from live AO
+  toc.yaml             the docs' navigation and page order
+  index.md             the docs' front page
+guides/                game guides, one topic per page
+  toc.yaml             the guides' navigation and page order
+  index.md             the guides' front page
+  <type>/<slug>.md     one guide, filed by type (locations/, quests/, professions/, ...)
+```
+
+`docs/` is published at `/docs` and `guides/` at `/guides`; a page's URL is its path
+without `.md`.
+
+## Writing pages
+
+- One Markdown file per page, one topic per page: a quest line, a quest, an encounter or a
+  location each get their own page. A location page is a hub: a short overview and the
+  links the site builds from front matter, not the content of its quests.
+- Add every page to its folder's `toc.yaml`, or it won't appear in the navigation.
+- Link to pages in the other folder with site URLs (`/docs/...`, `/guides/...`).
+- The site shows an "Edit this page" link to the page's file here.
+- Write guides from game facts in your own words. Don't copy text from other sites.
+
+## Guide front matter
+
+Every guide starts with YAML front matter. A page without `type` (such as `index.md`) is
+not a guide.
+
+```yaml
+---
+title: Hollow Island
+type: location
+description: A short summary for cards and search.
+parent: nascence
+era: [shadowlands]
+---
+```
+
+| Field | Used by | Value |
+| --- | --- | --- |
+| `type` | all | `profession`, `build`, `location`, `encounter`, `questline`, `quest`, `tradeskill`, `gameplay`, `mission` or `holiday`. Key quests are quest lines. |
+| `title` | all | Optional; the first heading is used without it. |
+| `description`, `level`, `faction`, `patch` | all | Card fields. |
+| `prk_unsupported` | all | `true` shows a "Not available on Project Rubi-Ka yet" notice. |
+| `era` | all | List of tags: `classic`, `notum-wars`, `shadowlands`, `alien-invasion`, `lost-eden`, `legacy-of-xan`. |
+| `professions` | all | List of profession slugs the guide is for. |
+| `parent` | locations, encounters, quests, quest lines | Slug of the location containing it. Locations form a tree this way; files stay flat in `guides/locations/`, so moving a location never changes its URL. |
+| `instanced` | locations | `true` for instanced dungeons. |
+| `playfields` | locations | Playfield names, spelled as in TinkerTools' mob data, used to place mobs. |
+| `line`, `step` | quests | The quest line's slug and the quest's place in it, from 1. |
+| `profession` | builds | Slug of the profession hub. |
+| `skill_priorities` | professions, builds | Ordered skill names for the in-game skill priority list. |
+| `bands` | builds | Level bands, see below. |
+| `mobs` | encounters | Mob ids the encounter covers. |
+| `items` | all | Notable item aoids. |
+| `related` | all | Slugs of other guides to link, where the rules above don't link them. |
+
+A guide's slug is its file name without `.md`, and slugs are unique across all guides.
+
+A build's `bands` list runs from low to high levels without overlapping:
+
+```yaml
+bands:
+  - levels: 1-60
+    skill_priorities: [Pistol, Ranged Init]
+    weapons: [{aoid: 12345, ql: 50}]
+    armour: [{aoid: 23456, ql: 50}]
+    symbiants: [{aoid: 34567, ql: 60}]
+    implants: [{slot: head, ql: 50, shiny: Pistol, bright: Ranged Init, faded: Treatment}]
+    nanos: [45678]
+    perks: [{line: Perk Line Name, level: 4}]
+    note: Optional text.
+```
+
+`skill_priorities` inside a band replaces the build's list from that band on.
+
+Skill names are the abilities and skills as TinkerTools names them (`Body Dev.`,
+`Nano Pool`, `Pistol`, `MG/SMG`, `Ranged Init`, `Computer Literacy`, ...); the site's
+plugin lists them in `classes/Skills.php`.
+
+## Checks
+
+The site rebuilds its guide index after every refresh and lists what it can't use under
+Settings > Guide index problems: unknown types, duplicate slugs, unknown `parent` or
+`related` slugs, loops in the location tree, a `parent` that isn't a location, a `line`
+that isn't a quest line, missing or duplicate steps, a build whose `profession` isn't a
+profession hub, unordered, overlapping or malformed bands, unknown or repeated skill names,
+and ids that aren't numbers. The page still renders; only the broken link is left out.
