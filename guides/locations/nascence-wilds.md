@@ -18,6 +18,10 @@ Avatar Urga-Pi Thrak hands out quests at 165 x 1060, and the Brawl statue is clo
 Prophet Yutt Thrak keeps to the fortress next to the statue (288 x 1004.8), where he is the
 only one inside. A Weaver of Decay roams near Brawl.
 
+![Avatar Urga-Pi Thrak](images/nascence-wilds/urga_pi.png)
+![Prophet Yutt Thrak](images/nascence-wilds/03_prophet.jpg)
+![Map of Brawl and Prophet Yutt Thrak's fortress](images/nascence-wilds/03_prophet_map.jpg)
+
 Unredeemed fighters such as Craig-Or, Calan-Cur and Barad-Or hold this part of the Wilds,
 and named Thrak followers stand between 88 and 276 east and 827 and 1023 north. From the
 Garden of Aban, the nearest exits are Nascence Wilds and Two Mountains.

@@ -20,6 +20,10 @@ several named Aban followers. Clan players get here fastest through the Garden o
 exit to Silence, where Ecclesiast Aban Fala stands. From the Garden of Thrak, the closest
 exit is Misty Dreams Border.
 
+![Seeker Aban Kald-Nuir](images/nascence-swamps/aban_nuir.jpg)
+![Ecclesiast Aban Fala at Silence](images/nascence-swamps/03_ecclesiast_aban_fala_at_silence.jpg)
+![Map of the Garden of Aban exit to Silence](images/nascence-swamps/03_ecclesiast_aban_fala_at_silence_map.jpg)
+
 ## The Core
 
 Malah-Anas crowd The Core. Omni characters come here at about level 50 to fight the
@@ -29,6 +33,8 @@ Hecklers, and the entrance to a static dungeon is at 1855 x 898.
 
 Two Yuttos live here: The One Who Walks In Circles, who points travellers towards Ergo,
 and Long Stare at Danger (1447 x 686).
+
+![Long Stare at Danger, with a map of Misty Dreams Border](images/nascence-swamps/longstare.jpg)
 
 ---
 

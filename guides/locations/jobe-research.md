@@ -22,11 +22,18 @@ You don't have to be a Shadowlands starter to visit:
 3. Head right, to the south-east, and climb the long flight of stairs.
 4. The training grounds entrance is at the top, with a map beside it.
 
+![The Jobe Research door in The Harbor](images/jobe-research/jobe_research_entrance.jpg)
+![The way from the Jobe Research door towards the stairs](images/jobe-research/path_to_training_grounds.jpg)
+![The stairs up to the training grounds entrance](images/jobe-research/path_to_training_grounds2.jpg)
+![The map of Jobe Research beside the entrance](images/jobe-research/jobe_research_map.jpg)
+
 ## Inside
 
 - **Scientist Drake Rodriguez**, near the bridge inside the grounds, runs the tests every
   Jobe recruit has to pass. He gives you a bracer to track your progress; ask him for one
   if you haven't got it.
+
+  ![Scientist Drake Rodriguez](images/jobe-research/scientist_drake_rodriguez.jpg)
 - The grounds open with a grassy first area, sometimes called the backyard. Further out
   are a watering hole, a grove, a Redeemed camp and an Unredeemed camp facing each other,
   and the cave of Scientist Sarah Willis.
@@ -39,11 +46,18 @@ You don't have to be a Shadowlands starter to visit:
 | Taisha Grebel | Weapons and ammunition |
 | Gilitrutt Amacione, at the Last Inn | Drinks |
 
+![Sdari Divine](images/jobe-research/sdari_divine.jpg)
+![Taisha Grebel](images/jobe-research/taisha_grebel.jpg)
+![Gilitrutt Amacione](images/jobe-research/gilitrutt_amacione.jpg)
+
 ## Moving on
 
 When you've finished, walk back down the stairs and north to the bridge into
 [Nascence](/guides/locations/nascence). The Emissary of Jobe stands on the bridge and can
 tell you about insignias and the Shadowlands gardens.
+
+![The bridge into Nascence](images/jobe-research/bridge_to_nascence.jpg)
+![The Emissary of Jobe on the bridge](images/jobe-research/emissary_of_jobe.jpg)
 
 ---
 

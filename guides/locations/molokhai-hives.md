@@ -16,11 +16,16 @@ key to a hive where young Molokhai are about to hatch.
 At Deep Breath Nine's hive, walk past the Yuttos into the orange cluster of cocoons that
 towers into the sky to find the way in.
 
+![Deep Breath Nine](images/molokhai-hives/deep_breath_nine.jpg)
+![Long Stare at Danger](images/molokhai-hives/long_stare_at_danger.jpg)
+
 ## Inside
 
 Each hive is a single floor of creatures around level 35, plus one Molokhai, a tougher boss.
 Every time it dies, the next stage hatches in its place: Embryonic, Larval, Metamorphosing
 and finally Young Molokhai.
+
+![An Embryonic Molokhai](images/molokhai-hives/molokhai.jpg)
 
 ---
 

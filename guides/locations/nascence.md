@@ -20,6 +20,13 @@ of where to go next.
   down. The portal home to Jobe Harbor is close by, lying flat on the ground rather than
   standing up.
 
+![Arriving from the Harbor portal on the abandoned structure](images/nascence/nascence_arrival.jpg)
+![The portal back to Jobe Harbor, flat on the ground](images/nascence/portal_to_jobe_harbor.jpg)
+
+## Map
+
+![Map of Nascence with its areas named](images/nascence/nascense_map_s.jpg)
+
 ## Where to go at what level
 
 | Level | Areas |

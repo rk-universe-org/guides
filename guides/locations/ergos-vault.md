@@ -15,6 +15,9 @@ of the Menace and he gives you the mission key; it can be copied for the rest of
 To get in, go into the big cavern behind Ergo and stand right in the middle of the blue
 circle there.
 
+![Ergo, Nascence Guardian of Shadows](images/ergos-vault/ergo_in_nascence.jpg)
+![The blue circle that leads into the vault](images/ergos-vault/nascence_ergo_mission_entrance.jpg)
+
 ## Inside
 
 One floor of creatures around QL 35, and in one of the rooms the Nascence Menace, the

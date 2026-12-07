@@ -18,6 +18,11 @@ Save here early: the save point is under the tree straight ahead when you walk i
 garden's exits lead to Frontier Bridge, Old Frontier, Frontier Outskirts, Frontier Border,
 Silence, Nascence Wilds and Two Mountains.
 
+![The Garden of Aban on entering](images/garden-of-aban/06_aban_garden_saver1.jpg)
+![The save point under the tree](images/garden-of-aban/06_aban_garden_saver2.jpg)
+![Exit statues in the Garden of Aban](images/garden-of-aban/01_aban_garden_exit.jpg)
+![Map of the Garden of Aban and its exits](images/garden-of-aban/01_aban_garden_map.jpg)
+
 Until you hold the garden's key, which its key quest gives you, the transit statues need
 Insignias of Aban. Barking Chimeras near the entrance drop the insignias,
 and so do the Unredeemed creatures deeper in the zone.
@@ -26,6 +31,8 @@ and so do the Unredeemed creatures deeper in the zone.
 
 - **Sipius Aban Lux-Wel**, beside the teleporter statue.
 - **Ecclesiast Aban Fala**, at the exit to Silence.
+
+![Sipius Aban Lux-Wel by the teleporter statue](images/garden-of-aban/04_ecclesiast_aban_fala_in_aban_garden.jpg)
 
 ---
 
