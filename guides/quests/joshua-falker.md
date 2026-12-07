@@ -10,7 +10,7 @@ related: [aban-garden-key, thrak-garden-key, datadiscs-dr-rosenblatt]
 
 - **From:** Joshua Falker, Frontier Bridge (847 x 1100)
 - **Targets:** 10 Swift Silvertails, then 10 Barking Chimeras
-- **Reward:** a healing item (the live-AO guide calls them Health Coils; PRK's item data has nothing by that name, so check in game)
+- **Reward:** a healing item
 
 Joshua Falker is the first person you meet after crossing the bridge from Jobe Research.
 

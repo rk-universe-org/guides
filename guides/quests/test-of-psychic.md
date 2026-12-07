@@ -40,8 +40,8 @@ problem with the same silvertails. Talk to both, then help the one you prefer.
    silvertail scent.
 3. Find the **Young Silvertail** in the grove south-west of El-Domo and give it the rag.
 4. Report to Drake for experience, credits and a
-   [Ring of Enhanced Psychic](https://prk.tinkeringidiot.com/items/223769) (the live-AO
-   guide lists +10 nano resist).
+   [Ring of Enhanced Psychic](https://prk.tinkeringidiot.com/items/223769) (+10 Nano
+   Resist).
 
 ![El-Domo, the Forest Ranger](images/test-of-psychic/el_domo.jpg)
 ![Young Silvertail](images/test-of-psychic/young_silvertail.jpg)

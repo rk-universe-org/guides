@@ -17,7 +17,6 @@ Instead of collecting the four chapters of
 [The Mariner's Father](/guides/questlines/mariners-father-redeemed) one by one, you can
 earn the whole book from Professor Dedlock. You only get one chance: the quest can't be
 repeated, and he offers it only to characters who haven't handed in Specialization 1 yet.
-On live Anarchy Online it was still offered at level 51.
 
 ![Professor Dedlock](images/professor-dedlock-specialization-1/professor-dedlock.png)
 

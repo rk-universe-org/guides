@@ -26,8 +26,3 @@ The Light Bar is a light source you wear on your back, and it only shines while 
 
 ![Hiathlin](images/hiathlin-prime-light-bar/hiathlin.jpg)
 ![Hiathlin Prime](images/hiathlin-prime-light-bar/hiathlin_prime.jpg)
-
-## Level limit
-
-On live Anarchy Online the quest isn't offered above level 90, so high-level characters
-miss out on it. This hasn't been checked on Project Rubi-Ka yet.

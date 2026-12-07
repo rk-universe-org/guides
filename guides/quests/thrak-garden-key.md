@@ -74,8 +74,6 @@ the air.
    ![A Dreaming Silvertail](images/thrak-garden-key/05_dreaming_silvertail.jpg)
    ![Map of where Dreaming Silvertails roam](images/thrak-garden-key/05_dreaming_silvertail_map.jpg)
 
-7. Return to Hypnagogic Urga-Lum Thrak and show him the analyzer to get the key. One
-   guide says to show him the Ancient Device instead, so if the analyzer doesn't work,
-   try that.
+7. Return to Hypnagogic Urga-Lum Thrak and show him the analyzer to get the key.
 
    ![The Key to the Garden of Thrak](images/thrak-garden-key/234674.png)

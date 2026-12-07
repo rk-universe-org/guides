@@ -15,8 +15,7 @@ items: [226254, 226261]
 - **Reward:** [The Mariner's Father - Chapter 3](https://prk.tinkeringidiot.com/items/226254)
 
 Sun-Lens fight around Brawl, Nascence Wilds. Kill five, then find Fortuitous Oma-Yutt
-Thrak at the coordinates above. Some guides spell the creature San-Len; its name tag in
-game reads Sun-Len.
+Thrak at the coordinates above.
 
 Combine the new chapter with Chapters 1 - 2 to get
 [The Mariner's Father - Chapter 1 - 3](https://prk.tinkeringidiot.com/items/226261).

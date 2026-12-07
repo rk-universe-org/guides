@@ -15,8 +15,7 @@ items: [226254, 226261]
 - **Reward:** [The Mariner's Father - Chapter 3](https://prk.tinkeringidiot.com/items/226254)
 
 Or-Farats fight around Silence, Nascence Swamps. Kill five, then find Sipius Aban
-Lux-Nuir at the coordinates above. Some guides spell the creature Or-Forant; its name tag
-in game reads Or-Farat.
+Lux-Nuir at the coordinates above.
 
 Combine the new chapter with Chapters 1 - 2 to get
 [The Mariner's Father - Chapter 1 - 3](https://prk.tinkeringidiot.com/items/226261).

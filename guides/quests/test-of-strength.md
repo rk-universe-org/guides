@@ -31,7 +31,6 @@ items: [223771]
 
 ## Reward
 
-The Bracer of Strength adds Strength and health (the live-AO guide lists +2 Strength and
-+5 health), plus experience and credits.
+The Bracer of Strength adds 2 Strength and 5 health, plus experience and credits.
 
 ![Bracer of Strength](images/test-of-strength/84047.png)
