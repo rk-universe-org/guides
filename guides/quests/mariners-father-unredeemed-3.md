@@ -11,7 +11,7 @@ items: [226254, 226261]
 # The Mariner's Father, Chapter 3 (Avatar Urga-Pi Thrak)
 
 - **From:** Avatar Urga-Pi Thrak, Brawl (165 x 1060)
-- **Targets:** Or-Farat (5); Sipius Aban Lux-Nuir (1829.2 x 700.0)
+- **Targets:** Or-Farat (5); [Sipius Aban Lux-Nuir](/guides/encounters/sipius-aban-lux-nuir) (1829.2 x 700.0)
 - **Reward:** [The Mariner's Father - Chapter 3](https://prk.tinkeringidiot.com/items/226254)
 
 Or-Farats fight around Silence, Nascence Swamps. Kill five, then find Sipius Aban

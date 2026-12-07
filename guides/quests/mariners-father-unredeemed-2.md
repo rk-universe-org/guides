@@ -11,7 +11,7 @@ items: [226253, 226260]
 # The Mariner's Father, Chapter 2 (Avatar Urga-Pi Thrak)
 
 - **From:** Avatar Urga-Pi Thrak, Brawl (165 x 1060)
-- **Targets:** Cur-Beat (5), around 1876.3 x 715.9; Devoted Aban Path-Duna (1888.3 x 692.3)
+- **Targets:** Cur-Beat (5), around 1876.3 x 715.9; [Devoted Aban Path-Duna](/guides/encounters/devoted-aban-path-duna) (1888.3 x 692.3)
 - **Reward:** [The Mariner's Father - Chapter 2](https://prk.tinkeringidiot.com/items/226253)
 
 Both targets are in Silence, Nascence Swamps, close to each other.

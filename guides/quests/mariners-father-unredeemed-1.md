@@ -11,7 +11,7 @@ items: [226252]
 # The Mariner's Father, Chapter 1 (Avatar Urga-Pi Thrak)
 
 - **From:** Avatar Urga-Pi Thrak, Brawl (165 x 1060)
-- **Targets:** Len-Dosa (5); Watcher Aban Wei-Nuir (1835.4 x 699.2)
+- **Targets:** Len-Dosa (5); [Watcher Aban Wei-Nuir](/guides/encounters/watcher-aban-wei-nuir) (1835.4 x 699.2)
 - **Reward:** [The Mariner's Father - Chapter 1](https://prk.tinkeringidiot.com/items/226252)
 
 Len-Dosas fight around Silence, Nascence Swamps. Kill five, then find Watcher Aban

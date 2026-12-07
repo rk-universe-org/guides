@@ -11,7 +11,7 @@ items: [226255, 226262]
 # The Mariner's Father, Chapter 4 (Seeker Aban Kald-Nuir)
 
 - **From:** Seeker Aban Kald-Nuir, Silence (1865 x 695)
-- **Targets:** Barad-Or (3); Hypnagogic Man-Dom Thrak (88.2 x 868.2)
+- **Targets:** Barad-Or (3); [Hypnagogic Man-Dom Thrak](/guides/encounters/hypnagogic-man-dom-thrak) (88.2 x 868.2)
 - **Reward:** [The Mariner's Father - Chapter 4](https://prk.tinkeringidiot.com/items/226255)
 
 Barad-Ors fight around Brawl, Nascence Wilds. Kill three, then find Hypnagogic Man-Dom

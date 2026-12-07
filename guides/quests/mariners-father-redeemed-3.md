@@ -11,7 +11,7 @@ items: [226254, 226261]
 # The Mariner's Father, Chapter 3 (Seeker Aban Kald-Nuir)
 
 - **From:** Seeker Aban Kald-Nuir, Silence (1865 x 695)
-- **Targets:** Sun-Len (5); Fortuitous Oma-Yutt Thrak (276.5 x 827.9)
+- **Targets:** Sun-Len (5); [Fortuitous Oma-Yutt Thrak](/guides/encounters/fortuitous-oma-yutt-thrak) (276.5 x 827.9)
 - **Reward:** [The Mariner's Father - Chapter 3](https://prk.tinkeringidiot.com/items/226254)
 
 Sun-Lens fight around Brawl, Nascence Wilds. Kill five, then find Fortuitous Oma-Yutt
