@@ -16,7 +16,8 @@ for missions and gear.
 ## Around the Teleport Tower
 
 - **The Teleport Tower** takes you to the mainland, and you can't come back.
-- **Manager Travis Molen** (927.5 x 887.3) has missions for armour and shoulderpads.
+- **Manager Travis Molen** (927.5 x 887.3) has
+  [missions for armour and shoulderpads](/guides/questlines/travis-molen).
 - **Antonio Stacklund** (933 x 873) sells weapons, Newcomer's Armor and his Adaptation
   Factory for upgrading your startup weapon.
 - **The faction recruiters** and the two faction vendors, for choosing a side.
