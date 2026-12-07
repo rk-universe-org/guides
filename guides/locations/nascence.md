@@ -42,7 +42,7 @@ needs.
 | --- | --- |
 | Up to 30 | Old Frontier and Nascence Frontier |
 | 30 to 40 | Nascence Swamps, Nascence Wilds, Brawl and Silence; bring a team |
-| About 50 | The Hecklers: Two Mountains for clan, The Core for omni |
+| About 50 | The [Hecklers](/guides/encounters/nascence-hecklers): Two Mountains for clan, The Core for omni |
 | 60 and up | On to Elysium |
 
 ## Gardens

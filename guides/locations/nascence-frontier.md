@@ -29,7 +29,7 @@ bridge: the Garden of Aban's on your right, the Garden of Thrak's on your left.
 
 Home to Dr. Rosenblatt and his crew, Salina Florenta and Libbie Hynan. Predator Strikers
 and Weavers of Malice live a short way off to the left, towards Nascence Frontier proper.
-Two mini-bosses, The Lady and The Lord, also roam here and are far stronger than the rest.
+Two mini-bosses, [The Lady and The Lord](/guides/encounters/the-lady-and-the-lord), also roam here and are far stronger than the rest.
 
 ## Elsewhere in the Frontier
 

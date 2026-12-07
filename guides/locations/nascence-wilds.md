@@ -29,11 +29,12 @@ Garden of Aban, the nearest exits are Nascence Wilds and Two Mountains.
 
 ## Two Mountains
 
-Clan characters come here at about level 50 for the Hecklers. Croakers of Night gather on
+Clan characters come here at about level 50 for the
+[Hecklers](/guides/encounters/nascence-hecklers). Croakers of Night gather on
 the way.
 
 ## Other spots
 
 - **Cripplers of Growth** live towards the Wilds and inside Crippler Cave.
-- **The Unredeemed statue** has a three-headed dragon, the Lord of the Void, circling
+- **The Unredeemed statue** has a three-headed dragon, the [Lord of the Void](/guides/encounters/lord-of-the-void), circling
   nearby. It flies out of reach and is far beyond most characters.

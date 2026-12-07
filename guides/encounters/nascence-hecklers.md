@@ -1,0 +1,20 @@
+---
+type: encounter
+description: Team hunting at about level 50, at Two Mountains for clan and The Core for omni.
+parent: nascence
+era: [shadowlands]
+level: 50
+related: [heckler-of-evolution]
+---
+
+# Nascence Hecklers
+
+At about level 50, bring a team and hunt the Hecklers of Nascence:
+
+- **Clan:** Two Mountains, in [Nascence Wilds](/guides/locations/nascence-wilds).
+- **Omni:** The Core, in [Nascence Swamps](/guides/locations/nascence-swamps).
+
+Both gardens have exits close to these spots.
+
+![A Nascence Heckler](images/nascence-hecklers/heckler.jpg)
+![Hecklers at their spawn](images/nascence-hecklers/heckler2.jpg)
