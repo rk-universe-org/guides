@@ -20,10 +20,10 @@ Wing Membrane it leaves you, and Urga-Pi Thrak rewards you with a Neglectful sym
 
 | Target | Reward |
 | --- | --- |
-| Remur-Nefer | [Neglectful Right Arm Symbiant, Artillery Unit Aban](https://prk.tinkeringidiot.com/items/219181) |
-| Takheperu | [Neglectful Brain Symbiant, Control Unit Aban](https://prk.tinkeringidiot.com/items/220033) |
-| Nesbaneb | [Neglectful Brain Symbiant, Extermination Unit Aban](https://prk.tinkeringidiot.com/items/219590) |
-| Mesut-Ra | [Neglectful Brain Symbiant, Infantry Unit Aban](https://prk.tinkeringidiot.com/items/219373) |
-| Remur-Nefer (second disc) | [Neglectful Brain Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/219814) |
+| [Remur-Nefer](/guides/encounters/remur-nefer) | [Neglectful Right Arm Symbiant, Artillery Unit Aban](https://prk.tinkeringidiot.com/items/219181) |
+| [Takheperu](/guides/encounters/takheperu) | [Neglectful Brain Symbiant, Control Unit Aban](https://prk.tinkeringidiot.com/items/220033) |
+| [Nesbaneb](/guides/encounters/nesbaneb) | [Neglectful Brain Symbiant, Extermination Unit Aban](https://prk.tinkeringidiot.com/items/219590) |
+| [Mesut-Ra](/guides/encounters/mesut-ra) | [Neglectful Brain Symbiant, Infantry Unit Aban](https://prk.tinkeringidiot.com/items/219373) |
+| [Remur-Nefer](/guides/encounters/remur-nefer) (second disc) | [Neglectful Brain Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/219814) |
 
 Remur-Nefer has two discs. Hold both and one kill completes both missions.

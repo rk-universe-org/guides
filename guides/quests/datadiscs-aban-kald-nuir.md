@@ -20,10 +20,10 @@ Seeker rewards you with a Neglectful symbiant.
 
 | Target | Bring back | Reward |
 | --- | --- | --- |
-| Saliwata | [Spinetooth Talon](https://prk.tinkeringidiot.com/items/259972) | [Neglectful Right Arm Symbiant, Artillery Unit Aban](https://prk.tinkeringidiot.com/items/219181) |
-| Narunkt | [Spinetooth Tongue](https://prk.tinkeringidiot.com/items/259978) | [Neglectful Brain Symbiant, Control Unit Aban](https://prk.tinkeringidiot.com/items/220033) |
-| Kumpari | [Spinetooth Egg](https://prk.tinkeringidiot.com/items/259979) | [Neglectful Brain Symbiant, Extermination Unit Aban](https://prk.tinkeringidiot.com/items/219590) |
-| Sashuqa | [Spinetooth Venom Sac](https://prk.tinkeringidiot.com/items/259980) | [Neglectful Brain Symbiant, Infantry Unit Aban](https://prk.tinkeringidiot.com/items/219373) |
-| Narunkt (second disc) | [Spinetooth Skin](https://prk.tinkeringidiot.com/items/259981) | [Neglectful Brain Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/219814) |
+| [Saliwata](/guides/encounters/saliwata) | [Spinetooth Talon](https://prk.tinkeringidiot.com/items/259972) | [Neglectful Right Arm Symbiant, Artillery Unit Aban](https://prk.tinkeringidiot.com/items/219181) |
+| [Narunkt](/guides/encounters/narunkt) | [Spinetooth Tongue](https://prk.tinkeringidiot.com/items/259978) | [Neglectful Brain Symbiant, Control Unit Aban](https://prk.tinkeringidiot.com/items/220033) |
+| [Kumpari](/guides/encounters/kumpari) | [Spinetooth Egg](https://prk.tinkeringidiot.com/items/259979) | [Neglectful Brain Symbiant, Extermination Unit Aban](https://prk.tinkeringidiot.com/items/219590) |
+| [Sashuqa](/guides/encounters/sashuqa) | [Spinetooth Venom Sac](https://prk.tinkeringidiot.com/items/259980) | [Neglectful Brain Symbiant, Infantry Unit Aban](https://prk.tinkeringidiot.com/items/219373) |
+| [Narunkt](/guides/encounters/narunkt) (second disc) | [Spinetooth Skin](https://prk.tinkeringidiot.com/items/259981) | [Neglectful Brain Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/219814) |
 
 Narunkt has two discs. Hold both and one kill completes both missions.
