@@ -11,8 +11,8 @@ items: [252157, 252158, 260026]
 
 Brandon Thorn is a paramedic standing a little inland from where you arrive (935.8 x 760.5).
 Talk to him straight away: the chat alone takes you to level 2, and he hands you your
-startup gear, which is your profession's starter nanos and weapon plus a first-aid kit
-and a treatment kit. Spend your new Increase Points in the skill window (U).
+[startup gear](/guides/gameplay/startup-gear), which is your profession's starter nanos
+and weapon plus a first-aid kit and a treatment kit. Spend your new Increase Points in the skill window (U).
 
 ![Brandon Thorn](images/brandon-thorn/brandon.jpg)
 
