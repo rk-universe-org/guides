@@ -17,6 +17,8 @@ items: [99228]
 - **Reward:** [Small Backpack](https://prk.tinkeringidiot.com/items/99228), 450 XP and
   450 credits
 
+Both leaders are dyna bosses, far tougher than the droids around them.
+
 ## Steps
 
 1. Kill 3 **Cargo Droids** on the Docks, around 900 x 900.
@@ -24,8 +26,6 @@ items: [99228]
 3. Disable the **Android Leader** at 955.7 x 1025.3.
 4. Disable the **Junk Bot Leader** at 1022.1 x 1000.4.
 5. Return to Adri.
-
-Both leaders are dyna bosses, far tougher than the droids around them.
 
 ![Cargo Droids](images/adri-afeli-droids/droids.jpg)
 ![Waste Collector](images/adri-afeli-droids/waste_collector.jpg)
