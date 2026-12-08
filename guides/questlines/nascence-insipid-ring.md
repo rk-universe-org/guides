@@ -12,14 +12,16 @@ related: [molokhai, nascence-menace]
 
 Every Shadowlands zone has a portal to the next one, and Ergo stands beside each of them.
 It is the same Ergo everywhere, showing up in a new place. To pass his portal you need an
-Insipid Ring, and in Nascence he hands one out after two quests.
+<span class="rk-item">![Insipid Ring](../icons/84063.png) [Insipid Ring](#the-rings)</span>, and in Nascence he hands one out after two quests.
 
 You can get the same ring on Rubi-Ka instead:
 [Insipid Ring on Rubi-Ka](/guides/quests/insipid-ring-rubi-ka).
 
 - **From:** Ergo, Nascence Guardian of Shadows (1428 x 196), on the island furthest to the
   south-east
-- **Reward:** an Insipid Ring for your profession
+- **Reward:** an
+  <span class="rk-item">![Insipid Ring](../icons/84063.png) [Insipid Ring](#the-rings)</span> for your
+  profession
 
 ![Ergo, Nascence Guardian of Shadows](images/nascence-insipid-ring/ergo.jpg)
 
@@ -70,7 +72,8 @@ Subway, Temple of Three Winds, Camelot and Nascence.
 
 The portal is at the back of the cave behind Ergo. With the ring in your inventory or
 worn, right-click it on the small white circle at the foot of the portal, and you arrive
-in Elysium. Any zone's Insipid Ring works here: a ring always takes you on to the next
+in Elysium. Any zone's
+<span class="rk-item">![Insipid Ring](../icons/84063.png) [Insipid Ring](#the-rings)</span> works here: a ring always takes you on to the next
 zone.
 
 ![The portal to Elysium; use the ring on the circle at its foot](images/nascence-insipid-ring/nascence_portal.jpg)

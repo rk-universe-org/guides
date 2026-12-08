@@ -18,8 +18,9 @@ related: [nascence-menace]
 - **Target:** the [Nascence Menace](/guides/encounters/nascence-menace)
 - **Bring back:** the mark, plus a
   <span class="rk-item">![Pellucid Crystal](../icons/136595.png) [Pellucid Crystal](https://prk.tinkeringidiot.com/items/234600)</span>
-- **Reward:** an [Insipid Ring](/guides/questlines/nascence-insipid-ring#the-rings) for
-  your profession
+- **Reward:** an
+  <span class="rk-item">![Insipid Ring](../icons/84063.png) [Insipid Ring](/guides/questlines/nascence-insipid-ring#the-rings)</span>
+  for your profession
 
 The Nascence Menace is a Heckler of about level 40, and much harder than its level
 suggests. If you aren't sure you can take it alone, bring a team: the mission key can be

@@ -15,8 +15,9 @@ related: [nascence-insipid-ring]
   <span class="rk-item">![Circuit board](../icons/119133.png) [Circuit Board](https://prk.tinkeringidiot.com/items/234875)</span>,
   <span class="rk-item">![Copper Wire](../icons/151016.png) [Copper Wire](https://prk.tinkeringidiot.com/items/234874)</span> and a
   <span class="rk-item">![Small Power Supply](../icons/234928.png) [Small Power Supply](https://prk.tinkeringidiot.com/items/234877)</span>
-- **Reward:** an [Insipid Ring](/guides/questlines/nascence-insipid-ring#the-rings) for your
-  profession
+- **Reward:** an
+  <span class="rk-item">![Insipid Ring](../icons/84063.png) [Insipid Ring](/guides/questlines/nascence-insipid-ring#the-rings)</span>
+  for your profession
 
 ![Ergo, Rubi-Ka Guardian of Shadows, with Auxiliary One-Third](images/insipid-ring-rubi-ka/ergo.png)
 
