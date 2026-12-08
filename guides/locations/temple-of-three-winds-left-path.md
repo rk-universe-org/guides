@@ -11,12 +11,14 @@ items: [204746]
 Windcaller Yatila hits much harder than his level suggests and stuns, so don't fight him
 alone. The Re-Animator can turn you into a skeleton for a while.
 
-Turn left at the Defender of the Three. Past the cultists, a side room holds **Windcaller
-Yatila**. Further on, small skeletons serve **the Re-Animator**. After her come a few
+Turn left at the Defender of the Three. Past the cultists, a side room holds
+[Windcaller Yatila](/guides/encounters/windcaller-yatila). Further on, small skeletons
+serve [the Re-Animator](/guides/encounters/the-re-animator). After her come a few
 cultists and Acolyte Betany, who shoots anyone outside the cult.
 
 Then come the Deathless Legionnaires, skeletons that are much tougher than the small
-ones. In the small room past them waits **Lien the Memorystalker**, with at least three
+ones. In the small room past them waits
+[Lien the Memorystalker](/guides/encounters/lien-the-memorystalker), with at least three
 Legionnaires around him. When you attack him he calls Ju-ju Dolls. They vanish when he
 dies, so focus on Lien, but several dolls on one player can be deadly.
 

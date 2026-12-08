@@ -1,0 +1,33 @@
+---
+type: encounter
+description: The necromancer of the Temple of Three Winds' left path, with skeleton minions and a nano that turns you into one.
+parent: temple-of-three-winds-left-path
+era: [classic]
+items: [204653, 204698, 204752, 204751, 204708, 204608]
+---
+
+# The Re-Animator
+
+The Re-Animator doesn't like visitors. She can cast a nano that turns you into a skeleton
+for a while, and small skeletons fight for her.
+
+She waits on [the left path](/guides/locations/temple-of-three-winds-left-path), past
+Windcaller Yatila.
+
+![The Re-Animator](images/the-re-animator/the_re_animator.jpg)
+
+## Drops
+
+The Crumbling Funeral Urn is for metaphysicists: with Lien's Crystalizer, from
+[Windcaller Yatila](/guides/encounters/windcaller-yatila), it makes an Energized
+Crumbling Funeral Urn. The Purifying Rod is used once to remove hostile nanos such as
+initiative debuffs, snares and roots, then locks for 10 minutes.
+
+| Icon | Drop |
+| --- | --- |
+| ![Barrow Strength](../icons/144709.png) | [Barrow Strength](https://prk.tinkeringidiot.com/items/204653) |
+| ![Withered Flesh](../icons/144704.png) | [Withered Flesh](https://prk.tinkeringidiot.com/items/204698) |
+| ![Skull of Lamentation](../icons/204742.png) | [Skull of Lamentation](https://prk.tinkeringidiot.com/items/204752) |
+| ![Skull of Woe](../icons/204742.png) | [Skull of Woe](https://prk.tinkeringidiot.com/items/204751) |
+| ![Crumbling Funeral Urn](../icons/154195.png) | [Crumbling Funeral Urn](https://prk.tinkeringidiot.com/items/204708) |
+| ![Purifying Rod](../icons/100306.png) | [Purifying Rod](https://prk.tinkeringidiot.com/items/204608) |

@@ -17,11 +17,19 @@ of the temple below level 40.
 The temple stands in the north of Greater Tir County, north of the city of Tir, at
 1803.6 x 2695.5. Any faction can enter.
 
+The quick way is from Newland Desert. Windcaller Karrec, a cultist at 2203 x 1551, hands
+out a [Temple of Three Winds Key](https://prk.tinkeringidiot.com/items/207023) in thanks
+for a 1000-credit donation to the cult. Right-click the key on the Temple of Three Winds
+Gateway, the blue vortex beside him, to be taken to the temple.
+
+![Windcaller Karrec and the Temple of Three Winds Gateway in Newland Desert](images/temple-of-three-winds/karrec.png)
+
 ## Inside
 
-The entrance corridor is empty. Cultists and a leader wait in the room after it. From there, two ways lead around, with the same number of cultists on
-each, to a big room where the **Defender of the Three** guards the doors to three
-paths. Caska the Faithful stands on the room's east side.
+The entrance corridor is empty. Cultists and a leader wait in the room after it. From
+there, two ways lead around, with the same number of cultists on each, to a big room
+where the [Defender of the Three](/guides/encounters/defender-of-the-three) guards the
+doors to three paths. Caska the Faithful stands on the room's east side.
 
 - [The right path](/guides/locations/temple-of-three-winds-right-path): the Guardian of
   Tomorrow, Gartua the Doorkeeper, and Uklesh, Khalum and Aztur at the end.
