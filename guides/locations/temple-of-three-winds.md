@@ -54,7 +54,8 @@ Pulled creatures only follow you so far before going back to where they stand.
   complete book into a martial arts special attack: see
   [the Hermit's books](/guides/questlines/the-hermit).
 - Low-level characters can hire an escort to reach the better loot: the Exarch Robe only
-  needs level 20.
+  needs level 20. To build an escort of your own, see
+  [Temple of Three Winds escorts](/guides/gameplay/totw-escort).
 
 ![Weapon Data Fragment](../icons/500001.png)
 
