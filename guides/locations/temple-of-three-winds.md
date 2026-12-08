@@ -57,6 +57,8 @@ Pulled creatures only follow you so far before going back to where they stand.
 - Low-level characters can hire an escort to reach the better loot: the Exarch Robe only
   needs level 20. To build an escort of your own, see
   [Temple of Three Winds escorts](/guides/gameplay/totw-escort).
+- [Elite - Temple of the Three Winds](/guides/missions/elite-temple-of-the-three-winds),
+  a daily mission against the cult, isn't available on Project Rubi-Ka yet.
 
 ![Weapon Data Fragment](../icons/500001.png)
 
