@@ -8,3 +8,10 @@ Read `README.md` first: it holds the layout, writing rules, front matter schema 
   time, with the item's icon in each row (Joe, 2026-12-08).
 - Icons come from `guides/icons/<icon id>.png` as the README describes (one shared file
   per icon, transparent background, linked as `../icons/<icon id>.png`).
+
+## Item lists
+
+- Every list of game items (items, nanos, perks) starts each entry with the item's game
+  icon instead of a list bullet (Joe, 2026-12-08): write the entry as
+  `- <span class="rk-item">![Name](../icons/<icon id>.png) [Name](<link>)</span>: text`.
+  The theme hides the bullet on list entries that start with an icon.
