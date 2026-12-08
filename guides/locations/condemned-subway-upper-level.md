@@ -29,11 +29,11 @@ right, the way continues down to [the station](/guides/locations/condemned-subwa
 | Creature | Level | Worth looting |
 | --- | --- | --- |
 | Filth Flea | 5+ | monster parts |
-| Discarded Pet | 6+ | [Morphing Memory](https://prk.tinkeringidiot.com/items/202726), an NCU that levels up as you right-click it |
+| Discarded Pet | 6+ | <span class="rk-item">![Morphing Memory](../icons/119135.png) [Morphing Memory](https://prk.tinkeringidiot.com/items/202726)</span>, an NCU that levels up as you right-click it |
 | Mugger | 7+ | nothing |
 | Looter | 8+ | nothing |
-| Violent Vagabond | 8+ | [Vagabond Cloak](https://prk.tinkeringidiot.com/items/273381), [The fr00b T-shirt](https://prk.tinkeringidiot.com/items/258543) |
-| Disobedient Bot | 10+ | [Morphing Memory](https://prk.tinkeringidiot.com/items/202726) |
+| Violent Vagabond | 8+ | <span class="rk-item">![Vagabond Cloak](../icons/22898.png) [Vagabond Cloak](https://prk.tinkeringidiot.com/items/273381)</span> <span class="rk-item">![The fr00b T-shirt](../icons/85945.png) [The fr00b T-shirt](https://prk.tinkeringidiot.com/items/258543)</span> |
+| Disobedient Bot | 10+ | <span class="rk-item">![Morphing Memory](../icons/119135.png) [Morphing Memory](https://prk.tinkeringidiot.com/items/202726)</span> |
 
 ![Filth Flea](images/condemned-subway-upper-level/filth_flea.jpg)
 ![Discarded Pet](images/condemned-subway-upper-level/discarded_pet.jpg)

@@ -48,14 +48,10 @@ For example, the Blackened Blaster rifle:
 
 | Icon | Kit | Weapon | Becomes |
 | --- | --- | --- | --- |
-| ![Blackened Blaster](../icons/13321.png) | [Rifle Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272288) | [Premium Blackened Blaster](https://prk.tinkeringidiot.com/items/122025) | [Blackened Blaster - 000](https://prk.tinkeringidiot.com/items/271465) |
-| ![Blackened Blaster](../icons/13321.png) | [AimedShot Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272296) | Blackened Blaster - 000 | [Blackened Blaster - 002](https://prk.tinkeringidiot.com/items/271467) |
-| ![Blackened Blaster](../icons/13321.png) | [Clip Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272308) | Blackened Blaster - 002 | [Blackened Blaster - 402](https://prk.tinkeringidiot.com/items/271469) |
-| ![Blackened Blaster](../icons/13321.png) | [Ranged Weapons Adjustment Kit](https://prk.tinkeringidiot.com/items/272310) | Blackened Blaster - 402 | [Blackened Blaster - C02](https://prk.tinkeringidiot.com/items/271471) |
-
-![Basic Upgrade Kit](../icons/272250.png)
-![Skill upgrade kit](../icons/272252.png)
-![Adjustment Kit](../icons/272251.png)
+| ![Blackened Blaster](../icons/13321.png) | <span class="rk-item">![Rifle Weapons Basic Upgrade Kit](../icons/272250.png) [Rifle Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272288)</span> | [Premium Blackened Blaster](https://prk.tinkeringidiot.com/items/122025) | [Blackened Blaster - 000](https://prk.tinkeringidiot.com/items/271465) |
+| ![Blackened Blaster](../icons/13321.png) | <span class="rk-item">![AimedShot Weapons Upgrade Kit](../icons/272252.png) [AimedShot Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272296)</span> | Blackened Blaster - 000 | [Blackened Blaster - 002](https://prk.tinkeringidiot.com/items/271467) |
+| ![Blackened Blaster](../icons/13321.png) | <span class="rk-item">![Clip Weapons Upgrade Kit](../icons/272252.png) [Clip Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272308)</span> | Blackened Blaster - 002 | [Blackened Blaster - 402](https://prk.tinkeringidiot.com/items/271469) |
+| ![Blackened Blaster](../icons/13321.png) | <span class="rk-item">![Ranged Weapons Adjustment Kit](../icons/272251.png) [Ranged Weapons Adjustment Kit](https://prk.tinkeringidiot.com/items/272310)</span> | Blackened Blaster - 402 | [Blackened Blaster - C02](https://prk.tinkeringidiot.com/items/271471) |
 
 ## The kits
 

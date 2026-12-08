@@ -21,7 +21,7 @@ experience and credits.
 | Disc drops from | Mission |
 | --- | --- |
 | Swift Silvertail | Kill [Papagena](/guides/encounters/papagena) |
-| Barking Chimera | Kill Cascading Spirit; return with the [Essence of the Haunted](https://prk.tinkeringidiot.com/items/259956) it drops |
+| Barking Chimera | Kill Cascading Spirit; return with the <span class="rk-item">![Essence of the Haunted](../icons/231188.png) [Essence of the Haunted](https://prk.tinkeringidiot.com/items/259956)</span> it drops |
 | Stalking Predator, Predator Striker | Kill a Spinetooth Hatchling |
 | Weaver of Malice | Kill [Demonic Subjugator](/guides/encounters/demonic-subjugator) |
 

@@ -24,9 +24,9 @@ All three stand around the Teleport Tower on the
 
 | Recruiter | Where | Gives you |
 | --- | --- | --- |
-| Omni-Tek Recruitment Officer | 934.8 x 859.8 | [Low Level Omni-Tek Application Form](https://prk.tinkeringidiot.com/items/81753), [Omni-Tek Award - Basic Board](https://prk.tinkeringidiot.com/items/99719), [Access Card - Rome Blue](https://prk.tinkeringidiot.com/items/249718), [Startup Maps - Omni-Tek](https://prk.tinkeringidiot.com/items/116693) |
-| Clan Recruiter | 919.6 x 862.8 | [Low Level Clans Application Form](https://prk.tinkeringidiot.com/items/81757), [Clan Merits - Basic Board](https://prk.tinkeringidiot.com/items/96358), [Access Card - West Athens](https://prk.tinkeringidiot.com/items/249699), [Startup Maps - Clans](https://prk.tinkeringidiot.com/items/116696) |
-| Neutral Observer | 937.2 x 871.0 | [Access Card - Borealis](https://prk.tinkeringidiot.com/items/249721), [Startup Maps - Neutrals](https://prk.tinkeringidiot.com/items/116697) |
+| Omni-Tek Recruitment Officer | 934.8 x 859.8 | <span class="rk-item">![Low Level Omni-Tek Application Form](../icons/81773.png) [Low Level Omni-Tek Application Form](https://prk.tinkeringidiot.com/items/81753)</span> <span class="rk-item">![Omni-Tek Award - Basic Board](../icons/99656.png) [Omni-Tek Award - Basic Board](https://prk.tinkeringidiot.com/items/99719)</span> <span class="rk-item">![Access Card - Rome Blue](../icons/149945.png) [Access Card - Rome Blue](https://prk.tinkeringidiot.com/items/249718)</span> <span class="rk-item">![Startup Maps - Omni-Tek](../icons/100318.png) [Startup Maps - Omni-Tek](https://prk.tinkeringidiot.com/items/116693)</span> |
+| Clan Recruiter | 919.6 x 862.8 | <span class="rk-item">![Low Level Clans Application Form](../icons/81771.png) [Low Level Clans Application Form](https://prk.tinkeringidiot.com/items/81757)</span> <span class="rk-item">![Clan Merits - Basic Board](../icons/99655.png) [Clan Merits - Basic Board](https://prk.tinkeringidiot.com/items/96358)</span> <span class="rk-item">![Access Card - West Athens](../icons/149945.png) [Access Card - West Athens](https://prk.tinkeringidiot.com/items/249699)</span> <span class="rk-item">![Startup Maps - Clans](../icons/100318.png) [Startup Maps - Clans](https://prk.tinkeringidiot.com/items/116696)</span> |
+| Neutral Observer | 937.2 x 871.0 | <span class="rk-item">![Access Card - Borealis](../icons/149945.png) [Access Card - Borealis](https://prk.tinkeringidiot.com/items/249721)</span> <span class="rk-item">![Startup Maps - Neutrals](../icons/100318.png) [Startup Maps - Neutrals](https://prk.tinkeringidiot.com/items/116697)</span> |
 
 - **Application forms** make you a member of that side. You can only use them up to level
   10.
@@ -40,12 +40,6 @@ All three stand around the Teleport Tower on the
 ![Omni-Tek Recruitment Officer](images/starting-a-faction/omnitek_recruiter.jpg)
 ![Clan Recruiter](images/starting-a-faction/clan_recruiter.jpg)
 ![Neutral Observer](images/starting-a-faction/neutral_observer.jpg)
-![Low Level Omni-Tek Application Form](../icons/81773.png)
-![Low Level Clans Application Form](../icons/81771.png)
-![Omni-Tek Award - Basic Board](../icons/99656.png)
-![Clan Merits - Basic Board](../icons/99655.png)
-![Access card](../icons/149945.png)
-![Startup maps](../icons/100318.png)
 
 ## The faction vendors
 

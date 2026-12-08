@@ -55,13 +55,13 @@ straight away. Everyone else says they are ready to help and gets two quests:
 
 Each ring is meant for a group of professions:
 
-| Ring | Professions |
-| --- | --- |
-| [Insipid Ring for the Artillery Unit](https://prk.tinkeringidiot.com/items/225753) | Agent, Fixer, Soldier |
-| [Insipid Ring for the Control Unit](https://prk.tinkeringidiot.com/items/225758) | Engineer, Trader |
-| [Insipid Ring for the Extermination Unit](https://prk.tinkeringidiot.com/items/223998) | Bureaucrat, Nano-Technician |
-| [Insipid Ring for the Infantry Unit](https://prk.tinkeringidiot.com/items/225760) | Enforcer, Keeper, Martial Artist, Shade |
-| [Insipid Ring for the Support Unit](https://prk.tinkeringidiot.com/items/225759) | Adventurer, Doctor, Meta-Physicist |
+| Icon | Ring | Professions |
+| --- | --- | --- |
+| ![Insipid Ring for the Artillery Unit](../icons/84063.png) | [Insipid Ring for the Artillery Unit](https://prk.tinkeringidiot.com/items/225753) | Agent, Fixer, Soldier |
+| ![Insipid Ring for the Control Unit](../icons/84063.png) | [Insipid Ring for the Control Unit](https://prk.tinkeringidiot.com/items/225758) | Engineer, Trader |
+| ![Insipid Ring for the Extermination Unit](../icons/84063.png) | [Insipid Ring for the Extermination Unit](https://prk.tinkeringidiot.com/items/223998) | Bureaucrat, Nano-Technician |
+| ![Insipid Ring for the Infantry Unit](../icons/84063.png) | [Insipid Ring for the Infantry Unit](https://prk.tinkeringidiot.com/items/225760) | Enforcer, Keeper, Martial Artist, Shade |
+| ![Insipid Ring for the Support Unit](../icons/84063.png) | [Insipid Ring for the Support Unit](https://prk.tinkeringidiot.com/items/225759) | Adventurer, Doctor, Meta-Physicist |
 
 ![An Insipid Ring](../icons/84063.png)
 

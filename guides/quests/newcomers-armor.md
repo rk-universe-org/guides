@@ -23,18 +23,12 @@ close, and Climbing Salamanders join in when one of them is hit.
 
 ## Targets
 
-| Piece | Kill | Where |
-| --- | --- | --- |
-| [Boots](https://prk.tinkeringidiot.com/items/248269) | 3 Cross Wired Junkbots | the two Junkbot platforms by the bridge |
-| [Gloves](https://prk.tinkeringidiot.com/items/248277) | 1 Shuttle Saboteur | the next platform to the right |
-| [Sleeves](https://prk.tinkeringidiot.com/items/248275) | 3 Stowaway Rollerrats | the same platform |
-| [Body Armor](https://prk.tinkeringidiot.com/items/248273) and [Pants](https://prk.tinkeringidiot.com/items/248271) | 3 Climbing Salamanders and 3 Giant Snakes | further round, where the snakes live |
-
-![Newcomer's Boots](../icons/21865.png)
-![Newcomer's Gloves](../icons/21871.png)
-![Newcomer's Sleeves](../icons/22910.png)
-![Newcomer's Body Armor](../icons/22905.png)
-![Newcomer's Pants](../icons/22923.png)
+| Icon | Piece | Kill | Where |
+| --- | --- | --- | --- |
+| ![Newcomer's Boots](../icons/21865.png) | [Boots](https://prk.tinkeringidiot.com/items/248269) | 3 Cross Wired Junkbots | the two Junkbot platforms by the bridge |
+| ![Newcomer's Gloves](../icons/21871.png) | [Gloves](https://prk.tinkeringidiot.com/items/248277) | 1 Shuttle Saboteur | the next platform to the right |
+| ![Newcomer's Sleeves](../icons/22910.png) | [Sleeves](https://prk.tinkeringidiot.com/items/248275) | 3 Stowaway Rollerrats | the same platform |
+| ![Newcomer's Body Armor](../icons/22905.png) ![Newcomer's Pants](../icons/22923.png) | [Body Armor](https://prk.tinkeringidiot.com/items/248273) and [Pants](https://prk.tinkeringidiot.com/items/248271) | 3 Climbing Salamanders and 3 Giant Snakes | further round, where the snakes live |
 
 Report to Travis as each job is done.
 

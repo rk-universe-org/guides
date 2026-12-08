@@ -55,7 +55,7 @@ The humanoids here can drop Living Cyber Armor, a set that levels up with you: t
 | Infector | 18+ | attacks on sight |
 | Uncontrollable Anger | 20+ | attacks on sight |
 | Fragmented Soul | 20+ | attacks on sight |
-| Premature Pattern | 20+ | [Eleet Doll](https://prk.tinkeringidiot.com/items/202725); only fights alongside other Premature Patterns |
+| Premature Pattern | 20+ | <span class="rk-item">![Eleet Doll](../icons/156598.png) [Eleet Doll](https://prk.tinkeringidiot.com/items/202725)</span>; only fights alongside other Premature Patterns |
 | Molested Molecules | 20+ | attacks on sight |
 | Incomplete Rebuild | 20+ | attacks on sight |
 | Empty Shell | 20+ | attacks on sight |

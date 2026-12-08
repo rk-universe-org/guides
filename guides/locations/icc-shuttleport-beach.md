@@ -42,19 +42,19 @@ From Brandon west to the tunnel:
 
 | Creature | Drops |
 | --- | --- |
-| Island Reet | [Reet Beak](https://prk.tinkeringidiot.com/items/248328) |
-| Beach Leet | [Spinal Section](https://prk.tinkeringidiot.com/items/248323) |
-| Shore Snake | [Venom Sample](https://prk.tinkeringidiot.com/items/248322) |
+| Island Reet | <span class="rk-item">![Reet Beak](../icons/37977.png) [Reet Beak](https://prk.tinkeringidiot.com/items/248328)</span> |
+| Beach Leet | <span class="rk-item">![Spinal Section](../icons/204742.png) [Spinal Section](https://prk.tinkeringidiot.com/items/248323)</span> |
+| Shore Snake | <span class="rk-item">![Venom Sample](../icons/100307.png) [Venom Sample](https://prk.tinkeringidiot.com/items/248322)</span> |
 | Surf Lizard | items to sell |
 
 Along the western strip of beach, south-west of the tunnel:
 
 | Creature | Drops |
 | --- | --- |
-| Tropical Stalker | [Stalker Limb](https://prk.tinkeringidiot.com/items/248314) |
-| Reef Salamander | [Salamander Bile](https://prk.tinkeringidiot.com/items/248337), [Swatch of Salamander Skin](https://prk.tinkeringidiot.com/items/248325) |
-| Cliff Malle | [Bone Plates](https://prk.tinkeringidiot.com/items/248310), [Malle Skull](https://prk.tinkeringidiot.com/items/248330) |
-| Rollerrat | [Rollerrat Intestines](https://prk.tinkeringidiot.com/items/248333), plus rollerrat flesh and tails wanted on the mainland |
+| Tropical Stalker | <span class="rk-item">![Stalker Limb](../icons/286199.png) [Stalker Limb](https://prk.tinkeringidiot.com/items/248314)</span> |
+| Reef Salamander | <span class="rk-item">![Salamander Bile](../icons/100308.png) [Salamander Bile](https://prk.tinkeringidiot.com/items/248337)</span> <span class="rk-item">![Swatch of Salamander Skin](../icons/161070.png) [Swatch of Salamander Skin](https://prk.tinkeringidiot.com/items/248325)</span> |
+| Cliff Malle | <span class="rk-item">![Bone Plates](../icons/162297.png) [Bone Plates](https://prk.tinkeringidiot.com/items/248310)</span> <span class="rk-item">![Malle Skull](../icons/144707.png) [Malle Skull](https://prk.tinkeringidiot.com/items/248330)</span> |
+| Rollerrat | <span class="rk-item">![Rollerrat Intestines](../icons/144703.png) [Rollerrat Intestines](https://prk.tinkeringidiot.com/items/248333)</span>, plus rollerrat flesh and tails wanted on the mainland |
 
 Rollerrats attack on sight until they are far below your level.
 
