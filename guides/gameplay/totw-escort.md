@@ -3,7 +3,6 @@ type: gameplay
 description: Build a level 60 character twinked far past its level to escort low levels through the Temple of Three Winds.
 era: [classic]
 level: 60
-items: [500087, 500088, 500089, 500090, 500091, 500092, 500093, 500094, 204577, 202717]
 related: [temple-of-three-winds]
 ---
 
@@ -26,54 +25,31 @@ can go into a twink too, and so can the
 
 ## Which profession
 
-In order of preference, with what each escort is built to do:
+In order of preference:
 
-1. **Enforcer:** holds the creatures on itself with taunts. Twink for the strongest
-   taunts, the most health and the best defence.
-2. **Keeper:** keeps the team alive. Twink for the strongest heals over time and the best
-   defence.
-3. **Fixer:** heals over time, and the healing draws the creatures onto the fixer. Twink
-   for the strongest heals over time and the best evades. It's the weakest choice: the
-   best fixer armour is nano-based, and a fixer can only keep it running with nano
-   buffs, such as a trader's or metaphysicist's, cast on them. Those buffs run out, often
-   at the worst moment, and the armour goes with them.
+1. **[Enforcer](/guides/gameplay/totw-escort-enforcer):** holds the creatures on itself with taunts.
+2. **[Keeper](/guides/gameplay/totw-escort-keeper):** keeps the team alive with heals over time.
+3. **[Fixer](/guides/gameplay/totw-escort-fixer):** heals over time, and the healing draws the creatures onto the fixer.
+4. **[Doctor](/guides/gameplay/totw-escort-doctor):** the weakest alone, but a great escort duo paired with an enforcer.
 
 ## How twinking works
 
 Twinking means wearing items, implants and nanos far above your level by stacking
-temporary boosts, then swapping them out once the lasting gear is in place.
+temporary boosts. It works as a cycle, where each round makes the next one go further:
 
-1. **NCU first.** Room for buffs comes before everything else: a belt and NCU memories,
-   the [Ring of the Nucleus Basalis](https://prk.tinkeringidiot.com/items/202717) from the
-   [Condemned Subway](/guides/locations/condemned-subway), and a
-   [Notum Ring of the Three](https://prk.tinkeringidiot.com/items/204577) from the temple's
-   Curator, which only needs level 21.
-2. **Buffs from others.** Get outside buffs from other professions: a doctor's Iron
-   Circle and Superior First Aid, an enforcer's Essence of Behemoth, an agent's Feline
-   Grace and Enhanced Senses, a trader's Skill Wrangler. A Stationary Automated Surgery
-   Clinic adds Treatment.
-3. **Ladder your implants.** Put in temporary implants that raise the abilities and
-   Treatment you need, then use the boost to put in higher implants, and replace the
-   temporary ones one at a time. Lock each slot you mean to keep so you don't pull it out
-   by mistake.
-4. **Swap in the lasting gear** while every boost is still running.
+1. **NCU holds your buffs.** The more NCU you have, the more buffs you can run at once.
+2. **Buffs raise your skills.** Buffs from other players, together with temporary items
+   and implants, raise your abilities, Treatment and Computer Literacy.
+3. **Higher skills unlock better gear.** With those skills you can wear a bigger belt,
+   higher NCU memories and higher implants.
+4. **Better gear gives more NCU and skills.** That fits bigger buffs, which raise your
+   skills further.
 
-### Buff pills
+Repeat the cycle until nothing improves any more, then put in the gear you mean to keep
+while every boost is still running. When you swap implants, replace the temporary ones
+one at a time, and lock each slot you mean to keep so you don't pull it out by mistake.
 
-Project Rubi-Ka adds Empty Nano Buff Pills. A player who can cast the nano captures it
-in the pill, and you take the buff whenever you like. A pill's buff breaks as soon as you
-enter combat, so pills are for equipping gear, not for fighting.
-
-| Pill | Gives |
-| --- | --- |
-| [Empty Nano Buff Pill: Skill Wrangler (Premium)](https://prk.tinkeringidiot.com/items/500087) | +131 to all attacking skills |
-| [Empty Nano Buff Pill: Enhanced Senses](https://prk.tinkeringidiot.com/items/500088) | +15 Sense |
-| [Empty Nano Buff Pill: Essence of Behemoth](https://prk.tinkeringidiot.com/items/500089) | +996 maximum health, +27 Strength and Stamina |
-| [Empty Nano Buff Pill: Feline Grace](https://prk.tinkeringidiot.com/items/500090) | +25 Agility |
-| [Empty Nano Buff Pill: Iron Circle](https://prk.tinkeringidiot.com/items/500091) | +20 Strength and Stamina |
-| [Empty Nano Buff Pill: Neuronal Stimulator](https://prk.tinkeringidiot.com/items/500092) | +20 Intelligence and Psychic |
-| [Empty Nano Buff Pill: Prodigious Strength](https://prk.tinkeringidiot.com/items/500093) | +40 Strength |
-| [Empty Nano Buff Pill: Superior First Aid](https://prk.tinkeringidiot.com/items/500094) | +80 First Aid and Treatment |
+Each escort's page gives the exact steps, buffs and gear for that profession.
 
 ## Over-equipping
 
