@@ -15,3 +15,9 @@ Read `README.md` first: it holds the layout, writing rules, front matter schema 
   icon instead of a list bullet (Joe, 2026-12-08): write the entry as
   `- <span class="rk-item">![Name](../icons/<icon id>.png) [Name](<link>)</span>: text`.
   The theme hides the bullet on list entries that start with an icon.
+
+## Items in text
+
+- Whenever a game item is mentioned inline, anywhere in a paragraph or sentence, its game
+  icon comes right before it (Joe, 2026-12-08), every time it's mentioned: write it as
+  `<span class="rk-item">![Name](../icons/<icon id>.png) [Name](<link>)</span>`.
