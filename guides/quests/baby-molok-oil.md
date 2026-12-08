@@ -13,13 +13,10 @@ related: [molokhai]
 # Baby Molok Oil
 
 - **From:** Ergo, Nascence Guardian of Shadows (1428 x 196)
-- **Take:** the [Fumigating Canister](https://prk.tinkeringidiot.com/items/234878) to Deep
+- **Take:** the <span class="rk-item">![Fumigating Canister](../icons/100304.png) [Fumigating Canister](https://prk.tinkeringidiot.com/items/234878)</span> to Deep
   Breath Nine or Long Stare at Danger
-- **Bring back:** [Baby Molok Oil](https://prk.tinkeringidiot.com/items/234879)
-- **Reward:** the [Mark of the Menace](https://prk.tinkeringidiot.com/items/236654)
-
-![Fumigating Canister](../icons/100304.png)
-
+- **Bring back:** <span class="rk-item">![Baby Molok Oil](../icons/100309.png) [Baby Molok Oil](https://prk.tinkeringidiot.com/items/234879)</span>
+- **Reward:** the <span class="rk-item">![Mark of the Menace](../icons/151033.png) [Mark of the Menace](https://prk.tinkeringidiot.com/items/236654)</span>
 Before the ring itself, Ergo wants a favour for his Yuttos. Either of two Yuttos will do:
 
 - **Deep Breath Nine** (434 x 450), at The Embryo by Frontier Border. If you don't know
@@ -43,10 +40,8 @@ take whichever exit is closest to the Yuttos you want.
 2. The hive is one floor of creatures around level 35, with one
    [Molokhai](/guides/encounters/molokhai) among them. Each time it dies, the next stage
    hatches in its place, so you fight four in a row, the last at level 42.
-3. Loot the Baby Molok Oil from the fourth, the Young Molokhai.
-4. Go back to Ergo and tell him you think you've found his oil. He gives you the Mark of
-   the Menace; show it to him when you are ready for the
+3. Loot the
+   <span class="rk-item">![Baby Molok Oil](../icons/100309.png) [Baby Molok Oil](https://prk.tinkeringidiot.com/items/234879)</span> from the fourth, the Young Molokhai.
+4. Go back to Ergo and tell him you think you've found his oil. He gives you the
+   <span class="rk-item">![Mark of the Menace](../icons/151033.png) [Mark of the Menace](https://prk.tinkeringidiot.com/items/236654)</span>; show it to him when you are ready for the
    [trial of passage](/guides/quests/trial-of-passage-nascence).
-
-![Baby Molok Oil](../icons/100309.png)
-![Mark of the Menace](../icons/151033.png)

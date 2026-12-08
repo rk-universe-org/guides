@@ -18,7 +18,7 @@ The temple stands in the north of Greater Tir County, north of the city of Tir, 
 1803.6 x 2695.5. Any faction can enter.
 
 The quick way is from Newland Desert. Windcaller Karrec, a cultist at 2203 x 1551, hands
-out a [Temple of Three Winds Key](https://prk.tinkeringidiot.com/items/207023) in thanks
+out a <span class="rk-item">![Temple of Three Winds Key](../icons/154676.png) [Temple of Three Winds Key](https://prk.tinkeringidiot.com/items/207023)</span> in thanks
 for a 1000-credit donation to the cult. Right-click the key on the Temple of Three Winds
 Gateway, the blue vortex beside him, to be taken to the temple.
 
@@ -29,8 +29,8 @@ Gateway, the blue vortex beside him, to be taken to the temple.
 The entrance corridor is empty. Cultists and a leader wait in the room after it. From
 there, two ways lead around, with the same number of cultists on each, to a big room
 where the [Defender of the Three](/guides/encounters/defender-of-the-three) guards the
-doors to three paths. Caska the Faithful stands on the room's east side, with the Red
-Berry Wine that [Like Fine Wine](/guides/quests/like-fine-wine) sends you for.
+doors to three paths. Caska the Faithful stands on the room's east side, with the
+<span class="rk-item">![Red Berry Wine](../icons/37938.png) [Red Berry Wine](https://prk.tinkeringidiot.com/items/275083)</span> that [Like Fine Wine](/guides/quests/like-fine-wine) sends you for.
 
 - [The right path](/guides/locations/temple-of-three-winds-right-path): the Guardian of
   Tomorrow, Gartua the Doorkeeper, and Uklesh, Khalum and Aztur at the end.
@@ -47,25 +47,26 @@ Pulled creatures only follow you so far before going back to where they stand.
 
 ## Worth knowing
 
-- Creatures here drop **Weapon Data Fragments**, as they do in the
+- Creatures here drop
+  <span class="rk-item">![Weapon Data Fragment](../icons/500001.png) [Weapon Data Fragments](https://prk.tinkeringidiot.com/items/500000)</span>, as they do in the
   [Condemned Subway](/guides/locations/condemned-subway). Spend them at the terminals in
   ICC HQ on [-000 weapons](/guides/tradeskills/000-weapons) and their upgrade kits.
 - Martial Artists can collect the sections of two tattered books here. The Hermit lives
   west of the temple at 830 x 2300, on a patch of green ringed by rocks, and turns each
   complete book into a martial arts special attack: see
   [the Hermit's books](/guides/questlines/the-hermit).
-- Low-level characters can hire an escort to reach the better loot: the Exarch Robe only
+- Low-level characters can hire an escort to reach the better loot: the
+  <span class="rk-item">![Exarch Robe](../icons/159569.png) [Exarch Robe](https://prk.tinkeringidiot.com/items/204759)</span> only
   needs level 20. To build an escort of your own, see
   [Temple of Three Winds escorts](/guides/gameplay/totw-escort).
 - A daily mission against the cult:
   [Elite - Temple of the Three Winds](/guides/missions/elite-temple-of-the-three-winds)
 
-![Weapon Data Fragment](../icons/500001.png)
-
 ## The robes
 
 The cultists' robes go on the back. Each rank wears a better one, and each needs level
-20, except the Robe of the Faithful, which anyone can wear.
+20, except the
+<span class="rk-item">![Robe of the Faithful](../icons/159570.png) [Robe of the Faithful](https://prk.tinkeringidiot.com/items/204761)</span>, which anyone can wear.
 
 | Icon | Robe | Needs | All AC | Max health | Also |
 | --- | --- | --- | --- | --- | --- |

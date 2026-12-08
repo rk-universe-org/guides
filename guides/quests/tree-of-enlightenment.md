@@ -15,7 +15,7 @@ The attack is for martial artists only, and needs the Dimach skill.
 - **From:** the Hermit, west of the temple (830 x 2300, Greater Tir County)
 - **Task:** collect the six sections of the book, combine them and hand the complete book
   to the Hermit
-- **Reward:** the [Tree of Enlightenment](https://prk.tinkeringidiot.com/items/204607)
+- **Reward:** the <span class="rk-item">![Tree of Enlightenment](../icons/43082.png) [Tree of Enlightenment](https://prk.tinkeringidiot.com/items/204607)</span>
   special attack
 
 ## Steps
@@ -25,7 +25,7 @@ The attack is for martial artists only, and needs the Dimach skill.
    (see the table). Section 2 only comes from Murial the Faithful.
 2. Combine the sections in order: section 1 with section 2, then add each next section.
    With all six you have the
-   [Tattered book: Tree of Enlightenment (complete)](https://prk.tinkeringidiot.com/items/204730).
+   <span class="rk-item">![Tattered book: Tree of Enlightenment (complete)](../icons/286784.png) [Tattered book: Tree of Enlightenment (complete)](https://prk.tinkeringidiot.com/items/204730)</span>.
 3. Take the complete book to the Hermit, who translates it into the attack.
 
 | Icon | Section | Dropped by |
@@ -39,6 +39,6 @@ The attack is for martial artists only, and needs the Dimach skill.
 
 ## The attack
 
-The Tree of Enlightenment hits your target for 120 damage and heals your whole team. It
+The <span class="rk-item">![Tree of Enlightenment](../icons/43082.png) [Tree of Enlightenment](https://prk.tinkeringidiot.com/items/204607)</span> hits your target for 120 damage and heals your whole team. It
 locks your Dimach skill for 39 seconds instead of Martial Arts, so you can use it
 alongside your other martial arts attacks.

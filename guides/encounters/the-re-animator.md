@@ -18,9 +18,11 @@ Windcaller Yatila.
 
 ## Drops
 
-The Crumbling Funeral Urn is for metaphysicists: with Lien's Crystalizer, from
-[Windcaller Yatila](/guides/encounters/windcaller-yatila), it makes an Energized
-Crumbling Funeral Urn. The Purifying Rod is used once to remove hostile nanos such as
+The <span class="rk-item">![Crumbling Funeral Urn](../icons/154195.png) [Crumbling Funeral Urn](https://prk.tinkeringidiot.com/items/204708)</span> is for metaphysicists: with
+<span class="rk-item">![Lien's Crystalizer](../icons/16207.png) [Lien's Crystalizer](https://prk.tinkeringidiot.com/items/204828)</span>, from
+[Windcaller Yatila](/guides/encounters/windcaller-yatila), it makes an
+<span class="rk-item">![Energized Crumbling Funeral Urn](../icons/154195.png) [Energized Crumbling Funeral Urn](https://prk.tinkeringidiot.com/items/204709)</span>. The
+<span class="rk-item">![Purifying Rod](../icons/100306.png) [Purifying Rod](https://prk.tinkeringidiot.com/items/204608)</span> is used once to remove hostile nanos such as
 initiative debuffs, snares and roots, then locks for 10 minutes.
 
 | Icon | Drop |

@@ -15,7 +15,7 @@ items: [252158]
 - **Targets:** one of each of the four animals from
   [Find the wildlife](/guides/quests/brandon-thorn-find-the-wildlife)
 - **Reward:** 600 XP, credits and
-  [Blackmane's Belt Component Platform](https://prk.tinkeringidiot.com/items/252158)
+  <span class="rk-item">![Blackmane's Belt Component Platform](../icons/119145.png) [Blackmane's Belt Component Platform](https://prk.tinkeringidiot.com/items/252158)</span>
 
 Brandon wants to see you fight, and talks you through your equipment, skills and weapons
 first.
@@ -27,5 +27,3 @@ first.
 
 The belt can't be used yet: it is the start of the next quest,
 [Blackmane's Belt](/guides/quests/blackmanes-belt).
-
-![Blackmane's Belt Component Platform](../icons/119145.png)

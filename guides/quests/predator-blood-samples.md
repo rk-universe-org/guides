@@ -9,9 +9,10 @@ items: [259957]
 # Salina Florenta's blood samples
 
 - **From:** Salina Florenta, with Dr. Rosenblatt's crew at Old Frontier (880 x 1570)
-- **Task:** collect 6 [Predator Blood Samples](https://prk.tinkeringidiot.com/items/259957)
+- **Task:** collect 6 <span class="rk-item">![Predator Blood Samples](../icons/156495.png) [Predator Blood Samples](https://prk.tinkeringidiot.com/items/259957)</span>
 
-Predator Strikers also drop Compact Message Datadiscs, so pick those up as you go: see
+Predator Strikers also drop
+<span class="rk-item">![Compact Message Datadisc](../icons/259953.png) [Compact Message Datadiscs](https://prk.tinkeringidiot.com/items/259949)</span>, so pick those up as you go: see
 [Compact Message Datadiscs for Dr. Rosenblatt](/guides/quests/datadiscs-dr-rosenblatt).
 
 ## Steps

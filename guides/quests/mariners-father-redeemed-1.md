@@ -12,7 +12,7 @@ items: [226252]
 
 - **From:** Seeker Aban Kald-Nuir, Silence (1865 x 695)
 - **Targets:** Craig-Or (5); [Follower Gulu-Mav Thrak](/guides/encounters/follower-gulu-mav-thrak) (211.7 x 1023.3)
-- **Reward:** [The Mariner's Father - Chapter 1](https://prk.tinkeringidiot.com/items/226252)
+- **Reward:** <span class="rk-item">![The Mariner's Father - Chapter 1](../icons/154676.png) [The Mariner's Father - Chapter 1](https://prk.tinkeringidiot.com/items/226252)</span>
 
 Craig-Ors fight in and around Brawl, Nascence Wilds. Kill five, then find Follower
 Gulu-Mav Thrak at the coordinates above.

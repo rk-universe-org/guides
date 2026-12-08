@@ -36,7 +36,8 @@ team is sure to land in the same one.
 
 ## Worth knowing
 
-- Creatures here drop **Weapon Data Fragments**, as they do in the
+- Creatures here drop
+  <span class="rk-item">![Weapon Data Fragment](../icons/500001.png) [Weapon Data Fragments](https://prk.tinkeringidiot.com/items/500000)</span>, as they do in the
   [Temple of Three Winds](/guides/locations/temple-of-three-winds).
   Each one is a point to spend at the terminals in ICC HQ that sell
   [-000 weapons](/guides/tradeskills/000-weapons) and their upgrade kits.
@@ -44,5 +45,3 @@ team is sure to land in the same one.
   drop from the subway's ordinary creatures.
 - A daily mission through the whole dungeon:
   [Elite - The Condemned Subway](/guides/missions/elite-the-condemned-subway)
-
-![Weapon Data Fragment](../icons/500001.png)

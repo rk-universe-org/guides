@@ -14,7 +14,7 @@ items: [223771]
 - **From:** Scientist Drake Rodriguez
 - **Time limit:** 30 minutes
 - **Targets:** one each of Deceitful Weaver, Shining Coiler and Beit Gras
-- **Reward:** [Bracer of Strength](https://prk.tinkeringidiot.com/items/223771), experience and credits
+- **Reward:** <span class="rk-item">![Bracer of Strength](../icons/84047.png) [Bracer of Strength](https://prk.tinkeringidiot.com/items/223771)</span>, experience and credits
 
 ## Steps
 
@@ -31,6 +31,4 @@ items: [223771]
 
 ## Reward
 
-The Bracer of Strength adds 2 Strength and 5 health, plus experience and credits.
-
-![Bracer of Strength](../icons/84047.png)
+The <span class="rk-item">![Bracer of Strength](../icons/84047.png) [Bracer of Strength](https://prk.tinkeringidiot.com/items/223771)</span> adds 2 Strength and 5 health, plus experience and credits.

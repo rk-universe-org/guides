@@ -20,7 +20,7 @@ The last step, the adjustment kit, makes the weapon NoDrop: you can't trade it a
 ## Weapon Data Fragments
 
 On Project Rubi-Ka you get the weapons and kits with
-[Weapon Data Fragments](https://prk.tinkeringidiot.com/items/500000). They drop in the
+<span class="rk-item">![Weapon Data Fragment](../icons/500001.png) [Weapon Data Fragments](https://prk.tinkeringidiot.com/items/500000)</span>. They drop in the
 [Condemned Subway](/guides/locations/condemned-subway) and the
 [Temple of Three Winds](/guides/locations/temple-of-three-winds).
 Using a fragment gives you one point to spend at the -000 terminals in ICC HQ:
@@ -30,21 +30,20 @@ Using a fragment gives you one point to spend at the -000 terminals in ICC HQ:
 
 The terminals stock QL 15, 25, 50, 75 and 100.
 
-![Weapon Data Fragment](../icons/500001.png)
-
 ## Building a weapon
 
 1. Start with the weapon's base version and the Basic Upgrade Kit for its main skill,
-   such as the [Rifle Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272288).
+   such as the <span class="rk-item">![Rifle Weapons Basic Upgrade Kit](../icons/272250.png) [Rifle Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272288)</span>.
    Together they make the -000 weapon.
 2. Add the weapon's skill kits one at a time, in the order the
    [table below](#all-the--000-weapons) shows. Each one changes the number at the end of
    the name, and the weapon's description always names the next kit it takes.
-3. Finish with the [Ranged Weapons Adjustment Kit](https://prk.tinkeringidiot.com/items/272310)
-   or the [Melee Weapons Adjustment Kit](https://prk.tinkeringidiot.com/items/272312). This
+3. Finish with the <span class="rk-item">![Ranged Weapons Adjustment Kit](../icons/272251.png) [Ranged Weapons Adjustment Kit](https://prk.tinkeringidiot.com/items/272310)</span>
+   or the <span class="rk-item">![Melee Weapons Adjustment Kit](../icons/272251.png) [Melee Weapons Adjustment Kit](https://prk.tinkeringidiot.com/items/272312)</span>. This
    last step needs no skill at all.
 
-For example, the Blackened Blaster rifle:
+For example, the
+<span class="rk-item">![Blackened Blaster](../icons/13321.png) [Blackened Blaster](https://prk.tinkeringidiot.com/items/122015)</span> rifle:
 
 | Icon | Kit | Weapon | Becomes |
 | --- | --- | --- | --- |
@@ -57,36 +56,36 @@ For example, the Blackened Blaster rifle:
 
 Basic Upgrade Kits, one for each main skill:
 
-- [One Handed Blunt Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272266)
-- [One Handed Edged Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272268)
-- [Two Handed Blunt Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272270)
-- [Two Handed Edged Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272272)
-- [Piercing Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272274)
-- [Melee Energy Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272276)
-- [Bow Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272278)
-- [Pistol Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272280)
-- [AssaultRifle Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272282)
-- [Submachinegun Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272284)
-- [Shotgun Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272286)
-- [Rifle Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272288)
-- [Grenade Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272290)
-- [Ranged Energy Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272292)
+- <span class="rk-item">![One Handed Blunt Weapons Basic Upgrade Kit](../icons/272250.png) [One Handed Blunt Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272266)</span>
+- <span class="rk-item">![One Handed Edged Weapons Basic Upgrade Kit](../icons/272250.png) [One Handed Edged Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272268)</span>
+- <span class="rk-item">![Two Handed Blunt Weapons Basic Upgrade Kit](../icons/272250.png) [Two Handed Blunt Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272270)</span>
+- <span class="rk-item">![Two Handed Edged Weapons Basic Upgrade Kit](../icons/272250.png) [Two Handed Edged Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272272)</span>
+- <span class="rk-item">![Piercing Weapons Basic Upgrade Kit](../icons/272250.png) [Piercing Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272274)</span>
+- <span class="rk-item">![Melee Energy Weapons Basic Upgrade Kit](../icons/272250.png) [Melee Energy Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272276)</span>
+- <span class="rk-item">![Bow Weapons Basic Upgrade Kit](../icons/272250.png) [Bow Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272278)</span>
+- <span class="rk-item">![Pistol Weapons Basic Upgrade Kit](../icons/272250.png) [Pistol Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272280)</span>
+- <span class="rk-item">![AssaultRifle Weapons Basic Upgrade Kit](../icons/272250.png) [AssaultRifle Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272282)</span>
+- <span class="rk-item">![Submachinegun Weapons Basic Upgrade Kit](../icons/272250.png) [Submachinegun Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272284)</span>
+- <span class="rk-item">![Shotgun Weapons Basic Upgrade Kit](../icons/272250.png) [Shotgun Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272286)</span>
+- <span class="rk-item">![Rifle Weapons Basic Upgrade Kit](../icons/272250.png) [Rifle Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272288)</span>
+- <span class="rk-item">![Grenade Weapons Basic Upgrade Kit](../icons/272250.png) [Grenade Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272290)</span>
+- <span class="rk-item">![Ranged Energy Weapons Basic Upgrade Kit](../icons/272250.png) [Ranged Energy Weapons Basic Upgrade Kit](https://prk.tinkeringidiot.com/items/272292)</span>
 
 Skill upgrade kits:
 
-- [FlingShot Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272294)
-- [AimedShot Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272296)
-- [Burst Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272298)
-- [FullAuto Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272300)
-- [Brawl Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272302)
-- [Dimach Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272304)
-- [FastAttack Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272306)
-- [Clip Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272308)
+- <span class="rk-item">![FlingShot Weapons Upgrade Kit](../icons/272252.png) [FlingShot Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272294)</span>
+- <span class="rk-item">![AimedShot Weapons Upgrade Kit](../icons/272252.png) [AimedShot Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272296)</span>
+- <span class="rk-item">![Burst Weapons Upgrade Kit](../icons/272252.png) [Burst Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272298)</span>
+- <span class="rk-item">![FullAuto Weapons Upgrade Kit](../icons/272252.png) [FullAuto Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272300)</span>
+- <span class="rk-item">![Brawl Weapons Upgrade Kit](../icons/272252.png) [Brawl Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272302)</span>
+- <span class="rk-item">![Dimach Weapons Upgrade Kit](../icons/272252.png) [Dimach Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272304)</span>
+- <span class="rk-item">![FastAttack Weapons Upgrade Kit](../icons/272252.png) [FastAttack Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272306)</span>
+- <span class="rk-item">![Clip Weapons Upgrade Kit](../icons/272252.png) [Clip Weapons Upgrade Kit](https://prk.tinkeringidiot.com/items/272308)</span>
 
 Adjustment kits, the last step:
 
-- [Ranged Weapons Adjustment Kit](https://prk.tinkeringidiot.com/items/272310)
-- [Melee Weapons Adjustment Kit](https://prk.tinkeringidiot.com/items/272312)
+- <span class="rk-item">![Ranged Weapons Adjustment Kit](../icons/272251.png) [Ranged Weapons Adjustment Kit](https://prk.tinkeringidiot.com/items/272310)</span>
+- <span class="rk-item">![Melee Weapons Adjustment Kit](../icons/272251.png) [Melee Weapons Adjustment Kit](https://prk.tinkeringidiot.com/items/272312)</span>
 
 ## All the -000 weapons
 

@@ -18,8 +18,9 @@ He waits in a side room on
 
 ## Drops
 
-Lien's Crystalizer is a nano for metaphysicists. With a Crumbling Funeral Urn, from the
-Re-Animator or Lien, it makes an Energized Crumbling Funeral Urn. Unlike most of the
+<span class="rk-item">![Lien's Crystalizer](../icons/16207.png) [Lien's Crystalizer](https://prk.tinkeringidiot.com/items/204828)</span> is a nano for metaphysicists. With a
+<span class="rk-item">![Crumbling Funeral Urn](../icons/154195.png) [Crumbling Funeral Urn](https://prk.tinkeringidiot.com/items/204708)</span>, from the Re-Animator or Lien, it
+makes an <span class="rk-item">![Energized Crumbling Funeral Urn](../icons/154195.png) [Energized Crumbling Funeral Urn](https://prk.tinkeringidiot.com/items/204709)</span>. Unlike most of the
 temple's loot, neither is NoDrop, so both can be traded or sold.
 
 | Icon | Drop |

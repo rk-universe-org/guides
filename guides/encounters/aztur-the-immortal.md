@@ -13,13 +13,14 @@ Aztur is the hardest boss in the temple: bring a good team.
 He is the one the cultists worship, and comes after
 [Khalum](/guides/encounters/khalum) dies, at the end of
 [the right path](/guides/locations/temple-of-three-winds-right-path). The prize is the
-Stygian Desolator, the big blood-red sword he carries.
+<span class="rk-item">![Stygian Desolator](../icons/204827.png) [Stygian Desolator](https://prk.tinkeringidiot.com/items/204755)</span>, the big blood-red sword he carries.
 
 ![Aztur the Immortal](images/aztur-the-immortal/aztur_the_immortal.jpg)
 
 ## Drops
 
-The Holy Book of the Immortal is for doctors and drops rarely. The Purifying Rod is used
+The <span class="rk-item">![Holy Book of the Immortal](../icons/136329.png) [Holy Book of the Immortal](https://prk.tinkeringidiot.com/items/204765)</span> is for doctors and drops rarely. The
+<span class="rk-item">![Purifying Rod](../icons/100306.png) [Purifying Rod](https://prk.tinkeringidiot.com/items/204608)</span> is used
 once to remove hostile nanos such as initiative debuffs, snares and roots, then locks for
 10 minutes.
 

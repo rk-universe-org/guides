@@ -13,23 +13,24 @@ items: [223773]
 
 - **From:** Scientist Drake Rodriguez
 - **Task:** deliver Supplies to Scientist Sarah Willis
-- **Reward:** [Bonfire Kit](https://prk.tinkeringidiot.com/items/223773), experience and credits
+- **Reward:** <span class="rk-item">![Bonfire Kit](../icons/205499.png) [Bonfire Kit](https://prk.tinkeringidiot.com/items/223773)</span>, experience and credits
 
 ## Steps
 
-1. Drake gives you the Supplies. Scientist Sarah Willis is in a cave east of Celeth-El's
+1. Drake gives you the
+   <span class="rk-item">![Supplies](../icons/227291.png) [Supplies](https://prk.tinkeringidiot.com/items/223761)</span>. Scientist Sarah Willis is in a cave east of Celeth-El's
    spot from the Test of Psychic.
 2. An [Imp Disruptor](/guides/encounters/imp-disruptor) guards the cave and can kill a fresh character before you reach
    her. Talk to **Assistant Brad Willis** outside the cave first: he draws it away.
-3. With the imp busy, run in, talk to Sarah Willis and hand over the Supplies.
+3. With the imp busy, run in, talk to Sarah Willis and hand over the
+   <span class="rk-item">![Supplies](../icons/227291.png) [Supplies](https://prk.tinkeringidiot.com/items/223761)</span>.
 4. Return to Drake.
 
-![The Supplies](../icons/227291.png)
 ![Assistant Brad Willis](images/test-of-intelligence/assistant_brad_willis.jpg)
 ![Imp Disruptor](images/test-of-intelligence/imp_disruptor.jpg)
 ![Scientist Sarah Willis](images/test-of-intelligence/scientist_sarah_willis.jpg)
 
 ## Reward
 
-The Bonfire Kit builds a bonfire, so you can recover health and nano out in the field
+The <span class="rk-item">![Bonfire Kit](../icons/205499.png) [Bonfire Kit](https://prk.tinkeringidiot.com/items/223773)</span> builds a bonfire, so you can recover health and nano out in the field
 instead of walking back to town.

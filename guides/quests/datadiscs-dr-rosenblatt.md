@@ -9,8 +9,8 @@ related: [joshua-falker, hiathlin-prime-light-bar]
 
 # Compact Message Datadiscs for Dr. Rosenblatt
 
-Some creatures around Frontier Bridge and Old Frontier drop a Compact Message Datadisc
-with Dr. Rosenblatt's name written on it. Take the disc to him at Old Frontier
+Some creatures around Frontier Bridge and Old Frontier drop a
+<span class="rk-item">![Compact Message Datadisc](../icons/259953.png) [Compact Message Datadisc](https://prk.tinkeringidiot.com/items/259949)</span> with Dr. Rosenblatt's name written on it. Take the disc to him at Old Frontier
 (880 x 1570), and he gives you a mission against a named creature. Each one pays
 experience and credits.
 

@@ -20,7 +20,8 @@ He waits at the far end of the great hall on
 
 ## Drops
 
-The Fist of Orion is for martial artists. The Purifying Rod is used once to remove
+The <span class="rk-item">![Fist of Orion](../icons/13281.png) [Fist of Orion](https://prk.tinkeringidiot.com/items/204757)</span> is for martial artists. The
+<span class="rk-item">![Purifying Rod](../icons/100306.png) [Purifying Rod](https://prk.tinkeringidiot.com/items/204608)</span> is used once to remove
 hostile nanos such as initiative debuffs, snares and roots, then locks for 10 minutes.
 
 | Icon | Drop |

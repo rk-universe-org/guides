@@ -13,7 +13,7 @@ items: [265797]
 
 - **From:** the ICC Bio Inspector, the Beach (835 x 755)
 - **Targets:** Reef Salamanders, then 3 Tropical Stalkers, then 3 Cliff Malles
-- **Reward:** [Shiny Band](https://prk.tinkeringidiot.com/items/265797), 350 XP and
+- **Reward:** <span class="rk-item">![Shiny Band](../icons/151917.png) [Shiny Band](https://prk.tinkeringidiot.com/items/265797)</span>, 350 XP and
   350 credits
 
 Ask the Inspector about the cull and he explains the wildlife problem before sending you
@@ -36,6 +36,4 @@ them room.
 
 ## Reward
 
-The Shiny Band adds 20 to your maximum health.
-
-![Shiny Band](../icons/151917.png)
+The <span class="rk-item">![Shiny Band](../icons/151917.png) [Shiny Band](https://prk.tinkeringidiot.com/items/265797)</span> adds 20 to your maximum health.

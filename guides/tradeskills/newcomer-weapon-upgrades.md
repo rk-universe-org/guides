@@ -15,7 +15,7 @@ yourself with Antonio Stacklund's Adaptation Factory, or get the same weapon fro
 
 Antonio stands near the Teleport Tower on the
 [Terminal](/guides/locations/icc-shuttleport-terminal) (933 x 873) and sells
-[Antonio's Adaptation Factory](https://prk.tinkeringidiot.com/items/248306).
+<span class="rk-item">![Antonio's Adaptation Factory](../icons/205493.png) [Antonio's Adaptation Factory](https://prk.tinkeringidiot.com/items/248306)</span>.
 
 ## How it works
 
@@ -23,8 +23,9 @@ Antonio stands near the Teleport Tower on the
 2. Use the part on the Adaptation Factory to make the adapted part.
 3. Use the adapted part on your startup weapon.
 
-The plain Solar-Powered Pistol only fits the right hand, but the Electrical Surge Pistol
-it becomes fits either hand, so the upgrade lets you carry two.
+The plain
+<span class="rk-item">![Solar-Powered Pistol](../icons/29116.png) [Solar-Powered Pistol](https://prk.tinkeringidiot.com/items/121567)</span> only fits the right hand, but
+the <span class="rk-item">![Electrical Surge Pistol](../icons/29116.png) [Electrical Surge Pistol](https://prk.tinkeringidiot.com/items/248343)</span> it becomes fits either hand, so the upgrade lets you carry two.
 
 ## The upgrades
 
@@ -50,11 +51,12 @@ The Oak Bo that Antonio sells has no upgrade.
 
 ## Other things the factory makes
 
-- [Salamander Vest](https://prk.tinkeringidiot.com/items/248373): a Gut Bowstring with a
-  Swatch of Salamander Skin.
-- [Poison Injector Bracelet](https://prk.tinkeringidiot.com/items/248375): a Venom
-  Cartridge with a Pneumatic Compression Chamber.
-- [Range Meter](https://prk.tinkeringidiot.com/items/248374): an Adapted Power Supply with
-  a Recalibrated Scope Unit.
-
-![Antonio's Adaptation Factory](../icons/205493.png)
+- <span class="rk-item">![Salamander Vest](../icons/19812.png) [Salamander Vest](https://prk.tinkeringidiot.com/items/248373)</span>: a
+  <span class="rk-item">![Gut Bowstring](../icons/130728.png) [Gut Bowstring](https://prk.tinkeringidiot.com/items/248332)</span> with a
+  <span class="rk-item">![Swatch of Salamander Skin](../icons/161070.png) [Swatch of Salamander Skin](https://prk.tinkeringidiot.com/items/248325)</span>.
+- <span class="rk-item">![Poison Injector Bracelet](../icons/84053.png) [Poison Injector Bracelet](https://prk.tinkeringidiot.com/items/248375)</span>: a
+  <span class="rk-item">![Venom Cartridge](../icons/130825.png) [Venom Cartridge](https://prk.tinkeringidiot.com/items/248321)</span> with a
+  <span class="rk-item">![Pneumatic Compression Chamber](../icons/100311.png) [Pneumatic Compression Chamber](https://prk.tinkeringidiot.com/items/248335)</span>.
+- <span class="rk-item">![Range Meter](../icons/99262.png) [Range Meter](https://prk.tinkeringidiot.com/items/248374)</span>: an
+  <span class="rk-item">![Adapted Power Supply](../icons/20402.png) [Adapted Power Supply](https://prk.tinkeringidiot.com/items/248308)</span> with a
+  <span class="rk-item">![Recalibrated Scope Unit](../icons/130777.png) [Recalibrated Scope Unit](https://prk.tinkeringidiot.com/items/248317)</span>.

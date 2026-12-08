@@ -10,7 +10,8 @@ era: [shadowlands]
 - **From:** Libbie Hynan, with Dr. Rosenblatt's crew at Old Frontier (880 x 1570)
 - **Targets:** 7 Weavers of Malice
 
-Weavers also drop Compact Message Datadiscs, so pick those up as you go: see
+Weavers also drop
+<span class="rk-item">![Compact Message Datadisc](../icons/259953.png) [Compact Message Datadiscs](https://prk.tinkeringidiot.com/items/259949)</span>, so pick those up as you go: see
 [Compact Message Datadiscs for Dr. Rosenblatt](/guides/quests/datadiscs-dr-rosenblatt).
 
 ## Steps

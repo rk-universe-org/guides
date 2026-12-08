@@ -13,9 +13,9 @@ When you first talk to [Brandon Thorn](/guides/questlines/brandon-thorn) on ICC
 Shuttleport, he hands you your startup gear. Keepers and Shades start in the Shadowlands
 instead and don't get it here.
 
-Everyone gets a [Startup First-Aid Kit](https://prk.tinkeringidiot.com/items/116629) for a
+Everyone gets a <span class="rk-item">![Startup First-Aid Kit](../icons/11707.png) [Startup First-Aid Kit](https://prk.tinkeringidiot.com/items/116629)</span> for a
 quick top-up of health and nano, and a
-[Startup Treatment Laboratory](https://prk.tinkeringidiot.com/items/116628) that restores
+<span class="rk-item">![Startup Treatment Laboratory](../icons/37987.png) [Startup Treatment Laboratory](https://prk.tinkeringidiot.com/items/116628)</span> that restores
 more, but only while you sit out of combat.
 
 ## By profession

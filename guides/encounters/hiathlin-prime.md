@@ -15,7 +15,7 @@ Hiathlin Primes are far stronger than the ordinary Hiathlins of
 them stay near the zone line to Mil.
 
 Dr. Rosenblatt's [Hiathlin hunt](/guides/quests/hiathlin-prime-light-bar) needs one: when
-it dies, a [Thigh of a Hiathlin Prime](https://prk.tinkeringidiot.com/items/259955)
+it dies, a <span class="rk-item">![Thigh of a Hiathlin Prime](../icons/259788.png) [Thigh of a Hiathlin Prime](https://prk.tinkeringidiot.com/items/259955)</span>
 appears in your inventory.
 
 ![Hiathlin Prime](../quests/images/hiathlin-prime-light-bar/hiathlin_prime.jpg)

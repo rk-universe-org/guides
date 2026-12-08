@@ -9,7 +9,8 @@ related: [aban-kald-nuir-gloves]
 
 # Compact Message Datadiscs for Seeker Aban Kald-Nuir
 
-Malah-Anas drop Compact Message Datadiscs addressed to Seeker Aban Kald-Nuir at Silence
+Malah-Anas drop
+<span class="rk-item">![Compact Message Datadisc](../icons/259969.png) [Compact Message Datadiscs](https://prk.tinkeringidiot.com/items/259971)</span> addressed to Seeker Aban Kald-Nuir at Silence
 (1865 x 695). Each disc names a spinetooth to hunt and a part of it to bring back, and the
 Seeker rewards you with a Neglectful symbiant.
 

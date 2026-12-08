@@ -23,9 +23,6 @@ reach the far side of the trench and [Vergil Aeneid](/guides/encounters/vergil-a
 
 ## Drops
 
-- [Ring of the Nucleus Basalis](https://prk.tinkeringidiot.com/items/202717), an NCU ring
+- <span class="rk-item">![Ring of the Nucleus Basalis](../icons/84046.png) [Ring of the Nucleus Basalis](https://prk.tinkeringidiot.com/items/202717)</span>, an NCU ring
   that needs Treatment to wear and upgrades when you right-click it.
-- [Living Cyber Armor Sleeves](https://prk.tinkeringidiot.com/items/163430).
-
-![Ring of the Nucleus Basalis](../icons/84046.png)
-![Living Cyber Armor Sleeves](../icons/13223.png)
+- <span class="rk-item">![Living Cyber Armor Sleeves](../icons/13223.png) [Living Cyber Armor Sleeves](https://prk.tinkeringidiot.com/items/163430)</span>.

@@ -42,10 +42,10 @@ the far side.
 ## Creatures
 
 The humanoids here can drop Living Cyber Armor, a set that levels up with you: the
-[Helmet](https://prk.tinkeringidiot.com/items/163432),
-[Pants](https://prk.tinkeringidiot.com/items/160051) or
-[Gloves](https://prk.tinkeringidiot.com/items/163426). Melded Patterns can also drop the
-[Sleeves](https://prk.tinkeringidiot.com/items/163430).
+<span class="rk-item">![Living Cyber Armor Helmet](../icons/22267.png) [Helmet](https://prk.tinkeringidiot.com/items/163432)</span>,
+<span class="rk-item">![Living Cyber Armor Pants](../icons/13290.png) [Pants](https://prk.tinkeringidiot.com/items/160051)</span> or
+<span class="rk-item">![Living Cyber Armor Gloves](../icons/13276.png) [Gloves](https://prk.tinkeringidiot.com/items/163426)</span>. Melded Patterns can also drop the
+<span class="rk-item">![Living Cyber Armor Sleeves](../icons/13223.png) [Sleeves](https://prk.tinkeringidiot.com/items/163430)</span>.
 
 | Creature | Level | Notes |
 | --- | --- | --- |

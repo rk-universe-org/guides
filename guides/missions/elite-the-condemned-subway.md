@@ -9,7 +9,8 @@ related: [condemned-subway]
 
 # Elite - The Condemned Subway
 
-Before you take it, start your faction's Vagabond Cloak start-up quest, unless it's
+Before you take it, start your faction's
+<span class="rk-item">![Vagabond Cloak](../icons/22898.png) [Vagabond Cloak](https://prk.tinkeringidiot.com/items/273381)</span> start-up quest, unless it's
 already done.
 
 If you team up, keep everyone close in level. Too wide a spread and some of you may get

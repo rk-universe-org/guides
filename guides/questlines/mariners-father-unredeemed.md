@@ -10,7 +10,7 @@ related: [urga-pi-thrak-gloves, professor-dedlock-specialization-1, mariners-fat
 # The Mariner's Father (Avatar Urga-Pi Thrak)
 
 Specialization 1 takes the book
-[The Mariner's Father](https://prk.tinkeringidiot.com/items/226262), written by Gator Ocra.
+<span class="rk-item">![The Mariner's Father](../icons/37931.png) [The Mariner's Father](https://prk.tinkeringidiot.com/items/226262)</span>, written by Gator Ocra.
 Avatar Urga-Pi Thrak in Brawl (165 x 1060) gives out its four chapters, one quest at a
 time.
 

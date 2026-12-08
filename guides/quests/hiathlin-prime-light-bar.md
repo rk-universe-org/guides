@@ -11,9 +11,9 @@ related: [datadiscs-dr-rosenblatt]
 
 - **From:** Dr. Rosenblatt, Old Frontier (880 x 1570)
 - **Targets:** 5 Hiathlins, then 1 Hiathlin Prime
-- **Reward:** [Light Bar](https://prk.tinkeringidiot.com/items/252157)
+- **Reward:** <span class="rk-item">![Light Bar](../icons/37996.png) [Light Bar](https://prk.tinkeringidiot.com/items/252157)</span>
 
-The Light Bar is a light source you wear on your back, and it only shines while equipped.
+The <span class="rk-item">![Light Bar](../icons/37996.png) [Light Bar](https://prk.tinkeringidiot.com/items/252157)</span> is a light source you wear on your back, and it only shines while equipped.
 
 ![Dr. Rosenblatt and his crew](images/hiathlin-prime-light-bar/rosenblatt.png)
 
@@ -21,7 +21,7 @@ The Light Bar is a light source you wear on your back, and it only shines while 
 
 1. Kill **5 Hiathlins**. They spread across Nascence Frontier.
 2. Then kill 1 [Hiathlin Prime](/guides/encounters/hiathlin-prime). A couple of them stay near the zone line to Mil.
-3. A [Thigh of a Hiathlin Prime](https://prk.tinkeringidiot.com/items/259955) appears in
+3. A <span class="rk-item">![Thigh of a Hiathlin Prime](../icons/259788.png) [Thigh of a Hiathlin Prime](https://prk.tinkeringidiot.com/items/259955)</span> appears in
    your inventory. Bring it to Dr. Rosenblatt.
 
 ![Hiathlin](images/hiathlin-prime-light-bar/hiathlin.jpg)

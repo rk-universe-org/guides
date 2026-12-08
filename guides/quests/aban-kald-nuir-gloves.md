@@ -11,8 +11,8 @@ related: [datadiscs-aban-kald-nuir, mariners-father-redeemed]
 
 - **From:** Seeker Aban Kald-Nuir, Silence (1865 x 695)
 - **Targets:** 10 Spinetooth Hatchlings, then 10 Malah-Anas
-- **Then:** bring a [Population Density Sensor](https://prk.tinkeringidiot.com/items/259970)
-- **Reward:** [Smuggler's Armor Gloves](https://prk.tinkeringidiot.com/items/227024), QL 25
+- **Then:** bring a <span class="rk-item">![Population Density Sensor](../icons/218758.png) [Population Density Sensor](https://prk.tinkeringidiot.com/items/259970)</span>
+- **Reward:** <span class="rk-item">![Smuggler's Armor Gloves](../icons/21871.png) [Smuggler's Armor Gloves](https://prk.tinkeringidiot.com/items/227024)</span>, QL 25
 
 ![Seeker Aban Kald-Nuir](images/aban-kald-nuir-gloves/aban_nuir.jpg)
 
@@ -20,7 +20,8 @@ related: [datadiscs-aban-kald-nuir, mariners-father-redeemed]
 
 1. Kill **10 Spinetooth Hatchlings**. Nascence Swamps are full of them.
 2. Kill **10 Malah-Anas**, which crowd The Core.
-3. Bring him the Population Density Sensor to collect your gloves.
+3. Bring him the
+   <span class="rk-item">![Population Density Sensor](../icons/218758.png) [Population Density Sensor](https://prk.tinkeringidiot.com/items/259970)</span> to collect your gloves.
 
 ![Spinetooth Hatchling](images/aban-kald-nuir-gloves/spinetooth_hatchling.jpg)
 ![Malah-Ana](images/aban-kald-nuir-gloves/malah_ana.jpg)

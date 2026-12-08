@@ -11,7 +11,7 @@ related: [mariners-father-redeemed, mariners-father-unredeemed]
 
 - **From:** Professor Dedlock, Jobe Harbor (175 x 410), inside the Independent Professionals Society building
 - **Targets:** 30 Tempterus (clan) or 30 Hai-Tempterus (omni)
-- **Reward:** the complete [The Mariner's Father](https://prk.tinkeringidiot.com/items/226262) book for Specialization 1
+- **Reward:** the complete <span class="rk-item">![The Mariner's Father](../icons/37931.png) [The Mariner's Father](https://prk.tinkeringidiot.com/items/226262)</span> book for Specialization 1
 
 Instead of collecting the four chapters of
 [The Mariner's Father](/guides/questlines/mariners-father-redeemed) one by one, you can
@@ -42,5 +42,3 @@ repeated, and he offers it only to characters who haven't handed in Specializati
 
 After the 30th kill, the book appears in your inventory. While hunting you may pick up
 loose chapters too.
-
-![The Mariner's Father](../icons/37931.png)

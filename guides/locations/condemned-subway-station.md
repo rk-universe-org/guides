@@ -35,7 +35,7 @@ down to [the sewers](/guides/locations/condemned-subway-sewers).
 | Workman Striker | 16+ | <span class="rk-item">![Construction Sleeves](../icons/13221.png) [Construction Sleeves](https://prk.tinkeringidiot.com/items/202756)</span> |
 | Slum Runner | 18+ | nothing |
 
-Construction Sleeves are for engineers only, need Tutoring to wear, and add to some
+<span class="rk-item">![Construction Sleeves](../icons/13221.png) [Construction Sleeves](https://prk.tinkeringidiot.com/items/202756)</span> are for engineers only, need Tutoring to wear, and add to some
 tradeskills.
 
 ![Shadow](images/condemned-subway-station/shadow.jpg)

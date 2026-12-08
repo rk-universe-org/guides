@@ -9,9 +9,10 @@ related: [urga-pi-thrak-gloves]
 
 # Compact Message Datadiscs for Avatar Urga-Pi Thrak
 
-Croakers of Night drop Compact Message Datadiscs addressed to Avatar Urga-Pi Thrak in
-Brawl (165 x 1060). Each disc names a croaker to hunt. Kill it, bring back the Piece of
-Wing Membrane it leaves you, and Urga-Pi Thrak rewards you with a Neglectful symbiant.
+Croakers of Night drop
+<span class="rk-item">![Compact Message Datadisc](../icons/259969.png) [Compact Message Datadiscs](https://prk.tinkeringidiot.com/items/259959)</span> addressed to Avatar Urga-Pi Thrak in
+Brawl (165 x 1060). Each disc names a croaker to hunt. Kill it, bring back the
+<span class="rk-item">![Piece of Wing Membrane](../icons/161083.png) [Piece of Wing Membrane](https://prk.tinkeringidiot.com/items/259960)</span> it leaves you, and Urga-Pi Thrak rewards you with a Neglectful symbiant.
 
 ![Avatar Urga-Pi Thrak](images/datadiscs-urga-pi-thrak/urga_pi.png)
 ![Croaker of Night](images/datadiscs-urga-pi-thrak/croaker_of_night.jpg)

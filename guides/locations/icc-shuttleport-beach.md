@@ -35,7 +35,8 @@ a second tunnel leads on to the [Docks](/guides/locations/icc-shuttleport-docks)
 
 ## Creatures
 
-Nearly all of them drop Monster Parts for Brandon, and items you can sell. The parts below
+Nearly all of them drop
+<span class="rk-item">![Monster Parts](../icons/144704.png) [Monster Parts](https://prk.tinkeringidiot.com/items/42640)</span> for Brandon, and items you can sell. The parts below
 are what Antonio Stacklund's and Adri Afeli's weapon upgrades need.
 
 From Brandon west to the tunnel:

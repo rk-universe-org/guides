@@ -11,8 +11,8 @@ related: [datadiscs-urga-pi-thrak, mariners-father-unredeemed]
 
 - **From:** Avatar Urga-Pi Thrak, Brawl (165 x 1060)
 - **Targets:** 10 Cripplers of Growth, then 10 Croakers of Night
-- **Then:** bring an [Infectious Disease Sample Transportation Unit](https://prk.tinkeringidiot.com/items/259958)
-- **Reward:** [Smuggler's Armor Gloves](https://prk.tinkeringidiot.com/items/227024), QL 25
+- **Then:** bring an <span class="rk-item">![Infectious Disease Sample Transportation Unit](../icons/20409.png) [Infectious Disease Sample Transportation Unit](https://prk.tinkeringidiot.com/items/259958)</span>
+- **Reward:** <span class="rk-item">![Smuggler's Armor Gloves](../icons/21871.png) [Smuggler's Armor Gloves](https://prk.tinkeringidiot.com/items/227024)</span>, QL 25
 
 ![Avatar Urga-Pi Thrak](images/urga-pi-thrak-gloves/urga_pi.png)
 

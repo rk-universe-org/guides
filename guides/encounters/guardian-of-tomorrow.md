@@ -12,16 +12,18 @@ Kill his three Eternal Guardians before you take him on. His room is often campe
 his drops are the most wanted in the temple.
 
 The Guardian of Tomorrow waits in the round room on
-[the right path](/guides/locations/temple-of-three-winds-right-path). His rare Guardian
-Tank Armor is a strong back armor for a low level: only a little better than an Exarch
-Robe, but far rarer. He always drops a Guardian Circuit Board.
+[the right path](/guides/locations/temple-of-three-winds-right-path). His rare
+<span class="rk-item">![Guardian Tank Armor](../icons/22395.png) [Guardian Tank Armor](https://prk.tinkeringidiot.com/items/204748)</span> is a strong back armor for a low
+level: only a little better than an
+<span class="rk-item">![Exarch Robe](../icons/159569.png) [Exarch Robe](https://prk.tinkeringidiot.com/items/204759)</span>, but far rarer. He always drops a
+<span class="rk-item">![Guardian Circuit Board](../icons/149938.png) [Guardian Circuit Board](https://prk.tinkeringidiot.com/items/204601)</span>.
 
 ![Guardian of Tomorrow](images/guardian-of-tomorrow/guardian_of_tomorrow.jpg)
 ![Guardian Tank Armor](images/guardian-of-tomorrow/guardian_tank_armor.jpg)
 
 ## Drops
 
-The Purifying Rod is used once to remove hostile nanos such as initiative debuffs, snares
+The <span class="rk-item">![Purifying Rod](../icons/100306.png) [Purifying Rod](https://prk.tinkeringidiot.com/items/204608)</span> is used once to remove hostile nanos such as initiative debuffs, snares
 and roots, then locks for 10 minutes.
 
 | Icon | Drop |

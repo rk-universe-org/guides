@@ -25,11 +25,7 @@ to move or run during the fight. When you're done, leave the way you came.
 
 ## Drops
 
-- [Ring of the Nucleus Basalis](https://prk.tinkeringidiot.com/items/202717), an NCU ring
+- <span class="rk-item">![Ring of the Nucleus Basalis](../icons/84046.png) [Ring of the Nucleus Basalis](https://prk.tinkeringidiot.com/items/202717)</span>, an NCU ring
   that needs Treatment to wear and upgrades when you right-click it.
-- [Belt of Justice](https://prk.tinkeringidiot.com/items/202733).
-- [Juggler's Treat](https://prk.tinkeringidiot.com/items/202741), a ring.
-
-![Ring of the Nucleus Basalis](../icons/84046.png)
-![Belt of Justice](../icons/119145.png)
-![Juggler's Treat](../icons/287079.png)
+- <span class="rk-item">![Belt of Justice](../icons/119145.png) [Belt of Justice](https://prk.tinkeringidiot.com/items/202733)</span>.
+- <span class="rk-item">![Juggler's Treat](../icons/287079.png) [Juggler's Treat](https://prk.tinkeringidiot.com/items/202741)</span>, a ring.

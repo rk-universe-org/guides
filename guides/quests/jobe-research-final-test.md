@@ -14,7 +14,7 @@ related: [heckler-of-evolution]
 
 - **From:** Scientist Drake Rodriguez, after the other five tests
 - **Target:** the [Heckler of Evolution](/guides/encounters/heckler-of-evolution)
-- **Reward:** [Smart Backpack](https://prk.tinkeringidiot.com/items/223770) and some of the story
+- **Reward:** <span class="rk-item">![Smart Backpack](../icons/99661.png) [Smart Backpack](https://prk.tinkeringidiot.com/items/223770)</span> and some of the story
 
 ## Steps
 
@@ -22,13 +22,9 @@ related: [heckler-of-evolution]
    Evolution**, out beyond the first area. Hecklers hit hard: get to about level 10
    before you try.
 2. Kill it and loot the
-   [Delicate Metal Device](https://prk.tinkeringidiot.com/items/223763), a strange piece
+   <span class="rk-item">![Delicate Metal Device](../icons/227248.png) [Delicate Metal Device](https://prk.tinkeringidiot.com/items/223763)</span>, a strange piece
    of metal found near the Brink.
-3. Show the device to Drake. He tells you a little of the story and gives you a Smart
-   Backpack, which can't be traded (NODROP).
-
-![Delicate Metal Device](../icons/227248.png)
-![Smart Backpack](../icons/99661.png)
-
+3. Show the device to Drake. He tells you a little of the story and gives you a
+   <span class="rk-item">![Smart Backpack](../icons/99661.png) [Smart Backpack](https://prk.tinkeringidiot.com/items/223770)</span>, which can't be traded (NODROP).
 With the tests behind you, head over the bridge into
 [Nascence](/guides/locations/nascence).

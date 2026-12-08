@@ -16,7 +16,7 @@ doors to its three paths, with two cult leaders in the same room.
 
 ## Drops
 
-The Notum Splice drops often. Nano-technicians can right-click it for a small heal over
+The <span class="rk-item">![Notum Splice](../icons/12665.png) [Notum Splice](https://prk.tinkeringidiot.com/items/204649)</span> drops often. Nano-technicians can right-click it for a small heal over
 time to their nano.
 
 | Icon | Drop |

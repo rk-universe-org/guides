@@ -28,5 +28,5 @@ Killing it isn't the end, because the next stage hatches where it fell:
 
 ## Drops
 
-- [Baby Molok Oil](https://prk.tinkeringidiot.com/items/234879), from the Young Molokhai,
+- <span class="rk-item">![Baby Molok Oil](../icons/100309.png) [Baby Molok Oil](https://prk.tinkeringidiot.com/items/234879)</span>, from the Young Molokhai,
   for Ergo's [Baby Molok Oil](/guides/quests/baby-molok-oil) quest.

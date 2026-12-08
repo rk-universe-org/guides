@@ -41,8 +41,8 @@ Report to Travis as each job is done.
 ## Your faction's version
 
 Once you have chosen a side, buy a badge from your faction's vendor near Antonio
-Stacklund: a [Joint Clan Badge](https://prk.tinkeringidiot.com/items/248309) or an
-[Omni Badge](https://prk.tinkeringidiot.com/items/248311). Apply it to a piece of
+Stacklund: a <span class="rk-item">![Joint Clan Badge](../icons/81772.png) [Joint Clan Badge](https://prk.tinkeringidiot.com/items/248309)</span> or an
+<span class="rk-item">![Omni Badge](../icons/81774.png) [Omni Badge](https://prk.tinkeringidiot.com/items/248311)</span>. Apply it to a piece of
 Newcomer's Armor to turn it into the Joint Clan or Omni-Tek version. That armour grows
 with you up to QL 15: right-click it whenever you meet the next level's requirement.
 
@@ -50,5 +50,3 @@ Antonio also sells plain Newcomer's Armor at random QLs below 15.
 
 ![Newcomer's Armor](images/newcomers-armor/newcomers.jpg)
 ![A full set of Newcomer's Armor](images/newcomers-armor/newcomersarmour.jpg)
-![Joint Clan Badge](../icons/81772.png)
-![Omni Badge](../icons/81774.png)

@@ -13,7 +13,7 @@ items: [223768]
 
 - **From:** Scientist Drake Rodriguez
 - **Target:** a Shadowleet
-- **Reward:** [Nano Crystal (Overview of Nascence)](https://prk.tinkeringidiot.com/items/223768), experience and credits
+- **Reward:** <span class="rk-item">![Nano Crystal (Overview of Nascence)](../icons/12259.png) [Nano Crystal (Overview of Nascence)](https://prk.tinkeringidiot.com/items/223768)</span>, experience and credits
 
 The quickest of the five tests.
 
@@ -29,5 +29,3 @@ The quickest of the five tests.
 ## Reward
 
 The nano crystal teaches you the map of Nascence.
-
-![Nano Crystal (Overview of Nascence)](../icons/12259.png)

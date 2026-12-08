@@ -25,9 +25,6 @@ when he spawns, he attacks you, hidden or not.
 
 ## Drops
 
-- [Ring of the Nucleus Basalis](https://prk.tinkeringidiot.com/items/202717), an NCU ring
+- <span class="rk-item">![Ring of the Nucleus Basalis](../icons/84046.png) [Ring of the Nucleus Basalis](https://prk.tinkeringidiot.com/items/202717)</span>, an NCU ring
   that needs Treatment to wear and upgrades when you right-click it.
-- [Living Cyber Armor Pants](https://prk.tinkeringidiot.com/items/160051).
-
-![Ring of the Nucleus Basalis](../icons/84046.png)
-![Living Cyber Armor Pants](../icons/13290.png)
+- <span class="rk-item">![Living Cyber Armor Pants](../icons/13290.png) [Living Cyber Armor Pants](https://prk.tinkeringidiot.com/items/160051)</span>.

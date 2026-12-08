@@ -15,7 +15,7 @@ The attack is for martial artists only.
 - **From:** the Hermit, west of the temple (830 x 2300, Greater Tir County)
 - **Task:** collect the five sections of the book, combine them and hand the complete book
   to the Hermit
-- **Reward:** the [Ape Fist of Khalum](https://prk.tinkeringidiot.com/items/204605)
+- **Reward:** the <span class="rk-item">![Ape Fist of Khalum](../icons/43091.png) [Ape Fist of Khalum](https://prk.tinkeringidiot.com/items/204605)</span>
   special attack
 
 ## Steps
@@ -25,7 +25,7 @@ The attack is for martial artists only.
    (see the table).
 2. Combine the sections in order: section 1 with section 2, then add each next section.
    With all five you have the
-   [Tattered Book: Ape Fist of Khalum (complete)](https://prk.tinkeringidiot.com/items/204719).
+   <span class="rk-item">![Tattered Book: Ape Fist of Khalum (complete)](../icons/286783.png) [Tattered Book: Ape Fist of Khalum (complete)](https://prk.tinkeringidiot.com/items/204719)</span>.
 3. Take the complete book to the Hermit, who translates it into the attack.
 
 | Icon | Section | Dropped by |
