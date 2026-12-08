@@ -29,7 +29,8 @@ Gateway, the blue vortex beside him, to be taken to the temple.
 The entrance corridor is empty. Cultists and a leader wait in the room after it. From
 there, two ways lead around, with the same number of cultists on each, to a big room
 where the [Defender of the Three](/guides/encounters/defender-of-the-three) guards the
-doors to three paths. Caska the Faithful stands on the room's east side.
+doors to three paths. Caska the Faithful stands on the room's east side, with the Red
+Berry Wine that [Like Fine Wine](/guides/quests/like-fine-wine) sends you for.
 
 - [The right path](/guides/locations/temple-of-three-winds-right-path): the Guardian of
   Tomorrow, Gartua the Doorkeeper, and Uklesh, Khalum and Aztur at the end.
