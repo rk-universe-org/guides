@@ -92,6 +92,10 @@ Adjustment kits, the last step:
 Each weapon takes its skill kits in this order, then the adjustment kit for melee or
 ranged weapons.
 
+When you dual wield, only the weapon in your right hand needs Fast Attack, Brawl, Dimach
+and the other special attacks: that weapon gives you the attack, and a second weapon
+doesn't make it charge any faster.
+
 | Icon | -000 weapon | Skill | Upgrade kits, in order | Finished weapon |
 | --- | --- | --- | --- | --- |
 | ![Advanced Baseballbat](../icons/13335.png) | [Advanced Baseballbat - 000](https://prk.tinkeringidiot.com/items/271068) | 1h Blunt | Brawl, FastAttack, Dimach | [Advanced Baseballbat - 870](https://prk.tinkeringidiot.com/items/271076) |
