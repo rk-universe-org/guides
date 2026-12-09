@@ -6,7 +6,7 @@ level: 60
 related: [temple-of-the-three-winds]
 ---
 
-# Temple of the Three Winds escorts
+# ToTW escorts
 
 Lock your experience before anything else. In Preferences, under Behavior, tick the box
 that disables experience gains as soon as the character reaches level 60. The temple

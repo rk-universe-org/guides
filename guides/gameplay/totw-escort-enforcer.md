@@ -8,7 +8,7 @@ items: [204574, 229059, 229062, 161769, 215613, 268505, 209237, 157998, 222935, 
 related: [totw-escort, temple-of-the-three-winds]
 ---
 
-# Enforcer temple escort
+# Enforcer ToTW escort
 
 The enforcer holds every creature in the temple on itself with taunts, so it needs the
 most health and the best armour a level 60 can wear. Make it an **Atrox**: Atrox has the

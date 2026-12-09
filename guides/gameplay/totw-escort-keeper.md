@@ -8,7 +8,7 @@ items: [204574, 229059, 229062, 161769, 215613, 268505, 209237, 157998, 218054, 
 related: [totw-escort, totw-escort-enforcer, temple-of-the-three-winds]
 ---
 
-# Keeper temple escort
+# Keeper ToTW escort
 
 The keeper keeps the whole team alive with a healing aura, and needs the armour to stay
 standing while it does. Make it a **Solitus**: Solitus has no weak ability, so the

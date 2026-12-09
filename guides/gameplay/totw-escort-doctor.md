@@ -8,7 +8,7 @@ items: [204574, 229059, 229062, 161771, 271663, 110080, 111480, 268872, 268505, 
 related: [totw-escort, totw-escort-enforcer, totw-escort-keeper, totw-escort-fixer, temple-of-the-three-winds]
 ---
 
-# Doctor temple escort
+# Doctor ToTW escort
 
 The doctor heals team members one at a time, and every heal pulls the creatures onto the
 doctor, the way a taunt does. So it needs heals strong enough to keep the team up and

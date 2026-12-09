@@ -8,7 +8,7 @@ items: [204574, 229059, 229062, 161866, 215610, 223714, 209237, 157998, 268874, 
 related: [totw-escort, totw-escort-enforcer, totw-escort-keeper, temple-of-the-three-winds]
 ---
 
-# Fixer temple escort
+# Fixer ToTW escort
 
 The fixer dodges what the temple throws at it and keeps the team topped up with a heal
 over time. Make it a **Nanomage**: its Intelligence and Psychic carry the nano skills

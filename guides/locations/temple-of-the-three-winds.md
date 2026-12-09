@@ -59,7 +59,7 @@ Pulled creatures only follow you so far before going back to where they stand.
 - Low-level characters can hire an escort to reach the better loot: the
   {{item:204759}} only
   needs level 20. To build an escort of your own, see
-  [Temple of the Three Winds escorts](/guides/gameplay/totw-escort).
+  [ToTW escorts](/guides/gameplay/totw-escort).
 - A daily mission against the cult:
   [Elite - Temple of the Three Winds](/guides/missions/elite-temple-of-the-three-winds)
 
