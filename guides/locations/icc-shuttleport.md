@@ -42,7 +42,7 @@ your second alien level; alien experience towards the third only counts from lev
 and the level itself arrives at level 25 on the mainland.
 
 Nobody on the island sells health or nano kits. Instead, Brandon Thorn trades kits for
-<span class="rk-item">![Monster Parts](../icons/144704.png) [Monster Parts](https://prk.tinkeringidiot.com/items/42640)</span>, which nearly every creature drops.
+{{item:42640}}, which nearly every creature drops.
 
 ## Dyna bosses
 
@@ -59,23 +59,23 @@ more health and harder hits, and a chance at good loot.
 
 They all share one loot table:
 
-- **Worth keeping:** <span class="rk-item">![Ring of Power](../icons/287076.png) [Ring of Power](https://prk.tinkeringidiot.com/items/84148)</span>
+- **Worth keeping:** {{item:84148 label="Ring of Power"}}
   rings (+1 to a few damage types for your weapons, not your nanos),
-  <span class="rk-item">![Ring of Luck - Defensive](../icons/84068.png) [Ring of Luck - Defensive](https://prk.tinkeringidiot.com/items/84142)</span> and
-  <span class="rk-item">![Ring of Luck - Offensive](../icons/84067.png) [Ring of Luck - Offensive](https://prk.tinkeringidiot.com/items/84144)</span>
+  {{item:84142}} and
+  {{item:84144}}
   (all defences or all offences), and armour: the
-  <span class="rk-item">![Padded Love Pants](../icons/13288.png) [Padded Love Pants](https://prk.tinkeringidiot.com/items/160882)</span> for fixers,
-  <span class="rk-item">![Organic Combat Suit](../icons/88042.png) [Organic Combat Suits](https://prk.tinkeringidiot.com/items/160652)</span>
+  {{item:160882}} for fixers,
+  {{item:160652 label="Organic Combat Suits"}}
   for martial artists, the
-  <span class="rk-item">![Standard Bureaucrat Suit](../icons/156355.png) [Standard Bureaucrat Suit](https://prk.tinkeringidiot.com/items/160707)</span> and the omni-only
-  <span class="rk-item">![Senior Omni Intern-Op Coat](../icons/27658.png) [Senior Omni Intern-Op Coat](https://prk.tinkeringidiot.com/items/160926)</span>.
-- **For engineers:** <span class="rk-item">![Notum Chip](../icons/25794.png) [Notum Chip](https://prk.tinkeringidiot.com/items/136622)</span> and
-  <span class="rk-item">![Notum Fragment](../icons/25795.png) [Notum Fragment](https://prk.tinkeringidiot.com/items/136624)</span>, the parts for a
-  <span class="rk-item">![Solar-Powered Tinker Pistol](../icons/29116.png) [Solar-Powered Tinker Pistol](https://prk.tinkeringidiot.com/items/164489)</span>.
+  {{item:160707}} and the omni-only
+  {{item:160926}}.
+- **For engineers:** {{item:136622}} and
+  {{item:136624}}, the parts for a
+  {{item:164489}}.
 - **To sell:** pearls,
-  <span class="rk-item">![Glow Art](../icons/25803.png) [Glow Art](https://prk.tinkeringidiot.com/items/136654)</span>,
-  <span class="rk-item">![Golden Sphere](../icons/25797.png) [Golden Spheres](https://prk.tinkeringidiot.com/items/136642)</span>,
-  <span class="rk-item">![Golden Bracer](../icons/84047.png) [Golden Bracers](https://prk.tinkeringidiot.com/items/136620)</span> and a range of rings
+  {{item:136654}},
+  {{item:136642 label="Golden Spheres"}},
+  {{item:136620 label="Golden Bracers"}} and a range of rings
   (Pink, Golden, Snake, Thorns, Suffering, Marriage, Engagement, Toe and Flower). Some are
   tradeskill parts on the mainland, but not at the island's low QLs.
 

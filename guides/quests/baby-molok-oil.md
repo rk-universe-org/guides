@@ -13,10 +13,10 @@ related: [molokhai]
 # Baby Molok Oil
 
 - **From:** Ergo, Nascence Guardian of Shadows (1428 x 196)
-- **Take:** the <span class="rk-item">![Fumigating Canister](../icons/100304.png) [Fumigating Canister](https://prk.tinkeringidiot.com/items/234878)</span> to Deep
+- **Take:** the {{item:234878}} to Deep
   Breath Nine or Long Stare at Danger
-- **Bring back:** <span class="rk-item">![Baby Molok Oil](../icons/100309.png) [Baby Molok Oil](https://prk.tinkeringidiot.com/items/234879)</span>
-- **Reward:** the <span class="rk-item">![Mark of the Menace](../icons/151033.png) [Mark of the Menace](https://prk.tinkeringidiot.com/items/236654)</span>
+- **Bring back:** {{item:234879}}
+- **Reward:** the {{item:236654}}
 Before the ring itself, Ergo wants a favour for his Yuttos. Either of two Yuttos will do:
 
 - **Deep Breath Nine** (434 x 450), at The Embryo by Frontier Border. If you don't know
@@ -41,7 +41,7 @@ take whichever exit is closest to the Yuttos you want.
    [Molokhai](/guides/encounters/molokhai) among them. Each time it dies, the next stage
    hatches in its place, so you fight four in a row, the last at level 42.
 3. Loot the
-   <span class="rk-item">![Baby Molok Oil](../icons/100309.png) [Baby Molok Oil](https://prk.tinkeringidiot.com/items/234879)</span> from the fourth, the Young Molokhai.
+   {{item:234879}} from the fourth, the Young Molokhai.
 4. Go back to Ergo and tell him you think you've found his oil. He gives you the
-   <span class="rk-item">![Mark of the Menace](../icons/151033.png) [Mark of the Menace](https://prk.tinkeringidiot.com/items/236654)</span>; show it to him when you are ready for the
+   {{item:236654}}; show it to him when you are ready for the
    [trial of passage](/guides/quests/trial-of-passage-nascence).

@@ -19,5 +19,5 @@ as dangerous as Uklesh but doesn't stun. When he dies,
 
 | Icon | Drop |
 | --- | --- |
-| ![Ring of Eternal Night](../icons/151921.png) | [Ring of Eternal Night](https://prk.tinkeringidiot.com/items/204598) |
-| ![Purifying Rod](../icons/100306.png) | [Purifying Rod](https://prk.tinkeringidiot.com/items/204608) |
+| {{icon:204598}} | {{link:204598}} |
+| {{icon:204608}} | {{link:204608}} |

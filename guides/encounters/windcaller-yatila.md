@@ -18,14 +18,14 @@ He waits in a side room on
 
 ## Drops
 
-<span class="rk-item">![Lien's Crystalizer](../icons/16207.png) [Lien's Crystalizer](https://prk.tinkeringidiot.com/items/204828)</span> is a nano for metaphysicists. With a
-<span class="rk-item">![Crumbling Funeral Urn](../icons/154195.png) [Crumbling Funeral Urn](https://prk.tinkeringidiot.com/items/204708)</span>, from the Re-Animator or Lien, it
-makes an <span class="rk-item">![Energized Crumbling Funeral Urn](../icons/154195.png) [Energized Crumbling Funeral Urn](https://prk.tinkeringidiot.com/items/204709)</span>. Unlike most of the
+{{item:204828}} is a nano for metaphysicists. With a
+{{item:204708}}, from the Re-Animator or Lien, it
+makes an {{item:204709}}. Unlike most of the
 temple's loot, neither is NoDrop, so both can be traded or sold.
 
 | Icon | Drop |
 | --- | --- |
-| ![Barrow Strength](../icons/144709.png) | [Barrow Strength](https://prk.tinkeringidiot.com/items/204653) |
-| ![Withered Flesh](../icons/144704.png) | [Withered Flesh](https://prk.tinkeringidiot.com/items/204698) |
-| ![Bloodleech Ring](../icons/84066.png) | [Bloodleech Ring](https://prk.tinkeringidiot.com/items/204596) |
-| ![Nano Crystal (Lien's Crystalizer)](../icons/42450.png) | [Nano Crystal (Lien's Crystalizer)](https://prk.tinkeringidiot.com/items/204829) |
+| {{icon:204653}} | {{link:204653}} |
+| {{icon:204698}} | {{link:204698}} |
+| {{icon:204596}} | {{link:204596}} |
+| {{icon:204829}} | {{link:204829}} |

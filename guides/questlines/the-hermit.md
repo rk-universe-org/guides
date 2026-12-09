@@ -21,8 +21,8 @@ one quality level only, but stays useful for a martial artist's whole career.
 ![The Hermit](images/the-hermit/hermit_sho_li.jpg)
 
 1. [Ape Fist of Khalum](/guides/quests/ape-fist-of-khalum): five sections. Reward: the
-   <span class="rk-item">![Ape Fist of Khalum](../icons/43091.png) [Ape Fist of Khalum](https://prk.tinkeringidiot.com/items/204605)</span> attack.
+   {{item:204605}} attack.
 2. [Tree of Enlightenment](/guides/quests/tree-of-enlightenment): six sections. Reward:
-   the <span class="rk-item">![Tree of Enlightenment](../icons/43082.png) [Tree of Enlightenment](https://prk.tinkeringidiot.com/items/204607)</span> attack.
+   the {{item:204607}} attack.
 
 The two books are separate; collect them in either order.

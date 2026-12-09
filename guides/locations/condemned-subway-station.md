@@ -31,11 +31,11 @@ down to [the sewers](/guides/locations/condemned-subway-sewers).
 | --- | --- | --- |
 | Shadow | 13+ | nothing |
 | Stim Fiend | 14+ | health and nano kits and stims |
-| Architect Striker | 15+ | <span class="rk-item">![Construction Sleeves](../icons/13221.png) [Construction Sleeves](https://prk.tinkeringidiot.com/items/202756)</span> |
-| Workman Striker | 16+ | <span class="rk-item">![Construction Sleeves](../icons/13221.png) [Construction Sleeves](https://prk.tinkeringidiot.com/items/202756)</span> |
+| Architect Striker | 15+ | {{item:202756}} |
+| Workman Striker | 16+ | {{item:202756}} |
 | Slum Runner | 18+ | nothing |
 
-<span class="rk-item">![Construction Sleeves](../icons/13221.png) [Construction Sleeves](https://prk.tinkeringidiot.com/items/202756)</span> are for engineers only, need Tutoring to wear, and add to some
+{{item:202756}} are for engineers only, need Tutoring to wear, and add to some
 tradeskills.
 
 ![Shadow](images/condemned-subway-station/shadow.jpg)

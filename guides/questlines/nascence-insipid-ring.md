@@ -12,7 +12,7 @@ related: [molokhai, nascence-menace]
 
 Every Shadowlands zone has a portal to the next one, and Ergo stands beside each of them.
 It is the same Ergo everywhere, showing up in a new place. To pass his portal you need an
-<span class="rk-item">![Insipid Ring](../icons/84063.png) [Insipid Ring](#the-rings)</span>, and in Nascence he hands one out after two quests.
+<span class="rk-item">![Insipid Ring](/items/icon/84063.png) [Insipid Ring](#the-rings)</span>, and in Nascence he hands one out after two quests.
 
 You can get the same ring on Rubi-Ka instead:
 [Insipid Ring on Rubi-Ka](/guides/quests/insipid-ring-rubi-ka).
@@ -20,7 +20,7 @@ You can get the same ring on Rubi-Ka instead:
 - **From:** Ergo, Nascence Guardian of Shadows (1428 x 196), on the island furthest to the
   south-east
 - **Reward:** an
-  <span class="rk-item">![Insipid Ring](../icons/84063.png) [Insipid Ring](#the-rings)</span> for your
+  <span class="rk-item">![Insipid Ring](/items/icon/84063.png) [Insipid Ring](#the-rings)</span> for your
   profession
 
 ![Ergo, Nascence Guardian of Shadows](images/nascence-insipid-ring/ergo.jpg)
@@ -59,11 +59,11 @@ Each ring is meant for a group of professions:
 
 | Icon | Ring | Professions |
 | --- | --- | --- |
-| ![Insipid Ring for the Artillery Unit](../icons/84063.png) | [Insipid Ring for the Artillery Unit](https://prk.tinkeringidiot.com/items/225753) | Agent, Fixer, Soldier |
-| ![Insipid Ring for the Control Unit](../icons/84063.png) | [Insipid Ring for the Control Unit](https://prk.tinkeringidiot.com/items/225758) | Engineer, Trader |
-| ![Insipid Ring for the Extermination Unit](../icons/84063.png) | [Insipid Ring for the Extermination Unit](https://prk.tinkeringidiot.com/items/223998) | Bureaucrat, Nano-Technician |
-| ![Insipid Ring for the Infantry Unit](../icons/84063.png) | [Insipid Ring for the Infantry Unit](https://prk.tinkeringidiot.com/items/225760) | Enforcer, Keeper, Martial Artist, Shade |
-| ![Insipid Ring for the Support Unit](../icons/84063.png) | [Insipid Ring for the Support Unit](https://prk.tinkeringidiot.com/items/225759) | Adventurer, Doctor, Meta-Physicist |
+| {{icon:225753}} | {{link:225753}} | Agent, Fixer, Soldier |
+| {{icon:225758}} | {{link:225758}} | Engineer, Trader |
+| {{icon:223998}} | {{link:223998}} | Bureaucrat, Nano-Technician |
+| {{icon:225760}} | {{link:225760}} | Enforcer, Keeper, Martial Artist, Shade |
+| {{icon:225759}} | {{link:225759}} | Adventurer, Doctor, Meta-Physicist |
 
 Worn, the ring gives some bonuses. Its description lists the gates it works on: Condemned
 Subway, Temple of the Three Winds, Camelot and Nascence.
@@ -73,7 +73,7 @@ Subway, Temple of the Three Winds, Camelot and Nascence.
 The portal is at the back of the cave behind Ergo. With the ring in your inventory or
 worn, right-click it on the small white circle at the foot of the portal, and you arrive
 in Elysium. Any zone's
-<span class="rk-item">![Insipid Ring](../icons/84063.png) [Insipid Ring](#the-rings)</span> works here: a ring always takes you on to the next
+<span class="rk-item">![Insipid Ring](/items/icon/84063.png) [Insipid Ring](#the-rings)</span> works here: a ring always takes you on to the next
 zone.
 
 ![The portal to Elysium; use the ring on the circle at its foot](images/nascence-insipid-ring/nascence_portal.jpg)

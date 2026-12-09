@@ -15,7 +15,6 @@ guides/                game guides, one topic per page
   index.md             the guides' front page
   <type>/<slug>.md     one guide, filed by type (locations/, quests/, professions/, ...)
   <type>/images/<slug>/  that guide's screenshots and maps
-  icons/<icon id>.png  item icons, one file per icon, shared by every guide
 ```
 
 `docs/` is published at `/docs` and `guides/` at `/guides`; a page's URL is its path
@@ -30,9 +29,17 @@ without `.md`.
 - Link to pages in the other folder with site URLs (`/docs/...`, `/guides/...`).
 - The site shows an "Edit this page" link to the page's file here.
 - Write guides from game facts in your own words. Don't copy text from other sites.
-- Item icons live once in `guides/icons/`, named by the item's icon id, with a transparent
-  background; link them as `../icons/<icon id>.png`. Never copy an icon into a page's
-  `images/` folder.
+- Name items and nanos with a tag holding their aoid; the site fills in the icon, the name
+  and a link to its item or nano page:
+  - `{{item:<aoid>}}`: icon and linked name
+  - `{{icon:<aoid>}}`: icon only
+  - `{{link:<aoid>}}`: linked name only
+  - Add `label="..."` to show your own wording, or `link="..."` to link somewhere else,
+    such as a section of the guide: `{{item:<aoid> label="Insipid Ring" link="#the-rings"}}`.
+
+  Never copy item icons into the repository.
+- An image's alt text is shown as its caption: write `![Mob locations](images/...)`, not a
+  separate caption line.
 
 ## Guide front matter
 
@@ -98,4 +105,4 @@ Settings > Guide index problems: unknown types, duplicate slugs, unknown `parent
 `related` slugs, loops in the location tree, a `parent` that isn't a location, a `line`
 that isn't a quest line, missing or duplicate steps, a build whose `profession` isn't a
 profession hub, unordered, overlapping or malformed bands, unknown or repeated skill names,
-and ids that aren't numbers. The page still renders; only the broken link is left out.
+ids that aren't numbers, and item tags whose aoid isn't in the item database. The page still renders; only the broken link is left out.

@@ -14,7 +14,7 @@ related: [travis-molen]
 - **From:** Manager Travis Molen, the Terminal (927.5 x 887.3)
 - **Go to:** Omni Unicorn Squadleader Fixx (913.0 x 824.3)
 - **Targets:** 3 Alien Spiders - Zix
-- **Reward:** <span class="rk-item">![Omni-Tek Shoulderpad](../icons/160903.png) [Omni-Tek Shoulderpad](https://prk.tinkeringidiot.com/items/248360)</span>, omni
+- **Reward:** {{item:248360}}, omni
   only; XP and credits for the report
 
 Fixx won't talk to you until Travis has given you this job, so start with him.
@@ -27,7 +27,7 @@ Fixx won't talk to you until Travis has given you this job, so start with him.
    him updates the mission.
 3. Jump down beside him and kill 3 **Alien Spiders - Zix** around 900 x 900.
 4. Return to Fixx for your shoulderpad, then ask him for the
-   <span class="rk-item">![Combat Status Report](../icons/131267.png) [Combat Status Report](https://prk.tinkeringidiot.com/items/248358)</span> and take it to
+   {{item:248358}} and take it to
    Travis.
 
 ![Omni Unicorn Squadleader Fixx](images/omni-tek-shoulderpad/fixx.jpg)

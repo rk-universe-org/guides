@@ -23,11 +23,11 @@ Modification and Sensory Improvement).
 
 | Icon | Drop |
 | --- | --- |
-| ![Rockcrusher Gauntlets](../icons/13286.png) | [Rockcrusher Gauntlets](https://prk.tinkeringidiot.com/items/204758) |
-| ![Bronze Ring of the Three](../icons/286790.png) | [Bronze Ring of the Three](https://prk.tinkeringidiot.com/items/204571) |
-| ![Notum Ring of the Three](../icons/286792.png) | [Notum Ring of the Three](https://prk.tinkeringidiot.com/items/204577) (BM/MM) |
-| ![Notum Ring of the Three](../icons/286793.png) | [Notum Ring of the Three](https://prk.tinkeringidiot.com/items/204578) (MC/TS) |
-| ![Notum Ring of the Three](../icons/286794.png) | [Notum Ring of the Three](https://prk.tinkeringidiot.com/items/204579) (PM/SI) |
-| ![Platinum Ring of the Three](../icons/286775.png) | [Platinum Ring of the Three](https://prk.tinkeringidiot.com/items/204575) (MC/TS) |
-| ![Platinum Ring of the Three](../icons/286775.png) | [Platinum Ring of the Three](https://prk.tinkeringidiot.com/items/204576) (PM/SI) |
-| ![Touch of the Gripper](../icons/12671.png) | [Touch of the Gripper](https://prk.tinkeringidiot.com/items/204651) |
+| {{icon:204758}} | {{link:204758}} |
+| {{icon:204571}} | {{link:204571}} |
+| {{icon:204577}} | {{link:204577}} (BM/MM) |
+| {{icon:204578}} | {{link:204578}} (MC/TS) |
+| {{icon:204579}} | {{link:204579}} (PM/SI) |
+| {{icon:204576}} | {{link:204575}} (MC/TS) |
+| {{icon:204576}} | {{link:204576}} (PM/SI) |
+| {{icon:204651}} | {{link:204651}} |

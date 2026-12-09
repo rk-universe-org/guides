@@ -10,8 +10,8 @@ instanced: true
 # Molokhai hives
 
 The Molokhai hives are mission dungeons on the road to Ergo's
-<span class="rk-item">![Insipid Ring](../icons/84063.png) [Insipid Ring](/guides/questlines/nascence-insipid-ring#the-rings)</span>. Bring Ergo's
-<span class="rk-item">![Fumigating Canister](../icons/100304.png) [Fumigating Canister](https://prk.tinkeringidiot.com/items/234878)</span> to the Yuttos Deep Breath Nine or Long Stare at Danger, and you get a
+<span class="rk-item">![Insipid Ring](/items/icon/84063.png) [Insipid Ring](/guides/questlines/nascence-insipid-ring#the-rings)</span>. Bring Ergo's
+{{item:234878}} to the Yuttos Deep Breath Nine or Long Stare at Danger, and you get a
 key to a hive where young Molokhai are about to hatch.
 
 At Deep Breath Nine's hive, walk past the Yuttos into the orange cluster of cocoons that

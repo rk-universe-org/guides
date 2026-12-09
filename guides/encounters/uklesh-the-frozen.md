@@ -20,15 +20,15 @@ He waits at the far end of the great hall on
 
 ## Drops
 
-The <span class="rk-item">![Fist of Orion](../icons/13281.png) [Fist of Orion](https://prk.tinkeringidiot.com/items/204757)</span> is for martial artists. The
-<span class="rk-item">![Purifying Rod](../icons/100306.png) [Purifying Rod](https://prk.tinkeringidiot.com/items/204608)</span> is used once to remove
+The {{item:204757}} is for martial artists. The
+{{item:204608}} is used once to remove
 hostile nanos such as initiative debuffs, snares and roots, then locks for 10 minutes.
 
 | Icon | Drop |
 | --- | --- |
-| ![Barrow Strength](../icons/144709.png) | [Barrow Strength](https://prk.tinkeringidiot.com/items/204653) |
-| ![Fist of Orion](../icons/13281.png) | [Fist of Orion](https://prk.tinkeringidiot.com/items/204757) |
-| ![Withered Flesh](../icons/144704.png) | [Withered Flesh](https://prk.tinkeringidiot.com/items/204698) |
-| ![Ring of Tattered Flame](../icons/84060.png) | [Ring of Tattered Flame](https://prk.tinkeringidiot.com/items/204593) |
-| ![Frozen Tear of Uklesh](../icons/204740.png) | [Frozen Tear of Uklesh](https://prk.tinkeringidiot.com/items/204739) |
-| ![Purifying Rod](../icons/100306.png) | [Purifying Rod](https://prk.tinkeringidiot.com/items/204608) |
+| {{icon:204653}} | {{link:204653}} |
+| {{icon:204757}} | {{link:204757}} |
+| {{icon:204698}} | {{link:204698}} |
+| {{icon:204593}} | {{link:204593}} |
+| {{icon:204739}} | {{link:204739}} |
+| {{icon:204608}} | {{link:204608}} |

@@ -18,18 +18,18 @@ Windcaller Yatila.
 
 ## Drops
 
-The <span class="rk-item">![Crumbling Funeral Urn](../icons/154195.png) [Crumbling Funeral Urn](https://prk.tinkeringidiot.com/items/204708)</span> is for metaphysicists: with
-<span class="rk-item">![Lien's Crystalizer](../icons/16207.png) [Lien's Crystalizer](https://prk.tinkeringidiot.com/items/204828)</span>, from
+The {{item:204708}} is for metaphysicists: with
+{{item:204828}}, from
 [Windcaller Yatila](/guides/encounters/windcaller-yatila), it makes an
-<span class="rk-item">![Energized Crumbling Funeral Urn](../icons/154195.png) [Energized Crumbling Funeral Urn](https://prk.tinkeringidiot.com/items/204709)</span>. The
-<span class="rk-item">![Purifying Rod](../icons/100306.png) [Purifying Rod](https://prk.tinkeringidiot.com/items/204608)</span> is used once to remove hostile nanos such as
+{{item:204709}}. The
+{{item:204608}} is used once to remove hostile nanos such as
 initiative debuffs, snares and roots, then locks for 10 minutes.
 
 | Icon | Drop |
 | --- | --- |
-| ![Barrow Strength](../icons/144709.png) | [Barrow Strength](https://prk.tinkeringidiot.com/items/204653) |
-| ![Withered Flesh](../icons/144704.png) | [Withered Flesh](https://prk.tinkeringidiot.com/items/204698) |
-| ![Skull of Lamentation](../icons/204742.png) | [Skull of Lamentation](https://prk.tinkeringidiot.com/items/204752) |
-| ![Skull of Woe](../icons/204742.png) | [Skull of Woe](https://prk.tinkeringidiot.com/items/204751) |
-| ![Crumbling Funeral Urn](../icons/154195.png) | [Crumbling Funeral Urn](https://prk.tinkeringidiot.com/items/204708) |
-| ![Purifying Rod](../icons/100306.png) | [Purifying Rod](https://prk.tinkeringidiot.com/items/204608) |
+| {{icon:204653}} | {{link:204653}} |
+| {{icon:204698}} | {{link:204698}} |
+| {{icon:204752}} | {{link:204752}} |
+| {{icon:204751}} | {{link:204751}} |
+| {{icon:204708}} | {{link:204708}} |
+| {{icon:204608}} | {{link:204608}} |

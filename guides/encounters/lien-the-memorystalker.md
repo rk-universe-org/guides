@@ -13,22 +13,22 @@ calls Ju-ju Dolls. They vanish when he dies, so focus on Lien, but several dolls
 player can be deadly.
 
 Lien waits at the end of [the left path](/guides/locations/temple-of-the-three-winds-left-path).
-His rare <span class="rk-item">![Memory Loop](../icons/119139.png) [Memory Loop](https://prk.tinkeringidiot.com/items/204603)</span> is an NCU memory.
+His rare {{item:204603}} is an NCU memory.
 
 ![Lien the Memorystalker](images/lien-the-memorystalker/lien_the_memorystalker.jpg)
 
 ## Drops
 
-The <span class="rk-item">![Crumbling Funeral Urn](../icons/154195.png) [Crumbling Funeral Urn](https://prk.tinkeringidiot.com/items/204708)</span> is for metaphysicists: with
-<span class="rk-item">![Lien's Crystalizer](../icons/16207.png) [Lien's Crystalizer](https://prk.tinkeringidiot.com/items/204828)</span>, from
+The {{item:204708}} is for metaphysicists: with
+{{item:204828}}, from
 [Windcaller Yatila](/guides/encounters/windcaller-yatila), it makes an
-<span class="rk-item">![Energized Crumbling Funeral Urn](../icons/154195.png) [Energized Crumbling Funeral Urn](https://prk.tinkeringidiot.com/items/204709)</span>.
+{{item:204709}}.
 
 | Icon | Drop |
 | --- | --- |
-| ![Ring of Memory Loss](../icons/84066.png) | [Ring of Memory Loss](https://prk.tinkeringidiot.com/items/204569) |
-| ![Skull of Lamentation](../icons/204742.png) | [Skull of Lamentation](https://prk.tinkeringidiot.com/items/204752) |
-| ![Skull of Woe](../icons/204742.png) | [Skull of Woe](https://prk.tinkeringidiot.com/items/204751) |
-| ![Crumbling Funeral Urn](../icons/154195.png) | [Crumbling Funeral Urn](https://prk.tinkeringidiot.com/items/204708) |
-| ![Dark Memories](../icons/12695.png) | [Dark Memories](https://prk.tinkeringidiot.com/items/204602) |
-| ![Memory Loop](../icons/119139.png) | [Memory Loop](https://prk.tinkeringidiot.com/items/204603) |
+| {{icon:204569}} | {{link:204569}} |
+| {{icon:204752}} | {{link:204752}} |
+| {{icon:204751}} | {{link:204751}} |
+| {{icon:204708}} | {{link:204708}} |
+| {{icon:204602}} | {{link:204602}} |
+| {{icon:204603}} | {{link:204603}} |

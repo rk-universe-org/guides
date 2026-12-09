@@ -14,7 +14,7 @@ items: [99228]
 - **From:** Adri Afeli, near the Docks (900 x 840)
 - **Targets:** 3 Cargo Droids, 3 Waste Collectors, the Android Leader and the Junk Bot
   Leader
-- **Reward:** <span class="rk-item">![Small Backpack](../icons/99661.png) [Small Backpack](https://prk.tinkeringidiot.com/items/99228)</span>, 450 XP and
+- **Reward:** {{item:99228}}, 450 XP and
   450 credits
 
 Both leaders are dyna bosses, far tougher than the droids around them.
@@ -36,4 +36,4 @@ Both leaders are dyna bosses, far tougher than the droids around them.
 
 ## Reward
 
-The <span class="rk-item">![Small Backpack](../icons/99661.png) [Small Backpack](https://prk.tinkeringidiot.com/items/99228)</span> holds 10 kilograms of gear.
+The {{item:99228}} holds 10 kilograms of gear.

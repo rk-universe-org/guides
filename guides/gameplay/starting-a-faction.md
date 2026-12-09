@@ -24,9 +24,9 @@ All three stand around the Teleport Tower on the
 
 | Recruiter | Where | Gives you |
 | --- | --- | --- |
-| Omni-Tek Recruitment Officer | 934.8 x 859.8 | <span class="rk-item">![Low Level Omni-Tek Application Form](../icons/81773.png) [Low Level Omni-Tek Application Form](https://prk.tinkeringidiot.com/items/81753)</span> <span class="rk-item">![Omni-Tek Award - Basic Board](../icons/99656.png) [Omni-Tek Award - Basic Board](https://prk.tinkeringidiot.com/items/99719)</span> <span class="rk-item">![Access Card - Rome Blue](../icons/149945.png) [Access Card - Rome Blue](https://prk.tinkeringidiot.com/items/249718)</span> <span class="rk-item">![Startup Maps - Omni-Tek](../icons/100318.png) [Startup Maps - Omni-Tek](https://prk.tinkeringidiot.com/items/116693)</span> |
-| Clan Recruiter | 919.6 x 862.8 | <span class="rk-item">![Low Level Clans Application Form](../icons/81771.png) [Low Level Clans Application Form](https://prk.tinkeringidiot.com/items/81757)</span> <span class="rk-item">![Clan Merits - Basic Board](../icons/99655.png) [Clan Merits - Basic Board](https://prk.tinkeringidiot.com/items/96358)</span> <span class="rk-item">![Access Card - West Athens](../icons/149945.png) [Access Card - West Athens](https://prk.tinkeringidiot.com/items/249699)</span> <span class="rk-item">![Startup Maps - Clans](../icons/100318.png) [Startup Maps - Clans](https://prk.tinkeringidiot.com/items/116696)</span> |
-| Neutral Observer | 937.2 x 871.0 | <span class="rk-item">![Access Card - Borealis](../icons/149945.png) [Access Card - Borealis](https://prk.tinkeringidiot.com/items/249721)</span> <span class="rk-item">![Startup Maps - Neutrals](../icons/100318.png) [Startup Maps - Neutrals](https://prk.tinkeringidiot.com/items/116697)</span> |
+| Omni-Tek Recruitment Officer | 934.8 x 859.8 | {{item:81753}} {{item:99719}} {{item:249718}} {{item:116693}} |
+| Clan Recruiter | 919.6 x 862.8 | {{item:81757}} {{item:96358}} {{item:249699}} {{item:116696}} |
+| Neutral Observer | 937.2 x 871.0 | {{item:249721}} {{item:116697}} |
 
 - **Application forms** make you a member of that side. You can only use them up to level
   10.
@@ -46,18 +46,18 @@ All three stand around the Teleport Tower on the
 Near Antonio Stacklund, each side has a vendor who only trades with its own members.
 
 - **Clan Equipment Vendor:** the
-  <span class="rk-item">![Joint Clan Badge](../icons/81772.png) [Joint Clan Badge](https://prk.tinkeringidiot.com/items/248309)</span> for
+  {{item:248309}} for
   [Newcomer's Armor](/guides/quests/newcomers-armor), and
-  <span class="rk-item">![Joint Clans Shades](../icons/254314.png) [Joint Clans Shades](https://prk.tinkeringidiot.com/items/248362)</span>, which add to your
+  {{item:248362}}, which add to your
   inits.
 - **Omni-Tek Equipment Vendor:** the
-  <span class="rk-item">![Omni Badge](../icons/81774.png) [Omni Badge](https://prk.tinkeringidiot.com/items/248311)</span>,
-  <span class="rk-item">![Omni-Champagne](../icons/37939.png) [Omni-Champagne](https://prk.tinkeringidiot.com/items/130591)</span>,
-  <span class="rk-item">![Omni-Tek Armor](../icons/131276.png) [Omni-Tek Armor](https://prk.tinkeringidiot.com/items/131278)</span>,
-  <span class="rk-item">![Omni-Tek Smelling Salts](../icons/156479.png) [Omni-Tek Smelling Salts](https://prk.tinkeringidiot.com/items/248376)</span>,
-  <span class="rk-item">![Omni-Tek Sunglasses](../icons/86483.png) [Omni-Tek Sunglasses](https://prk.tinkeringidiot.com/items/248361)</span>
+  {{item:248311}},
+  {{item:130591}},
+  {{item:131278}},
+  {{item:248376}},
+  {{item:248361}}
   (inits, Psychology and Perception) and the
-  <span class="rk-item">![Omni-Tek Technical Library](../icons/130564.png) [Omni-Tek Technical Library](https://prk.tinkeringidiot.com/items/248377)</span>, the island's
+  {{item:248377}}, the island's
   most expensive item. Anyone with Tutoring above 49 can use the library, but only this
   vendor sells it.
 
@@ -67,7 +67,7 @@ Near Antonio Stacklund, each side has a vendor who only trades with its own memb
 ## Joining one side after shopping at the other
 
 Many players who want to end up in the Clans join Omni-Tek first, to buy the
-<span class="rk-item">![Omni-Tek Technical Library](../icons/130564.png) [Omni-Tek Technical Library](https://prk.tinkeringidiot.com/items/248377)</span>:
+{{item:248377}}:
 
 1. Talk to both recruiters and collect both application forms.
 2. Use the Omni-Tek form, raise the credits and buy the library and anything else you

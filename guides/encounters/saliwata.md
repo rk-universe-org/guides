@@ -14,4 +14,4 @@ Saliwata is a level 25 spinetooth in the Wetland, at 1492 x 1466 in
 [Nascence Swamps](/guides/locations/nascence-swamps). One of the
 [Compact Message Datadiscs for Seeker Aban Kald-Nuir](/guides/quests/datadiscs-aban-kald-nuir)
 sends you after it for its
-<span class="rk-item">![Spinetooth Talon](../icons/259785.png) [Spinetooth Talon](https://prk.tinkeringidiot.com/items/259972)</span>.
+{{item:259972}}.

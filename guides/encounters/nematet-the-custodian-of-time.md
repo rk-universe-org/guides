@@ -11,20 +11,20 @@ items: [204595, 204706, 204613, 204647, 204651]
 Cult leaders, Exarchs among them, guard Nematet: clear them first.
 
 He waits in the room past the Curator on
-[the middle path](/guides/locations/temple-of-the-three-winds-middle-path). <span class="rk-item">![Nematet's Inner Eye](../icons/12706.png) [Nematet's Inner Eye](https://prk.tinkeringidiot.com/items/204613)</span> and the
-<span class="rk-item">![Skull of the Ancient](../icons/195259.png) [Skull of the Ancient](https://prk.tinkeringidiot.com/items/204647)</span> drop rarely; the
-<span class="rk-item">![Touch of the Gripper](../icons/12671.png) [Touch of the Gripper](https://prk.tinkeringidiot.com/items/204651)</span> drops often.
+[the middle path](/guides/locations/temple-of-the-three-winds-middle-path). {{item:204613}} and the
+{{item:204647}} drop rarely; the
+{{item:204651}} drops often.
 
 ![Nematet the Custodian of Time](images/nematet-the-custodian-of-time/nematet_the_custodian_of_time.jpg)
 
 ## Drops
 
-The <span class="rk-item">![Temporal Chalice](../icons/37929.png) [Temporal Chalice](https://prk.tinkeringidiot.com/items/204706)</span> is for doctors.
+The {{item:204706}} is for doctors.
 
 | Icon | Drop |
 | --- | --- |
-| ![Ring of Weeping Flesh](../icons/286778.png) | [Ring of Weeping Flesh](https://prk.tinkeringidiot.com/items/204595) |
-| ![Temporal Chalice](../icons/37929.png) | [Temporal Chalice](https://prk.tinkeringidiot.com/items/204706) |
-| ![Nematet's Inner Eye](../icons/12706.png) | [Nematet's Inner Eye](https://prk.tinkeringidiot.com/items/204613) |
-| ![Skull of the Ancient](../icons/195259.png) | [Skull of the Ancient](https://prk.tinkeringidiot.com/items/204647) |
-| ![Touch of the Gripper](../icons/12671.png) | [Touch of the Gripper](https://prk.tinkeringidiot.com/items/204651) |
+| {{icon:204595}} | {{link:204595}} |
+| {{icon:204706}} | {{link:204706}} |
+| {{icon:204613}} | {{link:204613}} |
+| {{icon:204647}} | {{link:204647}} |
+| {{icon:204651}} | {{link:204651}} |

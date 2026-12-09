@@ -42,10 +42,10 @@ the far side.
 ## Creatures
 
 The humanoids here can drop Living Cyber Armor, a set that levels up with you: the
-<span class="rk-item">![Living Cyber Armor Helmet](../icons/22267.png) [Helmet](https://prk.tinkeringidiot.com/items/163432)</span>,
-<span class="rk-item">![Living Cyber Armor Pants](../icons/13290.png) [Pants](https://prk.tinkeringidiot.com/items/160051)</span> or
-<span class="rk-item">![Living Cyber Armor Gloves](../icons/13276.png) [Gloves](https://prk.tinkeringidiot.com/items/163426)</span>. Melded Patterns can also drop the
-<span class="rk-item">![Living Cyber Armor Sleeves](../icons/13223.png) [Sleeves](https://prk.tinkeringidiot.com/items/163430)</span>.
+{{item:163432 label="Helmet"}},
+{{item:160051 label="Pants"}} or
+{{item:163426 label="Gloves"}}. Melded Patterns can also drop the
+{{item:163430 label="Sleeves"}}.
 
 | Creature | Level | Notes |
 | --- | --- | --- |
@@ -55,7 +55,7 @@ The humanoids here can drop Living Cyber Armor, a set that levels up with you: t
 | Infector | 18+ | attacks on sight |
 | Uncontrollable Anger | 20+ | attacks on sight |
 | Fragmented Soul | 20+ | attacks on sight |
-| Premature Pattern | 20+ | <span class="rk-item">![Eleet Doll](../icons/156598.png) [Eleet Doll](https://prk.tinkeringidiot.com/items/202725)</span>; only fights alongside other Premature Patterns |
+| Premature Pattern | 20+ | {{item:202725}}; only fights alongside other Premature Patterns |
 | Molested Molecules | 20+ | attacks on sight |
 | Incomplete Rebuild | 20+ | attacks on sight |
 | Empty Shell | 20+ | attacks on sight |

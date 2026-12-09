@@ -11,8 +11,8 @@ related: [joshua-falker, aban-garden-key]
 # The Key to the Garden of Thrak
 
 - **Givers:** Veronica Escobar, Prophet Yutt Thrak and Hypnagogic Urga-Lum Thrak
-- **Bring:** at least 6 <span class="rk-item">![Insignia of Thrak](../icons/227285.png) [Insignias of Thrak](https://prk.tinkeringidiot.com/items/214789)</span>
-- **Reward:** <span class="rk-item">![The Key to the Garden of Thrak](../icons/234674.png) [The Key to the Garden of Thrak](https://prk.tinkeringidiot.com/items/226994)</span>
+- **Bring:** at least 6 {{item:214789 label="Insignias of Thrak"}}
+- **Reward:** {{item:226994}}
 
 Make this your first quest in Nascence, together with
 [Joshua Falker's hunt](/guides/quests/joshua-falker) at Frontier Bridge: the Barking
@@ -36,7 +36,7 @@ the air.
 
 1. Leave the garden by the exit to Frontier Outskirts and walk east to **Veronica
    Escobar** (746.5 x 1876). She gives you an
-   <span class="rk-item">![Ancient Device](../icons/227242.png) [Ancient Device](https://prk.tinkeringidiot.com/items/214998)</span> and a mission. Go back
+   {{item:214998}} and a mission. Go back
    into the garden.
 
    ![An exit statue in the garden](images/thrak-garden-key/01_garden_exit.jpg)
@@ -47,7 +47,7 @@ the air.
    statue (288 x 1004.8); he is the only one there. Keep talking until you hold two
    missions, one about the device and one asking for a sign of Thrak's presence. End the
    chat, start it again, and show the Prophet an
-   <span class="rk-item">![Insignia of Thrak](../icons/227285.png) [Insignia of Thrak](https://prk.tinkeringidiot.com/items/214789)</span>.
+   {{item:214789}}.
 
    ![Prophet Yutt Thrak](images/thrak-garden-key/03_prophet.jpg)
    ![Map of the Prophet's fortress by Brawl](images/thrak-garden-key/03_prophet_map.jpg)
@@ -59,14 +59,14 @@ the air.
    ![Hypnagogic Urga-Lum Thrak](images/thrak-garden-key/hypnagogic-urga-lum-thrak-2.jpg)
 
 4. Combine an
-   <span class="rk-item">![Insignia of Thrak](../icons/227285.png) [Insignia of Thrak](https://prk.tinkeringidiot.com/items/214789)</span> with the
-   <span class="rk-item">![Ancient Device](../icons/227242.png) [Ancient Device](https://prk.tinkeringidiot.com/items/214998)</span> to make the
-   <span class="rk-item">![Ancient Pattern Analyzer favored by the Chosen One](../icons/227244.png) [Ancient Pattern Analyzer favored by the Chosen One](https://prk.tinkeringidiot.com/items/214785)</span>.
+   {{item:214789}} with the
+   {{item:214998}} to make the
+   {{item:214785}}.
 
 5. Leave by the exit to Frontier Bridge. **Dreaming Silvertails** wander a little north
    of the bridge.
 6. Open a chat with one and trade it the analyzer. Keep the chat open until the plain
-   <span class="rk-item">![Ancient Pattern Analyzer](../icons/227242.png) [Ancient Pattern Analyzer](https://prk.tinkeringidiot.com/items/214783)</span> comes back to
+   {{item:214783}} comes back to
    you. The silvertail turns into a Cursed Silvertail. Do the same with two more.
 
    ![A Dreaming Silvertail](images/thrak-garden-key/05_dreaming_silvertail.jpg)

@@ -17,7 +17,7 @@ has to pass Scientist Drake Rodriguez's tests. Find him by the bridge inside the
 ## Your bracer
 
 Drake tracks your progress with a
-<span class="rk-item">![Bracer of Jobe](../icons/227249.png) [Bracer of Jobe](https://prk.tinkeringidiot.com/items/223762)</span>; if you don't have one,
+{{item:223762}}; if you don't have one,
 ask him. Keep it equipped. Until level 16, right-clicking it in your inventory takes you
 straight back to Drake, which saves a lot of walking between tests.
 

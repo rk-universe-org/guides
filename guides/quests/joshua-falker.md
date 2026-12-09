@@ -25,7 +25,7 @@ Silvertails and Chimeras are the best source of the insignias it needs, so keep 
 they drop.
 
 Keep an eye out for
-<span class="rk-item">![Compact Message Datadisc](../icons/259953.png) [Compact Message Datadiscs](https://prk.tinkeringidiot.com/items/259949)</span> while you hunt too: see
+{{item:259949 label="Compact Message Datadiscs"}} while you hunt too: see
 [Compact Message Datadiscs for Dr. Rosenblatt](/guides/quests/datadiscs-dr-rosenblatt).
 
 ## Steps

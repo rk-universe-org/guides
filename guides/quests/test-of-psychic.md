@@ -24,9 +24,9 @@ problem with the same silvertails. Talk to both, then help the one you prefer.
 2. A Silvertail Mare nearby is too loud for him, and he wants it dead. It is just outside
    his spot.
 3. Kill the [Silvertail Mare](/guides/encounters/silvertail-mare) and return to him. He reworks your bracer into the
-   <span class="rk-item">![Scourged Bracer of Jobe](../icons/227249.png) [Scourged Bracer of Jobe](https://prk.tinkeringidiot.com/items/233804)</span>.
+   {{item:233804}}.
 4. The scourged bracer no longer counts for Drake's tests, so Drake hands you a new
-   <span class="rk-item">![Bracer of Jobe](../icons/227249.png) [Bracer of Jobe](https://prk.tinkeringidiot.com/items/223762)</span> when you report back.
+   {{item:223762}} when you report back.
 
 ![Celeth-El, the Crystal Guardian](images/test-of-psychic/celeth_el.jpg)
 ![Silvertail Mare](images/test-of-psychic/silvertail_mare.jpg)
@@ -39,7 +39,7 @@ problem with the same silvertails. Talk to both, then help the one you prefer.
    silvertail scent.
 3. Find the **Young Silvertail** in the grove south-west of El-Domo and give it the rag.
 4. Report to Drake for experience, credits and a
-   <span class="rk-item">![Ring of Enhanced Psychic](../icons/84059.png) [Ring of Enhanced Psychic](https://prk.tinkeringidiot.com/items/223769)</span> (+10 Nano
+   {{item:223769}} (+10 Nano
    Resist).
 
 ![El-Domo, the Forest Ranger](images/test-of-psychic/el_domo.jpg)

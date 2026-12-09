@@ -11,7 +11,7 @@ era: [shadowlands]
 - **Targets:** 7 Weavers of Malice
 
 Weavers also drop
-<span class="rk-item">![Compact Message Datadisc](../icons/259953.png) [Compact Message Datadiscs](https://prk.tinkeringidiot.com/items/259949)</span>, so pick those up as you go: see
+{{item:259949 label="Compact Message Datadiscs"}}, so pick those up as you go: see
 [Compact Message Datadiscs for Dr. Rosenblatt](/guides/quests/datadiscs-dr-rosenblatt).
 
 ## Steps

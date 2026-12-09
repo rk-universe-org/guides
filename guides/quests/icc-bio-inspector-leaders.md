@@ -13,7 +13,7 @@ items: [248374]
 
 - **From:** the ICC Bio Inspector, the Beach (835 x 755)
 - **Task:** tag the five species leaders, in order
-- **Reward:** <span class="rk-item">![Range Meter](../icons/99262.png) [Range Meter](https://prk.tinkeringidiot.com/items/248374)</span>, 350 XP and
+- **Reward:** {{item:248374}}, 350 XP and
   350 credits
 
 You don't fight the leaders: walk up close, select each one and the mission moves on. The
@@ -38,5 +38,5 @@ island's dyna bosses, much tougher than its kin, so don't attack by mistake.
 
 ## Reward
 
-The <span class="rk-item">![Range Meter](../icons/99262.png) [Range Meter](https://prk.tinkeringidiot.com/items/248374)</span> adds 10 Ranged Init and 1 Critical Increase, and takes 1 from Sense. The
+The {{item:248374}} adds 10 Ranged Init and 1 Critical Increase, and takes 1 from Sense. The
 Inspector then points you to Adri Afeli (900 x 840).

@@ -13,35 +13,35 @@ his drops are the most wanted in the temple.
 
 The Guardian of Tomorrow waits in the round room on
 [the right path](/guides/locations/temple-of-the-three-winds-right-path). His rare
-<span class="rk-item">![Guardian Tank Armor](../icons/22395.png) [Guardian Tank Armor](https://prk.tinkeringidiot.com/items/204748)</span> is a strong back armor for a low
+{{item:204748}} is a strong back armor for a low
 level: only a little better than an
-<span class="rk-item">![Exarch Robe](../icons/159569.png) [Exarch Robe](https://prk.tinkeringidiot.com/items/204759)</span>, but far rarer. He always drops a
-<span class="rk-item">![Guardian Circuit Board](../icons/149938.png) [Guardian Circuit Board](https://prk.tinkeringidiot.com/items/204601)</span>.
+{{item:204759}}, but far rarer. He always drops a
+{{item:204601}}.
 
 ![Guardian of Tomorrow](images/guardian-of-tomorrow/guardian_of_tomorrow.jpg)
 ![Guardian Tank Armor](images/guardian-of-tomorrow/guardian_tank_armor.jpg)
 
 ## Drops
 
-The <span class="rk-item">![Purifying Rod](../icons/100306.png) [Purifying Rod](https://prk.tinkeringidiot.com/items/204608)</span> is used once to remove hostile nanos such as initiative debuffs, snares
+The {{item:204608}} is used once to remove hostile nanos such as initiative debuffs, snares
 and roots, then locks for 10 minutes.
 
 | Icon | Drop |
 | --- | --- |
-| ![Guardian Tank Armor](../icons/22395.png) | [Guardian Tank Armor](https://prk.tinkeringidiot.com/items/204748) |
-| ![Bracelet of Amplified Sound](../icons/84053.png) | [Bracelet of Amplified Sound](https://prk.tinkeringidiot.com/items/204756) |
-| ![Bloodleech Ring](../icons/84066.png) | [Bloodleech Ring](https://prk.tinkeringidiot.com/items/204596) |
-| ![Ring of Eternal Night](../icons/151921.png) | [Ring of Eternal Night](https://prk.tinkeringidiot.com/items/204598) |
-| ![Ring of Tattered Flame](../icons/84060.png) | [Ring of Tattered Flame](https://prk.tinkeringidiot.com/items/204593) |
-| ![Ring of Weeping Flesh](../icons/286778.png) | [Ring of Weeping Flesh](https://prk.tinkeringidiot.com/items/204595) |
-| ![Guardian Circuit Board](../icons/149938.png) | [Guardian Circuit Board](https://prk.tinkeringidiot.com/items/204601) |
-| ![Purifying Rod](../icons/100306.png) | [Purifying Rod](https://prk.tinkeringidiot.com/items/204608) |
+| {{icon:204748}} | {{link:204748}} |
+| {{icon:204756}} | {{link:204756}} |
+| {{icon:204596}} | {{link:204596}} |
+| {{icon:204598}} | {{link:204598}} |
+| {{icon:204593}} | {{link:204593}} |
+| {{icon:204595}} | {{link:204595}} |
+| {{icon:204601}} | {{link:204601}} |
+| {{icon:204608}} | {{link:204608}} |
 
 ### His Eternal Guardians
 
 | Icon | Drop |
 | --- | --- |
-| ![East Wind Katana](../icons/113999.png) | [East Wind Katana](https://prk.tinkeringidiot.com/items/160216) |
-| ![North Wind Katana](../icons/114000.png) | [North Wind Katana](https://prk.tinkeringidiot.com/items/160210) |
-| ![South Wind Katana](../icons/113998.png) | [South Wind Katana](https://prk.tinkeringidiot.com/items/160213) |
-| ![West Wind Katana](../icons/113999.png) | [West Wind Katana](https://prk.tinkeringidiot.com/items/160273) |
+| {{icon:160216}} | {{link:160216}} |
+| {{icon:160210}} | {{link:160210}} |
+| {{icon:160213}} | {{link:160213}} |
+| {{icon:160273}} | {{link:160273}} |

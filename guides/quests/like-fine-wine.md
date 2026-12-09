@@ -13,7 +13,7 @@ Only characters of level 60 or below can take this quest, the same limit as the 
 itself. Above 60, Dante still talks to you but doesn't hand it out.
 
 - **From:** Dante Karall, behind the bar of Neuters 'R' Us in Newland City
-- **Task:** bring him a bottle of <span class="rk-item">![Red Berry Wine](../icons/37938.png) [Red Berry Wine](https://prk.tinkeringidiot.com/items/275083)</span>
+- **Task:** bring him a bottle of {{item:275083}}
   from the [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds)
 - **Reward:** 25,000 credits
 

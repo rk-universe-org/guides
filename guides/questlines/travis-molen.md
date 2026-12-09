@@ -19,10 +19,10 @@ Talk to Travis before anyone else: Fixx and Oosta won't talk to you until he has
 their quest. His jobs can be done in any order, and you can hold them all at once:
 
 - [Elsa Oosta's scans](/guides/quests/joint-clans-shoulderpad): help the clan field
-  surgeon for a <span class="rk-item">![Joint Clans Shoulderpad](../icons/160906.png) [Joint Clans Shoulderpad](https://prk.tinkeringidiot.com/items/248359)</span>,
+  surgeon for a {{item:248359}},
   which only clan characters can wear.
 - [Squadleader Fixx's spiders](/guides/quests/omni-tek-shoulderpad): help the Omni
-  Unicorns for an <span class="rk-item">![Omni-Tek Shoulderpad](../icons/160903.png) [Omni-Tek Shoulderpad](https://prk.tinkeringidiot.com/items/248360)</span>,
+  Unicorns for an {{item:248360}},
   which only omni characters can wear.
 - [Newcomer's Armor](/guides/quests/newcomers-armor): clear the Terminal's platforms for a
   full set of armour that you can later turn into your faction's version.

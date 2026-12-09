@@ -19,5 +19,5 @@ that suggests, and nasty nanos. Bring a team if you're unsure.
 
 ## Drops
 
-- Three <span class="rk-item">![Pellucid Crystal](../icons/136595.png) [Pellucid Crystals](https://prk.tinkeringidiot.com/items/234600)</span> per kill, so one
+- Three {{item:234600 label="Pellucid Crystals"}} per kill, so one
   kill earns rings for three players.

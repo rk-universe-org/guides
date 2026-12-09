@@ -28,7 +28,7 @@ dies, so focus on Lien, but several dolls on one player can be deadly.
 
 | Creature | Worth looting |
 | --- | --- |
-| Deathless Legionnaire | <span class="rk-item">![Frost Scythe of the Legionnaire](../icons/204741.png) [Frost Scythe of the Legionnaire](https://prk.tinkeringidiot.com/items/204746)</span> |
+| Deathless Legionnaire | {{item:204746}} |
 | Ju-ju Doll | nothing; vanishes when Lien dies |
 
 The named cultists here, and what they drop, are on the

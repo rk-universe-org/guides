@@ -60,5 +60,5 @@ the city shops sell.
 
 Ergo waits on the island furthest to the south-east (1428 x 196), with the portal to
 Elysium behind him. The portal needs an
-<span class="rk-item">![Insipid Ring](../icons/84063.png) [Insipid Ring](/guides/questlines/nascence-insipid-ring#the-rings)</span>, which he hands out after a
+<span class="rk-item">![Insipid Ring](/items/icon/84063.png) [Insipid Ring](/guides/questlines/nascence-insipid-ring#the-rings)</span>, which he hands out after a
 [trial](/guides/questlines/nascence-insipid-ring); characters above level 50 may skip it.

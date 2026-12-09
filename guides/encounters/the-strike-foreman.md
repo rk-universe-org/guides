@@ -23,8 +23,8 @@ both of its sides, with his Strikers around him.
 
 ## Drops
 
-- <span class="rk-item">![Construction Sleeves](../icons/13221.png) [Construction Sleeves](https://prk.tinkeringidiot.com/items/202756)</span>, like his Strikers.
-- Rarely, the <span class="rk-item">![Boots of Infinite Speed](../icons/13267.png) [Boots of Infinite Speed](https://prk.tinkeringidiot.com/items/202722)</span>, with
+- {{item:202756}}, like his Strikers.
+- Rarely, the {{item:202722}}, with
   the run speed nano
-  <span class="rk-item">![Terrain Knowledge](../icons/16300.png) [Terrain Knowledge](https://prk.tinkeringidiot.com/items/26705)</span> built in. They keep you fast when you have no run
+  {{item:26705}} built in. They keep you fast when you have no run
   speed buff of your own.

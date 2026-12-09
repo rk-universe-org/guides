@@ -11,8 +11,8 @@ related: [joshua-falker, thrak-garden-key]
 # The Key to the Garden of Aban
 
 - **Givers:** Donna Red, Ecclesiast Aban Fala and Sipius Aban Lux-Wel
-- **Bring:** at least 6 <span class="rk-item">![Insignia of Aban](../icons/227273.png) [Insignias of Aban](https://prk.tinkeringidiot.com/items/214788)</span>
-- **Reward:** <span class="rk-item">![The Key to the Garden of Aban](../icons/234662.png) [The Key to the Garden of Aban](https://prk.tinkeringidiot.com/items/226824)</span>
+- **Bring:** at least 6 {{item:214788 label="Insignias of Aban"}}
+- **Reward:** {{item:226824}}
 
 Make this your first quest in Nascence, together with
 [Joshua Falker's hunt](/guides/quests/joshua-falker) at Frontier Bridge: the Barking
@@ -36,7 +36,7 @@ you as you walk in.
 
 1. Leave the garden by the exit to Frontier Outskirts and walk east until you meet
    **Donna Red**. She gives you an
-   <span class="rk-item">![Ancient Device](../icons/227242.png) [Ancient Device](https://prk.tinkeringidiot.com/items/214998)</span> and a mission. Go back
+   {{item:214998}} and a mission. Go back
    into the garden.
 
    ![Exit statues in the garden](images/aban-garden-key/01_aban_garden_exit.jpg)
@@ -47,7 +47,7 @@ you as you walk in.
    of the three. Keep talking until you hold two missions, one about the device and one
    asking for a sign of Aban's presence. End the chat, start it again, and show the
    Ecclesiast an
-   <span class="rk-item">![Insignia of Aban](../icons/227273.png) [Insignia of Aban](https://prk.tinkeringidiot.com/items/214788)</span>.
+   {{item:214788}}.
 
    ![Ecclesiast Aban Fala at the exit to Silence](images/aban-garden-key/03_ecclesiast_aban_fala_at_silence.jpg)
 
@@ -57,19 +57,19 @@ you as you walk in.
    ![Sipius Aban Lux-Wel by the teleporter statue](images/aban-garden-key/04_ecclesiast_aban_fala_in_aban_garden.jpg)
 
 4. Combine an
-   <span class="rk-item">![Insignia of Aban](../icons/227273.png) [Insignia of Aban](https://prk.tinkeringidiot.com/items/214788)</span> with the
-   <span class="rk-item">![Ancient Device](../icons/227242.png) [Ancient Device](https://prk.tinkeringidiot.com/items/214998)</span> to make the
-   <span class="rk-item">![Ancient Pattern Analyzer graced by the Faithful](../icons/227251.png) [Ancient Pattern Analyzer graced by the Faithful](https://prk.tinkeringidiot.com/items/214784)</span>.
+   {{item:214788}} with the
+   {{item:214998}} to make the
+   {{item:214784}}.
 
 5. Leave by the exit to Frontier Bridge or to Old Frontier. Five or six **Dreaming
    Silvertails** wander a little north of the bridge.
 6. Open a chat with one and trade it the analyzer. Keep the chat open until the plain
-   <span class="rk-item">![Ancient Pattern Analyzer](../icons/227242.png) [Ancient Pattern Analyzer](https://prk.tinkeringidiot.com/items/214783)</span> comes back to
+   {{item:214783}} comes back to
    you. The silvertail turns into a Blessed Silvertail. Do the same with two more.
 
    ![A Dreaming Silvertail](images/aban-garden-key/05_dreaming_silvertail.jpg)
    ![Map of where Dreaming Silvertails roam](images/aban-garden-key/05_dreaming_silvertail_map.jpg)
 
 7. Return to Sipius Aban Lux-Wel and show him the
-   <span class="rk-item">![Ancient Pattern Analyzer](../icons/227242.png) [Ancient Pattern Analyzer](https://prk.tinkeringidiot.com/items/214783)</span>. He gives
+   {{item:214783}}. He gives
    you the key.

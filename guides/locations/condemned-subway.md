@@ -31,16 +31,14 @@ team is sure to land in the same one.
 - [The sewers](/guides/locations/condemned-subway-sewers): down the spiral staircase, dark
   halls full of failed cyborgs, and the last three bosses.
 
-![Map of the Condemned Subway, with its shops and bosses](images/condemned-subway/condemned_subway_map.jpg)
-*Encounter locations*
+![Encounter locations](images/condemned-subway/condemned_subway_map.jpg)
 
-![Map of the Condemned Subway, with where each creature lives](images/condemned-subway/subway_map.png)
-*Mob locations*
+![Mob locations](images/condemned-subway/subway_map.png)
 
 ## Worth knowing
 
 - Creatures here drop
-  <span class="rk-item">![Weapon Data Fragment](../icons/500001.png) [Weapon Data Fragments](https://prk.tinkeringidiot.com/items/500000)</span>, as they do in the
+  {{item:500000 label="Weapon Data Fragments"}}, as they do in the
   [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds).
   Each one is a point to spend at the terminals in ICC HQ that sell
   [-000 weapons](/guides/tradeskills/000-weapons) and their upgrade kits.

@@ -13,22 +13,22 @@ Aztur is the hardest boss in the temple: bring a good team.
 He is the one the cultists worship, and comes after
 [Khalum](/guides/encounters/khalum) dies, at the end of
 [the right path](/guides/locations/temple-of-the-three-winds-right-path). The prize is the
-<span class="rk-item">![Stygian Desolator](../icons/204827.png) [Stygian Desolator](https://prk.tinkeringidiot.com/items/204755)</span>, the big blood-red sword he carries.
+{{item:204755}}, the big blood-red sword he carries.
 
 ![Aztur the Immortal](images/aztur-the-immortal/aztur_the_immortal.jpg)
 
 ## Drops
 
-The <span class="rk-item">![Holy Book of the Immortal](../icons/136329.png) [Holy Book of the Immortal](https://prk.tinkeringidiot.com/items/204765)</span> is for doctors and drops rarely. The
-<span class="rk-item">![Purifying Rod](../icons/100306.png) [Purifying Rod](https://prk.tinkeringidiot.com/items/204608)</span> is used
+The {{item:204765}} is for doctors and drops rarely. The
+{{item:204608}} is used
 once to remove hostile nanos such as initiative debuffs, snares and roots, then locks for
 10 minutes.
 
 | Icon | Drop |
 | --- | --- |
-| ![Ring of Eternal Night](../icons/151921.png) | [Ring of Eternal Night](https://prk.tinkeringidiot.com/items/204598) |
-| ![Ring of Tattered Flame](../icons/84060.png) | [Ring of Tattered Flame](https://prk.tinkeringidiot.com/items/204593) |
-| ![Stygian Desolator](../icons/204827.png) | [Stygian Desolator](https://prk.tinkeringidiot.com/items/204755) |
-| ![Skull of the Ancient](../icons/195259.png) | [Skull of the Ancient](https://prk.tinkeringidiot.com/items/204647) |
-| ![Holy Book of the Immortal](../icons/136329.png) | [Holy Book of the Immortal](https://prk.tinkeringidiot.com/items/204765) |
-| ![Purifying Rod](../icons/100306.png) | [Purifying Rod](https://prk.tinkeringidiot.com/items/204608) |
+| {{icon:204598}} | {{link:204598}} |
+| {{icon:204593}} | {{link:204593}} |
+| {{icon:204755}} | {{link:204755}} |
+| {{icon:204647}} | {{link:204647}} |
+| {{icon:204765}} | {{link:204765}} |
+| {{icon:204608}} | {{link:204608}} |

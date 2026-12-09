@@ -36,26 +36,26 @@ a second tunnel leads on to the [Docks](/guides/locations/icc-shuttleport-docks)
 ## Creatures
 
 Nearly all of them drop
-<span class="rk-item">![Monster Parts](../icons/144704.png) [Monster Parts](https://prk.tinkeringidiot.com/items/42640)</span> for Brandon, and items you can sell. The parts below
+{{item:42640}} for Brandon, and items you can sell. The parts below
 are what Antonio Stacklund's and Adri Afeli's weapon upgrades need.
 
 From Brandon west to the tunnel:
 
 | Creature | Drops |
 | --- | --- |
-| Island Reet | <span class="rk-item">![Reet Beak](../icons/37977.png) [Reet Beak](https://prk.tinkeringidiot.com/items/248328)</span> |
-| Beach Leet | <span class="rk-item">![Spinal Section](../icons/204742.png) [Spinal Section](https://prk.tinkeringidiot.com/items/248323)</span> |
-| Shore Snake | <span class="rk-item">![Venom Sample](../icons/100307.png) [Venom Sample](https://prk.tinkeringidiot.com/items/248322)</span> |
+| Island Reet | {{item:248328}} |
+| Beach Leet | {{item:248323}} |
+| Shore Snake | {{item:248322}} |
 | Surf Lizard | items to sell |
 
 Along the western strip of beach, south-west of the tunnel:
 
 | Creature | Drops |
 | --- | --- |
-| Tropical Stalker | <span class="rk-item">![Stalker Limb](../icons/286199.png) [Stalker Limb](https://prk.tinkeringidiot.com/items/248314)</span> |
-| Reef Salamander | <span class="rk-item">![Salamander Bile](../icons/100308.png) [Salamander Bile](https://prk.tinkeringidiot.com/items/248337)</span> <span class="rk-item">![Swatch of Salamander Skin](../icons/161070.png) [Swatch of Salamander Skin](https://prk.tinkeringidiot.com/items/248325)</span> |
-| Cliff Malle | <span class="rk-item">![Bone Plates](../icons/162297.png) [Bone Plates](https://prk.tinkeringidiot.com/items/248310)</span> <span class="rk-item">![Malle Skull](../icons/144707.png) [Malle Skull](https://prk.tinkeringidiot.com/items/248330)</span> |
-| Rollerrat | <span class="rk-item">![Rollerrat Intestines](../icons/144703.png) [Rollerrat Intestines](https://prk.tinkeringidiot.com/items/248333)</span>, plus rollerrat flesh and tails wanted on the mainland |
+| Tropical Stalker | {{item:248314}} |
+| Reef Salamander | {{item:248337}} {{item:248325}} |
+| Cliff Malle | {{item:248310}} {{item:248330}} |
+| Rollerrat | {{item:248333}}, plus rollerrat flesh and tails wanted on the mainland |
 
 Rollerrats attack on sight until they are far below your level.
 

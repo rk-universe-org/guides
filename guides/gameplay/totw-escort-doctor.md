@@ -27,22 +27,22 @@ the outside buffs run out. AC is the total over all eight damage types.
 
 | Slot | Icon | Item | Gives | Needs |
 | --- | --- | --- | --- | --- |
-| Head | ![Miy's Tank Armor Helmet](../icons/270284.png) | [Miy's Tank Armor Helmet](https://prk.tinkeringidiot.com/items/268872), QL 139 | 4,456 AC, +47 health | Stamina 384, Strength 356 |
-| Back | ![Perfected Alien Tank Armor](../icons/22395.png) | [Perfected Alien Tank Armor](https://prk.tinkeringidiot.com/items/268505), QL 150 | 6,400 AC, +300 health | Strength and Stamina 376 |
-| Shoulder | ![Enhanced Pads of Dedication](../icons/31537.png) | [Enhanced Pads of Dedication](https://prk.tinkeringidiot.com/items/209237) | 1,200 AC, +250 health | level 50 |
-| Other shoulder | ![Pads of Dedication](../icons/31537.png) | [Pads of Dedication](https://prk.tinkeringidiot.com/items/157998) | 700 AC, +200 health | level 50 |
-| Body | ![Miy's Tank Body Armor](../icons/270274.png) | [Miy's Tank Body Armor](https://prk.tinkeringidiot.com/items/268874), QL 139 | 6,664 AC, +93 health | Stamina 384, Strength 356 |
-| Arms | ![Combined Mercenary's Sleeves](../icons/256355.png) | [Combined Mercenary's Sleeves](https://prk.tinkeringidiot.com/items/246639), QL 111 | 1,364 AC, +77 health | Strength and Stamina 374 |
-| Hands | ![Rhinoman Leather Gloves](../icons/13278.png) | [Rhinoman Leather Gloves](https://prk.tinkeringidiot.com/items/268526), QL 159 | 2,120 AC | Stamina and Strength 376 |
-| Wrist | ![Zathaka's Bracer](../icons/151917.png) | [Zathaka's Bracer](https://prk.tinkeringidiot.com/items/225591), QL 96 | 156 AC | Agility 293, Sense 197 |
-| Other wrist | ![Simians's Bracelet](../icons/151929.png) | [Simians's Bracelet](https://prk.tinkeringidiot.com/items/225639), QL 96 | 156 AC | Agility 293, Sense 197 |
-| Legs | ![Combined Mercenary's Legwear](../icons/256360.png) | [Combined Mercenary's Legwear](https://prk.tinkeringidiot.com/items/246643), QL 111 | 3,395 AC, +77 health | Strength and Stamina 374 |
-| Feet | ![Rhinoman Leather Boots](../icons/13264.png) | [Rhinoman Leather Boots](https://prk.tinkeringidiot.com/items/268518), QL 159 | 2,120 AC | Stamina and Strength 376 |
-| Fingers | ![Ring of Endurance](../icons/84064.png) | Two [Rings of Endurance](https://prk.tinkeringidiot.com/items/269188), QL 144 and QL 148 | +10 Stamina, +5 Strength each | QL 144: Stamina 364, Strength 292; QL 148: Stamina 374, Strength 300 |
-| Weapon | ![Zastaba Cz-200 - C01](../icons/21147.png) | [Zastaba Cz-200 - C01](https://prk.tinkeringidiot.com/items/271663), QL 105 | 29-136 damage, +65 crit, 1.0 s attack and recharge | Pistol 529, Fling Shot 265 |
-| Feet implant | ![Moving Feet Symbiant](../icons/215187.png) | [Moving Feet Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/236274), QL 80 | +13 Agility | level 59, Treatment 479; Agility, Stamina and Sense 181 |
-| Ear implant | ![Animated Ear Symbiant](../icons/230977.png) | [Animated Ear Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/236098), QL 70 | +10 NCU, +8 Intelligence and Psychic | level 52, Treatment 420; Agility, Intelligence and Sense 159 |
-| Implants | ![Implant](../icons/12691.png) | QL 117 to 163, in the order below | | Treatment and one ability each |
+| Head | {{icon:268872}} | {{link:268872}}, QL 139 | 4,456 AC, +47 health | Stamina 384, Strength 356 |
+| Back | {{icon:268505}} | {{link:268505}}, QL 150 | 6,400 AC, +300 health | Strength and Stamina 376 |
+| Shoulder | {{icon:209237}} | {{link:209237}} | 1,200 AC, +250 health | level 50 |
+| Other shoulder | {{icon:157998}} | {{link:157998}} | 700 AC, +200 health | level 50 |
+| Body | {{icon:268874}} | {{link:268874}}, QL 139 | 6,664 AC, +93 health | Stamina 384, Strength 356 |
+| Arms | {{icon:246639}} | {{link:246639}}, QL 111 | 1,364 AC, +77 health | Strength and Stamina 374 |
+| Hands | {{icon:268526}} | {{link:268526}}, QL 159 | 2,120 AC | Stamina and Strength 376 |
+| Wrist | {{icon:225591}} | {{link:225591}}, QL 96 | 156 AC | Agility 293, Sense 197 |
+| Other wrist | {{icon:225639}} | {{link:225639}}, QL 96 | 156 AC | Agility 293, Sense 197 |
+| Legs | {{icon:246643}} | {{link:246643}}, QL 111 | 3,395 AC, +77 health | Strength and Stamina 374 |
+| Feet | {{icon:268518}} | {{link:268518}}, QL 159 | 2,120 AC | Stamina and Strength 376 |
+| Fingers | {{icon:269188}} | Two {{link:269188 label="Rings of Endurance"}}, QL 144 and QL 148 | +10 Stamina, +5 Strength each | QL 144: Stamina 364, Strength 292; QL 148: Stamina 374, Strength 300 |
+| Weapon | {{icon:271663}} | {{link:271663}}, QL 105 | 29-136 damage, +65 crit, 1.0 s attack and recharge | Pistol 529, Fling Shot 265 |
+| Feet implant | ![Moving Feet Symbiant](/items/icon/215187.png) | {{link:236274}}, QL 80 | +13 Agility | level 59, Treatment 479; Agility, Stamina and Sense 181 |
+| Ear implant | ![Animated Ear Symbiant](/items/icon/230977.png) | {{link:236098}}, QL 70 | +10 NCU, +8 Intelligence and Psychic | level 52, Treatment 420; Agility, Intelligence and Sense 159 |
+| Implants | ![Implant](/items/icon/12691.png) | QL 117 to 163, in the order below | | Treatment and one ability each |
 
 That's 27,491 AC and 837 health from the armour.
 
@@ -69,17 +69,17 @@ Project Rubi-Ka's Empty Nano Buff Pills hold a captured nano, which you take whe
 like. The buff breaks as soon as you enter combat, so pills are for putting gear on. The
 doctor needs:
 
-- <span class="rk-item">![Essence of Behemoth pill](../icons/19854.png) [Essence of Behemoth](https://prk.tinkeringidiot.com/items/500089)</span>:
+- {{item:500089 label="Essence of Behemoth"}}:
   +27 Strength and Stamina
-- <span class="rk-item">![Iron Circle pill](../icons/19856.png) [Iron Circle](https://prk.tinkeringidiot.com/items/500091)</span>:
+- {{item:500091 label="Iron Circle"}}:
   +20 Strength and Stamina
-- <span class="rk-item">![Superior First Aid pill](../icons/19852.png) [Superior First Aid](https://prk.tinkeringidiot.com/items/500094)</span>:
+- {{item:500094 label="Superior First Aid"}}:
   +80 Treatment
-- <span class="rk-item">![Neuronal Stimulator pill](../icons/19858.png) [Neuronal Stimulator](https://prk.tinkeringidiot.com/items/500092)</span>:
+- {{item:500092 label="Neuronal Stimulator"}}:
   +20 Intelligence and Psychic
-- <span class="rk-item">![Feline Grace pill](../icons/19861.png) [Feline Grace](https://prk.tinkeringidiot.com/items/500090)</span>:
+- {{item:500090 label="Feline Grace"}}:
   +25 Agility
-- <span class="rk-item">![Skill Wrangler pill](../icons/19855.png) [Skill Wrangler](https://prk.tinkeringidiot.com/items/500087)</span>:
+- {{item:500087 label="Skill Wrangler"}}:
   +131 to every weapon skill for 3 minutes, for the weapon
 
 ## Before the implants
@@ -106,45 +106,45 @@ need Computer Literacy, which comes from its own set of implants. A buff keeps r
 when your NCU drops, so the NCU gear only has to be on while you cast.
 
 1. Put on the
-   <span class="rk-item">![Notum Ring of the Three](../icons/286792.png) [Notum Ring of the Three](https://prk.tinkeringidiot.com/items/204577)</span>
+   {{item:204577}}
    (6 NCU), the
-   <span class="rk-item">![Platinum Ring of the Three](../icons/286775.png) [Platinum Ring of the Three](https://prk.tinkeringidiot.com/items/204574)</span>
+   {{item:204574}}
    (5 NCU) on your right finger, and the full
-   <span class="rk-item">![Omni-Med Suit](../icons/21861.png) [Omni-Med Suit](https://prk.tinkeringidiot.com/items/27383)</span>.
+   {{item:27383 label="Omni-Med Suit"}}.
    In your first HUD slot, wear the
-   <span class="rk-item">![The Key to Enel's Sanctuary](../icons/234678.png) [Key to Enel's Sanctuary](https://prk.tinkeringidiot.com/items/229059)</span>
+   {{item:229059 label="Key to Enel's Sanctuary"}}
    if you're Clan or neutral, or the
-   <span class="rk-item">![The Key to Shere's Sanctuary](../icons/234684.png) [Key to Shere's Sanctuary](https://prk.tinkeringidiot.com/items/229062)</span>
+   {{item:229062 label="Key to Shere's Sanctuary"}}
    if you're Omni or neutral (+10 NCU, +4 Treatment). That's 21 NCU.
 2. Cast
-   <span class="rk-item">![Computer Literacy Expertise](../icons/16213.png) [Computer Literacy Expertise](https://prk.tinkeringidiot.com/items/26425)</span>
+   {{item:26425}}
    (+20 Computer Literacy),
-   <span class="rk-item">![Composite Medical Expertise](../icons/287095.png) [Composite Medical Expertise](https://prk.tinkeringidiot.com/items/287044)</span>
+   {{item:287044 label="Composite Medical Expertise"}}
    (+20 Treatment) and
-   <span class="rk-item">![Composite Attribute Boost](../icons/287099.png) [Composite Attribute Boost](https://prk.tinkeringidiot.com/items/223372)</span>
+   {{item:223372 label="Composite Attribute Boost"}}
    on yourself (4 NCU each), and take the
-   <span class="rk-item">![Neuronal Stimulator pill](../icons/19858.png) [Neuronal Stimulator](https://prk.tinkeringidiot.com/items/500092)</span>
+   {{item:500092 label="Neuronal Stimulator"}}
    pill (7 NCU): 19 NCU.
 3. Put a QL 77
-   <span class="rk-item">![Treatment and Pharmacy Library](../icons/161870.png) [Treatment and Pharmacy Library](https://prk.tinkeringidiot.com/items/161771)</span>
+   {{item:161771}}
    in your second utility slot (+16 Treatment; needs 312 Computer Literacy and 333
    Treatment). It's the doctors' version of the Treatment Library; an Engineer or Trader
    builds it from shop parts, and the Pharma Tech Tutoring Device sets its QL.
-4. At a <span class="rk-item">![Stationary Automated Surgery Clinic](../icons/13369.png) [Stationary Automated Surgery Clinic](https://prk.tinkeringidiot.com/items/43553)</span>
+4. At a {{item:43553}}
    (528 Treatment), put in, in this order:
-   - <span class="rk-item">![Moving Feet Symbiant](../icons/215187.png) [Moving Feet Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/236274)</span>,
+   - {{item:236274}},
      QL 80: +13 Agility.
-   - <span class="rk-item">![Moving Right Wrist Symbiant](../icons/215197.png) [Moving Right Wrist Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/236173)</span>,
+   - {{item:236173}},
      QL 80: +7 NCU.
-   - <span class="rk-item">![Animated Thigh Symbiant](../icons/215190.png) [Animated Thigh Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/236242)</span>,
+   - {{item:236242}},
      QL 70: +5 NCU, +19 Agility, +12 Stamina.
-   - <span class="rk-item">![Animated Ear Symbiant](../icons/230977.png) [Animated Ear Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/236098)</span>,
+   - {{item:236098}},
      QL 70: +10 NCU, +8 Intelligence and Psychic.
-   - QL 111 <span class="rk-item">![Head implant](../icons/195261.png) [Head](https://prk.tinkeringidiot.com/items/105074)</span>
-     and <span class="rk-item">![Eye implant](../icons/12712.png) [Eye](https://prk.tinkeringidiot.com/items/102204)</span>
+   - QL 111 {{item:105074 label="Head"}}
+     and {{item:102204 label="Eye"}}
      implants: Computer Literacy (shiny) and Computer Literacy (bright). They need 531
      Treatment and 226 Agility.
-   - A QL 110 <span class="rk-item">![Right-hand implant](../icons/12670.png) [Right hand](https://prk.tinkeringidiot.com/items/112770)</span>
+   - A QL 110 {{item:112770 label="Right hand"}}
      implant: Martial Arts (shiny), Computer Literacy (faded). It needs 526 Treatment and
      224 Stamina.
 
@@ -152,17 +152,17 @@ when your NCU drops, so the NCU gear only has to be on while you cast.
    abilities of 181; the Animated ones level 52, 420 Treatment and three abilities of 159.
    You have all of it.
 5. You now have 455 Computer Literacy. Put on the
-   <span class="rk-item">![Belt Component Platform 6K-X](../icons/119143.png) [Belt Component Platform 6K-X](https://prk.tinkeringidiot.com/items/36787)</span> (QL 200,
+   {{item:36787}} (QL 200,
    six slots, needs 401) and fill it with six QL 149
-   <span class="rk-item">![NCU memory](../icons/119136.png) [NCU memories](https://prk.tinkeringidiot.com/items/36781)</span> (44 NCU each).
+   {{item:36781 label="NCU memories"}} (44 NCU each).
 6. Right-click the
-   <span class="rk-item">![Ring of the Nucleus Basalis](../icons/84046.png) [Ring of the Nucleus Basalis](https://prk.tinkeringidiot.com/items/202717)</span>
+   {{item:202717}}
    in your inventory until it won't level up any more: on 431 Treatment it reaches QL 82
    (21 NCU). Then take off the Platinum Ring of the Three and put the Ring of the Nucleus
    Basalis on your right finger. You now have 323 NCU.
 7. With that NCU, take the
-   <span class="rk-item">![Superior First Aid pill](../icons/19852.png) [Superior First Aid](https://prk.tinkeringidiot.com/items/500094)</span> and
-   <span class="rk-item">![Feline Grace pill](../icons/19861.png) [Feline Grace](https://prk.tinkeringidiot.com/items/500090)</span>
+   {{item:500094 label="Superior First Aid"}} and
+   {{item:500090 label="Feline Grace"}}
    pills, and swap the library for a QL 113 one (+22 Treatment; needs 455 Computer
    Literacy and 484 Treatment). Swap the head and eye implants for QL 129 ones (they need
    616 Treatment and 262 Agility): 619 Treatment and 470 Computer Literacy.
@@ -177,10 +177,10 @@ that gives more, and the right-wrist one gives way to the pistol implant at the 
 ## Buffs for the ladder
 
 Take every pill except Skill Wrangler, and keep
-<span class="rk-item">![Composite Attribute Boost](../icons/287099.png) [Composite Attribute Boost](https://prk.tinkeringidiot.com/items/223372)</span> and
-<span class="rk-item">![Composite Medical Expertise](../icons/287095.png) [Composite Medical Expertise](https://prk.tinkeringidiot.com/items/287044)</span> running.
-Keep the <span class="rk-item">![Omni-Med Suit](../icons/21861.png) [Omni-Med Suit](https://prk.tinkeringidiot.com/items/27383)</span> on (+78 Treatment), wear two
-<span class="rk-item">![Concrete Cushion](../icons/85162.png) [Concrete Cushions](https://prk.tinkeringidiot.com/items/125456)</span> (+16 Strength and
+{{item:223372 label="Composite Attribute Boost"}} and
+{{item:287044 label="Composite Medical Expertise"}} running.
+Keep the {{item:27383 label="Omni-Med Suit"}} on (+78 Treatment), wear two
+{{item:125456 label="Concrete Cushions"}} (+16 Strength and
 Stamina), keep the Sanctuary key and the QL 113 Treatment and Pharmacy Library on (+26
 Treatment), and stand at the clinic (+100 Treatment) for every implant. With all of that
 and the NCU symbiants still in, you start the ladder at 646 Treatment.
@@ -196,32 +196,32 @@ it needs.
 
 The feet, right-wrist, thigh and ear symbiants from the NCU step stay in. Take out the
 head, eye and right-hand Computer Literacy implants, and put a QL 80
-<span class="rk-item">![Moving Ocular Symbiant](../icons/230980.png) [Moving Ocular Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/236064)</span>
+{{item:236064}}
 in the eye slot (+25 Treatment; needs 479 Treatment and three abilities of 181), then:
 
-1. <span class="rk-item">![Lulled Chest Symbiant](../icons/215181.png) [Lulled Chest Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/236130)</span>, QL 60. (646 Treatment, 270 Agility; needs 361 and 136)
-2. <span class="rk-item">![Animated Right Hand Symbiant](../icons/215174.png) [Animated Right Hand Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/236224)</span>, QL 70. (646 Treatment, 276 Strength; needs 420 and 159)
-3. <span class="rk-item">![Lulled Brain Symbiant](../icons/215188.png) [Lulled Brain Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/236080)</span>, QL 60. (661 Treatment, 270 Agility; needs 361 and 136)
-4. <span class="rk-item">![Lulled Left Arm Symbiant](../icons/215175.png) [Lulled Left Arm Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/236151)</span>, QL 60. (695 Treatment, 270 Agility; needs 361 and 136)
-5. <span class="rk-item">![Neglectful Right Arm Symbiant](../icons/215178.png) [Neglectful Right Arm Symbiant, Support Unit Aban](https://prk.tinkeringidiot.com/items/236112)</span>, QL 25. (695 Treatment, 286 Strength; needs 154 and 57)
-6. <span class="rk-item">![Chest implant](../icons/12691.png) [Chest](https://prk.tinkeringidiot.com/items/109134)</span>, QL 142: Stamina (shiny), Biological Metamorphosis (bright), Strength (faded), replacing the Lulled Chest Symbiant. (694 Treatment, 288 Stamina; needs 677 and 288)
-7. <span class="rk-item">![Leg implant](../icons/12689.png) [Leg](https://prk.tinkeringidiot.com/items/113186)</span>, QL 145: Agility (shiny), Stamina (bright), replacing the Animated Thigh Symbiant. (693 Treatment, 316 Stamina; needs 691 and 294)
-8. <span class="rk-item">![Waist implant](../icons/12698.png) [Waist](https://prk.tinkeringidiot.com/items/111307)</span>, QL 146: Stamina (faded). (696 Treatment, 341 Stamina; needs 696 and 296)
-9. <span class="rk-item">![Chest implant](../icons/12691.png) [Chest](https://prk.tinkeringidiot.com/items/109134)</span>, QL 146, replacing the QL 142. (696 Treatment, 318 Stamina; needs 696 and 296)
-10. <span class="rk-item">![Right hand implant](../icons/12670.png) [Right hand](https://prk.tinkeringidiot.com/items/112162)</span>, QL 142: Martial Arts (shiny), Treatment (faded), replacing the Animated Right Hand Symbiant. (681 Treatment, 359 Stamina; needs 677 and 288)
-11. <span class="rk-item">![Head implant](../icons/195261.png) [Head](https://prk.tinkeringidiot.com/items/105054)</span>, QL 142: Treatment (shiny), replacing the Lulled Brain Symbiant. (677 Treatment, 292 Agility; needs 677 and 288)
-12. <span class="rk-item">![Eye implant](../icons/12712.png) [Eye](https://prk.tinkeringidiot.com/items/101971)</span>, QL 144: Treatment (bright), replacing the Moving Ocular Symbiant. (727 Treatment, 292 Agility; needs 686 and 292)
-13. <span class="rk-item">![Right hand implant](../icons/12670.png) [Right hand](https://prk.tinkeringidiot.com/items/112162)</span>, QL 156, replacing the QL 142. (743 Treatment, 359 Stamina; needs 743 and 316)
-14. <span class="rk-item">![Head implant](../icons/195261.png) [Head](https://prk.tinkeringidiot.com/items/105054)</span>, QL 144, replacing the QL 142. (700 Treatment, 292 Agility; needs 686 and 292)
-15. <span class="rk-item">![Chest implant](../icons/12691.png) [Chest](https://prk.tinkeringidiot.com/items/109134)</span>, QL 157, replacing the QL 146. (777 Treatment, 318 Stamina; needs 748 and 318)
-16. <span class="rk-item">![Leg implant](../icons/12689.png) [Leg](https://prk.tinkeringidiot.com/items/113186)</span>, QL 162, replacing the QL 145. (774 Treatment, 337 Stamina; needs 772 and 328)
-17. <span class="rk-item">![Waist implant](../icons/12698.png) [Waist](https://prk.tinkeringidiot.com/items/111307)</span>, QL 163, replacing the QL 146. (777 Treatment, 347 Stamina; needs 776 and 330)
-18. <span class="rk-item">![Head implant](../icons/195261.png) [Head](https://prk.tinkeringidiot.com/items/105054)</span>, QL 146, replacing the QL 144. (700 Treatment, 296 Agility; needs 696 and 296)
-19. <span class="rk-item">![Eye implant](../icons/12712.png) [Eye](https://prk.tinkeringidiot.com/items/101971)</span>, QL 146, replacing the QL 144. (732 Treatment, 296 Agility; needs 696 and 296)
-20. <span class="rk-item">![Chest implant](../icons/12691.png) [Chest](https://prk.tinkeringidiot.com/items/109134)</span>, QL 158, replacing the QL 157. (779 Treatment, 321 Stamina; needs 753 and 320)
-21. <span class="rk-item">![Leg implant](../icons/12689.png) [Leg](https://prk.tinkeringidiot.com/items/113186)</span>, QL 163, replacing the QL 162. (776 Treatment, 338 Stamina; needs 776 and 330)
-22. <span class="rk-item">![Right arm implant](../icons/12671.png) [Right arm](https://prk.tinkeringidiot.com/items/107489)</span>, QL 163: Strength (shiny), replacing the Neglectful Right Arm Symbiant. (779 Treatment, 365 Stamina; needs 776 and 330)
-23. <span class="rk-item">![Left arm implant](../icons/12672.png) [Left arm](https://prk.tinkeringidiot.com/items/109269)</span>, QL 163: Strength (bright), replacing the Lulled Left Arm Symbiant. (779 Treatment, 365 Stamina; needs 776 and 330)
+1. {{item:236130}}, QL 60. (646 Treatment, 270 Agility; needs 361 and 136)
+2. {{item:236224}}, QL 70. (646 Treatment, 276 Strength; needs 420 and 159)
+3. {{item:236080}}, QL 60. (661 Treatment, 270 Agility; needs 361 and 136)
+4. {{item:236151}}, QL 60. (695 Treatment, 270 Agility; needs 361 and 136)
+5. {{item:236112}}, QL 25. (695 Treatment, 286 Strength; needs 154 and 57)
+6. {{item:109134 label="Chest"}}, QL 142: Stamina (shiny), Biological Metamorphosis (bright), Strength (faded), replacing the Lulled Chest Symbiant. (694 Treatment, 288 Stamina; needs 677 and 288)
+7. {{item:113186 label="Leg"}}, QL 145: Agility (shiny), Stamina (bright), replacing the Animated Thigh Symbiant. (693 Treatment, 316 Stamina; needs 691 and 294)
+8. {{item:111307 label="Waist"}}, QL 146: Stamina (faded). (696 Treatment, 341 Stamina; needs 696 and 296)
+9. {{item:109134 label="Chest"}}, QL 146, replacing the QL 142. (696 Treatment, 318 Stamina; needs 696 and 296)
+10. {{item:112162 label="Right hand"}}, QL 142: Martial Arts (shiny), Treatment (faded), replacing the Animated Right Hand Symbiant. (681 Treatment, 359 Stamina; needs 677 and 288)
+11. {{item:105054 label="Head"}}, QL 142: Treatment (shiny), replacing the Lulled Brain Symbiant. (677 Treatment, 292 Agility; needs 677 and 288)
+12. {{item:101971 label="Eye"}}, QL 144: Treatment (bright), replacing the Moving Ocular Symbiant. (727 Treatment, 292 Agility; needs 686 and 292)
+13. {{item:112162 label="Right hand"}}, QL 156, replacing the QL 142. (743 Treatment, 359 Stamina; needs 743 and 316)
+14. {{item:105054 label="Head"}}, QL 144, replacing the QL 142. (700 Treatment, 292 Agility; needs 686 and 292)
+15. {{item:109134 label="Chest"}}, QL 157, replacing the QL 146. (777 Treatment, 318 Stamina; needs 748 and 318)
+16. {{item:113186 label="Leg"}}, QL 162, replacing the QL 145. (774 Treatment, 337 Stamina; needs 772 and 328)
+17. {{item:111307 label="Waist"}}, QL 163, replacing the QL 146. (777 Treatment, 347 Stamina; needs 776 and 330)
+18. {{item:105054 label="Head"}}, QL 146, replacing the QL 144. (700 Treatment, 296 Agility; needs 696 and 296)
+19. {{item:101971 label="Eye"}}, QL 146, replacing the QL 144. (732 Treatment, 296 Agility; needs 696 and 296)
+20. {{item:109134 label="Chest"}}, QL 158, replacing the QL 157. (779 Treatment, 321 Stamina; needs 753 and 320)
+21. {{item:113186 label="Leg"}}, QL 163, replacing the QL 162. (776 Treatment, 338 Stamina; needs 776 and 330)
+22. {{item:107489 label="Right arm"}}, QL 163: Strength (shiny), replacing the Neglectful Right Arm Symbiant. (779 Treatment, 365 Stamina; needs 776 and 330)
+23. {{item:109269 label="Left arm"}}, QL 163: Strength (bright), replacing the Lulled Left Arm Symbiant. (779 Treatment, 365 Stamina; needs 776 and 330)
 
 You now have 367 Strength, 297 Agility, 365 Stamina, 238 Intelligence, 210 Sense, 238
 Psychic and 779 Treatment.
@@ -229,76 +229,76 @@ Psychic and 779 Treatment.
 ## Armour
 
 1. Take off the
-   <span class="rk-item">![Notum Ring of the Three](../icons/286792.png) [Notum Ring of the Three](https://prk.tinkeringidiot.com/items/204577)</span> and the
-   <span class="rk-item">![Ring of the Nucleus Basalis](../icons/84046.png) [Ring of the Nucleus Basalis](https://prk.tinkeringidiot.com/items/202717)</span>. Put on a QL 144
-   <span class="rk-item">![Ring of Endurance](../icons/84064.png) [Ring of Endurance](https://prk.tinkeringidiot.com/items/269188)</span> (needs 364 Stamina), then a
+   {{item:204577}} and the
+   {{item:202717}}. Put on a QL 144
+   {{item:269188}} (needs 364 Stamina), then a
    QL 148 one (needs 374 Stamina, which the first ring gives you): 385 Stamina and 377
    Strength. Your buffs keep running without the NCU rings.
 2. Put on every armour piece in the table at the top: the QL 139
-   <span class="rk-item">![Miy's Tank Armor Helmet](../icons/270284.png) [Miy's Tank Armor Helmet](https://prk.tinkeringidiot.com/items/268872)</span>
-   and <span class="rk-item">![Miy's Tank Body Armor](../icons/270274.png) [Miy's Tank Body Armor](https://prk.tinkeringidiot.com/items/268874)</span>, the
-   <span class="rk-item">![Perfected Alien Tank Armor](../icons/22395.png) [Perfected Alien Tank Armor](https://prk.tinkeringidiot.com/items/268505)</span>, the QL 111
-   <span class="rk-item">![Combined Mercenary's Sleeves](../icons/256355.png) [Combined Mercenary's Sleeves](https://prk.tinkeringidiot.com/items/246639)</span> and
-   <span class="rk-item">![Combined Mercenary's Legwear](../icons/256360.png) [Combined Mercenary's Legwear](https://prk.tinkeringidiot.com/items/246643)</span>, the QL 159
-   <span class="rk-item">![Rhinoman Leather Gloves](../icons/13278.png) [Rhinoman Leather Gloves](https://prk.tinkeringidiot.com/items/268526)</span> and
-   <span class="rk-item">![Rhinoman Leather Boots](../icons/13264.png) [Rhinoman Leather Boots](https://prk.tinkeringidiot.com/items/268518)</span>, the
-   <span class="rk-item">![Enhanced Pads of Dedication](../icons/31537.png) [Enhanced Pads of Dedication](https://prk.tinkeringidiot.com/items/209237)</span> and
-   <span class="rk-item">![Pads of Dedication](../icons/31537.png) [Pads of Dedication](https://prk.tinkeringidiot.com/items/157998)</span>, and
-   <span class="rk-item">![Zathaka's Bracer](../icons/151917.png) [Zathaka's Bracer](https://prk.tinkeringidiot.com/items/225591)</span> and
-   <span class="rk-item">![Simians's Bracelet](../icons/151929.png) [Simians's Bracelet](https://prk.tinkeringidiot.com/items/225639)</span> on your wrists.
+   {{item:268872}}
+   and {{item:268874}}, the
+   {{item:268505}}, the QL 111
+   {{item:246639}} and
+   {{item:246643}}, the QL 159
+   {{item:268526}} and
+   {{item:268518}}, the
+   {{item:209237}} and
+   {{item:157998}}, and
+   {{item:225591}} and
+   {{item:225639}} on your wrists.
 
 ## Final implants
 
 Swap these in last, in this order, so the Treatment implants stay in as long as possible:
 
-24. <span class="rk-item">![Right wrist implant](../icons/12665.png) [Right wrist](https://prk.tinkeringidiot.com/items/110080)</span>, QL 146: Pistol (shiny), Burst (bright), Fling Shot (faded). (779 Treatment, 297 Agility)
-25. <span class="rk-item">![Left arm implant](../icons/12672.png) [Left arm](https://prk.tinkeringidiot.com/items/109374)</span>, QL 163: Strength (bright), Matter Metamorphosis (faded). (779 Treatment, 365 Stamina)
-26. <span class="rk-item">![Right hand implant](../icons/12670.png) [Right hand](https://prk.tinkeringidiot.com/items/111480)</span>, QL 146: Martial Arts (shiny), Pistol (bright). (746 Treatment, 297 Agility)
-27. <span class="rk-item">![Eye implant](../icons/12712.png) [Eye](https://prk.tinkeringidiot.com/items/103540)</span>, QL 117: Treatment (bright), Time and Space (faded). (699 Treatment, 238 Intelligence)
-28. <span class="rk-item">![Chest implant](../icons/12691.png) [Chest](https://prk.tinkeringidiot.com/items/109116)</span>, QL 154: Stamina (shiny), Matter Metamorphosis (bright), Strength (faded). (737 Treatment, 321 Stamina)
-29. <span class="rk-item">![Waist implant](../icons/12698.png) [Waist](https://prk.tinkeringidiot.com/items/110650)</span>, QL 117: Biological Metamorphosis (faded). (737 Treatment, 238 Intelligence)
-30. <span class="rk-item">![Head implant](../icons/195261.png) [Head](https://prk.tinkeringidiot.com/items/105021)</span>, QL 138: Biological Metamorphosis (shiny). (659 Treatment, 297 Agility)
+24. {{item:110080 label="Right wrist"}}, QL 146: Pistol (shiny), Burst (bright), Fling Shot (faded). (779 Treatment, 297 Agility)
+25. {{item:109374 label="Left arm"}}, QL 163: Strength (bright), Matter Metamorphosis (faded). (779 Treatment, 365 Stamina)
+26. {{item:111480 label="Right hand"}}, QL 146: Martial Arts (shiny), Pistol (bright). (746 Treatment, 297 Agility)
+27. {{item:103540 label="Eye"}}, QL 117: Treatment (bright), Time and Space (faded). (699 Treatment, 238 Intelligence)
+28. {{item:109116 label="Chest"}}, QL 154: Stamina (shiny), Matter Metamorphosis (bright), Strength (faded). (737 Treatment, 321 Stamina)
+29. {{item:110650 label="Waist"}}, QL 117: Biological Metamorphosis (faded). (737 Treatment, 238 Intelligence)
+30. {{item:105021 label="Head"}}, QL 138: Biological Metamorphosis (shiny). (659 Treatment, 297 Agility)
 31. Lock every implant slot.
 
 ## Weapon
 
 Still at the clinic, with every pill running, and with
-<span class="rk-item">![Composite Ranged Expertise](../icons/287098.png) [Composite Ranged Expertise](https://prk.tinkeringidiot.com/items/223348)</span> and
-<span class="rk-item">![Composite Ranged Special Expertise](../icons/287107.png) [Composite Ranged Special Expertise](https://prk.tinkeringidiot.com/items/223364)</span> cast on yourself:
+{{item:223348 label="Composite Ranged Expertise"}} and
+{{item:223364 label="Composite Ranged Special Expertise"}} cast on yourself:
 
 1. Take the
-   <span class="rk-item">![Skill Wrangler pill](../icons/19855.png) [Skill Wrangler](https://prk.tinkeringidiot.com/items/500087)</span> pill:
+   {{item:500087 label="Skill Wrangler"}} pill:
    Pistol 565 and Fling Shot 266 for its 3 minutes.
 2. Put the QL 105
-   <span class="rk-item">![Zastaba Cz-200 - C01](../icons/21147.png) [Zastaba Cz-200 - C01](https://prk.tinkeringidiot.com/items/271663)</span>
+   {{item:271663}}
    in your right hand (needs Pistol 529 and Fling Shot 265).
 
 ## Nanos for the escort
 
 Cast these on yourself before each run (67 of your 290 NCU together):
 
-- <span class="rk-item">![Composite Attribute Boost](../icons/287099.png) [Composite Attribute Boost](https://prk.tinkeringidiot.com/items/223372)</span>:
+- {{item:223372 label="Composite Attribute Boost"}}:
   +12 to every ability, which keeps the armour at full strength.
-- <span class="rk-item">![Composite Nano Expertise](../icons/287097.png) [Composite Nano Expertise](https://prk.tinkeringidiot.com/items/223380)</span>:
+- {{item:223380 label="Composite Nano Expertise"}}:
   +20 to every nano skill.
-- <span class="rk-item">![Composite Ranged Expertise](../icons/287098.png) [Composite Ranged Expertise](https://prk.tinkeringidiot.com/items/223348)</span>:
+- {{item:223348 label="Composite Ranged Expertise"}}:
   +20 to every ranged weapon skill, Pistol included.
-- <span class="rk-item">![Composite Ranged Special Expertise](../icons/287107.png) [Composite Ranged Special Expertise](https://prk.tinkeringidiot.com/items/223364)</span>:
+- {{item:223364 label="Composite Ranged Special Expertise"}}:
   +20 Fling Shot, Burst and the other ranged specials.
-- <span class="rk-item">![Iron Circle](../icons/39014.png) [Iron Circle](https://prk.tinkeringidiot.com/items/42400)</span>
+- {{item:42400}}
   (Biological Metamorphosis 402, Matter Metamorphosis 355): +20 Strength and Stamina for
   the whole team, which also keeps your armour at full strength.
-- <span class="rk-item">![Exaggerated Health](../icons/38905.png) [Exaggerated Health](https://prk.tinkeringidiot.com/items/28660)</span>
+- {{item:28660}}
   (Biological Metamorphosis 386, Matter Metamorphosis and Time and Space 336): +420
   maximum health for the whole team, and it heals them over time.
 
 That gives you Biological Metamorphosis 451, Matter Metamorphosis 412 and Time and Space
 336, enough for the heals below and Exaggerated Health. In the fight, heal with:
 
-- <span class="rk-item">![Professional Care](../icons/44247.png) [Professional Care](https://prk.tinkeringidiot.com/items/43907)</span>
+- {{item:43907}}
   (Biological Metamorphosis 448, Matter Metamorphosis 408): heals the whole team for 253
   to 574.
-- <span class="rk-item">![Nano Surgery](../icons/44232.png) [Nano Surgery](https://prk.tinkeringidiot.com/items/43820)</span>
+- {{item:43820}}
   (Biological Metamorphosis 444, Matter Metamorphosis 403): heals one target for 426 to
   706.
 

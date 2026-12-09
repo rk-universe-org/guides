@@ -14,4 +14,4 @@ Sashuqa is a level 30 spinetooth in the Wetland, at 1446 x 1466 in
 [Nascence Swamps](/guides/locations/nascence-swamps). One of the
 [Compact Message Datadiscs for Seeker Aban Kald-Nuir](/guides/quests/datadiscs-aban-kald-nuir)
 sends you after it for its
-<span class="rk-item">![Spinetooth Venom Sac](../icons/144707.png) [Spinetooth Venom Sac](https://prk.tinkeringidiot.com/items/259980)</span>.
+{{item:259980}}.

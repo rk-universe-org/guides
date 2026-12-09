@@ -19,7 +19,7 @@ Inspector sends you to him when you finish
    your startup weapon, and get the weapon back upgraded.
 2. [Droids and their leaders](/guides/quests/adri-afeli-droids): clear Cargo Droids and
    Waste Collectors and disable two leaders. Reward: a
-   <span class="rk-item">![Small Backpack](../icons/99661.png) [Small Backpack](https://prk.tinkeringidiot.com/items/99228)</span>.
+   {{item:99228}}.
 
 After that he has nothing more for you, and suggests a visit to Manager Travis Molen up
 at the Terminal.

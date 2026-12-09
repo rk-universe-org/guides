@@ -10,7 +10,7 @@ instanced: true
 # Ergo's vault
 
 Ergo's vault is the dungeon for the last step of his Insipid Ring trial. Show him the
-<span class="rk-item">![Mark of the Menace](../icons/151033.png) [Mark of the Menace](https://prk.tinkeringidiot.com/items/236654)</span> and he gives you the mission key; it can be copied for the rest of your team.
+{{item:236654}} and he gives you the mission key; it can be copied for the rest of your team.
 
 To get in, go into the big cavern behind Ergo and stand right in the middle of the blue
 circle there.

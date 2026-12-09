@@ -19,4 +19,4 @@ than the creatures around it: come at level 10 or so.
 
 ## Drops
 
-- <span class="rk-item">![Delicate Metal Device](../icons/227248.png) [Delicate Metal Device](https://prk.tinkeringidiot.com/items/223763)</span>, for the Final Test.
+- {{item:223763}}, for the Final Test.

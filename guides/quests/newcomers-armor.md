@@ -25,10 +25,10 @@ close, and Climbing Salamanders join in when one of them is hit.
 
 | Icon | Piece | Kill | Where |
 | --- | --- | --- | --- |
-| ![Newcomer's Boots](../icons/21865.png) | [Boots](https://prk.tinkeringidiot.com/items/248269) | 3 Cross Wired Junkbots | the two Junkbot platforms by the bridge |
-| ![Newcomer's Gloves](../icons/21871.png) | [Gloves](https://prk.tinkeringidiot.com/items/248277) | 1 Shuttle Saboteur | the next platform to the right |
-| ![Newcomer's Sleeves](../icons/22910.png) | [Sleeves](https://prk.tinkeringidiot.com/items/248275) | 3 Stowaway Rollerrats | the same platform |
-| ![Newcomer's Body Armor](../icons/22905.png) ![Newcomer's Pants](../icons/22923.png) | [Body Armor](https://prk.tinkeringidiot.com/items/248273) and [Pants](https://prk.tinkeringidiot.com/items/248271) | 3 Climbing Salamanders and 3 Giant Snakes | further round, where the snakes live |
+| {{icon:248269}} | {{link:248269 label="Boots"}} | 3 Cross Wired Junkbots | the two Junkbot platforms by the bridge |
+| {{icon:248277}} | {{link:248277 label="Gloves"}} | 1 Shuttle Saboteur | the next platform to the right |
+| {{icon:248275}} | {{link:248275 label="Sleeves"}} | 3 Stowaway Rollerrats | the same platform |
+| {{icon:248273}} {{icon:248271}} | {{link:248273 label="Body Armor"}} and {{link:248271 label="Pants"}} | 3 Climbing Salamanders and 3 Giant Snakes | further round, where the snakes live |
 
 Report to Travis as each job is done.
 
@@ -41,8 +41,8 @@ Report to Travis as each job is done.
 ## Your faction's version
 
 Once you have chosen a side, buy a badge from your faction's vendor near Antonio
-Stacklund: a <span class="rk-item">![Joint Clan Badge](../icons/81772.png) [Joint Clan Badge](https://prk.tinkeringidiot.com/items/248309)</span> or an
-<span class="rk-item">![Omni Badge](../icons/81774.png) [Omni Badge](https://prk.tinkeringidiot.com/items/248311)</span>. Apply it to a piece of
+Stacklund: a {{item:248309}} or an
+{{item:248311}}. Apply it to a piece of
 Newcomer's Armor to turn it into the Joint Clan or Omni-Tek version. That armour grows
 with you up to QL 15: right-click it whenever you meet the next level's requirement.
 

@@ -29,7 +29,7 @@ worship.
 
 | Creature | Worth looting |
 | --- | --- |
-| Eternal Guardian | <span class="rk-item">![North Wind Katana](../icons/114000.png) [North Wind Katana](https://prk.tinkeringidiot.com/items/160210)</span> <span class="rk-item">![South Wind Katana](../icons/113998.png) [South Wind Katana](https://prk.tinkeringidiot.com/items/160213)</span> <span class="rk-item">![East Wind Katana](../icons/113999.png) [East Wind Katana](https://prk.tinkeringidiot.com/items/160216) (adventurers)</span> <span class="rk-item">![West Wind Katana](../icons/113999.png) [West Wind Katana](https://prk.tinkeringidiot.com/items/160273) (martial artists)</span> |
+| Eternal Guardian | {{item:160210}} {{item:160213}} <span class="rk-item">{{icon:160216}} {{link:160216}} (adventurers)</span> <span class="rk-item">{{icon:160273}} {{link:160273}} (martial artists)</span> |
 
 The named cultists here, and what they drop, are on the
 [temple's page](/guides/locations/temple-of-the-three-winds#named-cultists).

@@ -13,7 +13,7 @@ items: [252157]
 
 - **From:** Brandon Thorn, the Beach (935.8 x 760.5)
 - **Task:** find four kinds of animal near him, in a set order
-- **Reward:** 400 XP, credits and a <span class="rk-item">![Light Bar](../icons/37996.png) [Light Bar](https://prk.tinkeringidiot.com/items/252157)</span>
+- **Reward:** 400 XP, credits and a {{item:252157}}
 
 ## Steps
 
@@ -23,4 +23,4 @@ items: [252157]
    around Brandon, and Tab cycles through targets near you.
 3. Talk to Brandon again for the reward.
 
-The <span class="rk-item">![Light Bar](../icons/37996.png) [Light Bar](https://prk.tinkeringidiot.com/items/252157)</span> is worn on your back and only shines while it is equipped.
+The {{item:252157}} is worn on your back and only shines while it is equipped.

@@ -10,7 +10,7 @@ related: [aban-kald-nuir-gloves, professor-dedlock-specialization-1, mariners-fa
 # The Mariner's Father (Seeker Aban Kald-Nuir)
 
 Specialization 1 takes the book
-<span class="rk-item">![The Mariner's Father](../icons/37931.png) [The Mariner's Father](https://prk.tinkeringidiot.com/items/226262)</span>, written by Gator Ocra.
+{{item:226262}}, written by Gator Ocra.
 Seeker Aban Kald-Nuir at Silence (1865 x 695) gives out its four chapters, one quest at a
 time.
 
