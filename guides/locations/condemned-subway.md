@@ -46,3 +46,5 @@ team is sure to land in the same one.
   drop from the subway's ordinary creatures.
 - A daily mission through the whole dungeon:
   [Elite - The Condemned Subway](/guides/missions/elite-the-condemned-subway)
+- Low levels can hire an escort to take them through. To build an escort of your own,
+  see the [Enforcer subway escort](/guides/gameplay/subway-escort-enforcer).

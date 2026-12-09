@@ -2,8 +2,8 @@
 type: gameplay
 description: Build a character twinked far past its level to escort low levels through a dungeon with a level limit.
 era: [classic]
-level: 60
-related: [temple-of-the-three-winds]
+level: 25-60
+related: [temple-of-the-three-winds, condemned-subway]
 ---
 
 # Dungeon escorts
@@ -34,6 +34,15 @@ The professions, in order of preference:
 2. **[Keeper](/guides/gameplay/totw-escort-keeper):** keeps the team alive with heals over time.
 3. **[Fixer](/guides/gameplay/totw-escort-fixer):** heals over time, and the healing draws the creatures onto the fixer.
 4. **[Doctor](/guides/gameplay/totw-escort-doctor):** the weakest alone, but a great escort duo paired with an enforcer.
+
+## Condemned Subway
+
+The [Condemned Subway](/guides/locations/condemned-subway) won't let anyone past level 25
+in, so its escorts are level 25. Team up with the low levels before you go in: the subway
+runs as several copies when it's busy.
+
+- **[Enforcer](/guides/gameplay/subway-escort-enforcer):** holds the creatures on itself
+  with taunts, Abmouth Supremus included.
 
 ## How twinking works
 

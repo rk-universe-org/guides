@@ -9,7 +9,8 @@ items: [202717, 202733, 202741]
 # Abmouth Supremus
 
 Bring a team of levels 20 to 25 with good gear, ideally with a doctor. Only a well-geared
-level 24 or 25 has a real chance alone.
+level 24 or 25 has a real chance alone, such as an
+[Enforcer subway escort](/guides/gameplay/subway-escort-enforcer).
 
 [Vergil Aeneid](/guides/encounters/vergil-aeneid) spawns in a corner of this room, and
 attacks anyone in it when he does, hidden or not. Unless you killed him in the last few
