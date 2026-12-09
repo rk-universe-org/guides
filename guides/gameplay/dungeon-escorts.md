@@ -1,31 +1,34 @@
 ---
 type: gameplay
-description: Build a level 60 character twinked far past its level to escort low levels through the Temple of the Three Winds.
+description: Build a character twinked far past its level to escort low levels through a dungeon with a level limit.
 era: [classic]
 level: 60
 related: [temple-of-the-three-winds]
 ---
 
-# ToTW escorts
+# Dungeon escorts
+
+An escort is a character twinked far beyond its level, so it can take low levels
+through a dungeon to loot that would normally be out of their reach. Some dungeons won't
+let anyone past a set level in, so the escort stays at that level for good.
 
 Lock your experience before anything else. In Preferences, under Behavior, tick the box
-that disables experience gains as soon as the character reaches level 60. The temple
-won't let anyone past level 60 in, so a single stray level ends the escort's career, and
-undoes every credit and hour spent twinking it.
-
-An escort is a level 60 character twinked far beyond its level, so it can take low
-levels through the [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds) to
-loot that would normally be out of their reach. Almost all temple loot is NoDrop, so the
-low levels must be there to loot it themselves. Team up with them before you go in, so
-you all land in the same copy of the temple.
+that disables experience gains as soon as the character reaches the dungeon's level
+limit. A single stray level ends the escort's career, and undoes every credit and hour
+spent twinking it.
 
 On Project Rubi-Ka, Shadowlands and Alien Invasion are open to everyone, so their gear
 can go into a twink too, and so can the
 [-000 weapons](/guides/tradeskills/000-weapons).
 
-## Which profession
+## Temple of the Three Winds
 
-In order of preference:
+The [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds) won't let
+anyone past level 60 in, so its escorts are level 60. Almost all temple loot is NoDrop,
+so the low levels must be there to loot it themselves. Team up with them before you go
+in, so you all land in the same copy of the temple.
+
+The professions, in order of preference:
 
 1. **[Enforcer](/guides/gameplay/totw-escort-enforcer):** holds the creatures on itself with taunts.
 2. **[Keeper](/guides/gameplay/totw-escort-keeper):** keeps the team alive with heals over time.

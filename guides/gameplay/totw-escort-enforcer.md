@@ -5,7 +5,7 @@ era: [classic, shadowlands, alien-invasion]
 level: 60
 professions: [enforcer]
 items: [204574, 229059, 229062, 161769, 215613, 268505, 209237, 157998, 222935, 222939, 268526, 225591, 225639, 222931, 222933, 249044, 235821, 235704, 235753, 235804, 235651, 235786, 235771, 235686, 235667, 235637, 235621, 109508, 500087, 125456, 202717, 204577, 36787, 36781, 27383, 43553, 500089, 500091, 500094, 500092, 500090]
-related: [totw-escort, temple-of-the-three-winds]
+related: [dungeon-escorts, temple-of-the-three-winds]
 ---
 
 # Enforcer ToTW escort
@@ -15,7 +15,7 @@ most health and the best armour a level 60 can wear. Make it an **Atrox**: Atrox
 highest Strength and Stamina, and everything below is built on them.
 
 Lock your experience at level 60 before you start, as the
-[escort guide](/guides/gameplay/totw-escort) explains.
+[escort guide](/guides/gameplay/dungeon-escorts) explains.
 
 ## What you end up with
 
