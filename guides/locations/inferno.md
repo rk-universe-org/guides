@@ -1,0 +1,15 @@
+---
+type: location
+description: The sixth Shadowlands zone, after Penumbra.
+era: [shadowlands]
+---
+
+# Inferno
+
+Inferno is the Shadowlands zone after Penumbra. The Redeemed keep the Garden of Lord
+Galahad and Lord Galahad's Sanctuary, the Unredeemed the Garden of Lord Mordeth and Lord
+Mordeth's Sanctuary.
+
+Every garden and sanctuary has a nano shop. It only sells to characters who hold that
+garden's or sanctuary's key: an insignia gets you through the door, but not to the
+counter.

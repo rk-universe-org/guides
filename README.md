@@ -73,6 +73,7 @@ era: [shadowlands]
 | `bands` | builds | Level bands, see below. |
 | `mobs` | encounters | Mob ids the encounter covers. |
 | `items` | all | Notable item aoids. |
+| `sells` | locations | Aoids of the items a shop on that page sells; the item and nano pages link back to it. |
 | `related` | all | Slugs of other guides to link, where the rules above don't link them. |
 
 A guide's slug is its file name without `.md`, and slugs are unique across all guides.
