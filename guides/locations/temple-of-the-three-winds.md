@@ -4,9 +4,10 @@ description: A cult's temple north of Tir, Rubi-Ka's dungeon for levels up to 60
 era: [classic]
 level: 10-60
 items: [500000, 204761, 204763, 204762, 204760, 204759]
+instanced: true
 ---
 
-# Temple of Three Winds
+# Temple of the Three Winds
 
 Past level 60 you can no longer enter. Almost everything the cultists drop is NoDrop, so
 you can't trade it: loot what you need yourself. The bosses need a team, and so does most
@@ -19,10 +20,10 @@ The temple stands in the north of Greater Tir County, north of the city of Tir, 
 
 The quick way is from Newland Desert. Windcaller Karrec, a cultist at 2203 x 1551, hands
 out a <span class="rk-item">![Temple of Three Winds Key](../icons/154676.png) [Temple of Three Winds Key](https://prk.tinkeringidiot.com/items/207023)</span> in thanks
-for a 1000-credit donation to the cult. Right-click the key on the Temple of Three Winds
+for a 1000-credit donation to the cult. Right-click the key on the Temple of the Three Winds
 Gateway, the blue vortex beside him, to be taken to the temple.
 
-![Windcaller Karrec and the Temple of Three Winds Gateway in Newland Desert](images/temple-of-three-winds/karrec.png)
+![Windcaller Karrec and the Temple of Three Winds Gateway in Newland Desert](images/temple-of-the-three-winds/karrec.png)
 
 ## Inside
 
@@ -32,18 +33,18 @@ where the [Defender of the Three](/guides/encounters/defender-of-the-three) guar
 doors to three paths. Caska the Faithful stands on the room's east side, with the
 <span class="rk-item">![Red Berry Wine](../icons/37938.png) [Red Berry Wine](https://prk.tinkeringidiot.com/items/275083)</span> that [Like Fine Wine](/guides/quests/like-fine-wine) sends you for.
 
-- [The right path](/guides/locations/temple-of-three-winds-right-path): the Guardian of
+- [The right path](/guides/locations/temple-of-the-three-winds-right-path): the Guardian of
   Tomorrow, Gartua the Doorkeeper, and Uklesh, Khalum and Aztur at the end.
-- [The middle path](/guides/locations/temple-of-three-winds-middle-path): the Curator and
+- [The middle path](/guides/locations/temple-of-the-three-winds-middle-path): the Curator and
   Nematet the Custodian of Time.
-- [The left path](/guides/locations/temple-of-three-winds-left-path): Windcaller Yatila,
+- [The left path](/guides/locations/temple-of-the-three-winds-left-path): Windcaller Yatila,
   the Re-Animator and Lien the Memorystalker.
 
 Pulled creatures only follow you so far before going back to where they stand.
 
-![The temple's map, with where each boss and cultist stands](images/temple-of-three-winds/temple_map.png)
-![A cultist](images/temple-of-three-winds/cultist.jpg)
-![Toward the Defender of the Three](images/temple-of-three-winds/totw4.jpg)
+![The temple's map, with where each boss and cultist stands](images/temple-of-the-three-winds/temple_map.png)
+![A cultist](images/temple-of-the-three-winds/cultist.jpg)
+![Toward the Defender of the Three](images/temple-of-the-three-winds/totw4.jpg)
 
 ## Worth knowing
 
@@ -58,7 +59,7 @@ Pulled creatures only follow you so far before going back to where they stand.
 - Low-level characters can hire an escort to reach the better loot: the
   <span class="rk-item">![Exarch Robe](../icons/159569.png) [Exarch Robe](https://prk.tinkeringidiot.com/items/204759)</span> only
   needs level 20. To build an escort of your own, see
-  [Temple of Three Winds escorts](/guides/gameplay/totw-escort).
+  [Temple of the Three Winds escorts](/guides/gameplay/totw-escort).
 - A daily mission against the cult:
   [Elite - Temple of the Three Winds](/guides/missions/elite-temple-of-the-three-winds)
 
@@ -76,11 +77,11 @@ The cultists' robes go on the back. Each rank wears a better one, and each needs
 | ![Windcaller Robe](../icons/159572.png) | [Windcaller Robe](https://prk.tinkeringidiot.com/items/204760) | level 20 | 315 | 20 | resists snares and roots 4% |
 | ![Exarch Robe](../icons/159569.png) | [Exarch Robe](https://prk.tinkeringidiot.com/items/204759) | level 20 | 430 | 34 | resists snares, roots and initiative debuffs 5%; nano cost -1% |
 
-![Robe of the Faithful](images/temple-of-three-winds/faithful.jpg)
-![Acolyte Robe](images/temple-of-three-winds/acolyte.jpg)
-![Reverend Robe](images/temple-of-three-winds/reverend.jpg)
-![Windcaller Robe](images/temple-of-three-winds/windcaller.jpg)
-![Exarch Robe](images/temple-of-three-winds/exarch.png)
+![Robe of the Faithful](images/temple-of-the-three-winds/faithful.jpg)
+![Acolyte Robe](images/temple-of-the-three-winds/acolyte.jpg)
+![Reverend Robe](images/temple-of-the-three-winds/reverend.jpg)
+![Windcaller Robe](images/temple-of-the-three-winds/windcaller.jpg)
+![Exarch Robe](images/temple-of-the-three-winds/exarch.png)
 
 ## Named cultists
 

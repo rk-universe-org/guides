@@ -1,12 +1,12 @@
 ---
 type: location
-description: The Temple of Three Winds' left path, from Windcaller Yatila through the Re-Animator's skeletons to Lien the Memorystalker.
-parent: temple-of-three-winds
+description: The Temple of the Three Winds' left path, from Windcaller Yatila through the Re-Animator's skeletons to Lien the Memorystalker.
+parent: temple-of-the-three-winds
 era: [classic]
 items: [204746]
 ---
 
-# The left path (Temple of Three Winds)
+# The left path (Temple of the Three Winds)
 
 Windcaller Yatila hits much harder than his level suggests and stuns, so don't fight him
 alone. The Re-Animator can turn you into a skeleton for a while.
@@ -22,7 +22,7 @@ ones. In the small room past them waits
 Legionnaires around him. When you attack him he calls Ju-ju Dolls. They vanish when he
 dies, so focus on Lien, but several dolls on one player can be deadly.
 
-![Acolyte Betany](images/temple-of-three-winds-left-path/acolyte_betany.jpg)
+![Acolyte Betany](images/temple-of-the-three-winds-left-path/acolyte_betany.jpg)
 
 ## Creatures
 
@@ -32,7 +32,7 @@ dies, so focus on Lien, but several dolls on one player can be deadly.
 | Ju-ju Doll | nothing; vanishes when Lien dies |
 
 The named cultists here, and what they drop, are on the
-[temple's page](/guides/locations/temple-of-three-winds#named-cultists).
+[temple's page](/guides/locations/temple-of-the-three-winds#named-cultists).
 
-![Deathless Legionnaire](images/temple-of-three-winds-left-path/deathless_legionnaire.jpg)
-![Ju-ju Doll](images/temple-of-three-winds-left-path/ju_ju_doll.jpg)
+![Deathless Legionnaire](images/temple-of-the-three-winds-left-path/deathless_legionnaire.jpg)
+![Ju-ju Doll](images/temple-of-the-three-winds-left-path/ju_ju_doll.jpg)

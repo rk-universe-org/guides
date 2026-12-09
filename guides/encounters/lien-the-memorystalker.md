@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A hooded demon at the end of the Temple of Three Winds' left path, guarded by Deathless Legionnaires.
-parent: temple-of-three-winds-left-path
+description: A hooded demon at the end of the Temple of the Three Winds' left path, guarded by Deathless Legionnaires.
+parent: temple-of-the-three-winds-left-path
 era: [classic]
 items: [204569, 204752, 204751, 204708, 204602, 204603]
 ---
@@ -12,7 +12,7 @@ At least three Deathless Legionnaires guard Lien's small room. When you attack h
 calls Ju-ju Dolls. They vanish when he dies, so focus on Lien, but several dolls on one
 player can be deadly.
 
-Lien waits at the end of [the left path](/guides/locations/temple-of-three-winds-left-path).
+Lien waits at the end of [the left path](/guides/locations/temple-of-the-three-winds-left-path).
 His rare <span class="rk-item">![Memory Loop](../icons/119139.png) [Memory Loop](https://prk.tinkeringidiot.com/items/204603)</span> is an NCU memory.
 
 ![Lien the Memorystalker](images/lien-the-memorystalker/lien_the_memorystalker.jpg)

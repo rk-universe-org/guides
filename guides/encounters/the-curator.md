@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A bad-tempered Yutto in a side room of the Temple of Three Winds' middle path, and the source of the rarest Rings of the Three.
-parent: temple-of-three-winds-middle-path
+description: A bad-tempered Yutto in a side room of the Temple of the Three Winds' middle path, and the source of the rarest Rings of the Three.
+parent: temple-of-the-three-winds-middle-path
 era: [classic]
 items: [204758, 204571, 204577, 204578, 204579, 204575, 204576, 204651]
 ---
@@ -11,7 +11,7 @@ items: [204758, 204571, 204577, 204578, 204579, 204575, 204576, 204651]
 The Curator looks harmless and isn't.
 
 He is a Yutto in a side room on
-[the middle path](/guides/locations/temple-of-three-winds-middle-path), and drops the
+[the middle path](/guides/locations/temple-of-the-three-winds-middle-path), and drops the
 Notum and Platinum Rings of the Three in several versions. Each ring comes in three
 versions, named after the nano skills they add: BM/MM (Biological and Matter
 Metamorphosis), MC/TS (Matter Creation and Time and Space) and PM/SI (Psychological

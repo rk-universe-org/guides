@@ -1,7 +1,7 @@
 ---
 type: quest
-description: Collect the five sections of the Ape Fist of Khalum book in the Temple of Three Winds and have the Hermit translate it.
-parent: temple-of-three-winds
+description: Collect the five sections of the Ape Fist of Khalum book in the Temple of the Three Winds and have the Hermit translate it.
+parent: temple-of-the-three-winds
 line: the-hermit
 step: 1
 era: [classic]
@@ -21,7 +21,7 @@ The attack is for martial artists only.
 ## Steps
 
 1. Kill the named cultists in the
-   [Temple of Three Winds](/guides/locations/temple-of-three-winds) that carry the sections
+   [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds) that carry the sections
    (see the table).
 2. Combine the sections in order: section 1 with section 2, then add each next section.
    With all five you have the
@@ -30,11 +30,11 @@ The attack is for martial artists only.
 
 | Icon | Section | Dropped by |
 | --- | --- | --- |
-| ![Section 1](../icons/286779.png) | [Section 1](https://prk.tinkeringidiot.com/items/204711) | [Nathan the Faithful](/guides/locations/temple-of-three-winds#named-cultists), [Oran the Faithful](/guides/locations/temple-of-three-winds#named-cultists) |
-| ![Section 2](../icons/286780.png) | [Section 2](https://prk.tinkeringidiot.com/items/204712) | [Nathan the Faithful](/guides/locations/temple-of-three-winds#named-cultists), [Pallen the Faithful](/guides/locations/temple-of-three-winds#named-cultists), [Reverend Oluay](/guides/locations/temple-of-three-winds#named-cultists) |
-| ![Section 3](../icons/286781.png) | [Section 3](https://prk.tinkeringidiot.com/items/204713) | [Acolyte Amber](/guides/locations/temple-of-three-winds#named-cultists), [Acolyte Dominic](/guides/locations/temple-of-three-winds#named-cultists), [Acolyte Opet](/guides/locations/temple-of-three-winds#named-cultists), [Acolyte Verona](/guides/locations/temple-of-three-winds#named-cultists) |
-| ![Section 4](../icons/286782.png) | [Section 4](https://prk.tinkeringidiot.com/items/204714) | [Acolyte Betany](/guides/locations/temple-of-three-winds#named-cultists), [Acolyte Dominic](/guides/locations/temple-of-three-winds#named-cultists), [Acolyte Felid](/guides/locations/temple-of-three-winds#named-cultists), [Acolyte Kellian](/guides/locations/temple-of-three-winds#named-cultists), [Reverend Cadelly](/guides/locations/temple-of-three-winds#named-cultists), [Reverend Oluay](/guides/locations/temple-of-three-winds#named-cultists), [Reverend Saxx](/guides/locations/temple-of-three-winds#named-cultists) |
-| ![Section 5](../icons/286783.png) | [Section 5](https://prk.tinkeringidiot.com/items/204715) | [Acolyte Betany](/guides/locations/temple-of-three-winds#named-cultists), [Acolyte Kalen](/guides/locations/temple-of-three-winds#named-cultists), [Acolyte Kellian](/guides/locations/temple-of-three-winds#named-cultists), [Acolyte Opet](/guides/locations/temple-of-three-winds#named-cultists), [Acolyte Verona](/guides/locations/temple-of-three-winds#named-cultists), [Exarch Ecclese](/guides/locations/temple-of-three-winds#named-cultists), [Exarch Gevarain](/guides/locations/temple-of-three-winds#named-cultists), [Exarch Li-Po](/guides/locations/temple-of-three-winds#named-cultists), [Exarch Pilvar](/guides/locations/temple-of-three-winds#named-cultists), [Exarch Truan](/guides/locations/temple-of-three-winds#named-cultists), [Reverend Dashell](/guides/locations/temple-of-three-winds#named-cultists), [Reverend Saxx](/guides/locations/temple-of-three-winds#named-cultists), [Windcaller Tilla](/guides/locations/temple-of-three-winds#named-cultists) |
+| ![Section 1](../icons/286779.png) | [Section 1](https://prk.tinkeringidiot.com/items/204711) | [Nathan the Faithful](/guides/locations/temple-of-the-three-winds#named-cultists), [Oran the Faithful](/guides/locations/temple-of-the-three-winds#named-cultists) |
+| ![Section 2](../icons/286780.png) | [Section 2](https://prk.tinkeringidiot.com/items/204712) | [Nathan the Faithful](/guides/locations/temple-of-the-three-winds#named-cultists), [Pallen the Faithful](/guides/locations/temple-of-the-three-winds#named-cultists), [Reverend Oluay](/guides/locations/temple-of-the-three-winds#named-cultists) |
+| ![Section 3](../icons/286781.png) | [Section 3](https://prk.tinkeringidiot.com/items/204713) | [Acolyte Amber](/guides/locations/temple-of-the-three-winds#named-cultists), [Acolyte Dominic](/guides/locations/temple-of-the-three-winds#named-cultists), [Acolyte Opet](/guides/locations/temple-of-the-three-winds#named-cultists), [Acolyte Verona](/guides/locations/temple-of-the-three-winds#named-cultists) |
+| ![Section 4](../icons/286782.png) | [Section 4](https://prk.tinkeringidiot.com/items/204714) | [Acolyte Betany](/guides/locations/temple-of-the-three-winds#named-cultists), [Acolyte Dominic](/guides/locations/temple-of-the-three-winds#named-cultists), [Acolyte Felid](/guides/locations/temple-of-the-three-winds#named-cultists), [Acolyte Kellian](/guides/locations/temple-of-the-three-winds#named-cultists), [Reverend Cadelly](/guides/locations/temple-of-the-three-winds#named-cultists), [Reverend Oluay](/guides/locations/temple-of-the-three-winds#named-cultists), [Reverend Saxx](/guides/locations/temple-of-the-three-winds#named-cultists) |
+| ![Section 5](../icons/286783.png) | [Section 5](https://prk.tinkeringidiot.com/items/204715) | [Acolyte Betany](/guides/locations/temple-of-the-three-winds#named-cultists), [Acolyte Kalen](/guides/locations/temple-of-the-three-winds#named-cultists), [Acolyte Kellian](/guides/locations/temple-of-the-three-winds#named-cultists), [Acolyte Opet](/guides/locations/temple-of-the-three-winds#named-cultists), [Acolyte Verona](/guides/locations/temple-of-the-three-winds#named-cultists), [Exarch Ecclese](/guides/locations/temple-of-the-three-winds#named-cultists), [Exarch Gevarain](/guides/locations/temple-of-the-three-winds#named-cultists), [Exarch Li-Po](/guides/locations/temple-of-the-three-winds#named-cultists), [Exarch Pilvar](/guides/locations/temple-of-the-three-winds#named-cultists), [Exarch Truan](/guides/locations/temple-of-the-three-winds#named-cultists), [Reverend Dashell](/guides/locations/temple-of-the-three-winds#named-cultists), [Reverend Saxx](/guides/locations/temple-of-the-three-winds#named-cultists), [Windcaller Tilla](/guides/locations/temple-of-the-three-winds#named-cultists) |
 
 ## The attack
 

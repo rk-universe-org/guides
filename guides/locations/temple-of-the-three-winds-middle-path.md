@@ -1,11 +1,11 @@
 ---
 type: location
-description: The Temple of Three Winds' middle path, home of the Curator and Nematet the Custodian of Time.
-parent: temple-of-three-winds
+description: The Temple of the Three Winds' middle path, home of the Curator and Nematet the Custodian of Time.
+parent: temple-of-the-three-winds
 era: [classic]
 ---
 
-# The middle path (Temple of Three Winds)
+# The middle path (Temple of the Three Winds)
 
 The Curator looks harmless and isn't: don't take him lightly.
 
@@ -15,7 +15,7 @@ drops the rarer Notum Rings of the Three. In the next room, cult leaders, Exarch
 them, guard
 [Nematet the Custodian of Time](/guides/encounters/nematet-the-custodian-of-time). The rooms beside it hold ordinary cultists.
 
-![Nematet's room](images/temple-of-three-winds-middle-path/totw3.jpg)
+![Nematet's room](images/temple-of-the-three-winds-middle-path/totw3.jpg)
 
 The named cultists here, and what they drop, are on the
-[temple's page](/guides/locations/temple-of-three-winds#named-cultists).
+[temple's page](/guides/locations/temple-of-the-three-winds#named-cultists).

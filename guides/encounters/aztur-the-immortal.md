@@ -1,7 +1,7 @@
 ---
 type: encounter
 description: The god of the Cult of Three Winds and the temple's hardest boss, who carries the Stygian Desolator.
-parent: temple-of-three-winds-right-path
+parent: temple-of-the-three-winds-right-path
 era: [classic]
 items: [204598, 204593, 204755, 204647, 204765, 204608]
 ---
@@ -12,7 +12,7 @@ Aztur is the hardest boss in the temple: bring a good team.
 
 He is the one the cultists worship, and comes after
 [Khalum](/guides/encounters/khalum) dies, at the end of
-[the right path](/guides/locations/temple-of-three-winds-right-path). The prize is the
+[the right path](/guides/locations/temple-of-the-three-winds-right-path). The prize is the
 <span class="rk-item">![Stygian Desolator](../icons/204827.png) [Stygian Desolator](https://prk.tinkeringidiot.com/items/204755)</span>, the big blood-red sword he carries.
 
 ![Aztur the Immortal](images/aztur-the-immortal/aztur_the_immortal.jpg)

@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: The necromancer of the Temple of Three Winds' left path, with skeleton minions and a nano that turns you into one.
-parent: temple-of-three-winds-left-path
+description: The necromancer of the Temple of the Three Winds' left path, with skeleton minions and a nano that turns you into one.
+parent: temple-of-the-three-winds-left-path
 era: [classic]
 items: [204653, 204698, 204752, 204751, 204708, 204608]
 ---
@@ -11,7 +11,7 @@ items: [204653, 204698, 204752, 204751, 204708, 204608]
 The Re-Animator doesn't like visitors. She can cast a nano that turns you into a skeleton
 for a while, and small skeletons fight for her.
 
-She waits on [the left path](/guides/locations/temple-of-three-winds-left-path), past
+She waits on [the left path](/guides/locations/temple-of-the-three-winds-left-path), past
 Windcaller Yatila.
 
 ![The Re-Animator](images/the-re-animator/the_re_animator.jpg)

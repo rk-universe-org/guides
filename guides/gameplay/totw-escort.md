@@ -1,12 +1,12 @@
 ---
 type: gameplay
-description: Build a level 60 character twinked far past its level to escort low levels through the Temple of Three Winds.
+description: Build a level 60 character twinked far past its level to escort low levels through the Temple of the Three Winds.
 era: [classic]
 level: 60
-related: [temple-of-three-winds]
+related: [temple-of-the-three-winds]
 ---
 
-# Temple of Three Winds escorts
+# Temple of the Three Winds escorts
 
 Lock your experience before anything else. In Preferences, under Behavior, tick the box
 that disables experience gains as soon as the character reaches level 60. The temple
@@ -14,7 +14,7 @@ won't let anyone past level 60 in, so a single stray level ends the escort's car
 undoes every credit and hour spent twinking it.
 
 An escort is a level 60 character twinked far beyond its level, so it can take low
-levels through the [Temple of Three Winds](/guides/locations/temple-of-three-winds) to
+levels through the [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds) to
 loot that would normally be out of their reach. Almost all temple loot is NoDrop, so the
 low levels must be there to loot it themselves. Team up with them before you go in, so
 you all land in the same copy of the temple.

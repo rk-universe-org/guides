@@ -66,7 +66,7 @@ Each ring is meant for a group of professions:
 | ![Insipid Ring for the Support Unit](../icons/84063.png) | [Insipid Ring for the Support Unit](https://prk.tinkeringidiot.com/items/225759) | Adventurer, Doctor, Meta-Physicist |
 
 Worn, the ring gives some bonuses. Its description lists the gates it works on: Condemned
-Subway, Temple of Three Winds, Camelot and Nascence.
+Subway, Temple of the Three Winds, Camelot and Nascence.
 
 ## Using the portal
 

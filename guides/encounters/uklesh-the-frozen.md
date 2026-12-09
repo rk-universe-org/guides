@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: The frozen demon at the end of the Temple of Three Winds' right path, the first of its last three bosses.
-parent: temple-of-three-winds-right-path
+description: The frozen demon at the end of the Temple of the Three Winds' right path, the first of its last three bosses.
+parent: temple-of-the-three-winds-right-path
 era: [classic]
 items: [204653, 204757, 204698, 204593, 204739, 204608]
 ---
@@ -13,7 +13,7 @@ team member who is stunned over and over can lose the fight. Kill his three Exar
 before you take him on.
 
 He waits at the far end of the great hall on
-[the right path](/guides/locations/temple-of-three-winds-right-path). When he dies,
+[the right path](/guides/locations/temple-of-the-three-winds-right-path). When he dies,
 [Khalum](/guides/encounters/khalum) appears.
 
 ![Uklesh the Frozen](images/uklesh-the-frozen/uklesh_the_frozen.jpg)

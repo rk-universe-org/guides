@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: The madman guarded by Exarchs on the Temple of Three Winds' middle path.
-parent: temple-of-three-winds-middle-path
+description: The madman guarded by Exarchs on the Temple of the Three Winds' middle path.
+parent: temple-of-the-three-winds-middle-path
 era: [classic]
 items: [204595, 204706, 204613, 204647, 204651]
 ---
@@ -11,7 +11,7 @@ items: [204595, 204706, 204613, 204647, 204651]
 Cult leaders, Exarchs among them, guard Nematet: clear them first.
 
 He waits in the room past the Curator on
-[the middle path](/guides/locations/temple-of-three-winds-middle-path). <span class="rk-item">![Nematet's Inner Eye](../icons/12706.png) [Nematet's Inner Eye](https://prk.tinkeringidiot.com/items/204613)</span> and the
+[the middle path](/guides/locations/temple-of-the-three-winds-middle-path). <span class="rk-item">![Nematet's Inner Eye](../icons/12706.png) [Nematet's Inner Eye](https://prk.tinkeringidiot.com/items/204613)</span> and the
 <span class="rk-item">![Skull of the Ancient](../icons/195259.png) [Skull of the Ancient](https://prk.tinkeringidiot.com/items/204647)</span> drop rarely; the
 <span class="rk-item">![Touch of the Gripper](../icons/12671.png) [Touch of the Gripper](https://prk.tinkeringidiot.com/items/204651)</span> drops often.
 

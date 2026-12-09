@@ -1,11 +1,11 @@
 ---
 type: gameplay
-description: Twink a level 60 Solitus doctor step by step into Miy's Tank armour, with heals strong enough to keep the team up while every heal pulls the creatures onto the doctor, to escort low levels through the Temple of Three Winds.
+description: Twink a level 60 Solitus doctor step by step into Miy's Tank armour, with heals strong enough to keep the team up while every heal pulls the creatures onto the doctor, to escort low levels through the Temple of the Three Winds.
 era: [classic, shadowlands, alien-invasion]
 level: 60
 professions: [doctor]
 items: [204574, 229059, 229062, 161771, 271663, 110080, 111480, 268872, 268505, 209237, 157998, 268874, 246639, 268526, 225591, 225639, 246643, 268518, 269188, 236274, 236173, 236242, 236098, 236064, 236130, 236224, 236080, 236151, 236112, 125456, 202717, 204577, 36787, 36781, 27383, 43553, 500089, 500091, 500094, 500092, 500090, 500087]
-related: [totw-escort, totw-escort-enforcer, totw-escort-keeper, totw-escort-fixer, temple-of-three-winds]
+related: [totw-escort, totw-escort-enforcer, totw-escort-keeper, totw-escort-fixer, temple-of-the-three-winds]
 ---
 
 # Doctor temple escort
