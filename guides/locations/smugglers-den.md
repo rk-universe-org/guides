@@ -1,0 +1,147 @@
+---
+type: location
+description: A mantis hive and a smugglers' hideout under Southern Fouls Hills, for levels 90 and up, with the Mantis Queen at the far end.
+era: [classic]
+level: 90-200
+instanced: true
+items: [164274, 164276, 164272, 164278, 164280, 164282, 164431, 164402, 164432, 164415, 164413, 164417, 157760, 157947, 157762, 157766]
+related: [metallic-mantis-armor, mantis-weapon-upgrades]
+---
+
+# Smuggler's Den
+
+Every mantis here attacks, whatever your level, and they come in groups. Bring a team, with
+someone who can calm if you can. The mantises near the entrance are level 90 to 120, the
+smugglers 110 to 150, and the ones guarding the Queen about 180. There is no level limit.
+
+Smugglers dug in here to run their trade out of sight, until mutated mantises moved into the
+caves around them. Now the mantises hold the front half of the dungeon and the deepest part,
+and the smugglers what's left.
+
+## Getting in
+
+The entrance is in the south of Southern Fouls Hills, at 1740 x 880. Mantises often stand
+outside.
+
+- **Omni and neutral**: leave Omni-1 Entertainment into Omni Forest, and go on through Greater
+  Omni Forest to Southern Fouls Hills.
+- **Clan**: take the Grid to Harry's, then go through Pleasant Meadows, Omni Forest and
+  Greater Omni Forest.
+- **Fixers**: take exit 7-L of the Fixer Grid and run a short way west.
+
+It's a long way back if you die, so an Engineer who can warp the team is worth having.
+
+![The entrance in Southern Fouls Hills](images/smugglers-den/smugglers_den1.jpg)
+
+## Inside
+
+1. **The mantis tunnels**: a maze of caves that cross over each other. Follow them north from
+   the entrance to a large cavern with a bridge overhead. Everything else starts from there.
+2. **The smugglers**: from the cavern, work your way west until rock turns to metal walls. The
+   first rooms are full of turrets, droids and hounds, and a hidden side passage leads to the
+   [Clawfinger Forefather](/guides/encounters/clawfinger-forefather). Further on, the way south
+   goes to the hangar of the [Den Smuggler Pilot](/guides/encounters/den-smuggler-pilot), and
+   the stairs go up to the smugglers' main outpost.
+3. **The hive**: jump onto the bridge in the large cavern, or take the long way around if your
+   run speed is too low for the jump. Past a second bridge you reach a trench of toxic waste
+   that does 3 damage a second while you swim across. The
+   [Mantis Queen](/guides/encounters/den-mantis-queen) lives in the cave behind it.
+
+![Map of the dungeon](images/smugglers-den/smugglers_den_map.jpg)
+![One of the mantis tunnels](images/smugglers-den/smugglers_den2.jpg)
+![The bridge above the large cavern](images/smugglers-den/smugglers_den8.jpg)
+![The smugglers' first room](images/smugglers-den/smugglers_den11.jpg)
+![The toxic waste on the way to the Queen](images/smugglers-den/smugglers_den33.jpg)
+
+## The outpost
+
+Don't fight near Ash Andersen, the smugglers' boss. He's happy to talk, but he helps his people
+when they're attacked, and he reflects so much damage that he's very hard to kill.
+
+- **The way out**: a teleporter behind Ash takes you to Borealis. It only goes one way.
+- **Grafts**: the Den Smuggler Broker, at 48 x 182, sells a small choice of grafts, devices that
+  cast a nano for you. He leaves after 20 minutes and is back 20 minutes later with a different
+  choice.
+- **Robin Raag**, in the room behind Ash, has a job for Nano-Technicians: bring him the
+  {{item:165471}} from a clone of Jack "The Leg-chopper" in Varmint Woods. He pays with the
+  {{item:165483}}, a ring for level 130 and up.
+
+![Ash Andersen](images/smugglers-den/ash_andersen.jpg)
+![Robin Raag](images/smugglers-den/robin_raag.jpg)
+![The teleporter to Borealis](images/smugglers-den/smugglers_den29.jpg)
+
+## Mantis drops
+
+Six body parts become [Metallic Mantis Armor](/guides/tradeskills/metallic-mantis-armor). They
+can be traded, and most are QL 75 to 140.
+
+- {{item:164272}}
+- {{item:164274}}
+- {{item:164276}}
+- {{item:164278}}
+- {{item:164280}}
+- {{item:164282}}
+
+Other parts can be worn as they are, each by one profession. All are NoDrop. The numbers are for
+QL 200, except the Prothorax, which is always QL 100.
+
+| Icon | Part | For | Needs | Gives |
+| --- | --- | --- | --- | --- |
+| {{icon:164402}} | {{link:164402}} | Doctor, ring | Biological Metamorphosis 601 | max nano +240, Nano Init +32 |
+| {{icon:164417}} | {{link:164417}} | Adventurer, HUD | Sense 500 | Perception +50 |
+| {{icon:164413}} | {{link:164413}} | Meta-Physicist, wrist | Intelligence 581 | max nano +120, Ranged and Melee Energy +12 |
+| {{icon:164415}} | {{link:164415}} | Trader, neck | Computer Literacy 601 | max nano +800, max health +400, Quantum FT +30 |
+| {{icon:164432}} | {{link:164432}} | Soldier, neck, back or shoulder | level 90, Agility 250, Stamina 280 | max health +180, Ranged Init +16, Full Auto +8, weapon range +4 |
+
+The mantises also drop NoDrop piercing blades with a fixed poison damage: 68 at QL 100, and 80 for
+the best of them, the {{item:164431}} at QL 120. It needs Piercing 481, Brawl 289 and Dimach 97.
+
+Two more drops come from the Den Mantis Breeders in the Queen's cave:
+
+- {{item:157760}}: a blade for level 146 and up. It can be
+  [upgraded](/guides/tradeskills/mantis-weapon-upgrades).
+- {{item:157947}}: an ingredient of the {{link:157955}}.
+
+## Smuggler drops
+
+The smugglers rarely drop a piece of DeCranum's Corona, an armour with a lot of health. It's
+NoDrop, and the numbers are for a full set.
+
+| Icon | Set | Needs | Gives |
+| --- | --- | --- | --- |
+| {{icon:157762}} | MK I, QL 140 | level 91, Strength and Stamina 389, Agility 354, Psychology 301 | max health +560, NCU +28 |
+| {{icon:157766}} | MK II, QL 170 | level 146, Strength and Stamina 470, Agility 428, Psychology 401 | max health +980, NCU +49 |
+
+## Des Morck
+
+Des Morck, a stim dealer in Hope in Mort, at 2835 x 1940, tells you the story of the den. He sells
+{{item:85368}} and {{item:154664}}.
+
+## Daily missions
+
+- [Elite - Smuggler's Den](/guides/missions/elite-smugglers-den)
+- [Illegal Cargo](/guides/missions/illegal-cargo)
+
+## Creatures
+
+![Den Mantis Digger](images/smugglers-den/den_mantis_digger.jpg)
+![Den Mantis Drone](images/smugglers-den/den_mantis_drone.jpg)
+![Den Mantis Runner](images/smugglers-den/den_mantis_runner.jpg)
+![Den Mantis Burrower](images/smugglers-den/den_mantis_burrower.jpg)
+![Den Mantis Scout](images/smugglers-den/den_mantis_scout.jpg)
+![Den Mantis Earthmelder](images/smugglers-den/den_mantis_earthmelder.jpg)
+![Den Mantis Worker](images/smugglers-den/den_mantis_worker.jpg)
+![Den Nano-Mantis](images/smugglers-den/den_nano_mantis.jpg)
+![Den Protector MK II](images/smugglers-den/den_protector_mkii.jpg)
+![Den Loot Controller](images/smugglers-den/den_loot_controller.jpg)
+![Den Loot Warden](images/smugglers-den/den_loot_warden.jpg)
+![Den Adamant Hound](images/smugglers-den/den_adamant_hound.jpg)
+![Frother](images/smugglers-den/frother.jpg)
+![Ancient Clawfinger](images/smugglers-den/ancient_clawfinger.jpg)
+![Ancient Outcast](images/smugglers-den/ancient_outcast.jpg)
+![Evolved Outcast](images/smugglers-den/evolved_outcast.jpg)
+![Den Smuggler Technician](images/smugglers-den/den_smuggler_technician.jpg)
+![Den Smuggler Thug](images/smugglers-den/den_smuggler_thug.jpg)
+![Den Smuggler Brute](images/smugglers-den/den_smuggler_brute.jpg)
+![Den Veteran Smuggler](images/smugglers-den/den_veteran_smuggler.jpg)
+![A leet that found a home at the outpost](images/smugglers-den/leet.jpg)
