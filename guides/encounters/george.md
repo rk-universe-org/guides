@@ -1,6 +1,7 @@
 ---
 type: encounter
 group: named-reets
+parent: greater-tir-county
 description: A named reet near the Cyborg Barracks who always drops the Standard Medical Epaulet, a shoulder item for Doctors.
 era: [classic]
 items: [152278]

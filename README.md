@@ -78,6 +78,8 @@ era: [shadowlands]
 | `mobs` | enemies | Mob ids the guide covers. |
 | `items` | all | Notable item aoids. On a location, enemy, quest, quest line, mission or tradeskill, list only items the guide tells you how to get or make: their item pages link back to it under "Where to get it". Leave out ingredients that another guide covers. |
 | `sells` | locations | Aoids of the items a shop on that page sells; the item and nano pages link back to it. |
+| `sellers` | locations | The people and terminals selling there, see below. |
+| `chain`, `grade` | shops | Slug of the shop chain's page, and `basic`, `advanced` or `superior`. The shop's page then lists the chain's terminals. |
 | `related` | all | Slugs of other guides to link, where the rules above don't link them. |
 
 A guide's slug is its file name without `.md`, and slugs are unique across all guides.
@@ -90,6 +92,23 @@ Enemies have four types, each a submenu of Enemies:
 | `dynaboss` | `guides/dynabosses/` | A creature family's dynabosses: unnamed outdoor bosses that come back in the same place. List every camp in a table. |
 | `encounter` | `guides/encounters/` | One named enemy, dungeon bosses included. |
 | `raidboss` | `guides/raidbosses/` | One boss that you gather a raid for: a full team or several. |
+
+A location's `sellers` list holds only the sellers standing in that place, not those in its
+sub-locations:
+
+```yaml
+sellers:
+  - {name: Person's Name, at: 100 x 200, goods: Medical supplies, sells: [12345, 23456]}
+  - {terminal: maps-terminal, at: by the gate}
+  - {terminal: agent-implants-terminal, grades: [basic]}
+```
+
+- A person has a `name`. `goods` says in a few words what they sell; `sells` lists the aoids,
+  and those item pages link back.
+- A terminal is the slug of its page, which says what it sells.
+- `at` is where the seller stands, and is optional.
+- `grades` is for a shop chain's page: the grades of shop that have the terminal. Leave it out
+  when all of them do.
 
 A build's `bands` list runs from low to high levels without overlapping:
 

@@ -1,6 +1,7 @@
 ---
 type: encounter
 group: named-reets
+parent: omni-forest
 description: A named reet in the south of Omni Forest who always drops the Support Wire, a shoulder item for heavy weapons.
 era: [classic]
 items: [152411]

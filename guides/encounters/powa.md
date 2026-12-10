@@ -1,6 +1,7 @@
 ---
 type: encounter
 group: named-leets
+parent: greater-tir-county
 description: A named leet in Greater Tir County who always drops the Starched Armbands, with 16 Body Development.
 era: [classic]
 items: [152795]

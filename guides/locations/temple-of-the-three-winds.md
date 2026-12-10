@@ -1,6 +1,7 @@
 ---
 type: location
 category: dungeon
+parent: greater-tir-county
 description: A cult's temple north of Tir, Rubi-Ka's dungeon for levels up to 60, full of NoDrop robes, rings and weapons.
 era: [classic]
 level: 10-60

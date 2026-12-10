@@ -1,6 +1,7 @@
 ---
 type: encounter
 group: named-leets
+parent: omni-forest
 description: A named leet near the Steps of Madness in Omni Forest who always drops the White Sack, a head item.
 era: [classic]
 items: [152793]

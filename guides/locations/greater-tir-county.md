@@ -1,0 +1,17 @@
+---
+type: location
+category: outdoor
+description: The zone north of the city of Tir, with the Temple of the Three Winds and the Cyborg Barracks.
+era: [classic]
+related: [the-hermit, jacks-rings]
+---
+
+# Greater Tir County
+
+- **Temple of the Three Winds:** [the cult's temple](/guides/locations/temple-of-the-three-winds) is
+  in the north, at 1803.6 x 2695.5. Martial Artists can take books from inside to
+  [the Hermit](/guides/questlines/the-hermit), west of it at 830 x 2300.
+- **Cyborg Barracks:** Engineers trade in their item for [Jack's rings](/guides/quests/jacks-rings)
+  with Janella Gheron, at 3232 x 2340. [George](/guides/encounters/george) flies around the same
+  barracks.
+- **Tir Desert:** [Powa](/guides/encounters/powa) roams here, from about 1200 x 2300.
