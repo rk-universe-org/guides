@@ -4,7 +4,7 @@ description: Investigate the rogue laboratory under the Foreman's Office for a n
 parent: foremans-office
 era: [classic]
 level: 40-100
-items: [259265, 258800, 258799, 258801, 258788, 258789]
+items: [259265, 259266, 259267, 259268, 259269, 259270]
 related: [biomare-security-card]
 ---
 
@@ -60,4 +60,11 @@ The {{item:259265}} goes on the neck and needs Computer Literacy 400. It's NoDro
 - NCU +15
 - one nano skill +10
 
-Right-click the collar to switch it to the next of the six nano skills, as often as you like.
+Right-click the collar to switch it to the next of the six nano skills, as often as you like:
+
+- {{item:259267 label="Biological Metamorphosis"}}
+- {{item:259269 label="Matter Creation"}}
+- {{item:259266 label="Matter Metamorphosis"}}
+- {{item:259268 label="Psychological Modifications"}}
+- {{item:259265 label="Sensory Improvement"}}
+- {{item:259270 label="Time and Space"}}
