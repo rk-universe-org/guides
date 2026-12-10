@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: A lone Sand Demon in the east of the Perpetual Wastelands.
+parent: perpetual-wastelands
 era: [classic]
 level: 210
 related: [dyna-camps]

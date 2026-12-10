@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: Winged and bad-tempered, with camps from Aegean to the Perpetual Wastelands.
+found_in: [aegean, perpetual-wastelands, central-artery-valley]
 era: [classic]
 level: 75-200
 related: [dyna-camps]

@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: The soldierly mantezes of Aegean and Varmint Woods, with lookouts that call for help.
+found_in: [aegean, varmint-woods]
 era: [classic]
 level: 60-80
 related: [dyna-camps]

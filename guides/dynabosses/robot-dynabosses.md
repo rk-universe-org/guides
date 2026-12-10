@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: Buzzsaws, androids, mechdogs and ninjadroids, from Newland Desert to Belial Forest.
+found_in: [newland-desert, aegean, belial-forest]
 era: [classic]
 level: 30-170
 related: [dyna-camps]
@@ -9,7 +10,7 @@ related: [dyna-camps]
 # Robot dynabosses
 
 Mechdogs attack fast and hard, so they're a rough choice for their level. Robots can drop Robot Junk,
-which several tradeskills use. The ninjadroid in The Reck is alone.
+which several tradeskills use.
 
 | Kind | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- | --- |
@@ -19,6 +20,5 @@ which several tradeskills use. The ninjadroid in The Reck is alone.
 | Androids | Aegean | 860 x 2340 | 65 | 50-55 |
 | Androids | Aegean | 380 x 2300 | 70 | 55-60 |
 | Ninjadroids | Belial Forest | 380 x 2260 | 150 | 125-130 |
-| Ninjadroids | The Reck | 1390 x 1730 | 155 | none |
 | Ninjadroids | Belial Forest | 2500 x 2140 | 160-170 | 135-140 |
 | Ninjadroids | Belial Forest | 2200 x 2510 | 165 | 135-140 |

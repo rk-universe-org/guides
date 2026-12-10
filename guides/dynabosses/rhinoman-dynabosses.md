@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: Villages with a boss in the middle, from level 15 to 100, mostly in Newland Desert and Varmint Woods.
-found_in: [omni-forest]
+found_in: [omni-forest, newland-desert, aegean, varmint-woods]
 era: [classic]
 level: 15-100
 related: [dyna-camps]

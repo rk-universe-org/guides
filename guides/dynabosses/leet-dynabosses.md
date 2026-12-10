@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: Glowing leets up to level 40, in five zones.
-found_in: [omni-forest]
+found_in: [omni-forest, newland-desert, aegean, varmint-woods, andromeda]
 era: [classic]
 level: 10-40
 related: [dyna-camps, named-leets]

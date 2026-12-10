@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: Floating worms in a cloud of insects, in Varmint Woods and Belial Forest.
+found_in: [varmint-woods, belial-forest]
 era: [classic]
 level: 130-160
 related: [dyna-camps]

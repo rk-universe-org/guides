@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: High-level nanofreak camps in Belial Forest and Central Artery Valley.
+found_in: [central-artery-valley, belial-forest]
 era: [classic]
 level: 185-205
 related: [dyna-camps]

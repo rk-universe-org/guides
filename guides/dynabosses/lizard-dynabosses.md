@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: From small malles and salamanders to the fire-breathing Pit Lizards of Belial Forest.
-found_in: [omni-forest]
+found_in: [omni-forest, newland-desert, varmint-woods, belial-forest]
 era: [classic]
 level: 10-195
 related: [dyna-camps]

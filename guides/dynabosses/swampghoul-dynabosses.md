@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: The Biledrinker camps of Belial Forest, for levels 200 and up.
+parent: belial-forest
 era: [classic]
 level: 205-210
 related: [dyna-camps]

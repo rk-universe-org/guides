@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: Two rollerrat camps for about level 50, in Aegean and Wailing Wastes.
+found_in: [aegean, wailing-wastes]
 era: [classic]
 level: 50
 related: [dyna-camps]

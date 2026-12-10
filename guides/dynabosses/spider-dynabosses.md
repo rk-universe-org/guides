@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: Nightcrawlers and other spiders, from level 60 in Wailing Wastes to 150 in Central Artery Valley.
+found_in: [wailing-wastes, varmint-woods, andromeda, central-artery-valley]
 era: [classic]
 level: 60-150
 related: [dyna-camps]

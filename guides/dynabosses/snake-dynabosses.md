@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: Snake camps from level 40 up to 275, the highest dynaboss on Rubi-Ka.
+found_in: [newland-desert, andromeda, central-artery-valley, belial-forest]
 era: [classic]
 level: 40-275
 related: [dyna-camps]

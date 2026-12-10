@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: Cyborg leaders in the Perpetual Wastelands and Central Artery Valley, two of them above level 230.
+found_in: [perpetual-wastelands, central-artery-valley]
 era: [classic]
 level: 105-245
 related: [dyna-camps]

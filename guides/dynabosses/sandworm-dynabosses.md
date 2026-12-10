@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: The sandworm camp in the west of the Perpetual Wastelands.
+parent: perpetual-wastelands
 era: [classic]
 level: 190
 related: [dyna-camps]

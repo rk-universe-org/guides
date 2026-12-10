@@ -1,0 +1,17 @@
+---
+type: location
+category: outdoor
+description: Green hills and long lakes, with dynabosses from level 40 to 105.
+era: [classic]
+related: [dyna-camps]
+---
+
+# Andromeda
+
+Most creatures here are level 60 to 90, with some from 30 to 50. The zone is green and hilly, with long
+lakes in the southeast.
+
+It borders 4 Holes in the north, Stret East Bank in the northwest, Milky Way in the east and Clondyke
+in the southwest. The ICC has its headquarters here.
+
+[Dynabosses](/guides/gameplay/dyna-camps) here run from level 40 to 105.

@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: The huge hammerheads of Andromeda and the north of Wailing Wastes.
+found_in: [wailing-wastes, andromeda]
 era: [classic]
 level: 45-90
 related: [dyna-camps]

@@ -1,6 +1,7 @@
 ---
 type: encounter
 description: The real Jack "The Leg-chopper" in Varmint Woods, who drops his axe and gear for Atrox, Opifex and Adventurers.
+parent: varmint-woods
 era: [classic]
 level: 160
 items: [150808, 151686, 152544, 151715, 164552]

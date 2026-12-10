@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: Packs of hyena-like hounds, with three camps close together in Wailing Wastes.
-found_in: [omni-forest]
+found_in: [omni-forest, aegean, wailing-wastes, andromeda]
 era: [classic]
 level: 15-70
 related: [dyna-camps]

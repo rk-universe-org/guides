@@ -1,9 +1,9 @@
 ---
 type: dynaboss
 description: Biofreaks, clawfingers, eyemutants, shadowmutants, tentacle mutants and the Unfinished Breed.
-found_in: [omni-forest]
+found_in: [omni-forest, newland-desert, aegean, wailing-wastes, varmint-woods, andromeda]
 era: [classic]
-level: 10-150
+level: 10-100
 related: [dyna-camps]
 ---
 
@@ -24,5 +24,3 @@ Eyemutants can drop the parts for Eyemutant Sinew Armor, and the Eyemutant Orb L
 | Shadowmutants | Andromeda | 3020 x 2220 | 70 | 50-55 |
 | Unfinished Breed | Varmint Woods | 2040 x 400 | two: about 75 | 60-65 |
 | Shadowmutants | Andromeda | 4520 x 1150 | 100 | 80-85 |
-| Tentacle Mutants | The Reck | 270 x 3345 | 145 | 120-130 |
-| Mutants | The Reck | 1970 x 2130 | 150 | 130-140 |

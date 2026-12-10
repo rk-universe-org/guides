@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: Blubbag camps from your first levels up to 75, with the most in Wailing Wastes.
-found_in: [omni-forest]
+found_in: [omni-forest, aegean, wailing-wastes, varmint-woods]
 era: [classic]
 level: 5-75
 related: [dyna-camps]

@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: Scorpiod camps for levels 40 to 60 in Newland Desert, Andromeda and Wailing Wastes.
+found_in: [newland-desert, wailing-wastes, andromeda]
 era: [classic]
 level: 40-60
 related: [dyna-camps]

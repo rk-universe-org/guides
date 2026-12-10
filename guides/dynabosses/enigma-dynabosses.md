@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: Living plants that shield each other, in Central Artery Valley and Belial Forest.
+found_in: [central-artery-valley, belial-forest]
 era: [classic]
 level: 120-170
 related: [dyna-camps]

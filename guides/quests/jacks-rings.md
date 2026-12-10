@@ -1,6 +1,7 @@
 ---
 type: quest
 description: Twelve people want something from Jack "The Leg-chopper", and each pays one profession with a ring for level 130 and up.
+parent: varmint-woods
 era: [classic]
 level: 130-200
 items: [165479, 165478, 165480, 165482, 165481, 165477, 165485, 165475, 165486, 165483, 165476, 165484]

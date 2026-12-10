@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: The only ottou camp, in the north of Belial Forest.
+parent: belial-forest
 era: [classic]
 level: 135
 related: [dyna-camps]

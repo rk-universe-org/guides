@@ -1,0 +1,17 @@
+---
+type: location
+category: outdoor
+description: A high-level forest on Rubi-Ka's eastern edge, with dynabosses from level 135 to 210.
+era: [classic]
+related: [dyna-camps]
+---
+
+# Belial Forest
+
+This forest is for high levels, and has no normal Grid exit:
+
+- **Clan:** take the whompah from Broken Shores or Varmint Woods to the town of Wine, in the northeast.
+- **Fixers:** the Fixer Grid has exits in the northwest, the centre and the southeast.
+- **On foot:** come from Deep Artery Valley in the north or Southern Artery Valley in the northwest.
+
+[Dynabosses](/guides/gameplay/dyna-camps) here run from level 135 to 210.

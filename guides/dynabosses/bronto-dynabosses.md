@@ -1,6 +1,7 @@
 ---
 type: dynaboss
 description: The Young Bronto camp at the oasis in Newland Desert.
+parent: newland-desert
 era: [classic]
 level: 30
 related: [dyna-camps]
