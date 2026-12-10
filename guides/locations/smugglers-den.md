@@ -62,9 +62,8 @@ when they're attacked, and he reflects so much damage that he's very hard to kil
 - **Grafts**: the Den Smuggler Broker, at 48 x 182, sells a small choice of grafts, devices that
   cast a nano for you. He leaves after 20 minutes and is back 20 minutes later with a different
   choice.
-- **Robin Raag**, in the room behind Ash, has a job for Nano-Technicians: bring him the
-  {{item:165471}} from a clone of Jack "The Leg-chopper" in Varmint Woods. He pays with the
-  {{item:165483}}, a ring for level 130 and up.
+- **Robin Raag**, in the room behind Ash, gives Nano-Technicians their ring from
+  [Jack's rings](/guides/quests/jacks-rings): the {{item:165483}}, for level 130 and up.
 
 ![Ash Andersen](images/smugglers-den/ash_andersen.jpg)
 ![Robin Raag](images/smugglers-den/robin_raag.jpg)
