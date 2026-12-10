@@ -1,5 +1,6 @@
 ---
 type: encounter
+mobs: [150]
 description: A weaver boss in the Steppe of Despair, Nascence Wilds.
 parent: nascence-wilds
 era: [shadowlands]

@@ -1,5 +1,6 @@
 ---
 type: encounter
+mobs: [122]
 description: An imp boss in Frontier Cauldron, Nascence Frontier, and a datadisc target.
 parent: nascence-frontier
 era: [shadowlands]

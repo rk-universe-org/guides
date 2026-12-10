@@ -1,5 +1,6 @@
 ---
 type: encounter
+mobs: [126]
 description: A named Malah boss in The Core, Nascence Swamps.
 parent: nascence-swamps
 era: [shadowlands]

@@ -1,5 +1,6 @@
 ---
 type: encounter
+mobs: [138]
 description: The strongest of Jobe Research's training-ground bosses.
 parent: jobe-research
 era: [shadowlands]

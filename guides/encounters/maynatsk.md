@@ -1,5 +1,6 @@
 ---
 type: encounter
+mobs: [128]
 description: A spinetooth boss in The Core, Nascence Swamps.
 parent: nascence-swamps
 era: [shadowlands]

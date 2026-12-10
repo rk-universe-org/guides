@@ -1,5 +1,6 @@
 ---
 type: encounter
+mobs: [144]
 description: A boss of Frontier Outskirts in Nascence Frontier.
 parent: nascence-frontier
 era: [shadowlands]

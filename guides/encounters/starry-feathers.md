@@ -1,5 +1,6 @@
 ---
 type: encounter
+mobs: [135]
 description: A boss of Papageno's Paradise in Nascence Frontier.
 parent: nascence-frontier
 era: [shadowlands]

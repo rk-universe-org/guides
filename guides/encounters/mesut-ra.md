@@ -1,5 +1,6 @@
 ---
 type: encounter
+mobs: [129]
 description: A named croaker in Two Mountains, wanted on one of Avatar Urga-Pi Thrak's datadiscs.
 parent: nascence-wilds
 era: [shadowlands]

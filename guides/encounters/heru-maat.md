@@ -1,5 +1,6 @@
 ---
 type: encounter
+mobs: [146]
 description: A named boss in Nascence Wilds.
 parent: nascence-wilds
 era: [shadowlands]

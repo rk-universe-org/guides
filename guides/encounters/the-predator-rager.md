@@ -1,5 +1,6 @@
 ---
 type: encounter
+mobs: [131]
 description: A predator leader in Jobe Research, one of the training grounds' bosses.
 parent: jobe-research
 era: [shadowlands]

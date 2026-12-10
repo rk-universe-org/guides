@@ -1,5 +1,6 @@
 ---
 type: encounter
+mobs: [134]
 description: A leet leader in Jobe Research, one of the training grounds' bosses.
 parent: jobe-research
 era: [shadowlands]

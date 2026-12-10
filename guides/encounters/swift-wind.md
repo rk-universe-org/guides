@@ -1,5 +1,6 @@
 ---
 type: encounter
+mobs: [136]
 description: The silvertail boss of Frontier Bridge in Nascence Frontier.
 parent: nascence-frontier
 era: [shadowlands]
