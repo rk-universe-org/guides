@@ -1,7 +1,7 @@
 ---
-type: encounter
+type: mob
 description: Team hunting at about level 50, at Two Mountains for clan and The Core for omni.
-parent: nascence
+found_in: [nascence-wilds, nascence-swamps]
 era: [shadowlands]
 level: 50
 related: [heckler-of-evolution]

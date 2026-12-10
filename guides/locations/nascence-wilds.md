@@ -30,7 +30,7 @@ Garden of Aban, the nearest exits are Nascence Wilds and Two Mountains.
 ## Two Mountains
 
 Clan characters come here at about level 50 for the
-[Hecklers](/guides/encounters/nascence-hecklers). Croakers of Night gather on
+[Hecklers](/guides/mobs/nascence-hecklers). Croakers of Night gather on
 the way.
 
 ## Other spots

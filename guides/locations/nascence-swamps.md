@@ -27,7 +27,7 @@ exit is Misty Dreams Border.
 ## The Core
 
 Malah-Anas crowd The Core. Omni characters come here at about level 50 to fight the
-[Hecklers](/guides/encounters/nascence-hecklers), and the entrance to a static dungeon is at 1855 x 898.
+[Hecklers](/guides/mobs/nascence-hecklers), and the entrance to a static dungeon is at 1855 x 898.
 
 ## Misty Dreams Border
 

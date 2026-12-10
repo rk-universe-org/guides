@@ -11,7 +11,7 @@ docs/                  installing, connecting, how Project Rubi-Ka differs from 
   toc.yaml             the docs' navigation and page order
   index.md             the docs' front page
 guides/                game guides, one topic per page
-  toc.yaml             the guides' navigation and page order
+  toc.yaml             names the front page; the menu comes from front matter
   index.md             the guides' front page
   <type>/<slug>.md     one guide, filed by type (locations/, quests/, professions/, ...)
   <type>/images/<slug>/  that guide's screenshots and maps
@@ -22,10 +22,11 @@ without `.md`.
 
 ## Writing pages
 
-- One Markdown file per page, one topic per page: a quest line, a quest, an encounter or a
+- One Markdown file per page, one topic per page: a quest line, a quest, an enemy or a
   location each get their own page. A location page is a hub: a short overview and the
   links the site builds from front matter, not the content of its quests.
-- Add every page to its folder's `toc.yaml`, or it won't appear in the navigation.
+- Add every docs page to `docs/toc.yaml`, or it won't appear in the navigation. The guides'
+  menu is built from their front matter.
 - Link to pages in the other folder with site URLs (`/docs/...`, `/guides/...`).
 - The site shows an "Edit this page" link to the page's file here.
 - Write guides from game facts in your own words. Don't copy text from other sites.
@@ -58,13 +59,14 @@ era: [shadowlands]
 
 | Field | Used by | Value |
 | --- | --- | --- |
-| `type` | all | `profession`, `build`, `location`, `encounter`, `questline`, `quest`, `tradeskill`, `gameplay`, `mission` or `holiday`. Key quests are quest lines. |
+| `type` | all | `profession`, `build`, `location`, `mob`, `dynaboss`, `encounter`, `raidboss`, `questline`, `quest`, `tradeskill`, `gameplay`, `mission` or `holiday`. Key quests are quest lines. The enemy types are explained below. |
 | `title` | all | Optional; the first heading is used without it. |
 | `description`, `level`, `faction`, `patch` | all | Card fields. |
 | `prk_unsupported` | all | `true` shows a "Not available on Project Rubi-Ka yet" notice. |
 | `era` | all | List of tags: `classic`, `notum-wars`, `shadowlands`, `alien-invasion`, `lost-eden`, `legacy-of-xan`. |
 | `professions` | all | List of profession slugs the guide is for. |
-| `parent` | locations, encounters, quests, quest lines | Slug of the location containing it. Locations form a tree this way; files stay flat in `guides/locations/`, so moving a location never changes its URL. |
+| `parent` | locations, enemies, quests, quest lines | Slug of the location containing it. Locations form a tree this way; files stay flat in `guides/locations/`, so moving a location never changes its URL. |
+| `found_in` | enemies | List of location slugs, for an enemy found in several places. Each of those pages lists it. Use `parent` for one place. |
 | `category` | locations | `outdoor`, `garden` (sanctuaries too), `dungeon`, `city`, `building` (inside a city) or `shop`. It picks the menu's submenu. Without it a location takes its parent's, so every location at the top of the tree needs one. |
 | `group` | all but locations | Slug of the guide this one sits under in the menu, such as `named-leets`. Both have the same type, and a group can't be inside another. |
 | `instanced` | locations | `true` for instanced dungeons. |
@@ -73,12 +75,21 @@ era: [shadowlands]
 | `profession` | builds | Slug of the profession hub. |
 | `skill_priorities` | professions, builds | Ordered skill names for the in-game skill priority list. |
 | `bands` | builds | Level bands, see below. |
-| `mobs` | encounters | Mob ids the encounter covers. |
-| `items` | all | Notable item aoids. On a location, encounter, quest, quest line, mission or tradeskill, list only items the guide tells you how to get or make: their item pages link back to it under "Where to get it". Leave out ingredients that another guide covers. |
+| `mobs` | enemies | Mob ids the guide covers. |
+| `items` | all | Notable item aoids. On a location, enemy, quest, quest line, mission or tradeskill, list only items the guide tells you how to get or make: their item pages link back to it under "Where to get it". Leave out ingredients that another guide covers. |
 | `sells` | locations | Aoids of the items a shop on that page sells; the item and nano pages link back to it. |
 | `related` | all | Slugs of other guides to link, where the rules above don't link them. |
 
 A guide's slug is its file name without `.md`, and slugs are unique across all guides.
+
+Enemies have four types, each a submenu of Enemies:
+
+| Type | Folder | One page covers |
+| --- | --- | --- |
+| `mob` | `guides/mobs/` | A kind of ordinary creature. |
+| `dynaboss` | `guides/dynabosses/` | A creature family's dynabosses: unnamed outdoor bosses that come back in the same place. List every camp in a table. |
+| `encounter` | `guides/encounters/` | One named enemy, dungeon bosses included. |
+| `raidboss` | `guides/raidbosses/` | One boss that you gather a raid for: a full team or several. |
 
 A build's `bands` list runs from low to high levels without overlapping:
 
