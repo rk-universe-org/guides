@@ -13,7 +13,8 @@ They look like any other leet, but they attack on sight whatever your level, and
 health than one should. Most are below level 15. At a very low level, bring a friend.
 
 Each of the six drops the same item every time. All of them can be traded, so they make good
-small upgrades for a new character, or presents for one.
+small upgrades for a new character, or presents for one. Four
+[named reets](/guides/encounters/named-reets) in the same areas work the same way.
 
 ## Finding one
 
