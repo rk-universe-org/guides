@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The omni general shops on Rubi-Ka, in Basic, Advanced and Superior (Superb) grades.
 era: [classic]
 faction: Omni

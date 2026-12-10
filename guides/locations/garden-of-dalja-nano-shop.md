@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in the Garden of Dalja, Adonis.
 parent: garden-of-dalja
 era: [shadowlands]

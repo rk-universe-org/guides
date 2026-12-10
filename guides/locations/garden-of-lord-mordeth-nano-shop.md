@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in the Garden of Lord Mordeth, Inferno.
 parent: garden-of-lord-mordeth
 era: [shadowlands]

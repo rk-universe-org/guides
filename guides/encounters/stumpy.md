@@ -1,5 +1,6 @@
 ---
 type: encounter
+group: named-leets
 description: A named leet in Greater Omni Forest who always drops the Blue Baby Bronto Boots, with 15 Brawl.
 era: [classic]
 items: [152794]

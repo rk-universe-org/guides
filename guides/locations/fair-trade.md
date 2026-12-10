@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The neutral shop chain on Rubi-Ka that any faction can use, from QL 1 up to 300.
 era: [classic]
 ---

@@ -1,5 +1,6 @@
 ---
 type: location
+category: garden
 description: The Unredeemed sanctuary of Penumbra.
 parent: penumbra
 era: [shadowlands]

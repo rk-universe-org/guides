@@ -1,5 +1,6 @@
 ---
 type: encounter
+group: named-leets
 description: A named leet in the west of Tir County who always drops the Whistle-box, a shoulder item.
 era: [classic]
 items: [152415]

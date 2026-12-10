@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in the Garden of Shere, Elysium.
 parent: garden-of-shere
 era: [shadowlands]

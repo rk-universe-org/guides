@@ -1,5 +1,6 @@
 ---
 type: location
+category: dungeon
 description: The mission dungeons where Ergo's ring quest sends you after Baby Molok Oil.
 parent: nascence
 era: [shadowlands]

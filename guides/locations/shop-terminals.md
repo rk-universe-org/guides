@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The vending terminals inside Rubi-Ka's general shops, and what each one sells.
 era: [classic]
 related: [fair-trade, clan-shops, omni-shops]

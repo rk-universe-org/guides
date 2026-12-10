@@ -1,5 +1,6 @@
 ---
 type: encounter
+group: named-reets
 description: A named reet in Greater Omni Forest who always drops the Metallic Hoop, a head item for bow users.
 era: [classic]
 items: [152796]

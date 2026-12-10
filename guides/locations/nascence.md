@@ -1,5 +1,6 @@
 ---
 type: location
+category: outdoor
 description: The first Shadowlands zone past Jobe, from fresh starters up to about level 60.
 era: [shadowlands]
 level: 1-60

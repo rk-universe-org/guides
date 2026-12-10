@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in Cama's Sanctuary, Penumbra.
 parent: camas-sanctuary
 era: [shadowlands]

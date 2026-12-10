@@ -1,5 +1,6 @@
 ---
 type: location
+category: garden
 description: The Redeemed garden of Scheol.
 parent: scheol
 era: [shadowlands]

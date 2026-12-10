@@ -1,5 +1,6 @@
 ---
 type: encounter
+group: named-reets
 description: A named reet west of Tir who always drops the Candy Cord, a ring for pistol users.
 era: [classic]
 items: [151745]

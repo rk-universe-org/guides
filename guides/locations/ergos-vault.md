@@ -1,5 +1,6 @@
 ---
 type: location
+category: dungeon
 description: The trial dungeon behind Ergo, where the Nascence Menace waits.
 parent: nascence
 era: [shadowlands]

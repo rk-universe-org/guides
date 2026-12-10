@@ -1,5 +1,6 @@
 ---
 type: location
+category: garden
 description: The Unredeemed garden of Elysium.
 parent: elysium
 era: [shadowlands]

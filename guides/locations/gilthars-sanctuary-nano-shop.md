@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in Gilthar's Sanctuary, Adonis.
 parent: gilthars-sanctuary
 era: [shadowlands]

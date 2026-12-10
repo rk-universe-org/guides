@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in Lord Mordeth's Sanctuary, Inferno.
 parent: lord-mordeths-sanctuary
 era: [shadowlands]

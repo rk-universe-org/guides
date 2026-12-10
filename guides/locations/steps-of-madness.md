@@ -1,5 +1,6 @@
 ---
 type: location
+category: dungeon
 description: A nightmare dungeon in Omni Forest for teams of level 30 and up, home of Neleb the Deranged and his battlerod.
 era: [classic]
 level: 30-50

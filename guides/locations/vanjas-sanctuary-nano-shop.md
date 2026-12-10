@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in Vanja's Sanctuary, Penumbra.
 parent: vanjas-sanctuary
 era: [shadowlands]

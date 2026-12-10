@@ -1,5 +1,6 @@
 ---
 type: location
+category: garden
 description: The Redeemed sanctuary of Elysium.
 parent: elysium
 era: [shadowlands]

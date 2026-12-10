@@ -1,5 +1,6 @@
 ---
 type: location
+category: dungeon
 description: Rubi-Ka's dungeon for levels 5 to 25, from muggers in the upper halls to Abmouth Supremus in the sewers.
 era: [classic]
 level: 5-25

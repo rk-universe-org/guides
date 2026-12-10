@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The clan general shops on Rubi-Ka, run by the Vanguards, in Basic, Advanced and Superior grades.
 era: [classic]
 faction: Clan

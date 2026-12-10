@@ -1,5 +1,6 @@
 ---
 type: location
+category: dungeon
 description: A rogue Omni-Tek laboratory under The Longest Road for levels 40 to 100, also called Biomare or Foreman's.
 era: [classic]
 level: 40-100

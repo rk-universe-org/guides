@@ -1,5 +1,6 @@
 ---
 type: location
+category: dungeon
 description: A static dungeon under The Core, with Havaris waiting at the bottom.
 parent: nascence-swamps
 era: [shadowlands]

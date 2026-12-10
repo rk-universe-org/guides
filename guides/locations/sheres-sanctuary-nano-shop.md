@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in Shere's Sanctuary, Elysium.
 parent: sheres-sanctuary
 era: [shadowlands]

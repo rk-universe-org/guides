@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in the Garden of Roch, Scheol.
 parent: garden-of-roch
 era: [shadowlands]

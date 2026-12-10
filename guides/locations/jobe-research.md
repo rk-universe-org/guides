@@ -1,5 +1,6 @@
 ---
 type: location
+category: outdoor
 description: The training grounds where Shadowlands characters begin, open until level 50.
 parent: jobe
 era: [shadowlands]

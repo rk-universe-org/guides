@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in the Garden of Cama, Penumbra.
 parent: garden-of-cama
 era: [shadowlands]

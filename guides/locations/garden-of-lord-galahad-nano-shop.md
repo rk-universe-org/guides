@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in the Garden of Lord Galahad, Inferno.
 parent: garden-of-lord-galahad
 era: [shadowlands]

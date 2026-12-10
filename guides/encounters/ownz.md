@@ -1,5 +1,6 @@
 ---
 type: encounter
+group: named-leets
 description: A white leet outside Tir who always drops the Capsule of Thin Blood, a wrist item.
 era: [classic]
 items: [151743]

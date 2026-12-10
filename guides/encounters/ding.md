@@ -1,5 +1,6 @@
 ---
 type: encounter
+group: named-leets
 description: A named leet in Tir County who always drops the Counterfeit Omni Epaulet, a shoulder item for clan characters.
 era: [classic]
 items: [152413]

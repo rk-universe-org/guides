@@ -1,5 +1,6 @@
 ---
 type: location
+category: garden
 description: The Unredeemed garden of Pandemonium, open to every side without a key.
 parent: pandemonium
 era: [shadowlands]

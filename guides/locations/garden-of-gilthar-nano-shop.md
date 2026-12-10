@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in the Garden of Gilthar, Adonis.
 parent: garden-of-gilthar
 era: [shadowlands]

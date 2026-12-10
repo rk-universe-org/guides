@@ -1,5 +1,6 @@
 ---
 type: location
+category: outdoor
 description: The island where new characters start, with first quests, gear and a way to the mainland.
 era: [classic]
 level: 1-15

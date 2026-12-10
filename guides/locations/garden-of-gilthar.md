@@ -1,5 +1,6 @@
 ---
 type: location
+category: garden
 description: The Redeemed garden of Adonis.
 parent: adonis
 era: [shadowlands]

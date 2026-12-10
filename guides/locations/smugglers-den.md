@@ -1,5 +1,6 @@
 ---
 type: location
+category: dungeon
 description: A mantis hive and a smugglers' hideout under Southern Fouls Hills, for levels 90 and up, with the Mantis Queen at the far end.
 era: [classic]
 level: 90-200

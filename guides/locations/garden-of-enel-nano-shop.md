@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in the Garden of Enel, Elysium.
 parent: garden-of-enel
 era: [shadowlands]

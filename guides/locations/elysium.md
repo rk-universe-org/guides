@@ -1,5 +1,6 @@
 ---
 type: location
+category: outdoor
 description: The second Shadowlands zone, reached through Ergo's portal in Nascence.
 era: [shadowlands]
 ---

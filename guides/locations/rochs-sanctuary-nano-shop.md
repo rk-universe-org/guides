@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in Roch's Sanctuary, Scheol.
 parent: rochs-sanctuary
 era: [shadowlands]

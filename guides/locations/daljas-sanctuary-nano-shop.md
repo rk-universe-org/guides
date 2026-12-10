@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in Dalja's Sanctuary, Adonis.
 parent: daljas-sanctuary
 era: [shadowlands]

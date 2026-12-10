@@ -1,5 +1,6 @@
 ---
 type: location
+category: outdoor
 description: The sixth Shadowlands zone, after Penumbra.
 era: [shadowlands]
 ---

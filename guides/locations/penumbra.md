@@ -1,5 +1,6 @@
 ---
 type: location
+category: outdoor
 description: The fifth Shadowlands zone, after Adonis.
 era: [shadowlands]
 ---

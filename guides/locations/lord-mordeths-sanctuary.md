@@ -1,5 +1,6 @@
 ---
 type: location
+category: garden
 description: The Unredeemed sanctuary of Inferno.
 parent: inferno
 era: [shadowlands]

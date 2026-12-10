@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in Ocra's Sanctuary, Scheol.
 parent: ocras-sanctuary
 era: [shadowlands]

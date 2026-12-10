@@ -1,5 +1,6 @@
 ---
 type: location
+category: city
 description: The floating city of the scientists, and the way into the Shadowlands.
 era: [shadowlands]
 ---

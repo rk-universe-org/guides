@@ -1,5 +1,6 @@
 ---
 type: location
+category: shop
 description: The nano crystals for sale in Enel's Sanctuary, Elysium.
 parent: enels-sanctuary
 era: [shadowlands]

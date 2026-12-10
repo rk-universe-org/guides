@@ -1,5 +1,6 @@
 ---
 type: location
+category: garden
 description: The Redeemed garden of Nascence, with a save point and exits across the zone.
 parent: nascence
 era: [shadowlands]
