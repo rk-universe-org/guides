@@ -72,7 +72,7 @@ era: [shadowlands]
 | `skill_priorities` | professions, builds | Ordered skill names for the in-game skill priority list. |
 | `bands` | builds | Level bands, see below. |
 | `mobs` | encounters | Mob ids the encounter covers. |
-| `items` | all | Notable item aoids. |
+| `items` | all | Notable item aoids. On a location, encounter, quest, quest line, mission or tradeskill, list only items the guide tells you how to get or make: their item pages link back to it under "Where to get it". Leave out ingredients that another guide covers. |
 | `sells` | locations | Aoids of the items a shop on that page sells; the item and nano pages link back to it. |
 | `related` | all | Slugs of other guides to link, where the rules above don't link them. |
 

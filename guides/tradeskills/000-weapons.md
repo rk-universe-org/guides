@@ -2,7 +2,7 @@
 type: tradeskill
 description: Turn Weapon Data Fragments into -000 weapons and upgrade kits at the terminals in ICC HQ, then build them up yourself.
 era: [classic]
-items: [500000, 272288, 272296, 272308, 272310, 272312]
+items: [272288, 272296, 272308, 272310, 272312]
 related: [condemned-subway]
 ---
 

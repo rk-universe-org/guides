@@ -2,7 +2,7 @@
 type: tradeskill
 description: Strengthen the Queen Blade and the Mantis Scissors from the Smuggler's Den with a Diamond-Matrix Mesh.
 era: [classic]
-items: [202266, 157761, 202264, 157760, 202265]
+items: [202264, 202265, 202266]
 related: [smugglers-den, den-mantis-queen]
 ---
 

@@ -2,7 +2,7 @@
 type: tradeskill
 description: Turn five Nightmare Ethers into an upgrade for Neleb's battlerod, robe or ring, with no tradeskills needed.
 era: [classic]
-items: [274955, 274956, 274957, 274970, 274958, 274879, 274959, 274960, 274961, 152026, 151895, 151896]
+items: [274955, 274956, 274957, 274970]
 related: [steps-of-madness, neleb-the-deranged]
 ---
 
