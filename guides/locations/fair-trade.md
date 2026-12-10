@@ -3,12 +3,77 @@ type: location
 category: shop
 description: The neutral shop chain on Rubi-Ka that any faction can use, from QL 1 up to 300.
 era: [classic]
+sellers:
+  - {terminal: armour-terminal}
+  - {terminal: attacks-terminal}
+  - {terminal: augmentations-terminal}
+  - {terminal: bookstore-terminal}
+  - {terminal: clothes-terminal}
+  - {terminal: containers-terminal, grades: [advanced]}
+  - {terminal: devices-terminal}
+  - {terminal: implants-terminal}
+  - {terminal: maps-terminal}
+  - {terminal: medical-supplies-terminal}
+  - {terminal: tools-terminal}
+  - {terminal: weapons-terminal}
+  - {terminal: adventurer-implants-terminal, grades: [basic]}
+  - {terminal: agent-implants-terminal, grades: [basic]}
+  - {terminal: bureaucrat-implants-terminal, grades: [basic]}
+  - {terminal: doctor-implants-terminal, grades: [basic]}
+  - {terminal: enforcer-implants-terminal, grades: [basic]}
+  - {terminal: engineer-implants-terminal, grades: [basic]}
+  - {terminal: fixer-implants-terminal, grades: [basic]}
+  - {terminal: keeper-implants-terminal, grades: [basic]}
+  - {terminal: martial-artist-implants-terminal, grades: [basic]}
+  - {terminal: meta-physicist-implants-terminal, grades: [basic]}
+  - {terminal: nano-technician-implants-terminal, grades: [basic]}
+  - {terminal: soldier-implants-terminal, grades: [basic]}
+  - {terminal: trader-implants-terminal, grades: [basic]}
+  - {terminal: armour-and-clothing-components-terminal}
+  - {terminal: bright-nano-clusters-terminal}
+  - {terminal: faded-nano-clusters-terminal}
+  - {terminal: general-components-terminal}
+  - {terminal: general-recipes-terminal}
+  - {terminal: general-tools-and-bases-terminal}
+  - {terminal: mechanical-and-electrical-engineering-components-terminal}
+  - {terminal: melee-weapon-components-terminal}
+  - {terminal: melee-weapon-construction-kits-terminal}
+  - {terminal: melee-weapon-recipes-terminal}
+  - {terminal: nano-crystal-components-terminal}
+  - {terminal: pharmacy-and-chemistry-components-terminal}
+  - {terminal: pharmacy-and-chemistry-tools-and-bases-terminal}
+  - {terminal: ranged-weapon-components-terminal}
+  - {terminal: ranged-weapon-construction-kits-terminal}
+  - {terminal: ranged-weapon-recipes-terminal}
+  - {terminal: shining-nano-clusters-terminal}
+  - {terminal: tools-for-electrical-and-mechanical-engineering-terminal}
+  - {terminal: adventurer-crystals-terminal}
+  - {terminal: agent-crystals-terminal}
+  - {terminal: bureaucrat-crystals-terminal}
+  - {terminal: doctor-crystals-terminal}
+  - {terminal: enforcer-crystals-terminal}
+  - {terminal: engineer-crystals-terminal}
+  - {terminal: fixer-crystals-terminal}
+  - {terminal: general-crystals-terminal}
+  - {terminal: martial-artist-crystals-terminal}
+  - {terminal: meta-physicist-crystals-terminal}
+  - {terminal: nano-technician-crystals-terminal}
+  - {terminal: soldier-crystals-terminal}
+  - {terminal: trader-crystals-terminal}
 ---
 
 # Fair Trade shops
 
 Fair Trade is the neutral shop chain on Rubi-Ka. Clan, omni and neutral characters can all
 buy and sell here, and the stock runs from QL 1 all the way to QL 300.
+
+## Grades
+
+Neutral shops come in two grades:
+
+- **Basic:** the Basic terminals, with ready-made implants but no containers.
+- **Advanced:** the Advanced terminals and most of the Superior ones in one shop, so there
+  is no separate Superior shop. Nano crystals stop at Advanced.
 
 ## Where to find one
 

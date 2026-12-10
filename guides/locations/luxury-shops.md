@@ -4,6 +4,12 @@ category: shop
 description: The Luxury Supplies and Finest Edition shops, for vehicles, furniture and the Trader shop.
 era: [classic]
 related: [shopping, shop-terminals]
+sellers:
+  - {terminal: cars-terminal}
+  - {terminal: computers-terminal}
+  - {terminal: furniture-terminal}
+  - {terminal: toys-and-curiosities-terminal, at: only in Luxury Supplies and neutral ones}
+  - {terminal: trader-shop, at: only in Finest Edition and neutral ones}
 ---
 
 # Luxury Supplies and Finest Edition shops

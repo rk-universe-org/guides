@@ -4,6 +4,23 @@ description: The upper level of ICC Shuttleport, with the Teleport Tower, shops,
 parent: icc-shuttleport
 era: [classic]
 level: 1-15
+sellers:
+  - name: Antonio Stacklund
+    at: 933 x 873
+    goods: Weapons, Newcomer's Armor and his Adaptation Factory
+    sells: [248306, 248269, 248271, 248273, 248275, 248277]
+  - name: Clan Equipment Vendor
+    at: near Antonio Stacklund
+    goods: Equipment for clan characters only
+    sells: [248309, 248362]
+  - name: Omni-Tek Equipment Vendor
+    at: near Antonio Stacklund
+    goods: Equipment for omni characters only
+    sells: [248311, 130591, 131278, 248376, 248361, 248377]
+  - name: Newcomer's Nano Programs
+    at: a terminal by the Teleport Tower
+    goods: A container of starter nano programs for each profession
+    sells: [248255, 248256, 248257, 248258, 248259, 248260, 248261, 248262, 248263, 248264, 248265, 248266]
 ---
 
 # The Terminal (ICC Shuttleport)

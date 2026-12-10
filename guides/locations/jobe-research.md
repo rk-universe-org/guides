@@ -1,6 +1,10 @@
 ---
 type: location
 category: outdoor
+sellers:
+  - {name: Sdari Divine, at: by the entrance, goods: Medical supplies}
+  - {name: Taisha Grebel, at: by the entrance, goods: Weapons and ammunition}
+  - {name: Gilitrutt Amacione, at: the Last Inn by the entrance, goods: Drinks}
 description: The training grounds where Shadowlands characters begin, open until level 50.
 parent: jobe
 era: [shadowlands]
@@ -41,11 +45,8 @@ You don't have to be a Shadowlands starter to visit:
 
 ## Traders by the entrance
 
-| Trader | Sells |
-| --- | --- |
-| Sdari Divine | Medical supplies |
-| Taisha Grebel | Weapons and ammunition |
-| Gilitrutt Amacione, at the Last Inn | Drinks |
+Stock up on medical supplies, ammunition and drinks here before you head out. The Sellers table
+below says who has what.
 
 ![Sdari Divine](images/jobe-research/sdari_divine.jpg)
 ![Taisha Grebel](images/jobe-research/taisha_grebel.jpg)

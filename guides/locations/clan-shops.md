@@ -4,6 +4,63 @@ category: shop
 description: The clan general shops on Rubi-Ka, run by the Vanguards, in Basic, Advanced and Superior grades.
 era: [classic]
 faction: Clan
+sellers:
+  - {terminal: armour-terminal}
+  - {terminal: attacks-terminal}
+  - {terminal: augmentations-terminal}
+  - {terminal: bookstore-terminal}
+  - {terminal: clothes-terminal}
+  - {terminal: containers-terminal, grades: [advanced, superior]}
+  - {terminal: devices-terminal}
+  - {terminal: implants-terminal}
+  - {terminal: maps-terminal}
+  - {terminal: medical-supplies-terminal}
+  - {terminal: tools-terminal}
+  - {terminal: weapons-terminal}
+  - {terminal: adventurer-implants-terminal, grades: [basic]}
+  - {terminal: agent-implants-terminal, grades: [basic]}
+  - {terminal: bureaucrat-implants-terminal, grades: [basic]}
+  - {terminal: doctor-implants-terminal, grades: [basic]}
+  - {terminal: enforcer-implants-terminal, grades: [basic]}
+  - {terminal: engineer-implants-terminal, grades: [basic]}
+  - {terminal: fixer-implants-terminal, grades: [basic]}
+  - {terminal: keeper-implants-terminal, grades: [basic]}
+  - {terminal: martial-artist-implants-terminal, grades: [basic]}
+  - {terminal: meta-physicist-implants-terminal, grades: [basic]}
+  - {terminal: nano-technician-implants-terminal, grades: [basic]}
+  - {terminal: soldier-implants-terminal, grades: [basic]}
+  - {terminal: trader-implants-terminal, grades: [basic]}
+  - {terminal: armour-and-clothing-components-terminal}
+  - {terminal: bright-nano-clusters-terminal}
+  - {terminal: faded-nano-clusters-terminal}
+  - {terminal: general-components-terminal}
+  - {terminal: general-recipes-terminal}
+  - {terminal: general-tools-and-bases-terminal}
+  - {terminal: mechanical-and-electrical-engineering-components-terminal}
+  - {terminal: melee-weapon-components-terminal}
+  - {terminal: melee-weapon-construction-kits-terminal}
+  - {terminal: melee-weapon-recipes-terminal}
+  - {terminal: nano-crystal-components-terminal}
+  - {terminal: pharmacy-and-chemistry-components-terminal}
+  - {terminal: pharmacy-and-chemistry-tools-and-bases-terminal}
+  - {terminal: ranged-weapon-components-terminal}
+  - {terminal: ranged-weapon-construction-kits-terminal}
+  - {terminal: ranged-weapon-recipes-terminal}
+  - {terminal: shining-nano-clusters-terminal}
+  - {terminal: tools-for-electrical-and-mechanical-engineering-terminal}
+  - {terminal: adventurer-crystals-terminal}
+  - {terminal: agent-crystals-terminal}
+  - {terminal: bureaucrat-crystals-terminal}
+  - {terminal: doctor-crystals-terminal}
+  - {terminal: enforcer-crystals-terminal}
+  - {terminal: engineer-crystals-terminal}
+  - {terminal: fixer-crystals-terminal}
+  - {terminal: general-crystals-terminal}
+  - {terminal: martial-artist-crystals-terminal}
+  - {terminal: meta-physicist-crystals-terminal}
+  - {terminal: nano-technician-crystals-terminal}
+  - {terminal: soldier-crystals-terminal}
+  - {terminal: trader-crystals-terminal}
 ---
 
 # Clan shops
@@ -28,7 +85,7 @@ containers. Each shop's [terminals](/guides/locations/shop-terminals) have their
 ## Layout
 
 A Basic shop is a central room with vendor machines for armour, weapons, implants, medical
-supplies, containers and maps, plus side rooms with signs over the doors: a Trade
+supplies and maps, plus side rooms with signs over the doors: a Trade
 Department for tradeskill goods, a Nano Department for each profession's crystals and an
 Implants Department with ready-made implants for new characters. Advanced and Superior
 shops use the older layout without the implant room.
