@@ -15,7 +15,6 @@ buy and sell here, and the stock runs from QL 1 all the way to QL 300.
 - **Newland Desert:** at Stolt's Trading Outpost, with Advanced and Superior vendors.
 - **Tir:** the general shop in the city centre.
 - **Clondyke:** the omni shop by the southern town carries the Fair Trade sign.
-- **ICC headquarters:** north-west of the Holo Deck, next to the Bronto Burger stand.
 
 ## Inside
 
