@@ -1,7 +1,7 @@
 ---
 type: location
 description: The trade room terminal selling Faded nano clusters for implants.
-parent: shop-terminals
+parent: trade-room-terminals
 era: [classic]
 ---
 

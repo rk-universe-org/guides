@@ -13,6 +13,19 @@ The same terminals turn up in [clan shops](/guides/locations/clan-shops),
 [omni shops](/guides/locations/omni-shops) and [Fair Trade](/guides/locations/fair-trade),
 in a Basic, Advanced or Superior version to match the shop's grade.
 
+Each room of a shop has its own terminals:
+
+- [Main room](/guides/locations/main-room-terminals): armour, weapons, empty implants and
+  everyday supplies.
+- [Implant room](/guides/locations/implant-room-terminals): ready-made implants for each
+  profession, in Basic shops only.
+- [Trade room](/guides/locations/trade-room-terminals): tradeskill components, tools,
+  recipes and clusters.
+- [Nano room](/guides/locations/nano-room-terminals): nano crystals.
+
+The terminals for cars, computers, furniture and toys, and the Trader Shop, stand in the
+[luxury shops](/guides/locations/luxury-shops) instead.
+
 The trade room terminals serve every faction, so a neutral or a member of the other side
 can shop there too. The main room and nano room terminals come in a clan, an omni and a
 neutral version; the clan and omni nano crystal terminals only sell to their own side,

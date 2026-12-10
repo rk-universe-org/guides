@@ -1,7 +1,7 @@
 ---
 type: location
 description: The trade room terminal selling tools and bases for Pharmacy and Chemistry.
-parent: shop-terminals
+parent: trade-room-terminals
 era: [classic]
 ---
 

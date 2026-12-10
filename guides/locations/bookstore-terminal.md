@@ -1,7 +1,7 @@
 ---
 type: location
 description: The main room terminal selling office supplies, paper and other information kit.
-parent: shop-terminals
+parent: main-room-terminals
 era: [classic]
 ---
 

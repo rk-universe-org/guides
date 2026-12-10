@@ -1,7 +1,7 @@
 ---
 type: location
 description: The nano room terminal selling nano crystals any profession can use.
-parent: shop-terminals
+parent: nano-room-terminals
 era: [classic]
 sells: [223768, 27263, 209489, 27199, 26489, 26541, 26471, 26503, 223373, 287047, 223361, 223381, 215265, 223349, 223365, 287041, 227473, 227474, 227475, 227516, 227513, 227515]
 ---

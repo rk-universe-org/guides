@@ -1,7 +1,7 @@
 ---
 type: location
 description: The main room terminal selling armour, in a clan, omni and neutral version.
-parent: shop-terminals
+parent: main-room-terminals
 era: [classic]
 ---
 

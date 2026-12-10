@@ -1,7 +1,7 @@
 ---
 type: location
 description: The main room terminal selling containers, missing from Basic shops.
-parent: shop-terminals
+parent: main-room-terminals
 era: [classic]
 ---
 

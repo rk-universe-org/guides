@@ -1,7 +1,7 @@
 ---
 type: location
 description: The trade room terminal selling recipes for ranged weapons.
-parent: shop-terminals
+parent: trade-room-terminals
 era: [classic]
 ---
 

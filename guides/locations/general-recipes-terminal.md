@@ -1,7 +1,7 @@
 ---
 type: location
 description: The trade room terminal selling recipes for several tradeskills.
-parent: shop-terminals
+parent: trade-room-terminals
 era: [classic]
 ---
 

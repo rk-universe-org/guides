@@ -1,7 +1,7 @@
 ---
 type: location
 description: The shop terminal selling empty implants, ready for clusters.
-parent: shop-terminals
+parent: main-room-terminals
 era: [classic]
 ---
 

@@ -1,7 +1,7 @@
 ---
 type: location
 description: The trade room terminal selling general tradeskill tools and bases.
-parent: shop-terminals
+parent: trade-room-terminals
 era: [classic]
 ---
 

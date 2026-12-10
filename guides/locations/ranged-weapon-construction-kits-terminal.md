@@ -1,7 +1,7 @@
 ---
 type: location
 description: The trade room terminal selling ranged weapon construction kits.
-parent: shop-terminals
+parent: trade-room-terminals
 era: [classic]
 ---
 

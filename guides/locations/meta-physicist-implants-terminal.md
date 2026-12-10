@@ -1,7 +1,7 @@
 ---
 type: location
 description: The Basic shop terminal selling ready-made implants for Meta-Physicists.
-parent: shop-terminals
+parent: implant-room-terminals
 era: [classic]
 professions: [meta-physicist]
 ---

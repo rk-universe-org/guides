@@ -1,7 +1,7 @@
 ---
 type: location
 description: The trade room terminal selling components for building nano crystals.
-parent: shop-terminals
+parent: trade-room-terminals
 era: [classic]
 ---
 
