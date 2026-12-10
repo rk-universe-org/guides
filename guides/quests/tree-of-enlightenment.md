@@ -5,7 +5,7 @@ parent: temple-of-the-three-winds
 line: the-hermit
 step: 2
 era: [classic]
-items: [204720, 204721, 204722, 204723, 204724, 204725, 204730, 204607]
+items: [204720, 204721, 204722, 204723, 204724, 204725, 204726, 204727, 204728, 204729, 204730, 204607]
 ---
 
 # Tree of Enlightenment
@@ -23,9 +23,12 @@ The attack is for martial artists only, and needs the Dimach skill.
 1. Kill the named cultists in the
    [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds) that carry the sections
    (see the table). Section 2 only comes from Murial the Faithful.
-2. Combine the sections in order: section 1 with section 2, then add each next section.
-   With all six you have the
-   {{item:204730}}.
+2. Combine the sections in order:
+   - Section 1 and section 2 make {{item:204726 label="the incomplete book (sections 1 and 2)"}}.
+   - Add section 3: {{item:204727 label="the incomplete book (sections 1 to 3)"}}.
+   - Add section 4: {{item:204728 label="the incomplete book (sections 1 to 4)"}}.
+   - Add section 5: {{item:204729 label="the incomplete book (sections 1 to 5)"}}.
+   - Add section 6 to finish the {{item:204730}}.
 3. Take the complete book to the Hermit, who translates it into the attack.
 
 | Icon | Section | Dropped by |

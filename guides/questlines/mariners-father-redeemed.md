@@ -3,7 +3,7 @@ type: questline
 description: Seeker Aban Kald-Nuir's four chapters of The Mariner's Father, for Specialization 1.
 parent: nascence-swamps
 era: [shadowlands]
-items: [226262]
+items: [226252, 226253, 226254, 226255, 226260, 226261, 226262]
 related: [aban-kald-nuir-gloves, professor-dedlock-specialization-1, mariners-father-unredeemed]
 ---
 
@@ -23,8 +23,13 @@ fighters and one named Thrak follower. From the Garden of Aban, the Nascence Wil
 Mountains exits are the closest. A sphere map makes the named followers much easier to
 find.
 
-Each chapter combines with the ones before it, so you end up with a single book once you
-have all four.
+## Putting the book together
+
+Each chapter combines with the ones before it:
+
+1. Chapters 1 and 2 make {{item:226260}}.
+2. Add chapter 3 for {{item:226261}}.
+3. Add chapter 4 to finish {{item:226262}}.
 
 The Unredeemed side has the same book from
 [Avatar Urga-Pi Thrak](/guides/questlines/mariners-father-unredeemed), and

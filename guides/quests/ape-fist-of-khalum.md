@@ -5,7 +5,7 @@ parent: temple-of-the-three-winds
 line: the-hermit
 step: 1
 era: [classic]
-items: [204711, 204712, 204713, 204714, 204715, 204719, 204605]
+items: [204711, 204712, 204713, 204714, 204715, 204716, 204717, 204718, 204719, 204605]
 ---
 
 # Ape Fist of Khalum
@@ -23,9 +23,11 @@ The attack is for martial artists only.
 1. Kill the named cultists in the
    [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds) that carry the sections
    (see the table).
-2. Combine the sections in order: section 1 with section 2, then add each next section.
-   With all five you have the
-   {{item:204719}}.
+2. Combine the sections in order:
+   - Section 1 and section 2 make {{item:204716 label="the incomplete book (sections 1 and 2)"}}.
+   - Add section 3: {{item:204717 label="the incomplete book (sections 1 to 3)"}}.
+   - Add section 4: {{item:204718 label="the incomplete book (sections 1 to 4)"}}.
+   - Add section 5 to finish the {{item:204719}}.
 3. Take the complete book to the Hermit, who translates it into the attack.
 
 | Icon | Section | Dropped by |
