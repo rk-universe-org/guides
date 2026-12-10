@@ -23,8 +23,8 @@ take the stairs up to the outpost: keep to the lower level and follow it to the 
 
 He doesn't drop either of these every time. Both can be traded.
 
-- {{item:157222}}: goes into the Bureaucrats' coffee machines, the {{link:157340}} and the
-  {{link:157339}}.
+- {{item:157222}}: the first part of the Bureaucrats'
+  [coffee machines](/guides/tradeskills/coffee-machines).
 - {{item:123852}}: a pistol that adds 15 to Sense while you hold it, which makes it useful for
   putting on other gear. At QL 100 it needs Pistol and Full Auto 370, Burst 308, Ranged Energy 247
   and Fling Shot 206.
