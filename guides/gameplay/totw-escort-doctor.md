@@ -251,6 +251,8 @@ Psychic and 779 Treatment.
 
 Swap these in last, in this order, so the Treatment implants stay in as long as possible:
 
+<!-- markdownlint-disable MD029 -->
+
 24. {{item:110080 label="Right wrist"}}, QL 146: Pistol (shiny), Burst (bright), Fling Shot (faded). (779 Treatment, 297 Agility)
 25. {{item:109374 label="Left arm"}}, QL 163: Strength (bright), Matter Metamorphosis (faded). (779 Treatment, 365 Stamina)
 26. {{item:111480 label="Right hand"}}, QL 146: Martial Arts (shiny), Pistol (bright). (746 Treatment, 297 Agility)
@@ -259,6 +261,8 @@ Swap these in last, in this order, so the Treatment implants stay in as long as 
 29. {{item:110650 label="Waist"}}, QL 117: Biological Metamorphosis (faded). (737 Treatment, 238 Intelligence)
 30. {{item:105021 label="Head"}}, QL 138: Biological Metamorphosis (shiny). (659 Treatment, 297 Agility)
 31. Lock every implant slot.
+
+<!-- markdownlint-enable MD029 -->
 
 ## Weapon
 

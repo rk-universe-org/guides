@@ -242,6 +242,8 @@ Put on every armour piece in the table at the top now, while those numbers last:
 
 Swap these in next, in this order, so the Treatment implants stay in as long as possible:
 
+<!-- markdownlint-disable MD029 -->
+
 23. {{item:236098}}, QL 70. (784 Treatment, 329 Agility)
 24. {{item:107448 label="Right arm"}}, QL 130: SMG (shiny), Chemical AC (bright). (785 Treatment, 265 Sense)
 25. {{item:109374 label="Left arm"}}, QL 164: Strength (bright), Matter Metamorphosis (faded). (785 Treatment, 337 Stamina)
@@ -256,6 +258,8 @@ Swap these in next, in this order, so the Treatment implants stay in as long as 
 34. {{item:235568}}, QL 80. (701 Treatment, 298 Strength)
 35. {{item:106964 label="Head"}}, QL 130: Matter Metamorphosis (shiny), Ranged Init (bright), Sense (faded). (622 Treatment, 265 Intelligence)
 36. Lock every implant slot.
+
+<!-- markdownlint-enable MD029 -->
 
 ## Weapons
 
