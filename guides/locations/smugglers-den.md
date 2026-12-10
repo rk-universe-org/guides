@@ -99,7 +99,8 @@ Two more drops come from the Den Mantis Breeders in the Queen's cave:
 
 - {{item:157760}}: a blade for level 146 and up. It can be
   [upgraded](/guides/tradeskills/mantis-weapon-upgrades).
-- {{item:157947}}: an ingredient of the {{link:157955}}.
+- {{item:157947}}: the main part of the
+  [Virral Triumvirate Egg](/guides/tradeskills/virral-triumvirate-egg).
 
 ## Smuggler drops
 
