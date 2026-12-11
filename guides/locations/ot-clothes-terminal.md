@@ -4,15 +4,15 @@ description: The omni shops' main room terminal selling Omni-Tek uniforms and th
 parent: main-room-terminals
 era: [classic]
 related: [omni-shops, omni-med-suit]
-sells: [27379, 27369, 27364, 27374, 27387, 27383, 27380, 27370, 27366, 27375, 27385, 27372, 27381, 27378, 27368, 27362, 27376, 27371, 27384, 27386, 27377, 27367, 27363, 27373, 27382]
+sells: [31506, 31515, 27379, 27369, 27364, 27374, 27387, 27383, 27380, 27370, 27366, 27375, 27385, 27372, 27381, 27378, 27368, 27362, 27376, 27371, 27384, 27386, 27377, 27367, 27363, 27373, 27382]
 ---
 
 # OT Clothes terminal
 
 This main room terminal in the omni shops sells Omni-Tek's work clothes: the Executive,
-Grey and InternOp suits, plain black clothes, and the
-[Omni-Med Suit](/guides/gameplay/omni-med-suit), which adds Treatment and First Aid. Like
-other omni terminals, it only serves omni characters. Neutral shops have the
+Grey and InternOp suits, plain black clothes, the black and red Omni-Tek Commander Cloaks,
+and the [Omni-Med Suit](/guides/gameplay/omni-med-suit), which adds Treatment and First
+Aid. Like other omni terminals, it only serves omni characters. Neutral shops have the
 [Clothes terminal](/guides/locations/clothes-terminal) instead, and clan shops the
 [Clan Clothes terminal](/guides/locations/clan-clothes-terminal), each with different
 stock.
@@ -29,6 +29,8 @@ your skills. These pieces have been seen on the Basic terminal so far.
 
 | Item | Slot | QL |
 | --- | --- | --- |
+| {{item:31506}} | Back | 1 |
+| {{item:31515}} | Back | 1 |
 | {{item:27379}} | Body | 1 |
 | {{item:27369}} | Body | 1 |
 | {{item:27364}} | Body | 1 |
