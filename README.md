@@ -68,6 +68,7 @@ era: [shadowlands]
 | `parent` | locations, enemies, quests, quest lines | Slug of the location containing it. Locations form a tree this way; files stay flat in `guides/locations/`, so moving a location never changes its URL. |
 | `found_in` | enemies | List of location slugs, for an enemy found in several places. Each of those pages lists it. Use `parent` for one place. |
 | `category` | locations | `outdoor`, `garden` (sanctuaries too), `dungeon`, `city`, `building` (inside a city) or `shop`. It picks the menu's submenu. Without it a location takes its parent's, so every location at the top of the tree needs one. |
+| `category` | gameplay | `professions` (guides for one profession) or `gear` (getting or choosing equipment). It picks the menu's submenu. Without it the guide stays at the top of Gameplay. |
 | `group` | all but locations | Slug of the guide this one sits under in the menu, such as `named-leets`. Both have the same type, and a group can't be inside another. |
 | `instanced` | locations | `true` for instanced dungeons. |
 | `playfields` | locations | Playfield names, spelled as in TinkerTools' mob data, used to place mobs. |

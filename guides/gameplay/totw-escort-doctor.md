@@ -1,5 +1,6 @@
 ---
 type: gameplay
+category: professions
 description: Twink a level 60 Solitus doctor step by step into Miy's Tank armour, with heals strong enough to keep the team up while every heal pulls the creatures onto the doctor, to escort low levels through the Temple of the Three Winds.
 era: [classic, shadowlands, alien-invasion]
 level: 60

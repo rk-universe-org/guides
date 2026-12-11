@@ -1,5 +1,6 @@
 ---
 type: gameplay
+category: professions
 description: Twink a level 60 Nanomage fixer step by step into evade armour, a Mortiig Beamer and a Desert Reet, with a team heal over time and the Grid evade buff, to escort low levels through the Temple of the Three Winds.
 era: [classic, shadowlands, alien-invasion]
 level: 60

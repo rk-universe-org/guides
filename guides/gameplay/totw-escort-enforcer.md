@@ -1,5 +1,6 @@
 ---
 type: gameplay
+category: professions
 description: Twink a level 60 Atrox enforcer step by step into First Tier armour and Alien Tank Armor, to escort low levels through the Temple of the Three Winds.
 era: [classic, shadowlands, alien-invasion]
 level: 60

@@ -1,5 +1,6 @@
 ---
 type: gameplay
+category: professions
 description: Twink a level 25 Atrox enforcer step by step into Ofab and Miy's Tank armour with two Survival Axes of Genevra, to escort low levels through the Condemned Subway.
 era: [classic, shadowlands, alien-invasion]
 level: 25

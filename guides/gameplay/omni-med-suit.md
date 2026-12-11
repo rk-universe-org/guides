@@ -1,5 +1,6 @@
 ---
 type: gameplay
+category: gear
 description: Getting the Omni-Med Suit, the QL 1 clothing set that adds 78 Treatment and First Aid, as omni, clan or neutral.
 era: [classic]
 items: [27383, 27387, 27385, 27381, 27386, 27384, 27382]

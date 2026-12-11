@@ -1,5 +1,6 @@
 ---
 type: gameplay
+category: professions
 description: Twink a level 60 Solitus keeper step by step into First Tier armour and Alien Tank Armor, with the strongest team heal aura a level 60 can run, to escort low levels through the Temple of the Three Winds.
 era: [classic, shadowlands, alien-invasion]
 level: 60

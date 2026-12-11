@@ -1,5 +1,6 @@
 ---
 type: gameplay
+category: gear
 description: What each profession starts with on ICC Shuttleport, from Brandon Thorn.
 era: [classic]
 level: 1
