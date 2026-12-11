@@ -5,14 +5,14 @@ description: What each profession starts with on ICC Shuttleport, from Brandon T
 era: [classic]
 level: 1
 items: [116629, 116628]
-related: [brandon-thorn, adri-afeli-weapon-components]
+related: [brandon-thorn, icc-shuttleport-terminal, newcomer-weapon-upgrades, adri-afeli-weapon-components]
 ---
 
 # Startup gear by profession
 
 When you first talk to [Brandon Thorn](/guides/questlines/brandon-thorn) on ICC
-Shuttleport, he hands you your startup gear. Keepers and Shades start in the Shadowlands
-instead and don't get it here.
+Shuttleport, he hands you your startup gear. On Project Rubi-Ka, Keepers and Shades can
+start on the island too.
 
 Everyone gets a {{item:116629}} for a
 quick top-up of health and nano, and a
@@ -38,6 +38,10 @@ more, but only while you sit out of combat.
 
 ## Upgrading your weapon
 
-Each of these weapons can be upgraded, through Antonio Stacklund's Adaptation Factory or
-[Adri Afeli's quest](/guides/quests/adri-afeli-weapon-components), which lists what each
-weapon becomes.
+Each of these weapons can be upgraded. Antonio Stacklund sells the Adaptation Factory that
+does it, on the [Terminal](/guides/locations/icc-shuttleport-terminal) of ICC Shuttleport,
+at 933 x 873. The [weapon upgrade guide](/guides/tradeskills/newcomer-weapon-upgrades) shows
+which part each weapon needs and what it becomes, and
+[Adri Afeli's quest](/guides/quests/adri-afeli-weapon-components) gives the same upgrades.
+
+The Keeper Sword upgrades the same way, into the {{item:248352}}.

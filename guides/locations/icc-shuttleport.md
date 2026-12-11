@@ -10,8 +10,8 @@ items: [160882, 160707, 160926, 136622, 136624]
 
 # ICC Shuttleport
 
-ICC Shuttleport, better known as Newbie Island, is where every new character starts except
-Keepers and Shades, who begin in the Shadowlands. The Kyr'Ozch shoot your shuttle down on
+ICC Shuttleport, better known as Newbie Island, is where new characters start; on Project
+Rubi-Ka, Keepers and Shades can start here too. The Kyr'Ozch shoot your shuttle down on
 the way in, and you wake up on the beach with empty pockets. From there the island's
 people walk you through the basics with short, quick-paying jobs.
 
