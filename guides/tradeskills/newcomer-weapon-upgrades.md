@@ -3,7 +3,7 @@ type: tradeskill
 description: Upgrade your ICC Shuttleport startup weapon with Antonio Stacklund's Adaptation Factory.
 era: [classic]
 level: 1-15
-items: [248306]
+items: [248306, 248308, 248312, 248313, 248316, 248317, 248320, 248321, 248324, 248326, 248327, 248331, 248332, 248335, 248336, 248341, 248342, 248343, 248344, 248345, 248346, 248347, 248348, 248349, 248350, 248351, 248352, 248353, 248354, 248355, 248373, 248374, 248375]
 related: [icc-shuttleport-terminal, adri-afeli-weapon-components]
 ---
 
