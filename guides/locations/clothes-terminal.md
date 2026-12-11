@@ -76,9 +76,9 @@ have been seen so far; back items are worn in the cloak slot.
 | {{item:31507}} | Legs | 1 | Both |
 | {{item:31508}} | Legs | 1 | Terminal |
 | {{item:42334}} | Legs | 1 | Newland tailor |
-| {{item:41012}} | Legs | 1 | Terminal |
 | {{item:41013}} | Legs | 1 | Terminal |
 | {{item:41021}} | Legs | 1 | Both |
+| {{item:41012}} | Legs | 1 | Terminal |
 | {{item:42312}} | Legs | 1 | Terminal |
 | {{item:41020}} | Legs | 1 | Both |
 | {{item:42331}} | Legs | 1 | Newland tailor |
