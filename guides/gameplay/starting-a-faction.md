@@ -74,8 +74,16 @@ Many players who want to end up in the Clans join Omni-Tek first, to buy the
 1. Talk to both recruiters and collect both application forms.
 2. Use the Omni-Tek form, raise the credits and buy the library and anything else you
    want from the Omni-Tek vendor.
-3. Wait out the lockout, about 3 hours of in-game time (higher-QL forms lock you out
-   longer), then use the Clans form. Stay at level 10 or below, or the form won't work.
+3. Wait out the lockout, then use the Clans form. Stay at level 10 or below, or the form
+   won't work.
 
-If you own the Shadowlands, switching may also need enough standing with the Redeemed
-(for the Clans) or the Unredeemed (for Omni-Tek).
+How long a form locks your side depends on its QL:
+
+| Form | Lockout |
+| --- | --- |
+| Low Level | 40 seconds to 702 minutes |
+| Medium Level | 738 minutes to 95 hours |
+| High Level | 96 to 168 hours |
+
+Switching may also need enough standing with the Redeemed (for the Clans) or the
+Unredeemed (for Omni-Tek) in the Shadowlands.
