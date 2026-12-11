@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: The only minibull camp on Rubi-Ka, at the eastern end of Newland Desert.
-parent: newland-desert
+found_in: [newland-desert]
 era: [classic]
 level: 50
 related: [dyna-camps]

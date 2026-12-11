@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: The low-level Aquaan camp in Omni Forest, a source of Miy's Melee and Ranged Armor.
-parent: omni-forest
+found_in: [omni-forest]
 era: [classic]
 level: 15
 related: [dyna-camps]

@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: Two bird camps in Omni Forest, with one of the lowest dynabosses on Rubi-Ka.
-parent: omni-forest
+found_in: [omni-forest]
 era: [classic]
 level: 5-15
 related: [dyna-camps, named-reets]

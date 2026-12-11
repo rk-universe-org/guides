@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: The mantis camps of the Perpetual Wastelands, for Miy's Armor and mantis parts.
-parent: perpetual-wastelands
+found_in: [perpetual-wastelands]
 era: [classic]
 level: 105-205
 related: [dyna-camps, metallic-mantis-armor]
