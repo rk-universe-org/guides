@@ -16,8 +16,6 @@ rest.
 
 ## Stock
 
-These were on sale on one visit; the stock changes over time.
-
 | Item | Slot | QL |
 | --- | --- | --- |
 | {{item:41051}} | Feet | 1 |

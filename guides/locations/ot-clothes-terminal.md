@@ -4,7 +4,7 @@ description: The omni shops' main room terminal selling Omni-Tek uniforms and th
 parent: main-room-terminals
 era: [classic]
 related: [omni-shops, omni-med-suit]
-sells: [27379, 27369, 27364, 27374, 27387, 27383, 27370, 27366, 27375, 27385, 27372, 27381, 27378, 27368, 27362, 27376, 27371, 27384, 27386, 27377, 27367, 27363, 27373, 27382]
+sells: [27379, 27369, 27364, 27374, 27387, 27383, 27380, 27370, 27366, 27375, 27385, 27372, 27381, 27378, 27368, 27362, 27376, 27371, 27384, 27386, 27377, 27367, 27363, 27373, 27382]
 ---
 
 # OT Clothes terminal
@@ -35,6 +35,7 @@ your skills. These pieces have been seen on the Basic terminal so far.
 | {{item:27374}} | Body | 1 |
 | {{item:27387}} | Body | 1 |
 | {{item:27383}} | Body | 1 |
+| {{item:27380}} | Arms | 1 |
 | {{item:27370}} | Arms | 1 |
 | {{item:27366}} | Arms | 1 |
 | {{item:27375}} | Arms | 1 |

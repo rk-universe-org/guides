@@ -15,8 +15,6 @@ The flower-named shirts, such as the Daisy and Tulips shirts, cost far more than
 
 ## Stock
 
-These were on sale on one visit; the stock changes over time.
-
 | Item | Slot | QL |
 | --- | --- | --- |
 | {{item:41071}} | Body | 1 |

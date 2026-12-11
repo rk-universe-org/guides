@@ -17,8 +17,6 @@ which are worn in the legs slot, see the
 
 ## Stock
 
-These were on sale on one visit; the stock changes over time.
-
 | Item | Slot | QL |
 | --- | --- | --- |
 | {{item:42318}} | Feet | 1 |

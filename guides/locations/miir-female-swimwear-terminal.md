@@ -23,8 +23,6 @@ Four of the one-piece underwear suits add a small bonus:
 
 ## Stock
 
-These were on sale on one visit; the stock changes over time.
-
 | Item | Slot | QL |
 | --- | --- | --- |
 | {{item:87493}} | Back | 1 |

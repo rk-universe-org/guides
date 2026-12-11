@@ -15,8 +15,6 @@ version Clan Miiir Female Sleeves. The floral sleeves cost far more than the res
 
 ## Stock
 
-These were on sale on one visit; the stock changes over time.
-
 | Item | Slot | QL |
 | --- | --- | --- |
 | {{item:41094}} | Arms | 1 |

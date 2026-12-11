@@ -16,8 +16,6 @@ the floral pants cost far more than the rest.
 
 ## Stock
 
-These were on sale on one visit; the stock changes over time.
-
 | Item | Slot | QL |
 | --- | --- | --- |
 | {{item:42315}} | Legs | 1 |

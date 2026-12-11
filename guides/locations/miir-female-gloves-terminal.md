@@ -15,8 +15,6 @@ Female Gloves. Miir Fashion has no gloves terminal for men.
 
 ## Stock
 
-These were on sale on one visit; the stock changes over time.
-
 | Item | Slot | QL |
 | --- | --- | --- |
 | {{item:118182}} | Hands | 1 |

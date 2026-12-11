@@ -12,6 +12,4 @@ related: [miir-fashion, clothes-terminal]
 Every one comes in an omni version, named "OT Miiir", and a clan version, named "Clan
 Miiir".
 
-Like other shop terminals, these change their stock over time, so a terminal won't always
-have everything its page lists. Prices are left out, as they change from shop to shop and
-with your skills.
+Prices are left out, as they change from shop to shop and with your skills.

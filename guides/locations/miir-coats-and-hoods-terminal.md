@@ -16,8 +16,6 @@ clan version Clan Miiir Coats and Hoods. Coats and robes are worn in the back sl
 
 ## Stock
 
-These were on sale on one visit; the stock changes over time.
-
 | Item | Slot | QL | Made for |
 | --- | --- | --- | --- |
 | {{item:82914}} | Head | 1 | Men |
