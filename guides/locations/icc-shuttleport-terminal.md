@@ -38,7 +38,9 @@ for missions and gear.
 - **Antonio Stacklund** (933 x 873) sells weapons, Newcomer's Armor and his Adaptation
   Factory for [upgrading your startup weapon](/guides/tradeskills/newcomer-weapon-upgrades).
 - **The faction recruiters** and the two faction vendors, for
-  [choosing a side](/guides/gameplay/starting-a-faction).
+  [choosing a side](/guides/gameplay/starting-a-faction). If you plan to switch sides later,
+  get both application forms before you use either: after you join, the other recruiter
+  won't give you his.
 - **A nano terminal** sells a container of starter nano programs for each profession.
 
 ![Antonio Stacklund](images/icc-shuttleport-terminal/antonio_stacklund.jpg)

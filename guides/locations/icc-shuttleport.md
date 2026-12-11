@@ -38,6 +38,10 @@ Finish the quests you want and pick your side first. Past about level 10 the isl
 little left to give: few creatures are worth any experience, and they take a long time
 to kill.
 
+**Planning to switch sides?** Collect both application forms before you use either one.
+Once you join a side, the other side's recruiter won't talk to you, and you can't get his
+form any more. See [choosing a side](/guides/gameplay/starting-a-faction).
+
 With Alien Invasion you can reach alien level 3 here. Hunt the Docks before level 7 for
 your second alien level; alien experience towards the third only counts from level 15,
 and the level itself arrives at level 25 on the mainland.

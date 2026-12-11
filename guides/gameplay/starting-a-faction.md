@@ -15,7 +15,9 @@ later, but it takes time, and switching once you reach the mainland costs you an
 you have earned.
 
 **Talk to both recruiters before you choose.** Once you join a side, the other side's
-recruiter won't speak to you or hand you his application form.
+recruiter won't speak to you or hand you his application form. If you might switch sides
+later, collect both forms before you use either one, or you will be locked out of the
+second.
 
 ## The recruiters
 
