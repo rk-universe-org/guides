@@ -9,7 +9,7 @@ sellers:
   - {terminal: attacks-terminal}
   - {terminal: augmentations-terminal}
   - {terminal: bookstore-terminal}
-  - {terminal: clothes-terminal}
+  - {terminal: ot-clothes-terminal}
   - {terminal: containers-terminal, grades: [advanced, superior]}
   - {terminal: devices-terminal}
   - {terminal: implants-terminal}

@@ -4,7 +4,7 @@ category: gear
 description: Getting the Omni-Med Suit, the QL 1 clothing set that adds 78 Treatment and First Aid, as omni, clan or neutral.
 era: [classic]
 items: [27383, 27387, 27385, 27381, 27386, 27384, 27382]
-related: [omni-shops, clothes-terminal, shopping]
+related: [omni-shops, ot-clothes-terminal, shopping]
 ---
 
 # Getting the Omni-Med Suit
@@ -31,8 +31,8 @@ Treatment gear.
 
 ## Buying it as an omni
 
-The suit is sold by the [clothes terminal](/guides/locations/clothes-terminal) in omni
-shops, which only serves omni characters. Its stock changes over time, so if a piece is
+The suit is sold by the [OT Clothes terminal](/guides/locations/ot-clothes-terminal) in
+omni shops, which only serves omni characters. Its stock changes over time, so if a piece is
 missing, check another shop or come back later.
 Omni-1 Trade has all three grades of omni shop side by side; see
 [Omni shops](/guides/locations/omni-shops) for other places.

@@ -1,19 +1,21 @@
 ---
 type: location
-description: The main room terminal selling clothes, in a clan, omni and neutral version.
+description: The neutral shops' main room terminal selling everyday clothes in a changing range.
 parent: main-room-terminals
 era: [classic]
-sells: [27383, 27387, 27385, 27381, 27386, 27384, 27382, 31533, 31531, 41205, 31528, 31505, 31251, 41231, 31496, 31497, 42342, 31253, 41052, 42347, 42320, 41055, 41061, 41068, 41069, 42319, 42353, 42325, 42339, 41075, 42324, 41091, 41088, 41034, 41030, 41028, 31509, 31510, 31507, 31508, 41012, 41013, 41021, 42312, 41020, 31514, 42318, 41047, 41046, 42327, 41038, 31245]
+sells: [31533, 31531, 41205, 31528, 31505, 31251, 41231, 31496, 31497, 42342, 31253, 41052, 42347, 42320, 41055, 41061, 41068, 41069, 42319, 42353, 42325, 42339, 41075, 42324, 41091, 41088, 41034, 41030, 41028, 31509, 31510, 31507, 31508, 41012, 41013, 41021, 42312, 41020, 31514, 42318, 41047, 41046, 42327, 41038, 31245]
 ---
 
 # Clothes terminal
 
-This main room terminal sells clothes. Clan, omni and neutral shops each have their own
-version. It stands in every grade of shop.
+This main room terminal in the neutral shops sells everyday clothes. Omni and clan shops
+have their own terminals with different stock: the
+[OT Clothes](/guides/locations/ot-clothes-terminal) and
+[Clan Clothes](/guides/locations/clan-clothes-terminal) terminals.
 
 ## Where to find it
 
-In clan and omni shops of every grade, and the neutral Basic and Advanced shops.
+In the neutral Basic and Advanced shops.
 
 ## Stock
 
@@ -21,11 +23,10 @@ The stock changes over time: each visit shows a couple of dozen pieces picked fr
 larger range, so come back later if what you want isn't there. Prices are left out too,
 as they change from shop to shop and with your skills.
 
-### Basic terminals
+### Basic terminal
 
-Clan, omni and neutral Basic terminals all draw from this range, and the tailor in Newland
-seems to share it: some pieces turn up at both. These pieces have been seen so far; back
-items are worn in the cloak slot.
+The tailor in Newland seems to share this range: some pieces turn up at both. These pieces
+have been seen so far; back items are worn in the cloak slot.
 
 | Item | Slot | QL | Seen at |
 | --- | --- | --- | --- |
@@ -94,20 +95,4 @@ items are worn in the cloak slot.
 | {{item:42314}} | Feet | 1 | Newland tailor |
 | {{item:41045}} | Feet | 1 | Newland tailor |
 
-### Omni terminals only
-
-Omni terminals add the [Omni-Med Suit](/guides/gameplay/omni-med-suit), which adds
-Treatment and First Aid, to the same changing range, so not every piece is there on every
-visit. The clan and neutral versions never carry it.
-
-| Item | Slot | QL |
-| --- | --- | --- |
-| {{item:27387}} | Body | 1 |
-| {{item:27383}} | Body | 1 |
-| {{item:27385}} | Arms | 1 |
-| {{item:27381}} | Hands | 1 |
-| {{item:27384}} | Legs | 1 |
-| {{item:27386}} | Legs | 1 |
-| {{item:27382}} | Feet | 1 |
-
-The stock of the Advanced and Superior terminals is still to come.
+The stock of the Advanced terminal is still to come.
