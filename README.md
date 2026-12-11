@@ -90,7 +90,7 @@ Enemies have four types, each a submenu of Enemies:
 | Type | Folder | One page covers |
 | --- | --- | --- |
 | `mob` | `guides/mobs/` | A kind of ordinary creature. |
-| `dynaboss` | `guides/dynabosses/` | A creature family's dynabosses: unnamed outdoor bosses that come back in the same place. List every camp in a table. Loot that any dynaboss can drop has its own pages here. |
+| `dynaboss` | `guides/dynabosses/` | A creature family's dynabosses: unnamed outdoor bosses that come back in the same place. List every camp in a table. Loot that any dynaboss can drop has its own gameplay pages in the Gear category. |
 | `encounter` | `guides/encounters/` | One named enemy, dungeon bosses included. |
 | `raidboss` | `guides/raidbosses/` | One boss that you gather a raid for: a full team or several. |
 

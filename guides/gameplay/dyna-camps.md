@@ -12,9 +12,9 @@ shops and missions don't have. The creatures around it come back quickly, which 
 place to level.
 
 [Dynabosses](/guides/tag/type/dynaboss) lists every camp, one page per creature family. What they drop
-is on [Dynaboss weapons](/guides/dynabosses/dynaboss-weapons),
-[Dynaboss nanos](/guides/dynabosses/dynaboss-nanos) and
-[Dynaboss armour and gear](/guides/dynabosses/dynaboss-armour).
+is on [Dynaboss weapons](/guides/gameplay/dynaboss-weapons),
+[Dynaboss nanos](/guides/gameplay/dynaboss-nanos) and
+[Dynaboss armour and gear](/guides/gameplay/dynaboss-armour).
 
 ## Before you pick a camp
 
