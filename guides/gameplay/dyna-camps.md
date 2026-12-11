@@ -11,7 +11,10 @@ the same place. The boss gives far more XP than other creatures of its level, an
 shops and missions don't have. The creatures around it come back quickly, which makes a camp a good
 place to level.
 
-[Dynabosses](/guides/tag/type/dynaboss) lists every camp, one page per creature family.
+[Dynabosses](/guides/tag/type/dynaboss) lists every camp, one page per creature family. What they drop
+is on [Dynaboss weapons](/guides/dynabosses/dynaboss-weapons),
+[Dynaboss nanos](/guides/dynabosses/dynaboss-nanos) and
+[Dynaboss armour and gear](/guides/dynabosses/dynaboss-armour).
 
 ## Before you pick a camp
 
