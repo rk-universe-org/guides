@@ -6,7 +6,7 @@ era: [classic, shadowlands, alien-invasion]
 level: 25
 professions: [enforcer]
 items: [267365, 204748, 160918, 268874, 223722, 223725, 268526, 225591, 225639, 264215, 264221, 249044, 235819, 235649, 235785, 235684, 235733, 235702, 235636, 235618, 204577, 204601, 229059, 229062, 161769, 36781, 202717, 27383, 43553, 125456, 500089, 500091, 500094, 500092, 500090, 500087, 95702, 117680, 100211, 100198]
-related: [dungeon-escorts, condemned-subway, abmouth-supremus]
+related: [twinking, condemned-subway, abmouth-supremus]
 ---
 
 # Enforcer subway escort
@@ -17,7 +17,7 @@ included, so it needs the most health and armour a level 25 can wear. Make it an
 them.
 
 Lock your experience at level 25 before you start, as the
-[escort guide](/guides/gameplay/dungeon-escorts) explains: past level 25 you can no
+[twinking guide](/guides/gameplay/twinking) explains: past level 25 you can no
 longer enter the [Condemned Subway](/guides/locations/condemned-subway).
 
 Two pieces come from the [Guardian of Tomorrow](/guides/encounters/guardian-of-tomorrow)

@@ -6,7 +6,7 @@ era: [classic, shadowlands, alien-invasion]
 level: 60
 professions: [fixer]
 items: [204574, 229059, 229062, 161866, 215610, 223714, 209237, 157998, 268874, 223661, 268526, 225591, 225639, 264493, 264487, 246327, 156771, 107390, 235568, 236274, 236173, 236064, 235552, 236098, 235464, 235410, 235483, 236112, 125456, 202717, 204577, 36787, 36781, 27383, 43553, 500089, 500091, 500094, 500092, 500090, 500088, 500087]
-related: [dungeon-escorts, totw-escort-enforcer, totw-escort-keeper, temple-of-the-three-winds]
+related: [twinking, totw-escort-enforcer, totw-escort-keeper, temple-of-the-three-winds]
 ---
 
 # Fixer ToTW escort
@@ -16,7 +16,7 @@ over time. Make it a **Nanomage**: its Intelligence and Psychic carry the nano s
 the heal and the Grid evade buff need.
 
 Lock your experience at level 60 before you start, as the
-[escort guide](/guides/gameplay/dungeon-escorts) explains.
+[twinking guide](/guides/gameplay/twinking) explains.
 
 ## What you end up with
 

@@ -61,7 +61,7 @@ Pulled creatures only follow you so far before going back to where they stand.
 - Low-level characters can hire an escort to reach the better loot: the
   {{item:204759}} only
   needs level 20. To build an escort of your own, see
-  [Dungeon escorts](/guides/gameplay/dungeon-escorts).
+  [Twinking](/guides/gameplay/twinking).
 - A daily mission against the cult:
   [Elite - Temple of the Three Winds](/guides/missions/elite-temple-of-the-three-winds)
 

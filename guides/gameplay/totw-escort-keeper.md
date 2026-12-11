@@ -6,7 +6,7 @@ era: [classic, shadowlands, alien-invasion]
 level: 60
 professions: [keeper]
 items: [204574, 229059, 229062, 161769, 215613, 268505, 209237, 157998, 218054, 218056, 268526, 225591, 225639, 218050, 218052, 269188, 265230, 265195, 265321, 235821, 235704, 236173, 235753, 235804, 235651, 235771, 236242, 236130, 235667, 236080, 236064, 500087, 125456, 202717, 204577, 36787, 36781, 27383, 43553, 500089, 500091, 500094, 500092, 500090]
-related: [dungeon-escorts, totw-escort-enforcer, temple-of-the-three-winds]
+related: [twinking, totw-escort-enforcer, temple-of-the-three-winds]
 ---
 
 # Keeper ToTW escort
@@ -16,7 +16,7 @@ standing while it does. Make it a **Solitus**: Solitus has no weak ability, so t
 implants that need Agility and the ones that need Stamina both go in high.
 
 Lock your experience at level 60 before you start, as the
-[escort guide](/guides/gameplay/dungeon-escorts) explains.
+[twinking guide](/guides/gameplay/twinking) explains.
 
 ## What you end up with
 
