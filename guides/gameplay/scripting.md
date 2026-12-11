@@ -172,6 +172,22 @@ Inside the window you can use:
 
 Never hand people a link that runs `/quit` or anything else they wouldn't click knowingly.
 
+## Downloads
+
+Zanthyna's script packs from 2004, as she offered them on her site. Unzip a pack into your
+`scripts` folder; each one has a README that explains its scripts and which need a target or
+extra words after the name.
+
+| Pack | Scripts | What's in it |
+| --- | --- | --- |
+| [Combat scripts](/themes/rubika-tailwind/assets/downloads/zanthyna/combat_scripts_v2.zip) | 23 | Quick team calls for a fight: calls for help, evac requests, adds, out of nano, lift and direction calls, and several for healers |
+| [Pet scripts](/themes/rubika-tailwind/assets/downloads/zanthyna/pet_scripts_v2.zip) | 269 | Her Chat Pack, with a pile of different lines your pet can say with each order, plus pet utility and social scripts |
+| [Social scripts](/themes/rubika-tailwind/assets/downloads/zanthyna/social_scripts_v2.zip) | 38 | Dances for male and female characters, song spoofs, AFK jokes and other performances |
+| [Utility scripts](/themes/rubika-tailwind/assets/downloads/zanthyna/utility_scripts_v2.zip) | 18 | Buddy list helpers, a `stop` script, a colour tester, replies for new players asking for buffs, and chat bot lookups |
+
+Some utility scripts send tells to the `helpbot` and `itemsnet` chat bots of the time. They
+only work if a bot with that name is running on the server.
+
 ## Where this comes from
 
 This guide draws on Zanthyna's scripting guide from her site, once the largest collection of
