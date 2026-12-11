@@ -11,6 +11,8 @@ related: [dyna-camps]
 
 Ottous are large, rare and docile. They only fight when you start it, apart from the boss.
 
+![An Ottou](images/ottou-dynabosses/ottou.jpg)
+
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |
 | Belial Forest | 2120 x 2980 | 135 | 110-115 |

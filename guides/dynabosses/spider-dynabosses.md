@@ -12,6 +12,8 @@ related: [dyna-camps]
 Nightcrawlers, Bloodcreepers and Gargantulas are all spiders. They seem to drop gems and rings more
 often than other creatures.
 
+![A spider](images/spider-dynabosses/spider.jpg)
+
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |
 | Wailing Wastes | 1980 x 2580 | 60 | 45-50 |

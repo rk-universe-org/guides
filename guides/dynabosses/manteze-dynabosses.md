@@ -12,6 +12,8 @@ related: [dyna-camps]
 Kill the Lookout first. It calls in mantezes that are too far away to notice the fight themselves.
 Mantezes walk upright; the insects are [mantises](/guides/dynabosses/mantis-dynabosses).
 
+![A Manteze Scout](images/manteze-dynabosses/manteze.jpg)
+
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |
 | Aegean | 1180 x 940 | 60 | 45-50 |

@@ -11,6 +11,8 @@ related: [dyna-camps]
 
 The fleas around the boss usually don't attack first, so you can walk up and choose your target.
 
+![A Salt Flea](images/flea-dynabosses/salt_flea.jpg)
+
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |
 | Omni Forest | 540 x 1020 | 25 | 17-19 |

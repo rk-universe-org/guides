@@ -12,6 +12,8 @@ related: [dyna-camps]
 Rollerrats attack when you come close, spit chemicals from a distance and keep chasing you, so don't
 count on outrunning a whole camp.
 
+![A Rollerrat](images/rollerrat-dynabosses/rollerrat.jpg)
+
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |
 | Aegean | 1860 x 2780 | 50 | 40-45 |

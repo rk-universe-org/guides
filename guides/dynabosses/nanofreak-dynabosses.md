@@ -11,6 +11,8 @@ related: [dyna-camps]
 
 Nanofreaks attack on sight, and all their camps are for high levels.
 
+![A Nanofreak](images/nanofreak-dynabosses/nanofreak.jpg)
+
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |
 | Belial Forest | 1660 x 1780 | 185 | 151-155 |

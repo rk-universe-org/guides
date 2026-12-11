@@ -12,6 +12,8 @@ related: [dyna-camps]
 Enigma Sprouts leave you alone until you attack, but they cast shields on each other. Pull them
 apart before you start on one.
 
+![An Enigma Sapling](images/enigma-dynabosses/enigma_sapling.jpg)
+
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |
 | Central Artery Valley | 1700 x 2500 | 120 | 100-105 |

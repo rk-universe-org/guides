@@ -15,6 +15,8 @@ attacks to finish it, and don't chase it.
 Mantises can drop all six kinds of Miy's Armor, and the parts for
 [Metallic Mantis Armor](/guides/tradeskills/metallic-mantis-armor).
 
+![A Sand Mantis Ravager](images/mantis-dynabosses/sand_mantis_ravager.jpg)
+
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |
 | Perpetual Wastelands | 1160 x 1145 | 105 | 76-90 |

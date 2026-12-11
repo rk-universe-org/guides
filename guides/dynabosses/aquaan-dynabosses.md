@@ -12,6 +12,8 @@ related: [dyna-camps]
 Aquaans are rare above ground. People come to this camp for Miy's Melee Armor and Miy's Ranged
 Armor, at about QL 10 to 20.
 
+![An Aquaan](images/aquaan-dynabosses/aquaan.jpg)
+
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |
 | Omni Forest | 540 x 660 | 15 | 12-14 |

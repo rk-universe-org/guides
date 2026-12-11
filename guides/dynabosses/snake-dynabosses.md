@@ -13,6 +13,8 @@ The level 275 boss in Central Artery Valley is the highest on Rubi-Ka, and it ha
 it. Most snakes leave you alone, but pythons and the Boa Rex attack on sight. Snakes often drop
 implant clusters.
 
+![A snake](images/snake-dynabosses/snake.jpg)
+
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |
 | Newland Desert | 2100 x 2220 | 40 | 30-35 |

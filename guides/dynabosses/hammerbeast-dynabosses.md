@@ -11,6 +11,8 @@ related: [dyna-camps]
 
 Also called hammerheads, after the shape of these huge creatures.
 
+![A Hammerbeast](images/hammerbeast-dynabosses/hammerbeast.jpg)
+
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |
 | Andromeda | 1700 x 2740 | 45 or 84 | 35-40 |

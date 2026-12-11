@@ -13,6 +13,8 @@ Both camps in the Perpetual Wastelands have two bosses close together, so bring 
 well above them. Cyborgs attack on sight and can drop Cyborg Death Squad Armor. The camp at
 3460 x 2940 is the place for its highest QLs.
 
+![A Cyborg](images/cyborg-dynabosses/cyborg.jpg)
+
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |
 | Perpetual Wastelands | 1935 x 1380 | two: 105 and 110 | 85-90 |
