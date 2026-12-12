@@ -110,12 +110,14 @@ mostly shop food, but once in a while it's an {{item:155198}} or an {{item:15520
 
 ## Creatures
 
-![Toxic Floater](images/foremans-office/floater.jpg)
-![Toxic Bloater](images/foremans-office/bloater.jpg)
-![Gunbeetle](images/foremans-office/gunbeetle.jpg)
-![Neutralizer](images/foremans-office/neutralizer.jpg)
-![Alpha Bio Construct](images/foremans-office/alphabioconstruct.jpg)
-![Shadow Mutant](images/foremans-office/shadowmutant.jpg)
-![Chemical Vindicator](images/foremans-office/chemicalvindicator.jpg)
-![Security Officer](images/foremans-office/security_officer.jpg)
-![Bodyguard](images/foremans-office/bodyguard.jpg)
+| Creature | Level | Where | Notes | Worth looting |
+| --- | --- | --- | --- | --- |
+| [Toxic Floater](/guides/mobs/toxic-floater) | 50-60 | the sewers | the first creatures in the sewers; attacks on sight | ordinary loot |
+| [Toxic Bloater](/guides/mobs/toxic-bloater) | 60-70 | deep in the sewers | a little stronger than the Floaters; attacks on sight | ordinary loot |
+| [Gunbeetle](/guides/mobs/gunbeetle) | 60 | Beta zone, the shuttle hangar | a six-legged gun vehicle with a driver; patrols; fire damage | {{item:156769}} |
+| [Neutralizer](/guides/mobs/neutralizer) | 54 | lower Beta zone | guards the passage after the walkway | {{item:156575}} |
+| [Alpha Bio Construct](/guides/mobs/alpha-bio-construct) | 70 | Gamma zone, the mutant caves | stands in packs; the security cards don't stop it | ordinary loot |
+| [Shadow Mutant](/guides/mobs/shadow-mutant) | 70 | Gamma zone, the mutant caves | stands in packs; the security cards don't stop it | ordinary loot |
+| [Chemical Vindicator](/guides/mobs/chemical-vindicator) | 70 | Gamma zone, by the underground river | stands in packs; the security cards don't stop it | ordinary loot |
+| [Security Officer](/guides/mobs/security-officer) | 70-80 | Gamma zone; one in the shuttle hangar | fights with warblades; only those past the caves drop good loot | {{item:156696}} |
+| [Bodyguard](/guides/mobs/bodyguard) | 80 | Delta zone, the laboratory | protects the Lab Director | {{item:156576}} {{item:156770}} {{item:156696}} |
