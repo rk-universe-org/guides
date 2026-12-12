@@ -3,6 +3,7 @@ type: mob
 description: A level 60 six-legged gun vehicle patrolling the Foreman's Office shuttle hangar.
 found_in: [foremans-office]
 era: [classic]
+items: [156769]
 level: 60
 ---
 
@@ -15,4 +16,9 @@ The Gunbeetle patrols the shuttle hangar in the Beta zone of the
 insect legs, with a driver and a big gun that deals fire damage. It is level 60 and attacks
 on sight. There is only one.
 
-Its rifle is in the Foreman's Office drops table.
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| {{icon:156769}} | {{link:156769}}, its rifle |
+| | ordinary armour, weapons, jewellery and notum |

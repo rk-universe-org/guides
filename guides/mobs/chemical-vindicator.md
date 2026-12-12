@@ -15,3 +15,9 @@ mutant caves of the [Foreman's Office](/guides/locations/foremans-office). They 
 70, attack on sight and stand in packs, so pulling just one is close to impossible. The
 security cards don't stop them, though they leave you alone once they are far below your
 level.
+
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| | ordinary armour, weapons, jewellery and notum |

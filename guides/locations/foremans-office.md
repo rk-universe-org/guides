@@ -6,7 +6,7 @@ description: A rogue Omni-Tek laboratory under The Longest Road for levels 40 to
 era: [classic]
 level: 40-100
 instanced: true
-items: [156575, 156576, 156770, 156769, 156696, 155198, 155200, 156697]
+items: [155198, 155200]
 ---
 
 # Foreman's Office (Biomare)
@@ -81,11 +81,11 @@ Most creatures return after about 10 minutes, so keep moving.
 
 | Icon | Drop | From | Notes |
 | --- | --- | --- | --- |
-| {{icon:156575}} | {{link:156575}} | Neutralizer, Blind Eyemutant | Doctors only: First Aid and Treatment +7, Matter and Biological Metamorphosis +3; needs Stamina 165 and Strength 151 |
-| {{icon:156576}} | {{link:156576}} | Rik-Rak, Bodyguard | Enforcers only: a shield for 2,000 damage every 40 minutes; needs level 41, Stamina 204 and Strength 187 |
-| {{icon:156770}} | {{link:156770}} | Bodyguard | 14 to 215 radiation damage; needs level 41, MG/SMG 278 and Burst 210 |
-| {{icon:156769}} | {{link:156769}} | Gunbeetle | 24 to 143 energy damage; needs level 36, Rifle 233 and Aimed Shot 119 |
-| {{icon:156697}} | {{link:156697}} | Chief Base Protector | sells well to shops |
+| {{icon:156575}} | {{link:156575}} | [Neutralizer](/guides/mobs/neutralizer), [Blind Eyemutant](/guides/mobs/blind-eyemutant) | Doctors only: First Aid and Treatment +7, Matter and Biological Metamorphosis +3; needs Stamina 165 and Strength 151 |
+| {{icon:156576}} | {{link:156576}} | [Rik-Rak](/guides/encounters/captain-rik-rak-jones), [Bodyguard](/guides/mobs/bodyguard) | Enforcers only: a shield for 2,000 damage every 40 minutes; needs level 41, Stamina 204 and Strength 187 |
+| {{icon:156770}} | {{link:156770}} | [Bodyguard](/guides/mobs/bodyguard) | 14 to 215 radiation damage; needs level 41, MG/SMG 278 and Burst 210 |
+| {{icon:156769}} | {{link:156769}} | [Gunbeetle](/guides/mobs/gunbeetle) | 24 to 143 energy damage; needs level 36, Rifle 233 and Aimed Shot 119 |
+| {{icon:156697}} | {{link:156697}} | [Chief Base Protector](/guides/mobs/chief-base-protector) | sells well to shops |
 
 The bosses' drops are on their own pages. Everything in the facility also drops plenty of
 ordinary armour, weapons, jewellery and notum, so bring empty backpacks.
@@ -105,7 +105,7 @@ mostly shop food, but once in a while it's an {{item:155198}} or an {{item:15520
 
 ## Creatures
 
-| Creature | Level | Where | Notes | Worth looting |
+| Creature | Level | Where | Notes | Drops |
 | --- | --- | --- | --- | --- |
 | [Toxic Floater](/guides/mobs/toxic-floater) | 50-60 | the sewers | the first creatures in the sewers; attacks on sight | ordinary loot |
 | [Toxic Bloater](/guides/mobs/toxic-bloater) | 60-70 | deep in the sewers | a little stronger than the Floaters; attacks on sight | ordinary loot |
@@ -115,4 +115,7 @@ mostly shop food, but once in a while it's an {{item:155198}} or an {{item:15520
 | [Shadow Mutant](/guides/mobs/shadow-mutant) | 70 | Gamma zone, the mutant caves | stands in packs; the security cards don't stop it | ordinary loot |
 | [Chemical Vindicator](/guides/mobs/chemical-vindicator) | 70 | Gamma zone, by the underground river | stands in packs; the security cards don't stop it | ordinary loot |
 | [Security Officer](/guides/mobs/security-officer) | 70-80 | Gamma zone; one in the shuttle hangar | fights with warblades; only those past the caves drop good loot | {{item:156696}} |
+| [Blind Eyemutant](/guides/mobs/blind-eyemutant) | not recorded | Gamma zone, the bridge | only fights back | {{item:156575}} |
 | [Bodyguard](/guides/mobs/bodyguard) | 80 | Delta zone, the laboratory | protects the Lab Director | {{item:156576}} {{item:156770}} {{item:156696}} |
+| [Research Technician](/guides/mobs/research-technician) | not recorded | Delta zone, the laboratory | snares and roots you | {{item:156696}} {{item:500111}} |
+| [Chief Base Protector](/guides/mobs/chief-base-protector) | not recorded | not recorded | | {{item:156697}} |
