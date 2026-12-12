@@ -13,6 +13,9 @@ West Athen is where clan characters start after leaving
 Tower sends you straight here. It isn't the Clans' main city: that is
 [Old Athen](/guides/locations/old-athen), with [Tir](/guides/locations/tir) close behind.
 
+Most players move on to Old Athen. West Athen has few ways to travel onwards, and its
+streets are a bit of a maze.
+
 ## Getting around
 
 - **Condemned Subway:** the entrance stands between the city's two clan shops and leads

@@ -9,7 +9,8 @@ faction: Clan
 # Old Athen
 
 Old Athen is the Clans' main city, with [Tir](/guides/locations/tir) close behind. New clan
-characters start in [West Athen](/guides/locations/west-athen) instead.
+characters start in [West Athen](/guides/locations/west-athen) instead, but most players
+make Old Athen their home: it has far better transport, and West Athen is a bit of a maze.
 
 ## Getting around
 
