@@ -19,5 +19,7 @@ Den Loot Wardens are walking robots on long thin legs in the smugglers' part of 
 
 Rarely a piece of DeCranum's Corona, a NoDrop armour with a lot of health:
 
-- {{item:157762}}
-- {{item:157766}}
+| Icon | Drop |
+| --- | --- |
+| {{icon:157762}} | {{link:157762}} |
+| {{icon:157766}} | {{link:157766}} |

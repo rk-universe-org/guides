@@ -36,11 +36,10 @@ She has a lot of health but isn't dangerous for her level. She returns after abo
 
 ## Drops
 
-- {{item:157947}}: the main part of the
-  [Virral Triumvirate Egg](/guides/tradeskills/virral-triumvirate-egg), a shoulder item with 15
-  Intelligence and Psychic. It can be traded, and the Breeders sometimes have one too.
-- {{item:157761}}: a NoDrop two-handed blade with 417 to 1,083 chemical damage, 320 max health
-  and a very slow swing. It needs level 161, 2h Edged 1,023, Brawl 486 and Dimach 263.
+| Icon | Drop |
+| --- | --- |
+| {{icon:157947}} | {{link:157947}}, the main part of the [Virral Triumvirate Egg](/guides/tradeskills/virral-triumvirate-egg), a shoulder item with 15 Intelligence and Psychic. It can be traded, and the Breeders sometimes have one too. |
+| {{icon:157761}} | {{link:157761}}, a NoDrop two-handed blade with 417 to 1,083 chemical damage, 320 max health and a very slow swing. It needs level 161, 2h Edged 1,023, Brawl 486 and Dimach 263. |
 
 The blade, and the Breeders' {{item:157760}}, can be
 [upgraded](/guides/tradeskills/mantis-weapon-upgrades).

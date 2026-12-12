@@ -78,12 +78,14 @@ when they're attacked, and he reflects so much damage that he's very hard to kil
 Six body parts become [Metallic Mantis Armor](/guides/tradeskills/metallic-mantis-armor). They
 can be traded, and most are QL 75 to 140.
 
-- {{item:164272}}
-- {{item:164274}}
-- {{item:164276}}
-- {{item:164278}}
-- {{item:164280}}
-- {{item:164282}}
+| Icon | Drop |
+| --- | --- |
+| {{icon:164272}} | {{link:164272}} |
+| {{icon:164274}} | {{link:164274}} |
+| {{icon:164276}} | {{link:164276}} |
+| {{icon:164278}} | {{link:164278}} |
+| {{icon:164280}} | {{link:164280}} |
+| {{icon:164282}} | {{link:164282}} |
 
 Other parts can be worn as they are, each by one profession. All are NoDrop. The numbers are for
 QL 200, except the Prothorax, which is always QL 100.
@@ -101,10 +103,10 @@ the best of them, the {{item:164431}} at QL 120. It needs Piercing 481, Brawl 28
 
 Two more drops come from the Den Mantis Breeders in the Queen's cave:
 
-- {{item:157760}}: a blade for level 146 and up. It can be
-  [upgraded](/guides/tradeskills/mantis-weapon-upgrades).
-- {{item:157947}}: the main part of the
-  [Virral Triumvirate Egg](/guides/tradeskills/virral-triumvirate-egg).
+| Icon | Drop |
+| --- | --- |
+| {{icon:157760}} | {{link:157760}}, a blade for level 146 and up that can be [upgraded](/guides/tradeskills/mantis-weapon-upgrades) |
+| {{icon:157947}} | {{link:157947}}, the main part of the [Virral Triumvirate Egg](/guides/tradeskills/virral-triumvirate-egg) |
 
 ## Smuggler drops
 
