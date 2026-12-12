@@ -10,12 +10,12 @@ related: [trial-of-passage-nascence]
 
 # Nascence Menace
 
+![The Nascence Menace](images/nascence-menace/menace.jpg)
+
 The Nascence Menace waits in one of the rooms of [Ergo's vault](/guides/locations/ergos-vault)
 and is the target of his [trial of passage](/guides/quests/trial-of-passage-nascence). It
 looks like a Heckler and fights like a boss: about level 40, but with far more health than
 that suggests, and nasty nanos. Bring a team if you're unsure.
-
-![The Nascence Menace](images/nascence-menace/menace.jpg)
 
 ## Drops
 

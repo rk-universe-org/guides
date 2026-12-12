@@ -10,11 +10,11 @@ related: [named-reets]
 
 # George
 
+![George](images/george/george.jpg)
+
 Keep away from the cyborgs while you look: George flies around the Cyborg Barracks in Greater Tir
 County. Start near 3200 x 2300, then try south toward 3200 x 1600. The
 [named reets](/guides/encounters/named-reets) page tells you how they behave.
-
-![George](images/george/george.jpg)
 
 ## Drop
 

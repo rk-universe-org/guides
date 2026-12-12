@@ -8,12 +8,12 @@ items: [204598, 204608]
 
 # Khalum
 
+![Khalum](images/khalum/khalum.jpg)
+
 Khalum appears when [Uklesh the Frozen](/guides/encounters/uklesh-the-frozen) dies, at
 the end of [the right path](/guides/locations/temple-of-the-three-winds-right-path). He is
 as dangerous as Uklesh but doesn't stun. When he dies,
 [Aztur the Immortal](/guides/encounters/aztur-the-immortal) comes.
-
-![Khalum](images/khalum/khalum.jpg)
 
 ## Drops
 

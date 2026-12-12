@@ -10,6 +10,8 @@ related: [find-the-lab-director]
 
 # The Lab Director
 
+![The Lab Director](images/lab-director/foreman.jpg)
+
 The Director never fights alone. Bodyguards stand outside and inside his office, and he calls
 more help once you attack. Bring a good healer and someone who can root or calm.
 
@@ -19,8 +21,6 @@ the corridor at the top.
 
 Killing him is the last step of the
 [Collar of Amplification](/guides/questlines/collar-of-amplification).
-
-![The Lab Director](images/lab-director/foreman.jpg)
 
 ## The fight
 

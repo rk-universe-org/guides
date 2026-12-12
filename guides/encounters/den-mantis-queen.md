@@ -10,6 +10,8 @@ related: [mantis-weapon-upgrades]
 
 # Den Mantis Queen
 
+![The Den Mantis Queen](images/den-mantis-queen/smugglers_den35.jpg)
+
 She can pull you to her from across the cave, even if you never touched her, so come ready to
 fight. Level 205 and up can manage alone; below that, bring a team and a healer.
 
@@ -18,7 +20,6 @@ The Queen sits on a raised ledge at the back of the last cave of the
 alone until you attack her or climb the ledge.
 
 ![The Queen's cave](images/den-mantis-queen/smugglers_den34.jpg)
-![The Den Mantis Queen](images/den-mantis-queen/smugglers_den35.jpg)
 
 ## The fight
 

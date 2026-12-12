@@ -9,6 +9,8 @@ items: [42640, 500000]
 
 # Shadow
 
+![Shadow](images/shadow/shadow.png)
+
 Shadows are dark beasts that keep to the shadows of the Condemned Subway. Like the
 Strikers, they fight as a group: attack one and the others that can see you join in.
 
@@ -26,5 +28,3 @@ Strikers, they fight as a group: attack one and the others that can see you join
 | {{icon:42640}} | {{link:42640}} |
 | | random weapons |
 | {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |
-
-![Shadow](images/shadow/shadow.png)

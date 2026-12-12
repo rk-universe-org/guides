@@ -10,11 +10,11 @@ related: [named-reets]
 
 # Polly
 
+![Polly](images/polly/polly.jpg)
+
 Polly haunts the Swamp River Delta in the south of Omni Forest, around 450 x 1280. Circle the swamp
 along the ridge above it, more than once if you have to, until Polly attacks. The
 [named reets](/guides/encounters/named-reets) page tells you how they behave.
-
-![Polly](images/polly/polly.jpg)
 
 ## Drop
 

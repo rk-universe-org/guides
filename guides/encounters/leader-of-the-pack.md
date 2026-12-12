@@ -9,8 +9,8 @@ level: 5
 
 # Leader of the Pack
 
+![Leader of the Pack](images/leader-of-the-pack/leader-of-the-pack.png)
+
 The Leader of the Pack heads the chimeras of
 [Jobe Research](/guides/locations/jobe-research) at 364 x 246. Like the other leaders there
 it is much tougher than the creatures around it, and it can drop symbiants.
-
-![Leader of the Pack](images/leader-of-the-pack/leader-of-the-pack.png)

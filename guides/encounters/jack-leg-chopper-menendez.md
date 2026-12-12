@@ -10,13 +10,13 @@ related: [jacks-rings]
 
 # Jack "The Leg-chopper" Menendez
 
+![Jack "The Leg-chopper" Menendez](images/jack-leg-chopper-menendez/jack_legchopper_menendez.jpg)
+
 If you came for a profession ring, this is the wrong Jack. Only his clones drop the items for
 [Jack's rings](/guides/quests/jacks-rings).
 
 Jack stands at 3220 x 1430 in Varmint Woods and attacks on sight, so be careful when you pass
 through. He returns about 18 hours after he's killed.
-
-![Jack "The Leg-chopper" Menendez](images/jack-leg-chopper-menendez/jack_legchopper_menendez.jpg)
 
 ## The fight
 

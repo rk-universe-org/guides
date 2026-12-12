@@ -8,13 +8,14 @@ items: [158915, 158914, 158912, 158913]
 
 # Clawfinger Forefather
 
+![Clawfinger Forefather](images/clawfinger-forefather/clawfinger_forefather.jpg)
+
 The room in front of him is full of creatures that are only there to slow you down. Calm or fear
 them instead of fighting every one.
 
 He hides in the smugglers' part of the [Smuggler's Den](/guides/locations/smugglers-den). In the
 second room after the mantis caves, look for a hidden passage on the left; it leads to his corner.
 
-![Clawfinger Forefather](images/clawfinger-forefather/clawfinger_forefather.jpg)
 ![The second room](images/clawfinger-forefather/smugglers_den13.jpg)
 ![Where the passage starts](images/clawfinger-forefather/smugglers_den15.jpg)
 ![Inside the passage](images/clawfinger-forefather/smugglers_den16.jpg)

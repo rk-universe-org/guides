@@ -9,10 +9,10 @@ related: [dyna-camps]
 
 # Enigma dynabosses
 
+![An Enigma Sapling](images/enigma-dynabosses/enigma_sapling.jpg)
+
 Enigma Sprouts leave you alone until you attack, but they cast shields on each other. Pull them
 apart before you start on one.
-
-![An Enigma Sapling](images/enigma-dynabosses/enigma_sapling.jpg)
 
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |

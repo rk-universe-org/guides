@@ -8,6 +8,8 @@ level: 18+
 
 # Slum Runner
 
+![Slum Runner](images/slum-runner/slum_runner.png)
+
 Slum Runners are spiders. They start at level 18 and attack on sight.
 
 - In [the station](/guides/locations/condemned-subway-station), in some of the dead-end
@@ -21,5 +23,3 @@ Slum Runners are spiders. They start at level 18 and attack on sight.
 | Icon | Drop |
 | --- | --- |
 | | random implants and implant clusters |
-
-![Slum Runner](images/slum-runner/slum_runner.png)

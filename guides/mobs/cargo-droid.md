@@ -7,6 +7,8 @@ era: [classic]
 
 # Cargo Droid
 
+![Cargo Droid](images/cargo-droid/cargo_droid.jpg)
+
 Cargo Droids crowd the [Docks](/guides/locations/icc-shuttleport-docks) of ICC Shuttleport,
 around 900 x 900.
 
@@ -16,5 +18,3 @@ around 900 x 900.
 - Their parts upgrade the Baseball Bat, the Solar-Powered Pistols and the Solar-Powered
   Rifle, see [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades). The
   Docks' creature table names them.
-
-![Cargo Droid](images/cargo-droid/cargo_droid.jpg)

@@ -8,9 +8,9 @@ level: 50-60
 
 # Toxic Floater
 
+![Toxic Floater](images/toxic-floater/floater.jpg)
+
 Toxic Floaters are the first creatures in the sewers of the
 [Foreman's Office](/guides/locations/foremans-office). You reach the sewers through an open
 window in the west wall of the Alpha zone's western corridor. They are level 50 to 60 and
 attack on sight. Toxic Bloaters take over deeper in.
-
-![Toxic Floater](images/toxic-floater/floater.jpg)

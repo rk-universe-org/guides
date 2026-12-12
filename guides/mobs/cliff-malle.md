@@ -7,6 +7,8 @@ era: [classic]
 
 # Cliff Malle
 
+![Cliff Malle](images/cliff-malle/malle.jpg)
+
 Cliff Malles live on the western strip of the
 [Beach](/guides/locations/icc-shuttleport-beach) of ICC Shuttleport, around 680 x 620.
 
@@ -18,5 +20,3 @@ Cliff Malles live on the western strip of the
   [Adri Afeli](/guides/quests/adri-afeli-weapon-components) wants one of them. See
   [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades); the Beach's
   creature table names them.
-
-![Cliff Malle](images/cliff-malle/malle.jpg)

@@ -9,10 +9,10 @@ related: [dyna-camps]
 
 # Blubbag dynabosses
 
+![A Blubbag](images/blubbag-dynabosses/blubbag.jpg)
+
 With camps from level 5 up, blubbags are a good first dynaboss. Higher-level blubbags attack on
 sight.
-
-![A Blubbag](images/blubbag-dynabosses/blubbag.jpg)
 
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |

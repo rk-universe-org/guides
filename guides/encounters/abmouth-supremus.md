@@ -8,6 +8,8 @@ items: [202717, 202733, 202741]
 
 # Abmouth Supremus
 
+![Abmouth Supremus](images/abmouth-supremus/abmouth-supremus-1.jpg)
+
 Bring a team of levels 20 to 25 with good gear, ideally with a doctor. Only a well-geared
 level 24 or 25 has a real chance alone, such as an
 [Enforcer subway escort](/guides/gameplay/subway-escort-enforcer).
@@ -20,7 +22,6 @@ Abmouth Supremus is the subway's last boss. Infectors guard the way into the big
 the end of [the sewers](/guides/locations/condemned-subway-sewers), which leaves you room
 to move or run during the fight. When you're done, leave the way you came.
 
-![Abmouth Supremus](images/abmouth-supremus/abmouth-supremus-1.jpg)
 ![On the way to the last room](images/abmouth-supremus/condemned_subway24.jpg)
 ![On the way to the last room](images/abmouth-supremus/condemned_subway25.jpg)
 

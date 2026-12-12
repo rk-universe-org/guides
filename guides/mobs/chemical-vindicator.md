@@ -8,10 +8,10 @@ level: 70
 
 # Chemical Vindicator
 
+![Chemical Vindicator](images/chemical-vindicator/chemicalvindicator.jpg)
+
 Chemical Vindicators gather on the banks of the underground river in the Gamma zone's
 mutant caves of the [Foreman's Office](/guides/locations/foremans-office). They are level
 70, attack on sight and stand in packs, so pulling just one is close to impossible. The
 security cards don't stop them, though they leave you alone once they are far below your
 level.
-
-![Chemical Vindicator](images/chemical-vindicator/chemicalvindicator.jpg)

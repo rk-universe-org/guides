@@ -9,9 +9,9 @@ related: [dyna-camps]
 
 # Nanofreak dynabosses
 
-Nanofreaks attack on sight, and all their camps are for high levels.
-
 ![A Nanofreak](images/nanofreak-dynabosses/nanofreak.jpg)
+
+Nanofreaks attack on sight, and all their camps are for high levels.
 
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |

@@ -9,10 +9,10 @@ related: [dyna-camps]
 
 # Scorpiod dynabosses
 
+![A Slitter Scorpiod](images/scorpiod-dynabosses/slitter_scorpiod.jpg)
+
 Unlike mantises, scorpiods never run from a fight. They don't always help each other when the fight is
 far off, so pull them well away from the camp.
-
-![A Slitter Scorpiod](images/scorpiod-dynabosses/slitter_scorpiod.jpg)
 
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |

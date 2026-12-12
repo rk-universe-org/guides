@@ -9,10 +9,10 @@ related: [the-lord]
 
 # The Lady
 
+![The Lady](images/the-lady/the_lady.jpg)
+
 Old Frontier in [Nascence Frontier](/guides/locations/nascence-frontier) is good hunting
 for new characters, but The Lady roams there too, around 819 x 1391. At level 15 she is
 far stronger than everything around her and can kill a low-level character in moments.
 Keep clear of her, or run, until you are strong enough to fight back.
 [The Lord](/guides/encounters/the-lord) is close by.
-
-![The Lady](images/the-lady/the_lady.jpg)

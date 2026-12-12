@@ -9,10 +9,10 @@ related: [dyna-camps]
 
 # Lizard dynabosses
 
+![A lizard](images/lizard-dynabosses/lizard.jpg)
+
 The small lizards are for low levels. The Quake and Pit Lizards of Belial Forest are very large, and
 Pit Lizards breathe fire from a distance.
-
-![A lizard](images/lizard-dynabosses/lizard.jpg)
 
 | Kind | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- | --- |

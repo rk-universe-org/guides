@@ -9,6 +9,8 @@ items: [157762, 157766]
 
 # Den Loot Warden
 
+![Den Loot Warden](images/den-loot-warden/den_loot_warden.jpg)
+
 Den Loot Wardens are walking robots on long thin legs in the smugglers' part of the
 [Smuggler's Den](/guides/locations/smugglers-den), where the creatures are level 110 to
 150. Like the other droids there, they attack on sight.
@@ -19,5 +21,3 @@ Rarely a piece of DeCranum's Corona, a NoDrop armour with a lot of health:
 
 - {{item:157762}}
 - {{item:157766}}
-
-![Den Loot Warden](images/den-loot-warden/den_loot_warden.jpg)

@@ -7,6 +7,8 @@ era: [classic]
 
 # Waste Collector
 
+![Waste Collector](images/waste-collector/waste_collector.jpg)
+
 Waste Collectors work the [Docks](/guides/locations/icc-shuttleport-docks) of ICC
 Shuttleport, around 950 x 950.
 
@@ -16,5 +18,3 @@ Shuttleport, around 950 x 950.
 - Their parts upgrade the Solar-Powered Assault Rifle, Energy Rifle and Grenade Launcher,
   see [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades). The Docks'
   creature table names them.
-
-![Waste Collector](images/waste-collector/waste_collector.jpg)

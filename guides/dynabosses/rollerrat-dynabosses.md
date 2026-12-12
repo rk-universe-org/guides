@@ -9,10 +9,10 @@ related: [dyna-camps]
 
 # Rollerrat dynabosses
 
+![A Rollerrat](images/rollerrat-dynabosses/rollerrat.jpg)
+
 Rollerrats attack when you come close, spit chemicals from a distance and keep chasing you, so don't
 count on outrunning a whole camp.
-
-![A Rollerrat](images/rollerrat-dynabosses/rollerrat.jpg)
 
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |

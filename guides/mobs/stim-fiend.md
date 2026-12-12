@@ -9,6 +9,8 @@ items: [23314, 85366]
 
 # Stim Fiend
 
+![Stim Fiend](images/stim-fiend/stim_fiend.jpg)
+
 Stim Fiends are addicts found all through the Condemned Subway:
 
 - On the [upper level](/guides/locations/condemned-subway-upper-level).
@@ -21,5 +23,3 @@ Stim Fiends are addicts found all through the Condemned Subway:
 | --- | --- |
 | {{icon:23314}} | {{link:23314}}, QL 5 to 15 |
 | {{icon:85366}} | {{link:85366}}, QL 5 to 15 |
-
-![Stim Fiend](images/stim-fiend/stim_fiend.jpg)

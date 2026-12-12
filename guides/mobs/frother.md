@@ -8,8 +8,8 @@ level: 110-150
 
 # Frother
 
+![Frother](images/frother/frother.jpg)
+
 Frothers are dog-like beasts in the smugglers' part of the
 [Smuggler's Den](/guides/locations/smugglers-den), where the creatures are level 110 to
 150.
-
-![Frother](images/frother/frother.jpg)

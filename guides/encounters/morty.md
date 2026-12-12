@@ -9,11 +9,11 @@ related: [named-leets]
 
 # Morty
 
+![Morty](images/morty/morty.jpg)
+
 Morty lives in Kuroshio Forest, at the western edge of Tir County near the border with Varmint
 Woods. Start around 300 x 1200, in the sandy area south of the road. The
 [named leets](/guides/encounters/named-leets) page has tips for finding one.
-
-![Morty](images/morty/morty.jpg)
 
 ## Drop
 

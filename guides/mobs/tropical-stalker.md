@@ -7,6 +7,8 @@ era: [classic]
 
 # Tropical Stalker
 
+![Tropical Stalker](images/tropical-stalker/stalker.jpg)
+
 Tropical Stalkers live on the western strip of the
 [Beach](/guides/locations/icc-shuttleport-beach) of ICC Shuttleport, south-west of the
 tunnel, around 720 x 720.
@@ -16,5 +18,3 @@ tunnel, around 720 x 720.
   that upgrades the Solar-Powered Shotgun, see
   [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades). The Beach's
   creature table names it.
-
-![Tropical Stalker](images/tropical-stalker/stalker.jpg)

@@ -8,6 +8,8 @@ items: [204758, 204571, 204577, 204578, 204579, 204575, 204576, 204651]
 
 # The Curator
 
+![The Curator](images/the-curator/the_curator.jpg)
+
 The Curator looks harmless and isn't.
 
 He is a Yutto in a side room on
@@ -16,8 +18,6 @@ Notum and Platinum Rings of the Three in several versions. Each ring comes in th
 versions, named after the nano skills they add: BM/MM (Biological and Matter
 Metamorphosis), MC/TS (Matter Creation and Time and Space) and PM/SI (Psychological
 Modification and Sensory Improvement).
-
-![The Curator](images/the-curator/the_curator.jpg)
 
 ## Drops
 

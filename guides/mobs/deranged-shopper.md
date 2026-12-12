@@ -8,6 +8,8 @@ level: 8
 
 # Deranged Shopper
 
+![Deranged Shopper](images/deranged-shopper/deranged_shopper.png)
+
 A Deranged Shopper haunts the abandoned mall section of the
 [upper level](/guides/locations/condemned-subway-upper-level) of the Condemned Subway. It is
 level 8 and attacks you with pillows.
@@ -17,5 +19,3 @@ level 8 and attacks you with pillows.
 | Icon | Drop |
 | --- | --- |
 | | random weapons |
-
-![Deranged Shopper](images/deranged-shopper/deranged_shopper.png)

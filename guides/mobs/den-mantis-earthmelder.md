@@ -9,6 +9,8 @@ items: [164272, 164274, 164276, 164278, 164280, 164282, 164402, 164417, 164413, 
 
 # Den Mantis Earthmelder
 
+![Den Mantis Earthmelder](images/den-mantis-earthmelder/den_mantis_earthmelder.jpg)
+
 Den Mantis Earthmelders are one of the mantis kinds in the tunnels near the entrance of the
 [Smuggler's Den](/guides/locations/smugglers-den), at level 90 to 120. Unlike most of
 them, they cast nanos of about their own level, debuffs on you included. Like every mantis
@@ -36,5 +38,3 @@ NoDrop parts that one profession can wear as they are:
 - {{item:164432}} (Soldier)
 
 NoDrop piercing blades with poison damage, the best of them the {{item:164431}}.
-
-![Den Mantis Earthmelder](images/den-mantis-earthmelder/den_mantis_earthmelder.jpg)

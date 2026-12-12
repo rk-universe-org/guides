@@ -9,6 +9,8 @@ items: [500000]
 
 # Looter
 
+![Looter](images/looter/looter.png)
+
 Looters start at level 8 on the
 [upper level](/guides/locations/condemned-subway-upper-level) of the Condemned Subway. They
 may join in when a Mugger attacks you, and the dead-end room past the atrium shops holds
@@ -20,5 +22,3 @@ several.
 | --- | --- |
 | | random weapons |
 | {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |
-
-![Looter](images/looter/looter.png)

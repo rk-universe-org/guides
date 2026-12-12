@@ -9,11 +9,11 @@ related: [dyna-camps]
 
 # Rhinoman dynabosses
 
+![A Rhinoman](images/rhinoman-dynabosses/rhinoman.jpg)
+
 Rhinomen have more dyna camps than any other creature. Most are villages with huts and campfires, and
 the boss in the middle. The ones in Varmint Woods are often just a small group. Rhinomen often leave
 you alone until you attack, and they can drop Rhinoman Leather Armor.
-
-![A Rhinoman](images/rhinoman-dynabosses/rhinoman.jpg)
 
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |

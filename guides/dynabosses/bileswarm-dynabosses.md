@@ -9,10 +9,10 @@ related: [dyna-camps]
 
 # Bileswarm dynabosses
 
+![A Bileswarm Worker](images/bileswarm-dynabosses/bileswarm_worker.jpg)
+
 Bileswarms are tough for their level and usually do chemical or poison damage. The one in Varmint
 Woods is the highest dynaboss of that zone, and the one in Belial Forest is alone.
-
-![A Bileswarm Worker](images/bileswarm-dynabosses/bileswarm_worker.jpg)
 
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |

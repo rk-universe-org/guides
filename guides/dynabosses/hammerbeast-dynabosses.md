@@ -9,9 +9,9 @@ related: [dyna-camps]
 
 # Hammerbeast dynabosses
 
-Also called hammerheads, after the shape of these huge creatures.
-
 ![A Hammerbeast](images/hammerbeast-dynabosses/hammerbeast.jpg)
+
+Also called hammerheads, after the shape of these huge creatures.
 
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |

@@ -9,9 +9,9 @@ related: [dyna-camps]
 
 # Ottou dynabosses
 
-Ottous are large, rare and docile. They only fight when you start it, apart from the boss.
-
 ![An Ottou](images/ottou-dynabosses/ottou.jpg)
+
+Ottous are large, rare and docile. They only fight when you start it, apart from the boss.
 
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |

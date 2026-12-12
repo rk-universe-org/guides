@@ -9,6 +9,8 @@ items: [157762, 157766]
 
 # Den Veteran Smuggler
 
+![Den Veteran Smuggler](images/den-veteran-smuggler/den_veteran_smuggler.jpg)
+
 Den Veteran Smugglers are smugglers in their part of the
 [Smuggler's Den](/guides/locations/smugglers-den), at level 110 to 150. Smugglers leave you
 alone until you start a fight near them, so pick your spot.
@@ -19,5 +21,3 @@ Rarely a piece of DeCranum's Corona, a NoDrop armour with a lot of health:
 
 - {{item:157762}}
 - {{item:157766}}
-
-![Den Veteran Smuggler](images/den-veteran-smuggler/den_veteran_smuggler.jpg)

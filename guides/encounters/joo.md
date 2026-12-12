@@ -10,11 +10,11 @@ related: [named-leets, steps-of-madness]
 
 # Joo
 
+![Joo](images/joo/joo.jpg)
+
 Joo keeps to the Sunken Swamps in Omni Forest, around 500 x 2700, and wanders between there and
 the entrance of the [Steps of Madness](/guides/locations/steps-of-madness). The
 [named leets](/guides/encounters/named-leets) page has tips for finding one.
-
-![Joo](images/joo/joo.jpg)
 
 ## Drop
 

@@ -8,14 +8,14 @@ items: [204598, 204593, 204755, 204647, 204765, 204608]
 
 # Aztur the Immortal
 
+![Aztur the Immortal](images/aztur-the-immortal/aztur_the_immortal.jpg)
+
 Aztur is the hardest boss in the temple: bring a good team.
 
 He is the one the cultists worship, and comes after
 [Khalum](/guides/encounters/khalum) dies, at the end of
 [the right path](/guides/locations/temple-of-the-three-winds-right-path). The prize is the
 {{item:204755}}, the big blood-red sword he carries.
-
-![Aztur the Immortal](images/aztur-the-immortal/aztur_the_immortal.jpg)
 
 ## Drops
 

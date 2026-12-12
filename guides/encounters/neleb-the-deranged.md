@@ -10,13 +10,13 @@ related: [steps-of-madness-upgrades]
 
 # Neleb the Deranged
 
+![Neleb the Deranged](images/neleb-the-deranged/neleb_the_deranged.jpg)
+
 Neleb is a level 70 nanomage with six guards, and the guards are half the fight: the
 Guardians of Thought and the Betrayer of Memory can stun a lone player over and over. Bring
 a team in its 30s and 40s or higher, and clear the guards first.
 
 He waits in the last cave of the [Steps of Madness](/guides/locations/steps-of-madness).
-
-![Neleb the Deranged](images/neleb-the-deranged/neleb_the_deranged.jpg)
 
 ## What he does
 

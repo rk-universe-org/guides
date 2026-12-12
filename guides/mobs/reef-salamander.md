@@ -7,6 +7,8 @@ era: [classic]
 
 # Reef Salamander
 
+![Reef Salamander](images/reef-salamander/salamander.jpg)
+
 Reef Salamanders live on the western strip of the
 [Beach](/guides/locations/icc-shuttleport-beach) of ICC Shuttleport, right of the tunnel
 as you come back from the Docks.
@@ -19,5 +21,3 @@ as you come back from the Docks.
 - They drop the parts that upgrade the Meta Shield and the Keeper Sword, see
   [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades). The Beach's
   creature table names them.
-
-![Reef Salamander](images/reef-salamander/salamander.jpg)

@@ -9,11 +9,11 @@ related: [dyna-camps]
 
 # Snake dynabosses
 
+![A snake](images/snake-dynabosses/snake.jpg)
+
 The level 275 boss in Central Artery Valley is the highest on Rubi-Ka, and it has a second boss beside
 it. Most snakes leave you alone, but pythons and the Boa Rex attack on sight. Snakes often drop
 implant clusters.
-
-![A snake](images/snake-dynabosses/snake.jpg)
 
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |

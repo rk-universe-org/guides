@@ -9,12 +9,12 @@ related: [named-reets]
 
 # Cuty
 
+![Cuty](images/cuty/cuty.jpg)
+
 Cuty flies around the Crater Farm Region of Tir County. Leave Tir by the west gate, head west and
 a little south to the big crater, and search around 1500 x 600, west of the rocky hill with the
 cave. A passage through the rocks north of there can hide the reet too. The
 [named reets](/guides/encounters/named-reets) page tells you how they behave.
-
-![Cuty](images/cuty/cuty.jpg)
 
 ## Drop
 

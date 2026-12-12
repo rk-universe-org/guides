@@ -10,6 +10,8 @@ related: [shut-down-tim]
 
 # T.I.M.
 
+![T.I.M.](images/tim/tim.jpg)
+
 Talk to Lab Assistant Evelynn Shead first: she pays a lot of experience for
 [shutting T.I.M. down](/guides/quests/shut-down-tim).
 
@@ -18,8 +20,6 @@ stands at 380 x 245 in the last zone of the
 [Foreman's Office](/guides/locations/foremans-office). To reach him, go through the
 laboratory and past [Rik-Rak](/guides/encounters/captain-rik-rak-jones), then take the
 passage at the east end of the corridor. Security Guards hold the way.
-
-![T.I.M.](images/tim/tim.jpg)
 
 ## The fight
 

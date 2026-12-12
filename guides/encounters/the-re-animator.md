@@ -8,13 +8,13 @@ items: [204653, 204698, 204752, 204751, 204708, 204608]
 
 # The Re-Animator
 
+![The Re-Animator](images/the-re-animator/the_re_animator.jpg)
+
 The Re-Animator doesn't like visitors. She can cast a nano that turns you into a skeleton
 for a while, and small skeletons fight for her.
 
 She waits on [the left path](/guides/locations/temple-of-the-three-winds-left-path), past
 Windcaller Yatila.
-
-![The Re-Animator](images/the-re-animator/the_re_animator.jpg)
 
 ## Drops
 

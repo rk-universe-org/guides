@@ -8,6 +8,8 @@ level: 18+
 
 # Infector
 
+![Infector](images/infector/infector.jpg)
+
 Infectors start at level 18 and attack on sight.
 
 - In [the station](/guides/locations/condemned-subway-station), the passage behind the
@@ -18,5 +20,3 @@ Infectors start at level 18 and attack on sight.
 ## Drops
 
 Not recorded yet.
-
-![Infector](images/infector/infector.jpg)

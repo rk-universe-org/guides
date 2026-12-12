@@ -8,6 +8,8 @@ items: [204748, 204756, 204596, 204598, 204593, 204595, 204601, 204608, 160216, 
 
 # Guardian of Tomorrow
 
+![Guardian of Tomorrow](images/guardian-of-tomorrow/guardian_of_tomorrow.jpg)
+
 Kill his three Eternal Guardians before you take him on. His room is often camped, since
 his drops are the most wanted in the temple.
 
@@ -18,7 +20,6 @@ level: only a little better than an
 {{item:204759}}, but far rarer. He always drops a
 {{item:204601}}.
 
-![Guardian of Tomorrow](images/guardian-of-tomorrow/guardian_of_tomorrow.jpg)
 ![Guardian Tank Armor](images/guardian-of-tomorrow/guardian_tank_armor.jpg)
 
 ## Drops

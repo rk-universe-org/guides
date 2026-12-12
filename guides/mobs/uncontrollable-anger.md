@@ -9,6 +9,8 @@ items: [500000]
 
 # Uncontrollable Anger
 
+![Uncontrollable Anger](images/uncontrollable-anger/uncontrollable_anger.jpg)
+
 Uncontrollable Angers are failed cyborgs in the Condemned Subway. They attack on sight.
 
 - On the [upper level](/guides/locations/condemned-subway-upper-level), from level 13.
@@ -21,5 +23,3 @@ Uncontrollable Angers are failed cyborgs in the Condemned Subway. They attack on
 | --- | --- |
 | {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |
 | | random implant clusters |
-
-![Uncontrollable Anger](images/uncontrollable-anger/uncontrollable_anger.jpg)

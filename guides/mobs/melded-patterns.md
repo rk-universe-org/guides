@@ -9,6 +9,8 @@ items: [163432, 160051, 163426, 163430, 500016, 500000]
 
 # Melded Patterns
 
+![Melded Patterns](images/melded-patterns/melded_patterns.jpg)
+
 Melded Patterns are failed cyborg experiments in
 [the sewers](/guides/locations/condemned-subway-sewers) of the Condemned Subway. They start
 at level 24 and attack on sight. They are the only creatures here that also drop the Living
@@ -24,5 +26,3 @@ Cyber Armor Sleeves.
 | {{icon:163430}} | {{link:163430}} |
 | {{icon:500016}} | {{link:500016}}, the start of the Sentient Targeting Goggles (see [PRK differences](/guides/gameplay/prk-differences#items)) |
 | {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |
-
-![Melded Patterns](images/melded-patterns/melded_patterns.jpg)

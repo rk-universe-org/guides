@@ -9,11 +9,11 @@ related: [named-reets]
 
 # Oscar
 
+![Oscar](images/oscar/oscar.jpg)
+
 Oscar lives in the Rocky Grasslands of Greater Omni Forest, just east of the mountains by the Omni
 barracks. Start around 1100 x 1300. The [named reets](/guides/encounters/named-reets) page tells
 you how they behave.
-
-![Oscar](images/oscar/oscar.jpg)
 
 ## Drop
 

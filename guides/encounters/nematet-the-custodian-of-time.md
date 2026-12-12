@@ -8,14 +8,14 @@ items: [204595, 204706, 204613, 204647, 204651]
 
 # Nematet the Custodian of Time
 
+![Nematet the Custodian of Time](images/nematet-the-custodian-of-time/nematet_the_custodian_of_time.jpg)
+
 Cult leaders, Exarchs among them, guard Nematet: clear them first.
 
 He waits in the room past the Curator on
 [the middle path](/guides/locations/temple-of-the-three-winds-middle-path). {{item:204613}} and the
 {{item:204647}} drop rarely; the
 {{item:204651}} drops often.
-
-![Nematet the Custodian of Time](images/nematet-the-custodian-of-time/nematet_the_custodian_of_time.jpg)
 
 ## Drops
 

@@ -9,10 +9,10 @@ related: [dyna-camps]
 
 # Aquaan dynabosses
 
+![An Aquaan](images/aquaan-dynabosses/aquaan.jpg)
+
 Aquaans are rare above ground. People come to this camp for Miy's Melee Armor and Miy's Ranged
 Armor, at about QL 10 to 20.
-
-![An Aquaan](images/aquaan-dynabosses/aquaan.jpg)
 
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |

@@ -9,6 +9,8 @@ related: [heckler-of-evolution]
 
 # Nascence Hecklers
 
+![A Nascence Heckler](images/nascence-hecklers/heckler.jpg)
+
 At about level 50, bring a team and hunt the Hecklers of Nascence:
 
 - **Clan:** Two Mountains, in [Nascence Wilds](/guides/locations/nascence-wilds).
@@ -16,5 +18,4 @@ At about level 50, bring a team and hunt the Hecklers of Nascence:
 
 Both gardens have exits close to these spots.
 
-![A Nascence Heckler](images/nascence-hecklers/heckler.jpg)
 ![Hecklers at their spawn](images/nascence-hecklers/heckler2.jpg)

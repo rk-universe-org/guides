@@ -8,6 +8,8 @@ items: [157222, 123852]
 
 # Den Smuggler Pilot
 
+![Den Smuggler Pilot](images/den-smuggler-pilot/den_smuggler_pilot.jpg)
+
 The hangar is full of smugglers, droids and mechanical hounds. Clear them a few at a time, or
 calm them, before you go for the Pilot.
 
@@ -15,7 +17,6 @@ He walks around the hangar at the south end of the
 [Smuggler's Den](/guides/locations/smugglers-den). In the fourth of the smugglers' rooms, don't
 take the stairs up to the outpost: keep to the lower level and follow it to the end.
 
-![Den Smuggler Pilot](images/den-smuggler-pilot/den_smuggler_pilot.jpg)
 ![On the way to the hangar](images/den-smuggler-pilot/smugglers_den19.jpg)
 ![The hangar](images/den-smuggler-pilot/smugglers_den21.jpg)
 

@@ -7,6 +7,8 @@ era: [classic]
 
 # Shore Snake
 
+![Shore Snake](images/shore-snake/shore_snake.jpg)
+
 Shore Snakes live around Brandon Thorn on the
 [Beach](/guides/locations/icc-shuttleport-beach) of ICC Shuttleport, between where you
 arrive and the tunnel west. They never attack first.
@@ -19,5 +21,3 @@ arrive and the tunnel west. They never attack first.
 - They drop a part for a Tiny Dirk upgrade, see
   [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades). The Beach's
   creature table names it.
-
-![Shore Snake](images/shore-snake/shore_snake.jpg)

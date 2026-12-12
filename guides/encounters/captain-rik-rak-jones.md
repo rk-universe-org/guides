@@ -9,14 +9,14 @@ items: [156576, 274604]
 
 # Captain "Rik-Rak" Jones
 
+![Captain "Rik-Rak" Jones](images/captain-rik-rak-jones/rik-rak.png)
+
 Rik-Rak leaves you alone until you attack him, so you can walk right past. Don't start this
 fight on your own: he locks up every player and pet that attacks him, and someone has to
 break them out.
 
 He stands at 380 x 310 in the [Foreman's Office](/guides/locations/foremans-office), in the
 corridor between the laboratory and the two round towers.
-
-![Captain "Rik-Rak" Jones](images/captain-rik-rak-jones/rik-rak.png)
 
 ## The fight
 

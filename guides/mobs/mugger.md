@@ -9,6 +9,8 @@ items: [25822, 234875, 500000]
 
 # Mugger
 
+![Mugger](images/mugger/mugger.png)
+
 Muggers start at level 7 and attack on sight anywhere in the
 [Condemned Subway](/guides/locations/condemned-subway). Looters and Discarded Pets may join
 in. On the [upper level](/guides/locations/condemned-subway-upper-level), a dead-end room
@@ -22,5 +24,3 @@ past the atrium shops is full of them.
 | | random weapons |
 | {{icon:234875}} | {{link:234875}}, for the [Insipid Ring on Rubi-Ka](/guides/quests/insipid-ring-rubi-ka) |
 | {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |
-
-![Mugger](images/mugger/mugger.png)

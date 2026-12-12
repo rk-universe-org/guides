@@ -8,9 +8,9 @@ level: 60-70
 
 # Toxic Bloater
 
+![Toxic Bloater](images/toxic-bloater/bloater.jpg)
+
 Toxic Bloaters live in the far part of the sewers of the
 [Foreman's Office](/guides/locations/foremans-office), past the Toxic Floaters and on the
 way to [Tri Plumbo](/guides/encounters/tri-plumbo). They are level 60 to 70, a little
 stronger than the Floaters, and attack on sight.
-
-![Toxic Bloater](images/toxic-bloater/bloater.jpg)

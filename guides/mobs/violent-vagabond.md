@@ -9,6 +9,8 @@ items: [273381, 258543, 130597, 500000]
 
 # Violent Vagabond
 
+![Violent Vagabond](images/violent-vagabond/violent_vagabond.png)
+
 Violent Vagabonds start at level 8 on the
 [upper level](/guides/locations/condemned-subway-upper-level) of the Condemned Subway.
 
@@ -21,5 +23,3 @@ Violent Vagabonds start at level 8 on the
 | | random weapons |
 | {{icon:130597}} | {{link:130597}} |
 | {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |
-
-![Violent Vagabond](images/violent-vagabond/violent_vagabond.png)

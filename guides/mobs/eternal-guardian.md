@@ -7,6 +7,8 @@ era: [classic]
 
 # Eternal Guardian
 
+![Eternal Guardian](images/eternal-guardian/eternal_guardian.jpg)
+
 Three Eternal Guardians stand with the
 [Guardian of Tomorrow](/guides/encounters/guardian-of-tomorrow) in his round room on the
 [right path](/guides/locations/temple-of-the-three-winds-right-path) of the Temple of the
@@ -15,5 +17,3 @@ have to wait for them too.
 
 What they drop is in the right path's creature table and on the Guardian of Tomorrow's
 page.
-
-![Eternal Guardian](images/eternal-guardian/eternal_guardian.jpg)

@@ -10,11 +10,11 @@ related: [named-leets]
 
 # Powa
 
+![Powa](images/powa/powa.jpg)
+
 Powa runs around the Tir Desert in Greater Tir County and covers a lot of ground. Start at
 1200 x 2300, then try toward 800 x 2400. The
 [named leets](/guides/encounters/named-leets) page has tips for finding one.
-
-![Powa](images/powa/powa.jpg)
 
 ## Drop
 

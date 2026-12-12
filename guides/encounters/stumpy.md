@@ -9,11 +9,11 @@ related: [named-leets]
 
 # Stumpy
 
+![Stumpy](images/stumpy/stumpy.jpg)
+
 Stumpy is usually in the east of Greater Omni Forest, around 2200 x 1300, but can stray north to
 the road or south to the shore. The [named leets](/guides/encounters/named-leets) page has tips
 for finding one.
-
-![Stumpy](images/stumpy/stumpy.jpg)
 
 ## Drop
 

@@ -10,12 +10,12 @@ related: [jobe-research-final-test]
 
 # Heckler of Evolution
 
+![The Heckler of Evolution](images/heckler-of-evolution/jobe_research_heckler.jpg)
+
 The Heckler of Evolution roams [Jobe Research](/guides/locations/jobe-research) outside the
 first area, and is the target of Scientist Drake Rodriguez's
 [Final Test](/guides/quests/jobe-research-final-test). Like every Heckler it is far tougher
 than the creatures around it: come at level 10 or so.
-
-![The Heckler of Evolution](images/heckler-of-evolution/jobe_research_heckler.jpg)
 
 ## Drops
 

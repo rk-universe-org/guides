@@ -9,6 +9,8 @@ items: [500000]
 
 # Lost Thought
 
+![Lost Thought](images/lost-thought/lost_thought.jpg)
+
 Lost Thoughts are failed cyborg experiments in
 [the sewers](/guides/locations/condemned-subway-sewers) of the Condemned Subway. They start
 at level 23 and attack on sight.
@@ -18,5 +20,3 @@ at level 23 and attack on sight.
 | Icon | Drop |
 | --- | --- |
 | {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |
-
-![Lost Thought](images/lost-thought/lost_thought.jpg)

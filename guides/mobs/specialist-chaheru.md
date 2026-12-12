@@ -7,9 +7,9 @@ era: [classic, alien-invasion]
 
 # Specialist - Cha'Heru
 
+![Specialist - Cha'Heru](images/specialist-chaheru/kyrozch_specialist.jpg)
+
 The alien ship over ICC Shuttleport keeps sending Kyr'Ozch specialists out around the
 [Terminal](/guides/locations/icc-shuttleport-terminal), where Fixx and Oosta hold the line.
 They leave you alone unless you attack them. With Alien Invasion they drop Kyr'Ozch
 weapons.
-
-![Specialist - Cha'Heru](images/specialist-chaheru/kyrozch_specialist.jpg)

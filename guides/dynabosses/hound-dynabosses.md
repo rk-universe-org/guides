@@ -9,10 +9,10 @@ related: [dyna-camps]
 
 # Hound dynabosses
 
+![A hyena](images/hound-dynabosses/hyena.jpg)
+
 Wasteprowlers, Nighthowlers and hyenas are all the same kind of hound. Three of their camps are close
 together in Wailing Wastes, south of Duhndur, so you can go from one boss to the next.
-
-![A hyena](images/hound-dynabosses/hyena.jpg)
 
 | Kind | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- | --- |

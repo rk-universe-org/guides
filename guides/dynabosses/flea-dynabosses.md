@@ -9,9 +9,9 @@ related: [dyna-camps]
 
 # Flea dynabosses
 
-The fleas around the boss usually don't attack first, so you can walk up and choose your target.
-
 ![A Salt Flea](images/flea-dynabosses/salt_flea.jpg)
+
+The fleas around the boss usually don't attack first, so you can walk up and choose your target.
 
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |

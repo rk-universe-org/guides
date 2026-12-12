@@ -9,13 +9,13 @@ related: [dyna-camps, metallic-mantis-armor]
 
 # Mantis dynabosses
 
+![A Sand Mantis Ravager](images/mantis-dynabosses/sand_mantis_ravager.jpg)
+
 A hurt mantis runs off to heal, often straight to other mantises. Root it, or save your hardest
 attacks to finish it, and don't chase it.
 
 Mantises can drop all six kinds of Miy's Armor, and the parts for
 [Metallic Mantis Armor](/guides/tradeskills/metallic-mantis-armor).
-
-![A Sand Mantis Ravager](images/mantis-dynabosses/sand_mantis_ravager.jpg)
 
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |

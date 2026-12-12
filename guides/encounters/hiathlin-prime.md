@@ -10,6 +10,8 @@ related: [hiathlin-prime-light-bar]
 
 # Hiathlin Prime
 
+![Hiathlin Prime](../quests/images/hiathlin-prime-light-bar/hiathlin_prime.jpg)
+
 Hiathlin Primes are far stronger than the ordinary Hiathlins of
 [Nascence Frontier](/guides/locations/nascence-frontier), at levels 22 to 25. A couple of
 them stay near the zone line to Mil.
@@ -17,5 +19,3 @@ them stay near the zone line to Mil.
 Dr. Rosenblatt's [Hiathlin hunt](/guides/quests/hiathlin-prime-light-bar) needs one: when
 it dies, a {{item:259955}}
 appears in your inventory.
-
-![Hiathlin Prime](../quests/images/hiathlin-prime-light-bar/hiathlin_prime.jpg)

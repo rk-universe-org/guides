@@ -9,6 +9,8 @@ items: [202726, 234876, 234875, 234877, 234874]
 
 # Disobedient Bot
 
+![Disobedient Bot](images/disobedient-bot/disobedient_bot.jpg)
+
 Disobedient Bots start at level 8 on the
 [upper level](/guides/locations/condemned-subway-upper-level) of the Condemned Subway. They
 are the best source of the four parts for the
@@ -24,5 +26,3 @@ are the best source of the four parts for the
 | {{icon:234877}} | {{link:234877}}, for the [Insipid Ring on Rubi-Ka](/guides/quests/insipid-ring-rubi-ka) |
 | {{icon:234874}} | {{link:234874}}, for the [Insipid Ring on Rubi-Ka](/guides/quests/insipid-ring-rubi-ka) |
 | | random implants and implant clusters |
-
-![Disobedient Bot](images/disobedient-bot/disobedient_bot.jpg)

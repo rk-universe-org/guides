@@ -9,10 +9,10 @@ related: [dyna-camps]
 
 # Bronto dynabosses
 
+![A Bronto](images/bronto-dynabosses/bronto.jpg)
+
 The camp is at the oasis south of Newland Desert's whompahs. Brontos rush to help each other, so
 pull with care. Salamanders live in the same water and join fights too.
-
-![A Bronto](images/bronto-dynabosses/bronto.jpg)
 
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |

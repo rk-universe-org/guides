@@ -9,6 +9,8 @@ items: [202722, 202756]
 
 # The Strike Foreman
 
+![The Strike Foreman](images/the-strike-foreman/strike_foreman.jpg)
+
 Every Striker fights as a group. Pull one and every Striker that can see you joins in,
 the Foreman included, so thin out his Workman and Architect Strikers before you go for
 him.
@@ -17,7 +19,6 @@ The Strike Foreman is the first of the subway's four bosses, and the easiest. He
 the corridor above [the station](/guides/locations/condemned-subway-station) that links
 both of its sides, with his Strikers around him.
 
-![The Strike Foreman](images/the-strike-foreman/strike_foreman.jpg)
 ![The corridor above the station](images/the-strike-foreman/condemned_subway15.jpg)
 ![The station below](images/the-strike-foreman/condemned_subway16.jpg)
 

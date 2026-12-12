@@ -9,6 +9,8 @@ items: [42640]
 
 # Filth Flea
 
+![Filth Flea](images/filth-flea/filth_flea.jpg)
+
 Filth Fleas turn up in every part of the
 [Condemned Subway](/guides/locations/condemned-subway):
 
@@ -23,5 +25,3 @@ Filth Fleas turn up in every part of the
 | Icon | Drop |
 | --- | --- |
 | {{icon:42640}} | {{link:42640}} |
-
-![Filth Flea](images/filth-flea/filth_flea.jpg)

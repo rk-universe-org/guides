@@ -9,6 +9,8 @@ items: [164272, 164274, 164276, 164278, 164280, 164282, 164402, 164417, 164413, 
 
 # Den Mantis Drone
 
+![Den Mantis Drone](images/den-mantis-drone/den_mantis_drone.jpg)
+
 Den Mantis Drones are one of the mantis kinds in the tunnels near the entrance of the
 [Smuggler's Den](/guides/locations/smugglers-den), at level 90 to 120. Like every mantis
 there, they attack whatever your level, stand in groups, join each other's fights, and run
@@ -35,5 +37,3 @@ NoDrop parts that one profession can wear as they are:
 - {{item:164432}} (Soldier)
 
 NoDrop piercing blades with poison damage, the best of them the {{item:164431}}.
-
-![Den Mantis Drone](images/den-mantis-drone/den_mantis_drone.jpg)

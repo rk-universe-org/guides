@@ -9,10 +9,10 @@ related: [test-of-psychic]
 
 # Silvertail Mare
 
+![Silvertail Mare](../quests/images/test-of-psychic/silvertail_mare.jpg)
+
 The Silvertail Mare roams just outside Celeth-El's spot in
 [Jobe Research](/guides/locations/jobe-research), around 259 x 324. Her noise is what the
 [Test of Psychic](/guides/quests/test-of-psychic) is about: Celeth-El, the Unredeemed
 Crystal Guardian, wants her dead, while El-Domo of the Redeemed explains she is upset
 because her foal is lost.
-
-![Silvertail Mare](../quests/images/test-of-psychic/silvertail_mare.jpg)

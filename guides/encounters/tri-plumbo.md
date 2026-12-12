@@ -10,6 +10,8 @@ related: [biomare-inside-contact]
 
 # Tri Plumbo
 
+![Tri Plumbo](images/tri-plumbo/triplumbo.jpg)
+
 Tri Plumbo poisons everyone who stands close to him, so bring a healer who can heal the whole
 team. About six players of level 70 can take him down.
 
@@ -18,8 +20,6 @@ He's a failed experiment that escaped into the sewers of the
 security card doesn't help here: the Floaters and Bloaters on the way attack anyone.
 
 Killing him is the last job of [the inside contact](/guides/quests/biomare-inside-contact).
-
-![Tri Plumbo](images/tri-plumbo/triplumbo.jpg)
 
 ## The fight
 

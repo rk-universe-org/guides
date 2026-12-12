@@ -9,6 +9,8 @@ items: [202756, 234874, 500000]
 
 # Architect Striker
 
+![Architect Striker](images/architect-striker/architect_striker.png)
+
 Architect Strikers start at level 15 in
 [the station](/guides/locations/condemned-subway-station) of the Condemned Subway. Every
 Striker fights as a group: attack one and every Striker that can see you joins in,
@@ -22,5 +24,3 @@ Striker fights as a group: attack one and every Striker that can see you joins i
 | {{icon:234874}} | {{link:234874}}, for the [Insipid Ring on Rubi-Ka](/guides/quests/insipid-ring-rubi-ka) |
 | | random armour |
 | {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |
-
-![Architect Striker](images/architect-striker/architect_striker.png)

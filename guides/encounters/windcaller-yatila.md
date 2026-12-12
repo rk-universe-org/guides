@@ -8,13 +8,13 @@ items: [204653, 204698, 204596, 204829]
 
 # Windcaller Yatila
 
+![Windcaller Yatila](images/windcaller-yatila/windcaller_yatila.jpg)
+
 Yatila hits much harder than a creature of his level should, and stuns you while he does
 it. Don't underestimate him.
 
 He waits in a side room on
 [the left path](/guides/locations/temple-of-the-three-winds-left-path).
-
-![Windcaller Yatila](images/windcaller-yatila/windcaller_yatila.jpg)
 
 ## Drops
 

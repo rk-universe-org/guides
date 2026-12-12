@@ -10,6 +10,8 @@ related: [baby-molok-oil]
 
 # Molokhai
 
+![Embryonic Molokhai](images/molokhai/embryonic_molokhai.jpg)
+
 Each [Molokhai hive](/guides/locations/molokhai-hives) holds one Molokhai among its level 35
 creatures. It is a boss: more health than the creatures around it, and some nasty nanos.
 Killing it isn't the end, because the next stage hatches where it fell:
@@ -21,7 +23,6 @@ Killing it isn't the end, because the next stage hatches where it fell:
 | Metamorphosing Molokhai | 39 |
 | Young Molokhai | 42 |
 
-![Embryonic Molokhai](images/molokhai/embryonic_molokhai.jpg)
 ![Larval Molokhai](images/molokhai/larval_molokhai.jpg)
 ![Metamorphosing Molokhai](images/molokhai/metamorphosing_molokhai.jpg)
 ![Young Molokhai](images/molokhai/young_molokhai.jpg)

@@ -8,6 +8,8 @@ items: [202717, 160051]
 
 # Vergil Aeneid
 
+![Vergil Aeneid](images/vergil-aeneid/vergil_aeneid-2.jpg)
+
 Vergil Aeneid is a tough nanomage who attacks the moment he sees you. Other creatures
 may come to his aid even if you pull him away, so clear the Shadows around him first,
 from a distance if you can. A well-geared level 20 or more has a fair chance alone; a
@@ -20,8 +22,6 @@ not long ago, and he'll be back.
 He spawns in a corner of the last room, near
 [Abmouth Supremus](/guides/encounters/abmouth-supremus). If you're anywhere in that room
 when he spawns, he attacks you, hidden or not.
-
-![Vergil Aeneid](images/vergil-aeneid/vergil_aeneid-2.jpg)
 
 ## Drops
 

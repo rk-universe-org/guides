@@ -7,6 +7,8 @@ era: [classic]
 
 # Beach Leet
 
+![Beach Leet](images/beach-leet/beach_leet.jpg)
+
 Beach Leets live around Brandon Thorn on the
 [Beach](/guides/locations/icc-shuttleport-beach) of ICC Shuttleport, between where you
 arrive and the tunnel west. They never attack first.
@@ -20,5 +22,3 @@ arrive and the tunnel west. They never attack first.
 - They drop a part for a Tiny Sword upgrade, see
   [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades). The Beach's
   creature table names it.
-
-![Beach Leet](images/beach-leet/beach_leet.jpg)
