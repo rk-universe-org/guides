@@ -29,9 +29,7 @@ worship.
 
 | Creature | Worth looting |
 | --- | --- |
-| Eternal Guardian | {{item:160210}} {{item:160213}} <span class="rk-item">{{icon:160216}} {{link:160216}} (adventurers)</span> <span class="rk-item">{{icon:160273}} {{link:160273}} (martial artists)</span> |
+| [Eternal Guardian](/guides/mobs/eternal-guardian) | {{item:160210}} {{item:160213}} <span class="rk-item">{{icon:160216}} {{link:160216}} (adventurers)</span> <span class="rk-item">{{icon:160273}} {{link:160273}} (martial artists)</span> |
 
 The named cultists here, and what they drop, are on the
 [temple's page](/guides/locations/temple-of-the-three-winds#named-cultists).
-
-![Eternal Guardian](images/temple-of-the-three-winds-right-path/eternal_guardian.jpg)

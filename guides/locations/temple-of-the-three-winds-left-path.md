@@ -28,11 +28,8 @@ dies, so focus on Lien, but several dolls on one player can be deadly.
 
 | Creature | Worth looting |
 | --- | --- |
-| Deathless Legionnaire | {{item:204746}} |
-| Ju-ju Doll | nothing; vanishes when Lien dies |
+| [Deathless Legionnaire](/guides/mobs/deathless-legionnaire) | {{item:204746}} |
+| [Ju-ju Doll](/guides/mobs/ju-ju-doll) | nothing; vanishes when Lien dies |
 
 The named cultists here, and what they drop, are on the
 [temple's page](/guides/locations/temple-of-the-three-winds#named-cultists).
-
-![Deathless Legionnaire](images/temple-of-the-three-winds-left-path/deathless_legionnaire.jpg)
-![Ju-ju Doll](images/temple-of-the-three-winds-left-path/ju_ju_doll.jpg)
