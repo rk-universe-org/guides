@@ -10,7 +10,11 @@ items: [204711]
 
 Oran is one of the named Faithfuls who lead the ordinary cultists in the
 [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Oran stands in the
-first room after the entrance corridor. Their level isn't recorded yet.
+first room after the entrance corridor, so Oran is the first named cultist you meet, and
+the newcomer killer of the temple: most level 25 characters fresh from the
+[Condemned Subway](/guides/locations/condemned-subway) without twink gear never get past
+Oran, if the trains of creatures chasing other players out of the temple don't get them
+first. Their level isn't recorded yet.
 
 ## Drops
 
