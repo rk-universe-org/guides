@@ -8,9 +8,9 @@ items: [202717, 163430]
 
 # Eumenides
 
-![Eumenides](images/eumenides/eumenides-1.jpg)
+![Eumenides](images/eumenides/eumenides.png)
 
-Eumenides is a soldier, and a hard one for low levels: watch for his burst. A level 20
+Eumenides is a level 20 soldier, and a hard one for low levels: watch for his burst. A level 20
 or more with decent gear can take him alone; otherwise bring a team of levels 15 to 24.
 He comes back very quickly, so unless you mean to farm him, loot fast and move on.
 
@@ -23,6 +23,7 @@ reach the far side of the trench and [Vergil Aeneid](/guides/encounters/vergil-a
 
 ## Drops
 
-- {{item:202717}}, an NCU ring
-  that needs Treatment to wear and upgrades when you right-click it.
-- {{item:163430}}.
+| Icon | Drop |
+| --- | --- |
+| {{icon:202717}} | {{link:202717}}, a rare NCU ring that needs Treatment to wear and upgrades when you right-click it |
+| {{icon:163430}} | {{link:163430}} |

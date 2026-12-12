@@ -18,16 +18,20 @@ level 24 or 25 has a real chance alone, such as an
 attacks anyone in it when he does, hidden or not. Unless you killed him in the last few
 minutes, wait for him and deal with him first.
 
-Abmouth Supremus is the subway's last boss. Infectors guard the way into the big room at
-the end of [the sewers](/guides/locations/condemned-subway-sewers), which leaves you room
-to move or run during the fight. When you're done, leave the way you came.
+Abmouth Supremus is the subway's last boss, level 30. Infectors guard the way into the
+big room at the end of [the sewers](/guides/locations/condemned-subway-sewers), which
+leaves you room to move or run during the fight. When you attack him he calls two
+[Infectors](/guides/mobs/infector), and if one dies he calls a new one straight away:
+calm them if you can instead of killing them. He comes back 30 minutes after he dies.
+When you're done, leave the way you came.
 
 ![On the way to the last room](images/abmouth-supremus/condemned_subway24.jpg)
 ![On the way to the last room](images/abmouth-supremus/condemned_subway25.jpg)
 
 ## Drops
 
-- {{item:202717}}, an NCU ring
-  that needs Treatment to wear and upgrades when you right-click it.
-- {{item:202733}}.
-- {{item:202741}}, a ring.
+| Icon | Drop |
+| --- | --- |
+| {{icon:202717}} | {{link:202717}}, an NCU ring that needs Treatment to wear and upgrades when you right-click it |
+| {{icon:202733}} | {{link:202733}} |
+| {{icon:202741}} | {{link:202741}}, a ring |
