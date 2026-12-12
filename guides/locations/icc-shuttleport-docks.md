@@ -19,10 +19,6 @@ Invasion, your first alien experience: come here before level 7 to reach alien l
 
 | Creature | Drops |
 | --- | --- |
-| Cargo Droid | {{item:248307}} {{item:248318}} |
-| Waste Collector | {{item:248315}} {{item:248319}} {{item:248334}} |
-| Alien Spider - Zix | nothing; alien experience with Alien Invasion |
-
-![Cargo Droid](images/icc-shuttleport-docks/cargo_droid.jpg)
-![Waste Collector](images/icc-shuttleport-docks/waste_collector.jpg)
-![Alien Spider - Zix](images/icc-shuttleport-docks/alien_spider.jpg)
+| [Cargo Droid](/guides/mobs/cargo-droid) | {{item:248307}} {{item:248318}} |
+| [Waste Collector](/guides/mobs/waste-collector) | {{item:248315}} {{item:248319}} {{item:248334}} |
+| [Alien Spider - Zix](/guides/mobs/alien-spider-zix) | nothing; alien experience with Alien Invasion |

@@ -55,13 +55,11 @@ leave you alone unless you attack them.
 
 | Creature | Notes |
 | --- | --- |
-| Scout - Jaax'Sinuh | around the alien ship; drops Kyr'Ozch weapons for Alien Invasion players |
-| Specialist - Cha'Heru | around the alien ship; drops Kyr'Ozch weapons for Alien Invasion players |
+| [Scout - Jaax'Sinuh](/guides/mobs/scout-jaaxsinuh) | around the alien ship; drops Kyr'Ozch weapons for Alien Invasion players |
+| [Specialist - Cha'Heru](/guides/mobs/specialist-chaheru) | around the alien ship; drops Kyr'Ozch weapons for Alien Invasion players |
 
 ![Fixx and Oosta's platform](images/icc-shuttleport-terminal/fixx_and_oosta.jpg)
 ![The alien ship](images/icc-shuttleport-terminal/alien_ship.jpg)
-![Scout - Jaax'Sinuh](images/icc-shuttleport-terminal/kyrozch.jpg)
-![Specialist - Cha'Heru](images/icc-shuttleport-terminal/kyrozch_specialist.jpg)
 
 ## Travis Molen's targets
 

@@ -43,27 +43,18 @@ From Brandon west to the tunnel:
 
 | Creature | Drops |
 | --- | --- |
-| Island Reet | {{item:248328}} |
-| Beach Leet | {{item:248323}} |
-| Shore Snake | {{item:248322}} |
-| Surf Lizard | items to sell |
+| [Island Reet](/guides/mobs/island-reet) | {{item:248328}} |
+| [Beach Leet](/guides/mobs/beach-leet) | {{item:248323}} |
+| [Shore Snake](/guides/mobs/shore-snake) | {{item:248322}} |
+| [Surf Lizard](/guides/mobs/surf-lizard) | items to sell |
 
 Along the western strip of beach, south-west of the tunnel:
 
 | Creature | Drops |
 | --- | --- |
-| Tropical Stalker | {{item:248314}} |
-| Reef Salamander | {{item:248337}} {{item:248325}} |
-| Cliff Malle | {{item:248310}} {{item:248330}} |
-| Rollerrat | {{item:248333}}, plus rollerrat flesh and tails wanted on the mainland |
+| [Tropical Stalker](/guides/mobs/tropical-stalker) | {{item:248314}} |
+| [Reef Salamander](/guides/mobs/reef-salamander) | {{item:248337}} {{item:248325}} |
+| [Cliff Malle](/guides/mobs/cliff-malle) | {{item:248310}} {{item:248330}} |
+| [Rollerrat](/guides/mobs/rollerrat) | {{item:248333}}, plus rollerrat flesh and tails wanted on the mainland |
 
 Rollerrats attack on sight until they are far below your level.
-
-![Island Reet](images/icc-shuttleport-beach/island_reet.jpg)
-![Beach Leet](images/icc-shuttleport-beach/beach_leet.jpg)
-![Shore Snake](images/icc-shuttleport-beach/shore_snake.jpg)
-![Surf Lizard](images/icc-shuttleport-beach/surf_lizard.jpg)
-![Tropical Stalker](images/icc-shuttleport-beach/stalker.jpg)
-![Reef Salamander](images/icc-shuttleport-beach/salamander.jpg)
-![Cliff Malle](images/icc-shuttleport-beach/malle.jpg)
-![Rollerrat](images/icc-shuttleport-beach/rollerrat.jpg)
