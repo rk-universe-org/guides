@@ -17,8 +17,10 @@ enter. If you reach 26 inside you can stay, but once you leave you're shut out.
 
 ## Getting in
 
-Subway entrances in Borealis, Tir and Rome all lead here. The Rome one stands just
-outside the city's eastern gate. Any faction can enter, and no quest is needed.
+Subway entrances in [Borealis](/guides/locations/borealis),
+[Rome Blue](/guides/locations/rome-blue) and [West Athen](/guides/locations/west-athen) all
+lead here. The Rome Blue one stands just outside the eastern gate, and the West Athen one
+between the city's two clan shops. Any faction can enter, and no quest is needed.
 
 Team up before you go in. The subway runs as several copies when it's busy, and only a
 team is sure to land in the same one.
