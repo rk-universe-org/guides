@@ -49,33 +49,19 @@ The humanoids here can drop Living Cyber Armor, a set that levels up with you: t
 
 | Creature | Level | Notes |
 | --- | --- | --- |
-| Filth Flea | 15+ | monster parts; doesn't fight as a group |
-| Stim Fiend | 15+ | kits and stims |
-| Slum Runner | 18+ | attacks on sight |
-| Infector | 18+ | attacks on sight |
-| Uncontrollable Anger | 20+ | attacks on sight |
-| Fragmented Soul | 20+ | attacks on sight |
-| Premature Pattern | 20+ | {{item:202725}}; only fights alongside other Premature Patterns |
-| Molested Molecules | 20+ | attacks on sight |
-| Incomplete Rebuild | 20+ | attacks on sight |
-| Empty Shell | 20+ | attacks on sight |
-| Infected Attendant | 20+ | seldom attacks first |
-| Redundant Scan | 20+ | attacks on sight, runs when hurt |
-| Neural Burnout | 23+ | attacks on sight |
-| Lost Thought | 23+ | attacks on sight |
-| Melded Patterns | 24+ | attacks on sight; can drop the Sleeves |
-| Bloodcreeper | 25+ | attacks on sight |
-
-![Infector](images/condemned-subway-sewers/infector.jpg)
-![Uncontrollable Anger](images/condemned-subway-sewers/uncontrollable_anger.jpg)
-![Fragmented Soul](images/condemned-subway-sewers/fragmented_soul.jpg)
-![Premature Pattern](images/condemned-subway-sewers/premature_pattern.jpg)
-![Molested Molecules](images/condemned-subway-sewers/molested_molecules.jpg)
-![Incomplete Rebuild](images/condemned-subway-sewers/incomplete_rebuild.jpg)
-![Empty Shell](images/condemned-subway-sewers/empty_shell.jpg)
-![Infected Attendant](images/condemned-subway-sewers/infected_attendant.jpg)
-![Redundant Scan](images/condemned-subway-sewers/redundant_scan.jpg)
-![Neural Burnout](images/condemned-subway-sewers/neural_burnout.jpg)
-![Lost Thought](images/condemned-subway-sewers/lost_thought.jpg)
-![Melded Patterns](images/condemned-subway-sewers/melded_patterns.jpg)
-![Bloodcreeper](images/condemned-subway-sewers/bloodcreeper.jpg)
+| [Filth Flea](/guides/mobs/filth-flea) | 15+ | monster parts; doesn't fight as a group |
+| [Stim Fiend](/guides/mobs/stim-fiend) | 15+ | kits and stims |
+| [Slum Runner](/guides/mobs/slum-runner) | 18+ | attacks on sight |
+| [Infector](/guides/mobs/infector) | 18+ | attacks on sight |
+| [Uncontrollable Anger](/guides/mobs/uncontrollable-anger) | 20+ | attacks on sight |
+| [Fragmented Soul](/guides/mobs/fragmented-soul) | 20+ | attacks on sight |
+| [Premature Pattern](/guides/mobs/premature-pattern) | 20+ | {{item:202725}}; only fights alongside other Premature Patterns |
+| [Molested Molecules](/guides/mobs/molested-molecules) | 20+ | attacks on sight |
+| [Incomplete Rebuild](/guides/mobs/incomplete-rebuild) | 20+ | attacks on sight |
+| [Empty Shell](/guides/mobs/empty-shell) | 20+ | attacks on sight |
+| [Infected Attendant](/guides/mobs/infected-attendant) | 20+ | seldom attacks first |
+| [Redundant Scan](/guides/mobs/redundant-scan) | 20+ | attacks on sight, runs when hurt |
+| [Neural Burnout](/guides/mobs/neural-burnout) | 23+ | attacks on sight |
+| [Lost Thought](/guides/mobs/lost-thought) | 23+ | attacks on sight |
+| [Melded Patterns](/guides/mobs/melded-patterns) | 24+ | attacks on sight; can drop the Sleeves |
+| [Bloodcreeper](/guides/mobs/bloodcreeper) | 25+ | attacks on sight |

@@ -28,16 +28,9 @@ right, the way continues down to [the station](/guides/locations/condemned-subwa
 
 | Creature | Level | Worth looting |
 | --- | --- | --- |
-| Filth Flea | 5+ | monster parts |
-| Discarded Pet | 6+ | {{item:202726}}, an NCU that levels up as you right-click it |
-| Mugger | 7+ | nothing |
-| Looter | 8+ | nothing |
-| Violent Vagabond | 8+ | {{item:273381}} {{item:258543}} |
-| Disobedient Bot | 10+ | {{item:202726}} |
-
-![Filth Flea](images/condemned-subway-upper-level/filth_flea.jpg)
-![Discarded Pet](images/condemned-subway-upper-level/discarded_pet.jpg)
-![Mugger](images/condemned-subway-upper-level/mugger.jpg)
-![Looter](images/condemned-subway-upper-level/looter.jpg)
-![Violent Vagabond](images/condemned-subway-upper-level/violent_vagabond.jpg)
-![Disobedient Bot](images/condemned-subway-upper-level/disobedient_bot.jpg)
+| [Filth Flea](/guides/mobs/filth-flea) | 5+ | monster parts |
+| [Discarded Pet](/guides/mobs/discarded-pet) | 6+ | {{item:202726}}, an NCU that levels up as you right-click it |
+| [Mugger](/guides/mobs/mugger) | 7+ | nothing |
+| [Looter](/guides/mobs/looter) | 8+ | nothing |
+| [Violent Vagabond](/guides/mobs/violent-vagabond) | 8+ | {{item:273381}} {{item:258543}} |
+| [Disobedient Bot](/guides/mobs/disobedient-bot) | 10+ | {{item:202726}} |

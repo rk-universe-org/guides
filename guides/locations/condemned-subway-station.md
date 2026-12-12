@@ -29,17 +29,11 @@ down to [the sewers](/guides/locations/condemned-subway-sewers).
 
 | Creature | Level | Worth looting |
 | --- | --- | --- |
-| Shadow | 13+ | nothing |
-| Stim Fiend | 14+ | health and nano kits and stims |
-| Architect Striker | 15+ | {{item:202756}} |
-| Workman Striker | 16+ | {{item:202756}} |
-| Slum Runner | 18+ | nothing |
+| [Shadow](/guides/mobs/shadow) | 13+ | nothing |
+| [Stim Fiend](/guides/mobs/stim-fiend) | 14+ | health and nano kits and stims |
+| [Architect Striker](/guides/mobs/architect-striker) | 15+ | {{item:202756}} |
+| [Workman Striker](/guides/mobs/workman-striker) | 16+ | {{item:202756}} |
+| [Slum Runner](/guides/mobs/slum-runner) | 18+ | nothing |
 
 {{item:202756}} are for engineers only, need Tutoring to wear, and add to some
 tradeskills.
-
-![Shadow](images/condemned-subway-station/shadow.jpg)
-![Stim Fiend](images/condemned-subway-station/stim_fiend.jpg)
-![Architect Striker](images/condemned-subway-station/architect_striker.jpg)
-![Workman Striker](images/condemned-subway-station/workman_striker.jpg)
-![Slum Runner](images/condemned-subway-station/slum_runner.jpg)
