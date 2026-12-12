@@ -21,14 +21,6 @@ Omni-Tek's main city by far.
 - **Jobe:** Omni's whom-pah to the Jobe Platform is in Rome Green, not Rome Blue; see
   [Jobe](/guides/locations/jobe).
 
-## Missions
-
-The Senior Agency Handler in the Rome Blue office gives three Elite daily missions:
-
-- [Elite - The Condemned Subway](/guides/missions/elite-the-condemned-subway)
-- [Elite - Biomare](/guides/missions/elite-biomare)
-- [Elite - Smuggler's Den](/guides/missions/elite-smugglers-den)
-
 ## Shops
 
 - Two [Luxury Supplies](/guides/locations/luxury-shops) shops, at 545 x 340 and 545 x 289.

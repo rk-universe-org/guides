@@ -13,7 +13,4 @@ Den Nano-Mantises live in the hive of the
 [Mantis Queen](/guides/encounters/den-mantis-queen), at level 175 and up. Like every mantis
 there, they attack whatever your level and join each other's fights.
 
-The level 150 to 199 [Elite - Smuggler's Den](/guides/missions/elite-smugglers-den) asks
-for 5 of them.
-
 ![Den Nano-Mantis](images/den-nano-mantis/den_nano_mantis.jpg)

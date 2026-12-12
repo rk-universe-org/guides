@@ -68,8 +68,6 @@ Pulled creatures only follow you so far before going back to where they stand.
   {{item:204759}} only
   needs level 20. To build an escort of your own, see
   [Twinking](/guides/gameplay/twinking).
-- A daily mission against the cult:
-  [Elite - Temple of the Three Winds](/guides/missions/elite-temple-of-the-three-winds)
 
 ## The robes
 

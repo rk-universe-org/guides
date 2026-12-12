@@ -121,11 +121,6 @@ NoDrop, and the numbers are for a full set.
 Des Morck, a stim dealer in Hope in Mort, at 2835 x 1940, tells you the story of the den. He sells
 {{item:85368}} and {{item:154664}}.
 
-## Daily missions
-
-- [Elite - Smuggler's Den](/guides/missions/elite-smugglers-den)
-- [Illegal Cargo](/guides/missions/illegal-cargo)
-
 ## Named encounters
 
 | Encounter | Notes |

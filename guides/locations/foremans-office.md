@@ -94,11 +94,6 @@ Security Officers, Bodyguards and Research Technicians carry a {{item:156696}}. 
 it to break in, which needs Breaking and Entering 253 at QL 40 and 581 at QL 100. The loot is
 mostly shop food, but once in a while it's an {{item:155198}} or an {{item:155200}}.
 
-## Daily missions
-
-- [Elite - Biomare](/guides/missions/elite-biomare)
-- [Foreman's Graffiti](/guides/missions/foremans-graffiti)
-
 ## Named encounters
 
 | Encounter | Level | Notes |

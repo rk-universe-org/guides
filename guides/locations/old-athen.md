@@ -20,12 +20,6 @@ characters start in [West Athen](/guides/locations/west-athen) instead.
 - **Wailing Wastes:** the whom-pah at Duhndur, in
   [Wailing Wastes](/guides/locations/wailing-wastes), comes here.
 
-## Missions
-
-The Agency Handler in Old Athen gives the
-[Foreman's Graffiti](/guides/missions/foremans-graffiti) daily mission, and the agency's
-Mission Agency Receptionist takes it back.
-
 ## Shops
 
 - An avenue of Basic, Advanced and Superior [clan shops](/guides/locations/clan-shops) runs

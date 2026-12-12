@@ -15,9 +15,6 @@ them, they cast nanos of about their own level, debuffs on you included. Like ev
 there, they attack whatever your level, stand in groups, join each other's fights, and run
 off to heal, often towards more mantises.
 
-The level 100 to 124 [Elite - Smuggler's Den](/guides/missions/elite-smugglers-den) asks
-for 3 of them.
-
 ## Drops
 
 Body parts for [Metallic Mantis Armor](/guides/tradeskills/metallic-mantis-armor), mostly

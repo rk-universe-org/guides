@@ -47,7 +47,5 @@ team is sure to land in the same one.
   [-000 weapons](/guides/tradeskills/000-weapons) and their upgrade kits.
 - The four parts for the [Insipid Ring on Rubi-Ka](/guides/quests/insipid-ring-rubi-ka)
   drop from the subway's ordinary creatures.
-- A daily mission through the whole dungeon:
-  [Elite - The Condemned Subway](/guides/missions/elite-the-condemned-subway)
 - Low levels can hire an escort to take them through. To build an escort of your own,
   see the [Enforcer subway escort](/guides/gameplay/subway-escort-enforcer).

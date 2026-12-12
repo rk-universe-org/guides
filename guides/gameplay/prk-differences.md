@@ -76,8 +76,6 @@ Pick the item and QL, and your missions become a chain of 3 stages that ends wit
 reward. It costs your level times 1,000 credits, or the item's value if that is higher, and
 you can run one chain at a time. Find an item's id in the [item database](/items).
 
-- Daily missions {prk-unsupported}
-
 ## Content you can play
 
 - Alien Invasion, including city raids. Only one piece of alien armour can be worn at a

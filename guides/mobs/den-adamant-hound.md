@@ -14,7 +14,4 @@ Den Adamant Hounds guard the first rooms of the smugglers' part of the
 [Clawfinger Forefather](/guides/encounters/clawfinger-forefather) on its left. They attack
 on sight.
 
-The level 125 to 149 [Elite - Smuggler's Den](/guides/missions/elite-smugglers-den) asks
-for 3 of them.
-
 ![Den Adamant Hound](images/den-adamant-hound/den_adamant_hound.jpg)
