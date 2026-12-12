@@ -5,6 +5,7 @@ description: Rubi-Ka's dungeon for levels 5 to 25, from muggers in the upper hal
 era: [classic]
 level: 5-25
 instanced: true
+found_in: [borealis, rome-blue, west-athen]
 items: [500000]
 ---
 

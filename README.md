@@ -66,7 +66,7 @@ era: [shadowlands]
 | `era` | all | List of tags: `classic`, `notum-wars`, `shadowlands`, `alien-invasion`, `lost-eden`, `legacy-of-xan`. |
 | `professions` | all | List of profession slugs the guide is for. |
 | `parent` | locations, enemies, quests, quest lines | Slug of the location containing it. Locations form a tree this way; files stay flat in `guides/locations/`, so moving a location never changes its URL. |
-| `found_in` | enemies | List of location slugs, for an enemy found in several places. Each of those pages lists it. Use `parent` for one place. |
+| `found_in` | enemies, locations | List of location slugs, for an enemy found in several places, or a location reached from several places, such as a dungeon with an entrance in several cities. Each of those pages lists an enemy; the sidebar lists a location under each of them, and not at the top. Use `parent` for one place. |
 | `category` | locations | `outdoor`, `garden` (sanctuaries too), `dungeon`, `city`, `building` (inside a city) or `shop`. It picks the menu's submenu. Without it a location takes its parent's, so every location at the top of the tree needs one. |
 | `category` | gameplay | `professions` (guides for one profession) or `gear` (getting or choosing equipment). It picks the menu's submenu. Without it the guide stays at the top of Gameplay. |
 | `group` | all but locations | Slug of the guide this one sits under in the menu, such as `named-leets`. Both have the same type, and a group can't be inside another. |
