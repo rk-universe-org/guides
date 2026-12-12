@@ -3,7 +3,7 @@ type: encounter
 description: A nanomage who wanders the Condemned Subway's sewers between the Shadows' room and the back.
 parent: condemned-subway-sewers
 era: [classic]
-items: [202717, 160051]
+items: [202717, 160051, 202733]
 ---
 
 # Vergil Aeneid
@@ -30,3 +30,4 @@ back 30 minutes after he dies.
 | --- | --- |
 | {{icon:202717}} | {{link:202717}}, an NCU ring that needs Treatment to wear and upgrades when you right-click it |
 | {{icon:160051}} | {{link:160051}} |
+| {{icon:202733}} | {{link:202733}}, rarely |
