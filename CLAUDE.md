@@ -28,8 +28,8 @@ changed or doesn't have yet compared with the game's patch 18.4:
 
 - The PRK changelog: <https://project-rk.com/pages/changelog/>. Fetch it again for newer
   entries.
-- Faffy's PRK guide, `sources/PRKChanges.md`, which is older than the changelog in
-  places. The `sources/` folder isn't published to the site.
+- The site's own summary, `guides/gameplay/prk-differences.md` (PRK differences). Keep it
+  up to date from the changelog.
 
 Where they disagree, the changelog wins. In-game checks win over both, and both win over
 guide sites written for the live game. Content that isn't on Project Rubi-Ka gets the
