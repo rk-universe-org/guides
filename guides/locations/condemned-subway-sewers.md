@@ -2,6 +2,7 @@
 type: location
 description: The deepest part of the Condemned Subway, full of failed cyborgs and three bosses.
 parent: condemned-subway
+step: 3
 era: [classic]
 level: 15-25
 items: [163432, 160051, 163426, 163430, 202725, 150274]

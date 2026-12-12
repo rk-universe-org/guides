@@ -73,6 +73,7 @@ era: [shadowlands]
 | `instanced` | locations | `true` for instanced dungeons. |
 | `playfields` | locations | Playfield names, spelled as in TinkerTools' mob data, used to place mobs. |
 | `line`, `step` | quests | The quest line's slug and the quest's place in it, from 1. |
+| `step` | locations | The location's place among its sibling locations, from 1, such as a dungeon's sections in the order you reach them. Numbered ones come first; the rest follow by title. |
 | `profession` | builds | Slug of the profession hub. |
 | `skill_priorities` | professions, builds | Ordered skill names for the in-game skill priority list. |
 | `bands` | builds | Level bands, see below. |

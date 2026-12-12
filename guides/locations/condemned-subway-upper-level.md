@@ -2,6 +2,7 @@
 type: location
 description: The Condemned Subway's first section, with shops in the atrium and muggers everywhere.
 parent: condemned-subway
+step: 1
 era: [classic]
 level: 5-12
 items: [202726, 273381, 258543]

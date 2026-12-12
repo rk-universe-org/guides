@@ -2,6 +2,7 @@
 type: location
 description: The Condemned Subway's station, home of the Strikers and their Foreman.
 parent: condemned-subway
+step: 2
 era: [classic]
 level: 13-19
 items: [202756]
