@@ -15,7 +15,7 @@ Green and Rome Red.
 
 - **[Rome Blue](/guides/locations/rome-blue):** where Omni characters start after
   leaving ICC Shuttleport, with a Condemned Subway entrance just outside the eastern gate
-  and the Senior Agency Handler's Elite missions.
+  and the Senior Agency Handler's Elite missions {prk-unsupported}.
 - **Rome Green:** Omni's whom-pah to the Jobe Platform; see
   [Jobe](/guides/locations/jobe).
 - **Rome Red:** the third district.

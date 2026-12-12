@@ -1,7 +1,7 @@
 ---
 type: location
 category: city
-description: The Omni starting district of Rome after ICC Shuttleport, with a Condemned Subway entrance and the Elite mission handler.
+description: The Omni starting district of Rome after ICC Shuttleport, with a Condemned Subway entrance.
 parent: rome
 era: [classic]
 faction: Omni
