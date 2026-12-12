@@ -14,3 +14,9 @@ Mordeth's Sanctuary.
 Every garden and sanctuary has a nano shop. It only sells to characters who hold that
 garden's or sanctuary's key: an insignia gets you through the door, but not to the
 counter.
+
+## Named encounters
+
+| Encounter | Notes |
+| --- | --- |
+| [Tuq'usk](/guides/encounters/tuqusk) | the dragon south-west of Inferno Frontier; drops the Copy of The Excalibur |

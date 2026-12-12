@@ -114,9 +114,10 @@ you can run one chain at a time. Find an item's id in the [item database](/items
 - **Level 10:** turning in all 8
   [robot shoulderpad parts](/guides/quests/robot-shoulderpads-parts) from the island on the
   mainland pays 20,000 credits.
-- **Levels 10 to 25:** clan and neutral characters can take Levon Karubian's quest, outside
-  the Borealis subway. It sends you to Sir Bedivere in Camelot Castle in Avalon, for 10,000
-  credits, and it can be repeated.
+- **Levels 10 to 25:** clan and neutral characters can take
+  [Levon Karubian's quest](/guides/quests/levon-karubian-camelot), outside the Borealis
+  subway. It sends you to Sir Bedivere in [Camelot Castle](/guides/locations/camelot-castle)
+  in Avalon, for 10,000 credits, and it can be repeated.
 - **Missions:** they pay well from level 125 on. Rolling at a terminal in another city than
   the mission's pays more.
 - **Levels 30 to 50:** a bottle of {{item:275083}} for
