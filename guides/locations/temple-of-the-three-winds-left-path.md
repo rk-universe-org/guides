@@ -3,7 +3,6 @@ type: location
 description: The Temple of the Three Winds' left path, from Windcaller Yatila through the Re-Animator's skeletons to Lien the Memorystalker.
 parent: temple-of-the-three-winds
 era: [classic]
-items: [204746]
 ---
 
 # The left path (Temple of the Three Winds)
@@ -28,7 +27,7 @@ dies, so focus on Lien, but several dolls on one player can be deadly.
 
 ## Creatures
 
-| Creature | Notes | Worth looting |
+| Creature | Notes | Drops |
 | --- | --- | --- |
 | [Deathless Legionnaire](/guides/mobs/deathless-legionnaire) | tough skeletons guarding Lien the Memorystalker | {{item:204746}} |
 | [Ju-ju Doll](/guides/mobs/ju-ju-doll) | Lien calls them when attacked; they vanish when he dies | nothing |

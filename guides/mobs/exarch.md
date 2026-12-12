@@ -3,7 +3,7 @@ type: mob
 description: The Temple of the Three Winds' Exarchs in black robes, level 43 to 56, the top of the cult and the source of the wanted Exarch Robe.
 found_in: [temple-of-the-three-winds]
 era: [classic]
-items: [204759, 204747, 204745, 204750, 204577, 204578, 204579]
+items: [204759, 204747, 204745, 204750, 204577, 204578, 204579, 500000]
 ---
 
 # Exarch
@@ -40,5 +40,6 @@ shows where each one stands.
 | {{icon:204577}} | {{link:204577}} (BM/MM) |
 | {{icon:204578}} | {{link:204578}} (MC/TS) |
 | {{icon:204579}} | {{link:204579}} (PM/SI) |
+| {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |
 | | pieces of Shadowfade Armor |
 | | sections of the martial artist books, see [the Hermit's books](/guides/questlines/the-hermit) |

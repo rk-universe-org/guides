@@ -3,7 +3,6 @@ type: location
 description: The Temple of the Three Winds' right path, past the Guardian of Tomorrow to Uklesh, Khalum and Aztur.
 parent: temple-of-the-three-winds
 era: [classic]
-items: [160210, 160213, 160216, 160273]
 ---
 
 # The right path (Temple of the Three Winds)
@@ -27,7 +26,7 @@ worship.
 
 ## Creatures
 
-| Creature | Notes | Worth looting |
+| Creature | Notes | Drops |
 | --- | --- | --- |
 | [Eternal Guardian](/guides/mobs/eternal-guardian) | the Guardian of Tomorrow's three guards | {{item:160210}} {{item:160213}} <span class="rk-item">{{icon:160216}} {{link:160216}} (adventurers)</span> <span class="rk-item">{{icon:160273}} {{link:160273}} (martial artists)</span> |
 

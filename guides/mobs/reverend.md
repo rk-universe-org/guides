@@ -3,7 +3,7 @@ type: mob
 description: The Temple of the Three Winds' Reverends in brown robes, level 37 to 47, the cult's middle management.
 found_in: [temple-of-the-three-winds]
 era: [classic]
-items: [204762, 204747, 204745, 204750, 204700, 204701, 204702, 204573]
+items: [204762, 204747, 204745, 204750, 204700, 204701, 204702, 204573, 500000]
 ---
 
 # Reverend
@@ -39,4 +39,5 @@ shows where each one stands.
 | {{icon:204701}} | {{link:204701}} |
 | {{icon:204702}} | {{link:204702}} |
 | {{icon:204573}} | {{link:204573}} |
+| {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |
 | | sections of the martial artist books, see [the Hermit's books](/guides/questlines/the-hermit) |

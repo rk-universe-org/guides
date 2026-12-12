@@ -16,4 +16,10 @@ Three Winds. They look like tiny Deathless Legionnaires and are about level 30.
 
 Each one doesn't hit hard, but three of them wear a weaker team down. Killing them is no
 use, because he calls new ones straight away: calm them and keep them out of the fight
-instead. They vanish when he dies, so focus on Lien. They drop nothing.
+instead. They vanish when he dies, so focus on Lien.
+
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| | nothing |

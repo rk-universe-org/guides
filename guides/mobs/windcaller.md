@@ -3,7 +3,7 @@ type: mob
 description: The Temple of the Three Winds' Windcallers in brown-black robes, level 36 to 50, who drop the Red Berry Wine and Shadowfade Armor.
 found_in: [temple-of-the-three-winds]
 era: [classic]
-items: [204760, 275083, 204747, 204745, 204750, 129071, 204699, 204702, 204703, 204704, 204574, 204575, 204576]
+items: [204760, 275083, 204747, 204745, 204750, 129071, 204699, 204702, 204703, 204704, 204574, 204575, 204576, 500000]
 ---
 
 # Windcaller
@@ -43,3 +43,4 @@ shows where each one stands.
 | {{icon:204574}} | {{link:204574}} (BM/MM) |
 | {{icon:204575}} | {{link:204575}} (MC/TS) |
 | {{icon:204576}} | {{link:204576}} (PM/SI) |
+| {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |

@@ -5,7 +5,6 @@ parent: greater-tir-county
 description: A cult's temple north of Tir, Rubi-Ka's dungeon for levels up to 60, full of NoDrop robes, rings and weapons.
 era: [classic]
 level: 10-60
-items: [500000, 204761, 204763, 204762, 204760, 204759]
 instanced: true
 ---
 
@@ -52,6 +51,19 @@ Pulled creatures only follow you so far before going back to where they stand.
 ![The temple's map, with where each boss and cultist stands](images/temple-of-the-three-winds/temple_map.png)
 ![A cultist](images/temple-of-the-three-winds/cultist.jpg)
 ![Toward the Defender of the Three](images/temple-of-the-three-winds/totw4.jpg)
+
+## Creatures
+
+| Creature | Level | Notes | Drops |
+| --- | --- | --- | --- |
+| [Cultist](/guides/mobs/cultist) | 20-35 | everywhere, in purple | {{item:204571}} {{item:500000}}, book sections |
+| [Faithful](/guides/mobs/faithful) | 26-36 | the lowest named rank, in orange | {{item:204761}} {{item:204571}} {{item:500000}}, book sections |
+| [Acolyte](/guides/mobs/acolyte) | 30-39 | in white; the Cultists' teachers | {{item:204763}} {{item:204572}} {{item:500000}}, book sections |
+| [Reverend](/guides/mobs/reverend) | 37-47 | in brown | {{item:204762}} {{item:204573}} {{item:500000}}, weapons, Shadowfade Armor, book sections |
+| [Windcaller](/guides/mobs/windcaller) | 36-50 | in brown-black | {{item:204760}} {{item:275083}} {{item:500000}}, weapons, Shadowfade Armor, Platinum Rings |
+| [Exarch](/guides/mobs/exarch) | 43-56 | in black; the top of the cult | {{item:204759}} {{item:500000}}, weapons, Shadowfade Armor, Notum Rings, book sections |
+
+The paths' own creatures are on their pages.
 
 ## Named encounters
 

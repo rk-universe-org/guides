@@ -3,7 +3,7 @@ type: mob
 description: The Temple of the Three Winds' Acolytes in white robes, level 30 to 39, who teach the cultists and hit harder than they look.
 found_in: [temple-of-the-three-winds]
 era: [classic]
-items: [204763, 129071, 204572]
+items: [204763, 129071, 204572, 500000]
 ---
 
 # Acolyte
@@ -37,4 +37,5 @@ shows where each one stands.
 | {{icon:204763}} | {{link:204763}} |
 | {{icon:129071}} | {{link:129071}}, very rarely |
 | {{icon:204572}} | {{link:204572}} |
+| {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |
 | | sections of the martial artist books, see [the Hermit's books](/guides/questlines/the-hermit) |

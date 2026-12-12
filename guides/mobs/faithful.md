@@ -3,7 +3,7 @@ type: mob
 description: The Temple of the Three Winds' lowest rank of cult leader, in orange robes, level 26 to 36.
 found_in: [temple-of-the-three-winds]
 era: [classic]
-items: [204761, 204571]
+items: [204761, 204571, 500000]
 ---
 
 # Faithful
@@ -33,4 +33,5 @@ shows where each one stands.
 | --- | --- |
 | {{icon:204761}} | {{link:204761}} |
 | {{icon:204571}} | {{link:204571}} |
+| {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |
 | | sections of the martial artist books, see [the Hermit's books](/guides/questlines/the-hermit) |
