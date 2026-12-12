@@ -14,3 +14,9 @@ and Shere's Sanctuary.
 Every garden and sanctuary has a nano shop. It only sells to characters who hold that
 garden's or sanctuary's key: an insignia gets you through the door, but not to the
 counter.
+
+## Quests
+
+- [One Who Has Taken Vow of Truth](/guides/questlines/vow-of-truth): the Yuttos at The
+  Melting Pot hands out five quests for levels 60 to 150, worth up to 1,000,000 credits
+  each.

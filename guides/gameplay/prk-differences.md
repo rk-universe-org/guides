@@ -118,6 +118,8 @@ you can run one chain at a time. Find an item's id in the [item database](/items
   [Levon Karubian's quest](/guides/quests/levon-karubian-camelot), outside the Borealis
   subway. It sends you to Sir Bedivere in [Camelot Castle](/guides/locations/camelot-castle)
   in Avalon, for 10,000 credits, and it can be repeated.
+- **Levels 60 to 100:** the [Vow of Truth quests](/guides/questlines/vow-of-truth) in
+  Elysium pay between 200,000 and 1,000,000 credits each.
 - **Missions:** they pay well from level 125 on. Rolling at a terminal in another city than
   the mission's pays more.
 - **Levels 30 to 50:** a bottle of {{item:275083}} for
