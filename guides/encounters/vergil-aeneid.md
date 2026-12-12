@@ -31,3 +31,7 @@ back 30 minutes after he dies.
 | {{icon:202717}} | {{link:202717}}, an NCU ring that needs Treatment to wear and upgrades when you right-click it |
 | {{icon:160051}} | {{link:160051}} |
 | {{icon:202733}} | {{link:202733}}, rarely |
+
+The Belt of Justice isn't worth much: most players already wear a better NCU belt, the
+2-slot one from [Blackmane's Belt](/guides/quests/blackmanes-belt) at ICC Shuttleport or a
+3-slot one from the shopkeeper in [Jobe Research](/guides/locations/jobe-research).

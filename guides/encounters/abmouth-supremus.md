@@ -35,3 +35,7 @@ When you're done, leave the way you came.
 | {{icon:202717}} | {{link:202717}}, an NCU ring that needs Treatment to wear and upgrades when you right-click it |
 | {{icon:202733}} | {{link:202733}} |
 | {{icon:202741}} | {{link:202741}}, a ring |
+
+The Belt of Justice isn't worth much: most players already wear a better NCU belt, the
+2-slot one from [Blackmane's Belt](/guides/quests/blackmanes-belt) at ICC Shuttleport or a
+3-slot one from the shopkeeper in [Jobe Research](/guides/locations/jobe-research).
