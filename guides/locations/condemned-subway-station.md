@@ -31,9 +31,9 @@ down to [the sewers](/guides/locations/condemned-subway-sewers).
 | --- | --- | --- | --- |
 | [Shadow](/guides/mobs/shadow) | 13+ | a dark beast; fights as a group | {{item:42640}} {{item:500000}}, random weapons |
 | [Stim Fiend](/guides/mobs/stim-fiend) | 14+ | an addict | {{item:23314}} {{item:85366}} (QL 5 to 15) |
-| [Architect Striker](/guides/mobs/architect-striker) | 15+ | fights as a group with every Striker | {{item:202756}} {{item:500000}} |
+| [Architect Striker](/guides/mobs/architect-striker) | 15+ | fights as a group with every Striker | {{item:202756}} {{item:234874}} {{item:500000}}, random armour |
 | [Workman Striker](/guides/mobs/workman-striker) | 16+ | fights as a group with every Striker | {{item:202756}} {{item:202719}} (always) {{item:234875}} {{item:500000}}, random weapons |
-| [Slum Runner](/guides/mobs/slum-runner) | 18+ | attacks on sight | {{item:500000}} |
+| [Slum Runner](/guides/mobs/slum-runner) | 18+ | a spider; attacks on sight | random implants and implant clusters |
 | [Infected Attendant](/guides/mobs/infected-attendant) | not recorded | a bureaucrat robot; seldom attacks first | not recorded yet |
 
 {{item:202756}} are for engineers only, need Tutoring to wear, and add to some

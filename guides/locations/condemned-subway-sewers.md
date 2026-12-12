@@ -48,7 +48,7 @@ The Living Cyber Armor in the Drops column levels up with you.
 | --- | --- | --- | --- |
 | [Filth Flea](/guides/mobs/filth-flea) | 15+ | a flea found all through the subway; doesn't fight as a group | {{item:42640}} |
 | [Stim Fiend](/guides/mobs/stim-fiend) | 15+ | an addict | {{item:23314}} {{item:85366}} (QL 5 to 15) |
-| [Slum Runner](/guides/mobs/slum-runner) | 18+ | attacks on sight | {{item:500000}} |
+| [Slum Runner](/guides/mobs/slum-runner) | 18+ | a spider; attacks on sight | random implants and implant clusters |
 | [Shadow](/guides/mobs/shadow) | 15+ | a dark beast; fights as a group; a room of them across the trench | {{item:42640}} {{item:500000}}, random weapons |
 | [Infector](/guides/mobs/infector) | 18+ | attacks on sight; also guards the last room | not recorded yet |
 | [Uncontrollable Anger](/guides/mobs/uncontrollable-anger) | 20+ | attacks on sight; waits at the foot of the spiral staircase | {{item:500000}}, random implant clusters |

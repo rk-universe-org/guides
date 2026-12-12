@@ -1,15 +1,14 @@
 ---
 type: mob
-description: Level 18 runners in the Condemned Subway's station and sewers, who attack on sight.
+description: Level 18 spiders in the Condemned Subway's station and sewers, which attack on sight.
 found_in: [condemned-subway-station, condemned-subway-sewers]
 era: [classic]
 level: 18+
-items: [500000]
 ---
 
 # Slum Runner
 
-Slum Runners start at level 18 and attack on sight.
+Slum Runners are spiders. They start at level 18 and attack on sight.
 
 - In [the station](/guides/locations/condemned-subway-station), in some of the dead-end
   tunnels off the platforms.
@@ -21,6 +20,6 @@ Slum Runners start at level 18 and attack on sight.
 
 | Icon | Drop |
 | --- | --- |
-| {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |
+| | random implants and implant clusters |
 
-![Slum Runner](images/slum-runner/slum_runner.jpg)
+![Slum Runner](images/slum-runner/slum_runner.png)
