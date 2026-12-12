@@ -8,7 +8,7 @@ items: [204595, 204750, 204745, 204649]
 
 # Defender of the Three
 
-![Defender of the Three](images/defender-of-the-three/defender_of_the_three.jpg)
+![Defender of the Three](images/defender-of-the-three/defender_of_the_three.png)
 
 The Defender of the Three stands in the middle of the
 [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds)' big room, guarding the

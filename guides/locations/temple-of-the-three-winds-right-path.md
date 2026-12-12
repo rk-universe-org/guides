@@ -40,6 +40,24 @@ worship.
 | [Uklesh the Frozen](/guides/encounters/uklesh-the-frozen) | the frozen demon at the end of the path, the first of the last three bosses |
 | [Khalum](/guides/encounters/khalum) | the second of the last three bosses, who appears when Uklesh dies |
 | [Aztur the Immortal](/guides/encounters/aztur-the-immortal) | the god of the Cult of Three Winds and the temple's hardest boss, who carries the Stygian Desolator |
+| [Reverend Cadelly](/guides/encounters/reverend-cadelly) | a named Reverend in the passage after you turn right |
+| [Reverend Julaan](/guides/encounters/reverend-julaan) | a named Reverend just before the Guardian of Tomorrow's room |
+| [Acolyte Felid](/guides/encounters/acolyte-felid) | a named Acolyte just before the Guardian of Tomorrow's room |
+| [Reverend Hyuan](/guides/encounters/reverend-hyuan) | a named Reverend between the Guardian of Tomorrow and Gartua |
+| [Acolyte Amber](/guides/encounters/acolyte-amber) | a named Acolyte in the great hall |
+| [Acolyte Bryant](/guides/encounters/acolyte-bryant) | a named Acolyte in the great hall |
+| [Acolyte Kalen](/guides/encounters/acolyte-kalen) | a named Acolyte in the great hall |
+| [Acolyte Verona](/guides/encounters/acolyte-verona) | a named Acolyte in the great hall |
+| [Cyth the Faithful](/guides/encounters/cyth-the-faithful) | a named Faithful in the great hall |
+| [Murial the Faithful](/guides/encounters/murial-the-faithful) | a named Faithful in the great hall |
+| [Pallen the Faithful](/guides/encounters/pallen-the-faithful) | a named Faithful in the great hall |
+| [Reverend Dashell](/guides/encounters/reverend-dashell) | a named Reverend in the great hall |
+| [Reverend Saxx](/guides/encounters/reverend-saxx) | a named Reverend in the great hall |
+| [Windcaller Donnel](/guides/encounters/windcaller-donnel) | a named Windcaller in the great hall |
+| [Windcaller Tilla](/guides/encounters/windcaller-tilla) | a named Windcaller in the great hall |
+| [Exarch Ecclese](/guides/encounters/exarch-ecclese) | one of the three Exarchs guarding Uklesh |
+| [Exarch Pilvar](/guides/encounters/exarch-pilvar) | one of the three Exarchs guarding Uklesh |
+| [Exarch Truan](/guides/encounters/exarch-truan) | one of the three Exarchs guarding Uklesh |
 
 The named cultists here, and what they drop, are on the
 [temple's page](/guides/locations/temple-of-the-three-winds#named-cultists).

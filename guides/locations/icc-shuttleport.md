@@ -15,6 +15,7 @@ Rubi-Ka, Keepers and Shades can start here too. The Kyr'Ozch shoot your shuttle 
 the way in, and you wake up on the beach with empty pockets. From there the island's
 people walk you through the basics with short, quick-paying jobs.
 
+![ICC Shuttleport from the sea](images/icc-shuttleport/icc_shuttleport.png)
 ![The crashed shuttle](images/icc-shuttleport/crashed_shuttle.jpg)
 
 ## Getting around

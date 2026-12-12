@@ -8,12 +8,12 @@ items: [204748, 204756, 204596, 204598, 204593, 204595, 204601, 204608, 160216, 
 
 # Guardian of Tomorrow
 
-![Guardian of Tomorrow](images/guardian-of-tomorrow/guardian_of_tomorrow.jpg)
+![Guardian of Tomorrow](images/guardian-of-tomorrow/guardian_of_tomorrow.png)
 
 Kill his three Eternal Guardians before you take him on. His room is often camped, since
 his drops are the most wanted in the temple.
 
-The Guardian of Tomorrow waits in the round room on
+The Guardian of Tomorrow is about level 68 and waits in the round room on
 [the right path](/guides/locations/temple-of-the-three-winds-right-path). His rare
 {{item:204748}} is a strong back armor for a low
 level: only a little better than an

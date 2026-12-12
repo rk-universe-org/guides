@@ -8,13 +8,14 @@ items: [204569, 204752, 204751, 204708, 204602, 204603]
 
 # Lien the Memorystalker
 
-![Lien the Memorystalker](images/lien-the-memorystalker/lien_the_memorystalker.jpg)
+![Lien the Memorystalker](images/lien-the-memorystalker/lien_the_memorystalker.png)
 
 At least three Deathless Legionnaires guard Lien's small room. When you attack him he
-calls Ju-ju Dolls. They vanish when he dies, so focus on Lien, but several dolls on one
-player can be deadly.
+calls three Ju-ju Dolls, and if you kill them he calls new ones straight away. They vanish
+when he dies, so focus on Lien, but several dolls on one player can be deadly.
 
-Lien waits at the end of [the left path](/guides/locations/temple-of-the-three-winds-left-path).
+Lien waits at the end of [the left path](/guides/locations/temple-of-the-three-winds-left-path)
+and comes back 10 to 15 minutes after he dies.
 His rare {{item:204603}} is an NCU memory.
 
 ## Drops

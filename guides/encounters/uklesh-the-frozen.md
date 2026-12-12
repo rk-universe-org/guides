@@ -8,13 +8,13 @@ items: [204653, 204757, 204698, 204593, 204739, 204608]
 
 # Uklesh the Frozen
 
-![Uklesh the Frozen](images/uklesh-the-frozen/uklesh_the_frozen.jpg)
+![Uklesh the Frozen](images/uklesh-the-frozen/uklesh_the_frozen.png)
 
 Uklesh stuns hard and debuffs, and can keep a player frozen while he beats on them: a
 team member who is stunned over and over can lose the fight. Kill his three Exarchs
 before you take him on.
 
-He waits at the far end of the great hall on
+He is level 73 and waits at the far end of the great hall on
 [the right path](/guides/locations/temple-of-the-three-winds-right-path). When he dies,
 [Khalum](/guides/encounters/khalum) appears.
 

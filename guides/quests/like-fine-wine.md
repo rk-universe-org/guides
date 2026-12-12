@@ -28,10 +28,9 @@ itself. Above 60, Dante still talks to you but doesn't hand it out.
    1000-credit donation that opens the portal beside him.
 3. Get the wine. The temple's
    [Windcallers](/guides/locations/temple-of-the-three-winds#named-cultists) drop it fairly
-   often, and [Caska the Faithful](/guides/locations/temple-of-the-three-winds#named-cultists),
-   on the east side of the
-   [Defender of the Three](/guides/encounters/defender-of-the-three)'s room, carries it
-   too. It's NoDrop and unique, so you must loot it yourself.
+   often, and [Caska the Faithful](/guides/encounters/caska-the-faithful), by the left
+   path's door in the [Defender of the Three](/guides/encounters/defender-of-the-three)'s
+   room, carries it too. It's NoDrop and unique, so you must loot it yourself.
 4. Take the wine back to Dante for your reward.
 
 ![Dante Karall behind his bar](images/like-fine-wine/dantekarall.png)

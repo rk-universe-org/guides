@@ -8,11 +8,11 @@ items: [204758, 204571, 204577, 204578, 204579, 204575, 204576, 204651]
 
 # The Curator
 
-![The Curator](images/the-curator/the_curator.jpg)
+![The Curator](images/the-curator/the_curator.png)
 
 The Curator looks harmless and isn't.
 
-He is a Yutto in a side room on
+He is a level 52 Yutto in a side room on
 [the middle path](/guides/locations/temple-of-the-three-winds-middle-path), and drops the
 Notum and Platinum Rings of the Three in several versions. Each ring comes in three
 versions, named after the nano skills they add: BM/MM (Biological and Matter
@@ -28,6 +28,6 @@ Modification and Sensory Improvement).
 | {{icon:204577}} | {{link:204577}} (BM/MM) |
 | {{icon:204578}} | {{link:204578}} (MC/TS) |
 | {{icon:204579}} | {{link:204579}} (PM/SI) |
-| {{icon:204576}} | {{link:204575}} (MC/TS) |
+| {{icon:204575}} | {{link:204575}} (MC/TS) |
 | {{icon:204576}} | {{link:204576}} (PM/SI) |
 | {{icon:204651}} | {{link:204651}} |

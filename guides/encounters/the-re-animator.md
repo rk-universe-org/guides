@@ -8,13 +8,15 @@ items: [204653, 204698, 204752, 204751, 204708, 204608]
 
 # The Re-Animator
 
-![The Re-Animator](images/the-re-animator/the_re_animator.jpg)
+![The Re-Animator](images/the-re-animator/the_re_animator.png)
 
 The Re-Animator doesn't like visitors. She can cast a nano that turns you into a skeleton
-for a while, and small skeletons fight for her.
+for a while. When you attack her she raises two Reanimated Corpses, and if you kill them
+she raises new ones straight away, so fight her rather than the corpses.
 
-She waits on [the left path](/guides/locations/temple-of-the-three-winds-left-path), past
-Windcaller Yatila.
+She is level 58 and waits on
+[the left path](/guides/locations/temple-of-the-three-winds-left-path), past Windcaller
+Yatila.
 
 ## Drops
 

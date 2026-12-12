@@ -22,6 +22,12 @@ them, guard
 | Encounter | Notes |
 | --- | --- |
 | [The Curator](/guides/encounters/the-curator) | a bad-tempered Yutto in a side room, and the source of the rarest Rings of the Three |
+| [Malikai the Faithful](/guides/encounters/malikai-the-faithful) | a named Faithful in the Curator's side room |
+| [Exarch Li-Po](/guides/encounters/exarch-li-po) | a named Exarch in Nematet's room |
+| [Exarch Gevarain](/guides/encounters/exarch-gevarain) | a named Exarch in Nematet's room |
+| [Windcaller Yen](/guides/encounters/windcaller-yen) | a named Windcaller in Nematet's room |
+| [Windcaller Rendal](/guides/encounters/windcaller-rendal) | a named Windcaller in Nematet's room |
+| [Acolyte Opet](/guides/encounters/acolyte-opet) | a named Acolyte in Nematet's room |
 | [Nematet the Custodian of Time](/guides/encounters/nematet-the-custodian-of-time) | the madman guarded by Exarchs |
 
 The named cultists here, and what they drop, are on the

@@ -8,9 +8,12 @@ items: [204758, 204596, 204595, 204650]
 
 # Gartua the Doorkeeper
 
+![Gartua the Doorkeeper](images/gartua-the-doorkeeper/gartua_the_doorkeeper.png)
+
 Gartua the Doorkeeper guards the way from the Guardian of Tomorrow's room into the great
 hall on [the right path](/guides/locations/temple-of-the-three-winds-right-path), with a
-Reverend nearby. {{item:204650}} is a rare drop.
+Reverend nearby. He is level 65 and comes back 20 minutes after he dies.
+{{item:204650}} is a rare drop.
 
 ## Drops
 
