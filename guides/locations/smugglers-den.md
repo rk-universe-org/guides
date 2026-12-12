@@ -136,24 +136,27 @@ Des Morck, a stim dealer in Hope in Mort, at 2835 x 1940, tells you the story of
 
 ## Creatures
 
-![Den Mantis Digger](images/smugglers-den/den_mantis_digger.jpg)
-![Den Mantis Drone](images/smugglers-den/den_mantis_drone.jpg)
-![Den Mantis Runner](images/smugglers-den/den_mantis_runner.jpg)
-![Den Mantis Burrower](images/smugglers-den/den_mantis_burrower.jpg)
-![Den Mantis Scout](images/smugglers-den/den_mantis_scout.jpg)
-![Den Mantis Earthmelder](images/smugglers-den/den_mantis_earthmelder.jpg)
-![Den Mantis Worker](images/smugglers-den/den_mantis_worker.jpg)
-![Den Nano-Mantis](images/smugglers-den/den_nano_mantis.jpg)
-![Den Protector MK II](images/smugglers-den/den_protector_mkii.jpg)
-![Den Loot Controller](images/smugglers-den/den_loot_controller.jpg)
-![Den Loot Warden](images/smugglers-den/den_loot_warden.jpg)
-![Den Adamant Hound](images/smugglers-den/den_adamant_hound.jpg)
-![Frother](images/smugglers-den/frother.jpg)
-![Ancient Clawfinger](images/smugglers-den/ancient_clawfinger.jpg)
-![Ancient Outcast](images/smugglers-den/ancient_outcast.jpg)
-![Evolved Outcast](images/smugglers-den/evolved_outcast.jpg)
-![Den Smuggler Technician](images/smugglers-den/den_smuggler_technician.jpg)
-![Den Smuggler Thug](images/smugglers-den/den_smuggler_thug.jpg)
-![Den Smuggler Brute](images/smugglers-den/den_smuggler_brute.jpg)
-![Den Veteran Smuggler](images/smugglers-den/den_veteran_smuggler.jpg)
+| Creature | Level | Where | Notes | Worth looting |
+| --- | --- | --- | --- | --- |
+| [Den Mantis Digger](/guides/mobs/den-mantis-digger) | 90-120 | the mantis tunnels | attacks whatever your level; runs off to heal | [mantis drops](#mantis-drops) |
+| [Den Mantis Drone](/guides/mobs/den-mantis-drone) | 90-120 | the mantis tunnels | attacks whatever your level; runs off to heal | [mantis drops](#mantis-drops) |
+| [Den Mantis Runner](/guides/mobs/den-mantis-runner) | 90-120 | the mantis tunnels | attacks whatever your level; runs off to heal | [mantis drops](#mantis-drops) |
+| [Den Mantis Burrower](/guides/mobs/den-mantis-burrower) | 90-120 | the mantis tunnels | attacks whatever your level; runs off to heal | [mantis drops](#mantis-drops) |
+| [Den Mantis Scout](/guides/mobs/den-mantis-scout) | 90-120 | the mantis tunnels | attacks whatever your level; runs off to heal | [mantis drops](#mantis-drops) |
+| [Den Mantis Earthmelder](/guides/mobs/den-mantis-earthmelder) | 90-120 | the mantis tunnels | casts nanos, debuffs included | [mantis drops](#mantis-drops) |
+| [Den Mantis Worker](/guides/mobs/den-mantis-worker) | 90-120 | the mantis tunnels | attacks whatever your level; runs off to heal | [mantis drops](#mantis-drops) |
+| [Den Nano-Mantis](/guides/mobs/den-nano-mantis) | 175+ | the hive, on the way to the Queen | attacks whatever your level | not listed |
+| [Den Protector MK II](/guides/mobs/den-protector-mk-ii) | 110-150 | the smugglers' first rooms | a gun turret | not listed |
+| [Den Loot Controller](/guides/mobs/den-loot-controller) | 110-150 | the smugglers' part | a flying droid; attacks on sight | [DeCranum's Corona](#smuggler-drops) |
+| [Den Loot Warden](/guides/mobs/den-loot-warden) | 110-150 | the smugglers' part | a long-legged robot; attacks on sight | [DeCranum's Corona](#smuggler-drops) |
+| [Den Adamant Hound](/guides/mobs/den-adamant-hound) | 110-150 | the smugglers' first rooms | attacks on sight | not listed |
+| [Frother](/guides/mobs/frother) | 110-150 | the smugglers' part | a dog-like beast | not listed |
+| [Ancient Clawfinger](/guides/mobs/ancient-clawfinger) | 110-150 | the smugglers' part | a mutant | not listed |
+| [Ancient Outcast](/guides/mobs/ancient-outcast) | 110-150 | the smugglers' part | a mutant | not listed |
+| [Evolved Outcast](/guides/mobs/evolved-outcast) | 110-150 | the smugglers' part | a mutant | not listed |
+| [Den Smuggler Technician](/guides/mobs/den-smuggler-technician) | 110-150 | the smugglers' part | leaves you alone until a fight starts nearby | [DeCranum's Corona](#smuggler-drops), rarely |
+| [Den Smuggler Thug](/guides/mobs/den-smuggler-thug) | 110-150 | the smugglers' part | leaves you alone until a fight starts nearby | [DeCranum's Corona](#smuggler-drops), rarely |
+| [Den Smuggler Brute](/guides/mobs/den-smuggler-brute) | 110-150 | the smugglers' part | leaves you alone until a fight starts nearby | [DeCranum's Corona](#smuggler-drops), rarely |
+| [Den Veteran Smuggler](/guides/mobs/den-veteran-smuggler) | 110-150 | the smugglers' part | leaves you alone until a fight starts nearby | [DeCranum's Corona](#smuggler-drops), rarely |
+
 ![A leet that found a home at the outpost](images/smugglers-den/leet.jpg)
