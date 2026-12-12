@@ -6,7 +6,6 @@ era: [classic]
 level: 5-25
 instanced: true
 found_in: [borealis, rome-blue, west-athen]
-items: [500000]
 ---
 
 # Condemned Subway

@@ -12,4 +12,8 @@ A Bloodcreeper waits on the far side of the trench room in
 [the sewers](/guides/locations/condemned-subway-sewers) of the Condemned Subway. It starts at
 level 25 and attacks on sight.
 
+## Drops
+
+Not recorded yet.
+
 ![Bloodcreeper](images/bloodcreeper/bloodcreeper.jpg)

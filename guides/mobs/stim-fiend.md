@@ -1,16 +1,25 @@
 ---
 type: mob
-description: A level 14 addict in the Condemned Subway's station and sewers who drops kits and stims.
-found_in: [condemned-subway-station, condemned-subway-sewers]
+description: An addict found all through the Condemned Subway who drops simple first-aid and nano kits.
+found_in: [condemned-subway-upper-level, condemned-subway-station, condemned-subway-sewers]
 era: [classic]
 level: 14+
+items: [23314, 85366]
 ---
 
 # Stim Fiend
 
-Stim Fiends start at level 14 in
-[the station](/guides/locations/condemned-subway-station) of the Condemned Subway and at 15
-in [the sewers](/guides/locations/condemned-subway-sewers). They drop health and nano kits
-and stims.
+Stim Fiends are addicts found all through the Condemned Subway:
+
+- On the [upper level](/guides/locations/condemned-subway-upper-level).
+- In [the station](/guides/locations/condemned-subway-station), from level 14.
+- In [the sewers](/guides/locations/condemned-subway-sewers), from level 15.
+
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| {{icon:23314}} | {{link:23314}}, QL 5 to 15 |
+| {{icon:85366}} | {{link:85366}}, QL 5 to 15 |
 
 ![Stim Fiend](images/stim-fiend/stim_fiend.jpg)

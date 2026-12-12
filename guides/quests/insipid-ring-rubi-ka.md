@@ -27,7 +27,9 @@ in Nascence after [his trial](/guides/questlines/nascence-insipid-ring).
 ## Steps
 
 1. Talk to Ergo. He asks for some objects, but doesn't say which.
-2. Collect all four parts. Almost any ordinary creature in the Condemned Subway drops them.
+2. Collect all four parts. Almost any ordinary creature in the Condemned Subway drops them,
+   but the [Disobedient Bots](/guides/mobs/disobedient-bot) on the upper level are the
+   best source.
 
    - {{item:234876}}
    - {{item:234875}}

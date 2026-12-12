@@ -4,6 +4,7 @@ description: A level 15 Striker in the Condemned Subway's station, who fights as
 found_in: [condemned-subway-station]
 era: [classic]
 level: 15+
+items: [202756, 500000]
 ---
 
 # Architect Striker
@@ -11,7 +12,13 @@ level: 15+
 Architect Strikers start at level 15 in
 [the station](/guides/locations/condemned-subway-station) of the Condemned Subway. Every
 Striker fights as a group: attack one and every Striker that can see you joins in,
-[the Strike Foreman](/guides/encounters/the-strike-foreman) included. What they drop is in
-the station's creature table.
+[the Strike Foreman](/guides/encounters/the-strike-foreman) included.
+
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| {{icon:202756}} | {{link:202756}}, for engineers; they need Tutoring and add to some tradeskills |
+| {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |
 
 ![Architect Striker](images/architect-striker/architect_striker.jpg)

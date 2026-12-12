@@ -15,4 +15,8 @@ Infectors start at level 18 and attack on sight.
 - In [the sewers](/guides/locations/condemned-subway-sewers), past the stairs, and guarding
   the last room and [Abmouth Supremus](/guides/encounters/abmouth-supremus).
 
+## Drops
+
+Not recorded yet.
+
 ![Infector](images/infector/infector.jpg)

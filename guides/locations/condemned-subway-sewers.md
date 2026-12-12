@@ -5,7 +5,7 @@ parent: condemned-subway
 step: 3
 era: [classic]
 level: 15-25
-items: [163432, 160051, 163426, 163430, 202725, 150274]
+items: [150274]
 ---
 
 # The sewers (Condemned Subway)
@@ -42,30 +42,27 @@ the far side.
 
 ## Creatures
 
-The humanoids here can drop Living Cyber Armor, a set that levels up with you: the
-{{item:163432 label="Helmet"}},
-{{item:160051 label="Pants"}} or
-{{item:163426 label="Gloves"}}. Melded Patterns can also drop the
-{{item:163430 label="Sleeves"}}.
+The Living Cyber Armor in the Drops column levels up with you.
 
-| Creature | Level | Notes |
-| --- | --- | --- |
-| [Filth Flea](/guides/mobs/filth-flea) | 15+ | a flea found all through the subway; monster parts; doesn't fight as a group |
-| [Stim Fiend](/guides/mobs/stim-fiend) | 15+ | an addict; kits and stims |
-| [Slum Runner](/guides/mobs/slum-runner) | 18+ | attacks on sight |
-| [Infector](/guides/mobs/infector) | 18+ | attacks on sight; also guards the last room |
-| [Uncontrollable Anger](/guides/mobs/uncontrollable-anger) | 20+ | attacks on sight; waits at the foot of the spiral staircase |
-| [Fragmented Soul](/guides/mobs/fragmented-soul) | 20+ | a failed cyborg; attacks on sight |
-| [Premature Pattern](/guides/mobs/premature-pattern) | 20+ | a failed cyborg; {{item:202725}}; only fights alongside other Premature Patterns |
-| [Molested Molecules](/guides/mobs/molested-molecules) | 20+ | a failed cyborg; attacks on sight |
-| [Incomplete Rebuild](/guides/mobs/incomplete-rebuild) | 20+ | a failed cyborg; attacks on sight |
-| [Empty Shell](/guides/mobs/empty-shell) | 20+ | a failed cyborg; attacks on sight |
-| [Infected Attendant](/guides/mobs/infected-attendant) | 20+ | seldom attacks first |
-| [Redundant Scan](/guides/mobs/redundant-scan) | 20+ | a failed cyborg; attacks on sight, runs when hurt |
-| [Neural Burnout](/guides/mobs/neural-burnout) | 23+ | a failed cyborg; attacks on sight |
-| [Lost Thought](/guides/mobs/lost-thought) | 23+ | a failed cyborg; attacks on sight |
-| [Melded Patterns](/guides/mobs/melded-patterns) | 24+ | a failed cyborg; attacks on sight; can drop the Sleeves |
-| [Bloodcreeper](/guides/mobs/bloodcreeper) | 25+ | attacks on sight; across the trench |
+| Creature | Level | Notes | Drops |
+| --- | --- | --- | --- |
+| [Filth Flea](/guides/mobs/filth-flea) | 15+ | a flea found all through the subway; doesn't fight as a group | {{item:42640}} |
+| [Stim Fiend](/guides/mobs/stim-fiend) | 15+ | an addict | {{item:23314}} {{item:85366}} (QL 5 to 15) |
+| [Slum Runner](/guides/mobs/slum-runner) | 18+ | attacks on sight | {{item:500000}} |
+| [Shadow](/guides/mobs/shadow) | 15+ | a dark beast; fights as a group; a room of them across the trench | {{item:42640}} {{item:500000}}, random weapons |
+| [Infector](/guides/mobs/infector) | 18+ | attacks on sight; also guards the last room | not recorded yet |
+| [Uncontrollable Anger](/guides/mobs/uncontrollable-anger) | 20+ | attacks on sight; waits at the foot of the spiral staircase | {{item:500000}}, random implant clusters |
+| [Fragmented Soul](/guides/mobs/fragmented-soul) | 20+ | a failed cyborg; attacks on sight | {{item:163432}} {{item:160051}} {{item:163426}} {{item:500000}} |
+| [Premature Pattern](/guides/mobs/premature-pattern) | 20+ | a failed cyborg; only fights alongside other Premature Patterns | {{item:202725}} {{item:163432}} {{item:160051}} {{item:163426}} {{item:500000}} |
+| [Molested Molecules](/guides/mobs/molested-molecules) | 20+ | a failed cyborg; attacks on sight | {{item:163432}} {{item:160051}} {{item:163426}} {{item:500000}} |
+| [Incomplete Rebuild](/guides/mobs/incomplete-rebuild) | 20+ | a failed cyborg; attacks on sight | {{item:163432}} {{item:160051}} {{item:163426}} {{item:500000}} |
+| [Empty Shell](/guides/mobs/empty-shell) | 20+ | a failed cyborg; attacks on sight | {{item:163432}} {{item:160051}} {{item:163426}} {{item:500000}} |
+| [Infected Attendant](/guides/mobs/infected-attendant) | 20+ | a bureaucrat robot; seldom attacks first | not recorded yet |
+| [Redundant Scan](/guides/mobs/redundant-scan) | 20+ | a failed cyborg; attacks on sight, runs when hurt | {{item:500000}} |
+| [Neural Burnout](/guides/mobs/neural-burnout) | 23+ | a failed cyborg; attacks on sight | {{item:163432}} {{item:160051}} {{item:163426}} {{item:500016}} {{item:500000}} |
+| [Lost Thought](/guides/mobs/lost-thought) | 23+ | a failed cyborg; attacks on sight | {{item:500000}} |
+| [Melded Patterns](/guides/mobs/melded-patterns) | 24+ | a failed cyborg; attacks on sight | {{item:163432}} {{item:160051}} {{item:163426}} {{item:163430}} {{item:500016}} {{item:500000}} |
+| [Bloodcreeper](/guides/mobs/bloodcreeper) | 25+ | attacks on sight; across the trench | not recorded yet |
 
 ## Named encounters
 
