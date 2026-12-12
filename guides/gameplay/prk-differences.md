@@ -111,8 +111,9 @@ you can run one chain at a time. Find an item's id in the [item database](/items
   [Waste Collectors](/guides/mobs/waste-collector) drop the {{item:259988}}, which sells
   well, and the island's dyna bosses drop jewellery worth a lot. Don't overdo it: credits
   come faster on the mainland.
-- **Level 10:** turning in all 8 robot shoulderpad parts from the island on the mainland
-  pays 20,000 credits.
+- **Level 10:** turning in all 8
+  [robot shoulderpad parts](/guides/quests/robot-shoulderpads-parts) from the island on the
+  mainland pays 20,000 credits.
 - **Levels 10 to 25:** clan and neutral characters can take Levon Karubian's quest, outside
   the Borealis subway. It sends you to Sir Bedivere in Camelot Castle in Avalon, for 10,000
   credits, and it can be repeated.

@@ -19,8 +19,9 @@ the boots.
 
 ## Drops
 
-They are the only creatures on the shuttle platforms that drop anything special. All four
-parts are NoDrop and Unique.
+They are the only creatures on the shuttle platforms that drop anything special: four of
+the eight parts for the [robot shoulderpads](/guides/quests/robot-shoulderpads-parts). All
+four are NoDrop and Unique.
 
 | Icon | Drop |
 | --- | --- |
