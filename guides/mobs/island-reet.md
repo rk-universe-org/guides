@@ -3,6 +3,7 @@ type: mob
 description: A bird on ICC Shuttleport's beach that never attacks first, and one of Brandon Thorn's four animals.
 found_in: [icc-shuttleport-beach]
 era: [classic]
+items: [248328]
 ---
 
 # Island Reet
@@ -17,5 +18,10 @@ arrive and the tunnel west. They never attack first.
   [Find the wildlife](/guides/quests/brandon-thorn-find-the-wildlife) and
   [First kills](/guides/quests/brandon-thorn-first-kills).
 - They drop a part for a Baseball Bat upgrade, see
-  [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades). The Beach's
-  creature table names it.
+  [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades).
+
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| {{icon:248328}} | {{link:248328}} |

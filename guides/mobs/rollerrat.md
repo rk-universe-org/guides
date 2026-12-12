@@ -3,6 +3,7 @@ type: mob
 description: The rollerrats of ICC Shuttleport's western beach, who attack on sight until you outlevel them.
 found_in: [icc-shuttleport-beach]
 era: [classic]
+items: [248333]
 ---
 
 # Rollerrat
@@ -22,6 +23,13 @@ while you work on the [Bio Inspector's cull](/guides/quests/icc-bio-inspector-cu
   [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades). They also drop
   rollerrat flesh and tails, wanted on the mainland.
 
-The Stowaway Rollerrats on the
+The [Stowaway Rollerrats](/guides/mobs/stowaway-rollerrat) on the
 [Terminal](/guides/locations/icc-shuttleport-terminal) are a different kind, and
 rollerrats on the mainland have [dynabosses](/guides/dynabosses/rollerrat-dynabosses).
+
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| {{icon:248333}} | {{link:248333}} |
+| | rollerrat flesh and tails, wanted on the mainland |

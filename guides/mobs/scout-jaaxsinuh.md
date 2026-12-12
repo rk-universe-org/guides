@@ -11,5 +11,10 @@ era: [classic, alien-invasion]
 
 The alien ship over ICC Shuttleport keeps sending Kyr'Ozch scouts out around the
 [Terminal](/guides/locations/icc-shuttleport-terminal), where Fixx and Oosta hold the line.
-They leave you alone unless you attack them. With Alien Invasion they drop Kyr'Ozch
-weapons.
+They leave you alone unless you attack them.
+
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| | Kyr'Ozch weapons, with Alien Invasion |

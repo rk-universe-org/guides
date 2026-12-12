@@ -3,6 +3,7 @@ type: mob
 description: A snake on ICC Shuttleport's beach that never attacks first, and one of Brandon Thorn's four animals.
 found_in: [icc-shuttleport-beach]
 era: [classic]
+items: [248322]
 ---
 
 # Shore Snake
@@ -19,5 +20,10 @@ arrive and the tunnel west. They never attack first.
 - Their leader is [Slithercoil Deathscale](/guides/encounters/slithercoil-deathscale), a
   target of the [ICC Bio Inspector](/guides/quests/icc-bio-inspector-leaders).
 - They drop a part for a Tiny Dirk upgrade, see
-  [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades). The Beach's
-  creature table names it.
+  [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades).
+
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| {{icon:248322}} | {{link:248322}} |

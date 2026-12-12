@@ -25,10 +25,10 @@ close, and Climbing Salamanders join in when one of them is hit.
 
 | Icon | Piece | Kill | Where |
 | --- | --- | --- | --- |
-| {{icon:248269}} | {{link:248269 label="Boots"}} | 3 Cross Wired Junkbots | the two Junkbot platforms by the bridge |
-| {{icon:248277}} | {{link:248277 label="Gloves"}} | 1 Shuttle Saboteur | the next platform to the right |
-| {{icon:248275}} | {{link:248275 label="Sleeves"}} | 3 Stowaway Rollerrats | the same platform |
-| {{icon:248273}} {{icon:248271}} | {{link:248273 label="Body Armor"}} and {{link:248271 label="Pants"}} | 3 Climbing Salamanders and 3 Giant Snakes | further round, where the snakes live |
+| {{icon:248269}} | {{link:248269 label="Boots"}} | 3 [Cross Wired Junkbots](/guides/mobs/cross-wired-junkbot) | the two Junkbot shuttle platforms by the bridge |
+| {{icon:248277}} | {{link:248277 label="Gloves"}} | 1 [Shuttle Saboteur](/guides/mobs/shuttle-saboteur) | the next shuttle platform to the right |
+| {{icon:248275}} | {{link:248275 label="Sleeves"}} | 3 [Stowaway Rollerrats](/guides/mobs/stowaway-rollerrat) | the same shuttle platform |
+| {{icon:248273}} {{icon:248271}} | {{link:248273 label="Body Armor"}} and {{link:248271 label="Pants"}} | 3 [Climbing Salamanders](/guides/mobs/climbing-salamander) and 3 [Giant Snakes](/guides/mobs/giant-snake) | the grass hill beyond the shuttle platforms |
 
 Report to Travis as each job is done.
 

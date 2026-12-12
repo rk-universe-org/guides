@@ -56,3 +56,13 @@ Along the western strip of beach, south-west of the tunnel:
 | [Reef Salamander](/guides/mobs/reef-salamander) | wanted by the Bio Inspector and Elsa Oosta | {{item:248337}} {{item:248325}} |
 | [Cliff Malle](/guides/mobs/cliff-malle) | a target of the Bio Inspector's cull | {{item:248310}} {{item:248330}} |
 | [Rollerrat](/guides/mobs/rollerrat) | attacks on sight until it is far below your level | {{item:248333}}, plus rollerrat flesh and tails wanted on the mainland |
+
+## Named encounters
+
+| Encounter | Notes |
+| --- | --- |
+| [Slithercoil Deathscale](/guides/encounters/slithercoil-deathscale) | the snake leader |
+| [Glitterflutter the Supa Hunter](/guides/encounters/glitterflutter-the-supa-hunter) | the leet leader |
+| [Charclaw the Flaming Mudpuppy](/guides/encounters/charclaw-the-flaming-mudpuppy) | the salamander leader |
+| [Oozeskin the Slimy Swamp-walker](/guides/encounters/oozeskin-the-slimy-swamp-walker) | the malle leader |
+| [Ireshriek the Corrupted Roller](/guides/encounters/ireshriek-the-corrupted-roller) | the rollerrat leader |

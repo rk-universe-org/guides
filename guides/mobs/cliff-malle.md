@@ -3,6 +3,7 @@ type: mob
 description: A malle on the western beach of ICC Shuttleport, a target of the Bio Inspector's cull.
 found_in: [icc-shuttleport-beach]
 era: [classic]
+items: [248310, 248330]
 ---
 
 # Cliff Malle
@@ -18,5 +19,11 @@ Cliff Malles live on the western strip of the
   one of [his leaders](/guides/quests/icc-bio-inspector-leaders).
 - They drop the parts that upgrade the Flimsy Hammer and the Solar Powered Submachine Gun;
   [Adri Afeli](/guides/quests/adri-afeli-weapon-components) wants one of them. See
-  [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades); the Beach's
-  creature table names them.
+  [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades).
+
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| {{icon:248310}} | {{link:248310}} |
+| {{icon:248330}} | {{link:248330}} |

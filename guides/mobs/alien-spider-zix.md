@@ -17,3 +17,9 @@ Invasion they give alien experience: come before level 7 to reach alien level 2.
   [Omni-Tek shoulderpad](/guides/quests/omni-tek-shoulderpad).
 - Clan characters scan one for the
   [Joint Clans shoulderpad](/guides/quests/joint-clans-shoulderpad).
+
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| | nothing worth looting |

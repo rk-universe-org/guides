@@ -15,4 +15,10 @@ arrive and the tunnel west. They never attack first.
 
 They are one of the four animals for Brandon's
 [Find the wildlife](/guides/quests/brandon-thorn-find-the-wildlife) and
-[First kills](/guides/quests/brandon-thorn-first-kills). They drop only items to sell.
+[First kills](/guides/quests/brandon-thorn-first-kills).
+
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| | only items to sell |

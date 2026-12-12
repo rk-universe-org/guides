@@ -5,7 +5,6 @@ description: The island where new characters start, with first quests, gear and 
 era: [classic]
 level: 1-15
 playfields: [ICC Shuttleport]
-items: [160882, 160707, 160926, 136622, 136624]
 ---
 
 # ICC Shuttleport
@@ -57,7 +56,7 @@ more health and harder hits, and a chance at good loot.
 
 | Boss | Where | Notes |
 | --- | --- | --- |
-| [Slithercoil Deathscale](/guides/encounters/slithercoil-deathscale) | the Beach | the snake leader |
+| [Slithercoil Deathscale](/guides/encounters/slithercoil-deathscale) | the Beach | the snake leader, who sometimes drops the {{item:84146}} (1% more experience) |
 | [Glitterflutter the Supa Hunter](/guides/encounters/glitterflutter-the-supa-hunter) | the Beach | the leet leader |
 | [Charclaw the Flaming Mudpuppy](/guides/encounters/charclaw-the-flaming-mudpuppy) | the Beach | the salamander leader |
 | [Oozeskin the Slimy Swamp-walker](/guides/encounters/oozeskin-the-slimy-swamp-walker) | the Beach | the malle leader |
@@ -71,8 +70,9 @@ They all share one loot table:
   rings (+1 to a few damage types for your weapons, not your nanos),
   {{item:84142}} and
   {{item:84144}}
-  (all defences or all offences), and armour: the
-  {{item:160882}} for fixers,
+  (all defences or all offences), and armour: the Padded Love pieces for fixers
+  ({{item:160831}}, {{item:160880}}, {{item:160882}} and {{item:160884}}, usually one at
+  random, sometimes two, sometimes none),
   {{item:160652 label="Organic Combat Suits"}}
   for martial artists, the
   {{item:160707}} and the omni-only

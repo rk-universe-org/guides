@@ -53,24 +53,27 @@ On a platform of the Terminal level, **Omni Unicorn Squadleader Fixx** (913.0 x 
 them the alien ship hovers over the island and keeps sending Kyr'Ozch out. The aliens
 leave you alone unless you attack them.
 
-| Creature | Notes |
-| --- | --- |
-| [Scout - Jaax'Sinuh](/guides/mobs/scout-jaaxsinuh) | around the alien ship; drops Kyr'Ozch weapons for Alien Invasion players |
-| [Specialist - Cha'Heru](/guides/mobs/specialist-chaheru) | around the alien ship; drops Kyr'Ozch weapons for Alien Invasion players |
+| Creature | Notes | Drops |
+| --- | --- | --- |
+| [Scout - Jaax'Sinuh](/guides/mobs/scout-jaaxsinuh) | around the alien ship | Kyr'Ozch weapons, with Alien Invasion |
+| [Specialist - Cha'Heru](/guides/mobs/specialist-chaheru) | around the alien ship | Kyr'Ozch weapons, with Alien Invasion |
 
 ![Fixx and Oosta's platform](images/icc-shuttleport-terminal/fixx_and_oosta.jpg)
 ![The alien ship](images/icc-shuttleport-terminal/alien_ship.jpg)
 
 ## Travis Molen's targets
 
-The creatures for Travis's armour missions live on the Terminal's platforms. Unlike most
-of the island, they fight back as a group:
+The creatures for Travis's [armour missions](/guides/quests/newcomers-armor) live on the
+shuttle platforms and the grass hill beyond them. Unlike most of the island, they fight
+back as a group.
 
-- **Junkbots** on two platforms attack if you come close.
-- **Shuttle Saboteurs** and **Stowaway Rollerrats** share another platform; the rollerrats
-  attack if you come close.
-- **Giant Snakes** and **Climbing Salamanders** live together; salamanders come to each
-  other's aid.
+| Creature | Notes | Drops |
+| --- | --- | --- |
+| [Cross Wired Junkbot](/guides/mobs/cross-wired-junkbot) | on two shuttle platforms by the bridge; attack if you come close | {{item:155664}} {{item:155683}} {{item:155687}} {{item:155686}} |
+| [Shuttle Saboteur](/guides/mobs/shuttle-saboteur) | on the next shuttle platform to the right | only items to sell |
+| [Stowaway Rollerrat](/guides/mobs/stowaway-rollerrat) | on the same shuttle platform; attack if you come close | only items to sell |
+| [Climbing Salamander](/guides/mobs/climbing-salamander) | on the grass hill beyond the platforms; come to each other's aid | only items to sell |
+| [Giant Snake](/guides/mobs/giant-snake) | on the grass hill beyond the platforms | only items to sell |
 
 ![Junkbots](images/icc-shuttleport-terminal/junkbots.jpg)
 ![The second Junkbot platform](images/icc-shuttleport-terminal/junkbots2.jpg)

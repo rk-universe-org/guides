@@ -3,6 +3,7 @@ type: mob
 description: A salamander on the western beach of ICC Shuttleport, wanted by the Bio Inspector and Elsa Oosta.
 found_in: [icc-shuttleport-beach]
 era: [classic]
+items: [248337, 248325]
 ---
 
 # Reef Salamander
@@ -19,5 +20,11 @@ as you come back from the Docks.
 - Clan characters scan one for the
   [Joint Clans shoulderpad](/guides/quests/joint-clans-shoulderpad).
 - They drop the parts that upgrade the Meta Shield and the Keeper Sword, see
-  [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades). The Beach's
-  creature table names them.
+  [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades).
+
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| {{icon:248337}} | {{link:248337}} |
+| {{icon:248325}} | {{link:248325}} |
