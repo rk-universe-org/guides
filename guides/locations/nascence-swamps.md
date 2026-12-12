@@ -35,3 +35,9 @@ Two Yuttos live here: The One Who Walks In Circles, who points travellers toward
 and Long Stare at Danger (1447 x 686).
 
 ![Long Stare at Danger, with a map of Misty Dreams Border](images/nascence-swamps/longstare.jpg)
+
+## Creatures
+
+| Creature | Level | Notes |
+| --- | --- | --- |
+| [Nascence Hecklers](/guides/mobs/nascence-hecklers) | 50 | team hunting at The Core for omni (Two Mountains in Nascence Wilds for clan) |

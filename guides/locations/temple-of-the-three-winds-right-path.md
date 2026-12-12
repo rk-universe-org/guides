@@ -27,9 +27,19 @@ worship.
 
 ## Creatures
 
-| Creature | Worth looting |
+| Creature | Notes | Worth looting |
+| --- | --- | --- |
+| [Eternal Guardian](/guides/mobs/eternal-guardian) | the Guardian of Tomorrow's three guards | {{item:160210}} {{item:160213}} <span class="rk-item">{{icon:160216}} {{link:160216}} (adventurers)</span> <span class="rk-item">{{icon:160273}} {{link:160273}} (martial artists)</span> |
+
+## Named encounters
+
+| Encounter | Notes |
 | --- | --- |
-| [Eternal Guardian](/guides/mobs/eternal-guardian) | {{item:160210}} {{item:160213}} <span class="rk-item">{{icon:160216}} {{link:160216}} (adventurers)</span> <span class="rk-item">{{icon:160273}} {{link:160273}} (martial artists)</span> |
+| [Guardian of Tomorrow](/guides/encounters/guardian-of-tomorrow) | the temple's most camped boss, guarded by three Eternal Guardians and known for the Guardian Tank Armor |
+| [Gartua the Doorkeeper](/guides/encounters/gartua-the-doorkeeper) | the doorkeeper between the Guardian of Tomorrow and the great hall |
+| [Uklesh the Frozen](/guides/encounters/uklesh-the-frozen) | the frozen demon at the end of the path, the first of the last three bosses |
+| [Khalum](/guides/encounters/khalum) | the second of the last three bosses, who appears when Uklesh dies |
+| [Aztur the Immortal](/guides/encounters/aztur-the-immortal) | the god of the Cult of Three Winds and the temple's hardest boss, who carries the Stygian Desolator |
 
 The named cultists here, and what they drop, are on the
 [temple's page](/guides/locations/temple-of-the-three-winds#named-cultists).

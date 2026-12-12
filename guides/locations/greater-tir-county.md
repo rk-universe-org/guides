@@ -15,3 +15,10 @@ related: [the-hermit, jacks-rings]
   with Janella Gheron, at 3232 x 2340. [George](/guides/encounters/george) flies around the same
   barracks.
 - **Tir Desert:** [Powa](/guides/encounters/powa) roams here, from about 1200 x 2300.
+
+## Named encounters
+
+| Encounter | Where | Notes |
+| --- | --- | --- |
+| [George](/guides/encounters/george) | around the Cyborg Barracks | a named reet who always drops the Standard Medical Epaulet, a shoulder item for Doctors |
+| [Powa](/guides/encounters/powa) | Tir Desert, from about 1200 x 2300 | a named leet who always drops the Starched Armbands, with 16 Body Development |

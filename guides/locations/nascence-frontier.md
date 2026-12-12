@@ -52,3 +52,10 @@ Two mini-bosses, [The Lady](/guides/encounters/the-lady) and
 - **Papageno's Paradise** (650 x 1275) has Tempterus, and **Papagena's Paradise**
   (950 x 1270) has Hai-Tempterus.
 - **Frontier Border** has a garden exit for each faction, though not in the same spot.
+
+## Named encounters
+
+| Encounter | Level | Notes |
+| --- | --- | --- |
+| [The Lady](/guides/encounters/the-lady) | 15 | a mini-boss at Old Frontier that kills low-level characters with ease |
+| [The Lord](/guides/encounters/the-lord) | 20 | a mini-boss at Old Frontier that kills low-level characters with ease |

@@ -16,3 +16,9 @@ related: [dyna-camps, jacks-rings]
   narrow passage in the southwest leads through Upper Stret East Bank to Central Artery Valley.
 
 [Dynabosses](/guides/gameplay/dyna-camps) here run from level 20 to 130.
+
+## Named encounters
+
+| Encounter | Level | Where | Notes |
+| --- | --- | --- | --- |
+| [Jack "The Leg-chopper" Menendez](/guides/encounters/jack-leg-chopper-menendez) | 160 | 3220 x 1430 | the real Jack, who attacks on sight; drops his axe and gear for Atrox, Opifex and Adventurers |

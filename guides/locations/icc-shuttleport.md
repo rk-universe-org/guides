@@ -54,13 +54,15 @@ Nobody on the island sells health or nano kits. Instead, Brandon Thorn trades ki
 Seven creatures on the island are bosses: bigger, tougher versions of their kin with far
 more health and harder hits, and a chance at good loot.
 
-- On the Beach: [Slithercoil Deathscale](/guides/encounters/slithercoil-deathscale),
-  [Glitterflutter the Supa Hunter](/guides/encounters/glitterflutter-the-supa-hunter),
-  [Charclaw the Flaming Mudpuppy](/guides/encounters/charclaw-the-flaming-mudpuppy),
-  [Oozeskin the Slimy Swamp-walker](/guides/encounters/oozeskin-the-slimy-swamp-walker)
-  and [Ireshriek the Corrupted Roller](/guides/encounters/ireshriek-the-corrupted-roller).
-- On the Docks: the [Android Leader](/guides/encounters/icc-android-leader) and the
-  [Junk Bot Leader](/guides/encounters/icc-junk-bot-leader).
+| Boss | Where | Notes |
+| --- | --- | --- |
+| [Slithercoil Deathscale](/guides/encounters/slithercoil-deathscale) | the Beach | the snake leader |
+| [Glitterflutter the Supa Hunter](/guides/encounters/glitterflutter-the-supa-hunter) | the Beach | the leet leader |
+| [Charclaw the Flaming Mudpuppy](/guides/encounters/charclaw-the-flaming-mudpuppy) | the Beach | the salamander leader |
+| [Oozeskin the Slimy Swamp-walker](/guides/encounters/oozeskin-the-slimy-swamp-walker) | the Beach | the malle leader |
+| [Ireshriek the Corrupted Roller](/guides/encounters/ireshriek-the-corrupted-roller) | the Beach | the rollerrat leader |
+| [Android Leader](/guides/encounters/icc-android-leader) | the Docks | the droid boss, a target in Adri Afeli's second quest |
+| [Junk Bot Leader](/guides/encounters/icc-junk-bot-leader) | the Docks | the junkbot boss, a target in Adri Afeli's second quest |
 
 They all share one loot table:
 

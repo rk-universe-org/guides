@@ -27,13 +27,19 @@ down to [the sewers](/guides/locations/condemned-subway-sewers).
 
 ## Creatures
 
-| Creature | Level | Worth looting |
-| --- | --- | --- |
-| [Shadow](/guides/mobs/shadow) | 13+ | nothing |
-| [Stim Fiend](/guides/mobs/stim-fiend) | 14+ | health and nano kits and stims |
-| [Architect Striker](/guides/mobs/architect-striker) | 15+ | {{item:202756}} |
-| [Workman Striker](/guides/mobs/workman-striker) | 16+ | {{item:202756}} |
-| [Slum Runner](/guides/mobs/slum-runner) | 18+ | nothing |
+| Creature | Level | Notes | Worth looting |
+| --- | --- | --- | --- |
+| [Shadow](/guides/mobs/shadow) | 13+ | fights as a group | nothing |
+| [Stim Fiend](/guides/mobs/stim-fiend) | 14+ | an addict | health and nano kits and stims |
+| [Architect Striker](/guides/mobs/architect-striker) | 15+ | fights as a group with every Striker | {{item:202756}} |
+| [Workman Striker](/guides/mobs/workman-striker) | 16+ | fights as a group with every Striker | {{item:202756}} |
+| [Slum Runner](/guides/mobs/slum-runner) | 18+ | attacks on sight | nothing |
 
 {{item:202756}} are for engineers only, need Tutoring to wear, and add to some
 tradeskills.
+
+## Named encounters
+
+| Encounter | Level | Notes |
+| --- | --- | --- |
+| [The Strike Foreman](/guides/encounters/the-strike-foreman) | 19 | the leader of the Strikers, guarding the corridor above the station |

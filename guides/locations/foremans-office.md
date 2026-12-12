@@ -99,6 +99,15 @@ mostly shop food, but once in a while it's an {{item:155198}} or an {{item:15520
 - [Elite - Biomare](/guides/missions/elite-biomare)
 - [Foreman's Graffiti](/guides/missions/foremans-graffiti)
 
+## Named encounters
+
+| Encounter | Level | Notes |
+| --- | --- | --- |
+| [Tri Plumbo](/guides/encounters/tri-plumbo) | 80 | the poisonous mutant at the end of the sewers; drops the Corroded Ring and Storm Carbonum armour |
+| [Captain "Rik-Rak" Jones](/guides/encounters/captain-rik-rak-jones) | 80 | the captain in the last zone, who traps his attackers in cages and always drops the Assault-class Tank Armor |
+| [The Lab Director](/guides/encounters/lab-director) | 80 | the head of Biomare; drops the Customized IMI Desert Reet 1000 and the sealed orders for the bow tie and Bureaucrat suits |
+| [T.I.M.](/guides/encounters/tim) | 100 | the runaway slayerdroid; drops two HUD upgrades for riflemen and Engineers |
+
 ## Creatures
 
 ![Toxic Floater](images/foremans-office/floater.jpg)

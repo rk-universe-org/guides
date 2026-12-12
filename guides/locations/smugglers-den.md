@@ -126,6 +126,14 @@ Des Morck, a stim dealer in Hope in Mort, at 2835 x 1940, tells you the story of
 - [Elite - Smuggler's Den](/guides/missions/elite-smugglers-den)
 - [Illegal Cargo](/guides/missions/illegal-cargo)
 
+## Named encounters
+
+| Encounter | Notes |
+| --- | --- |
+| [Clawfinger Forefather](/guides/encounters/clawfinger-forefather) | a boss in a hidden corner; drops the Spirit Focus and Notum Focus tattoos |
+| [Den Smuggler Pilot](/guides/encounters/den-smuggler-pilot) | the smuggler in the hangar, who carries the message container for the Bureaucrat coffee machines |
+| [Den Mantis Queen](/guides/encounters/den-mantis-queen) | the level 200 queen of the mantis hive; drops the Queen Blade and the Mantis Egg |
+
 ## Creatures
 
 ![Den Mantis Digger](images/smugglers-den/den_mantis_digger.jpg)

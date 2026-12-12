@@ -17,5 +17,12 @@ them, guard
 
 ![Nematet's room](images/temple-of-the-three-winds-middle-path/totw3.jpg)
 
+## Named encounters
+
+| Encounter | Notes |
+| --- | --- |
+| [The Curator](/guides/encounters/the-curator) | a bad-tempered Yutto in a side room, and the source of the rarest Rings of the Three |
+| [Nematet the Custodian of Time](/guides/encounters/nematet-the-custodian-of-time) | the madman guarded by Exarchs |
+
 The named cultists here, and what they drop, are on the
 [temple's page](/guides/locations/temple-of-the-three-winds#named-cultists).

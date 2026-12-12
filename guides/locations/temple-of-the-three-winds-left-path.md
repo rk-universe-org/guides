@@ -26,10 +26,18 @@ dies, so focus on Lien, but several dolls on one player can be deadly.
 
 ## Creatures
 
-| Creature | Worth looting |
+| Creature | Notes | Worth looting |
+| --- | --- | --- |
+| [Deathless Legionnaire](/guides/mobs/deathless-legionnaire) | tough skeletons guarding Lien the Memorystalker | {{item:204746}} |
+| [Ju-ju Doll](/guides/mobs/ju-ju-doll) | Lien calls them when attacked; they vanish when he dies | nothing |
+
+## Named encounters
+
+| Encounter | Notes |
 | --- | --- |
-| [Deathless Legionnaire](/guides/mobs/deathless-legionnaire) | {{item:204746}} |
-| [Ju-ju Doll](/guides/mobs/ju-ju-doll) | nothing; vanishes when Lien dies |
+| [Windcaller Yatila](/guides/encounters/windcaller-yatila) | a Windcaller who hits far harder than his level and drops a nano for metaphysicists |
+| [The Re-Animator](/guides/encounters/the-re-animator) | the path's necromancer, with skeleton minions and a nano that turns you into one |
+| [Lien the Memorystalker](/guides/encounters/lien-the-memorystalker) | a hooded demon at the end of the path, guarded by Deathless Legionnaires |
 
 The named cultists here, and what they drop, are on the
 [temple's page](/guides/locations/temple-of-the-three-winds#named-cultists).

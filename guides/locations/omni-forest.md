@@ -17,3 +17,10 @@ Omni-Tek guards.
 
 Greater Omni Forest comes next on the way to
 [Southern Fouls Hills](/guides/locations/southern-fouls-hills).
+
+## Named encounters
+
+| Encounter | Where | Notes |
+| --- | --- | --- |
+| [Joo](/guides/encounters/joo) | Sunken Swamps, around 500 x 2700, near the Steps of Madness | a named leet who always drops the White Sack, a head item |
+| [Polly](/guides/encounters/polly) | Swamp River Delta, around 450 x 1280 | a named reet who always drops the Support Wire, a shoulder item for heavy weapons |

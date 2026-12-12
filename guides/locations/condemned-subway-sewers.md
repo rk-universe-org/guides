@@ -49,19 +49,27 @@ The humanoids here can drop Living Cyber Armor, a set that levels up with you: t
 
 | Creature | Level | Notes |
 | --- | --- | --- |
-| [Filth Flea](/guides/mobs/filth-flea) | 15+ | monster parts; doesn't fight as a group |
-| [Stim Fiend](/guides/mobs/stim-fiend) | 15+ | kits and stims |
+| [Filth Flea](/guides/mobs/filth-flea) | 15+ | a flea found all through the subway; monster parts; doesn't fight as a group |
+| [Stim Fiend](/guides/mobs/stim-fiend) | 15+ | an addict; kits and stims |
 | [Slum Runner](/guides/mobs/slum-runner) | 18+ | attacks on sight |
-| [Infector](/guides/mobs/infector) | 18+ | attacks on sight |
-| [Uncontrollable Anger](/guides/mobs/uncontrollable-anger) | 20+ | attacks on sight |
-| [Fragmented Soul](/guides/mobs/fragmented-soul) | 20+ | attacks on sight |
-| [Premature Pattern](/guides/mobs/premature-pattern) | 20+ | {{item:202725}}; only fights alongside other Premature Patterns |
-| [Molested Molecules](/guides/mobs/molested-molecules) | 20+ | attacks on sight |
-| [Incomplete Rebuild](/guides/mobs/incomplete-rebuild) | 20+ | attacks on sight |
-| [Empty Shell](/guides/mobs/empty-shell) | 20+ | attacks on sight |
+| [Infector](/guides/mobs/infector) | 18+ | attacks on sight; also guards the last room |
+| [Uncontrollable Anger](/guides/mobs/uncontrollable-anger) | 20+ | attacks on sight; waits at the foot of the spiral staircase |
+| [Fragmented Soul](/guides/mobs/fragmented-soul) | 20+ | a failed cyborg; attacks on sight |
+| [Premature Pattern](/guides/mobs/premature-pattern) | 20+ | a failed cyborg; {{item:202725}}; only fights alongside other Premature Patterns |
+| [Molested Molecules](/guides/mobs/molested-molecules) | 20+ | a failed cyborg; attacks on sight |
+| [Incomplete Rebuild](/guides/mobs/incomplete-rebuild) | 20+ | a failed cyborg; attacks on sight |
+| [Empty Shell](/guides/mobs/empty-shell) | 20+ | a failed cyborg; attacks on sight |
 | [Infected Attendant](/guides/mobs/infected-attendant) | 20+ | seldom attacks first |
-| [Redundant Scan](/guides/mobs/redundant-scan) | 20+ | attacks on sight, runs when hurt |
-| [Neural Burnout](/guides/mobs/neural-burnout) | 23+ | attacks on sight |
-| [Lost Thought](/guides/mobs/lost-thought) | 23+ | attacks on sight |
-| [Melded Patterns](/guides/mobs/melded-patterns) | 24+ | attacks on sight; can drop the Sleeves |
-| [Bloodcreeper](/guides/mobs/bloodcreeper) | 25+ | attacks on sight |
+| [Redundant Scan](/guides/mobs/redundant-scan) | 20+ | a failed cyborg; attacks on sight, runs when hurt |
+| [Neural Burnout](/guides/mobs/neural-burnout) | 23+ | a failed cyborg; attacks on sight |
+| [Lost Thought](/guides/mobs/lost-thought) | 23+ | a failed cyborg; attacks on sight |
+| [Melded Patterns](/guides/mobs/melded-patterns) | 24+ | a failed cyborg; attacks on sight; can drop the Sleeves |
+| [Bloodcreeper](/guides/mobs/bloodcreeper) | 25+ | attacks on sight; across the trench |
+
+## Named encounters
+
+| Encounter | Notes |
+| --- | --- |
+| [Eumenides](/guides/encounters/eumenides) | a tough soldier at the back of the Slum Runners' cave |
+| [Vergil Aeneid](/guides/encounters/vergil-aeneid) | a nanomage who wanders between the Shadows' room and the back |
+| [Abmouth Supremus](/guides/encounters/abmouth-supremus) | the subway's last boss, in the big room at the end of the sewers |

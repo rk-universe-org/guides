@@ -48,6 +48,12 @@ Pulled creatures only follow you so far before going back to where they stand.
 ![A cultist](images/temple-of-the-three-winds/cultist.jpg)
 ![Toward the Defender of the Three](images/temple-of-the-three-winds/totw4.jpg)
 
+## Named encounters
+
+| Encounter | Notes |
+| --- | --- |
+| [Defender of the Three](/guides/encounters/defender-of-the-three) | the guardian of the three paths, in the great room |
+
 ## Worth knowing
 
 - Creatures here drop

@@ -38,3 +38,15 @@ the way.
 - **Cripplers of Growth** live towards the Wilds and inside Crippler Cave.
 - **The Unredeemed statue** has a three-headed dragon, the [Lord of the Void](/guides/encounters/lord-of-the-void), circling
   nearby. It flies out of reach and is far beyond most characters.
+
+## Creatures
+
+| Creature | Level | Notes |
+| --- | --- | --- |
+| [Nascence Hecklers](/guides/mobs/nascence-hecklers) | 50 | team hunting at Two Mountains for clan (The Core in Nascence Swamps for omni) |
+
+## Named encounters
+
+| Encounter | Level | Notes |
+| --- | --- | --- |
+| [Lord of the Void](/guides/encounters/lord-of-the-void) | 210+ | the three-headed dragon circling near the Unredeemed statue |

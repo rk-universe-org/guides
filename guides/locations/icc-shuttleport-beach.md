@@ -41,20 +41,18 @@ are what Antonio Stacklund's and Adri Afeli's weapon upgrades need.
 
 From Brandon west to the tunnel:
 
-| Creature | Drops |
-| --- | --- |
-| [Island Reet](/guides/mobs/island-reet) | {{item:248328}} |
-| [Beach Leet](/guides/mobs/beach-leet) | {{item:248323}} |
-| [Shore Snake](/guides/mobs/shore-snake) | {{item:248322}} |
-| [Surf Lizard](/guides/mobs/surf-lizard) | items to sell |
+| Creature | Notes | Drops |
+| --- | --- | --- |
+| [Island Reet](/guides/mobs/island-reet) | a bird; never attacks first; one of Brandon Thorn's four animals | {{item:248328}} |
+| [Beach Leet](/guides/mobs/beach-leet) | never attacks first; one of Brandon Thorn's four animals | {{item:248323}} |
+| [Shore Snake](/guides/mobs/shore-snake) | never attacks first; one of Brandon Thorn's four animals | {{item:248322}} |
+| [Surf Lizard](/guides/mobs/surf-lizard) | never attacks first; one of Brandon Thorn's four animals | items to sell |
 
 Along the western strip of beach, south-west of the tunnel:
 
-| Creature | Drops |
-| --- | --- |
-| [Tropical Stalker](/guides/mobs/tropical-stalker) | {{item:248314}} |
-| [Reef Salamander](/guides/mobs/reef-salamander) | {{item:248337}} {{item:248325}} |
-| [Cliff Malle](/guides/mobs/cliff-malle) | {{item:248310}} {{item:248330}} |
-| [Rollerrat](/guides/mobs/rollerrat) | {{item:248333}}, plus rollerrat flesh and tails wanted on the mainland |
-
-Rollerrats attack on sight until they are far below your level.
+| Creature | Notes | Drops |
+| --- | --- | --- |
+| [Tropical Stalker](/guides/mobs/tropical-stalker) | a target of the Bio Inspector's cull | {{item:248314}} |
+| [Reef Salamander](/guides/mobs/reef-salamander) | wanted by the Bio Inspector and Elsa Oosta | {{item:248337}} {{item:248325}} |
+| [Cliff Malle](/guides/mobs/cliff-malle) | a target of the Bio Inspector's cull | {{item:248310}} {{item:248330}} |
+| [Rollerrat](/guides/mobs/rollerrat) | attacks on sight until it is far below your level | {{item:248333}}, plus rollerrat flesh and tails wanted on the mainland |

@@ -96,6 +96,12 @@ The Foundations of Sanity stand in the passage outside the Childhood Horrors' ro
 slow to come back. Moving through the whole dungeon finds a full set faster than waiting in
 one spot.
 
+## Named encounters
+
+| Encounter | Level | Notes |
+| --- | --- | --- |
+| [Neleb the Deranged](/guides/encounters/neleb-the-deranged) | 70 | the mad Meta-Physicist at the end of the dungeon; drops a battlerod, a robe and a ring you can upgrade |
+
 ## Creatures
 
 ![Gleeful Greeter](images/steps-of-madness/gleeful_greeter.jpg)
