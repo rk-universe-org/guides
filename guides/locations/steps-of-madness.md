@@ -28,8 +28,7 @@ Right-click the eye to go in.
 Any faction can enter, but clan characters should keep clear of the Omni-Tek guards on the
 way.
 
-On Project Rubi-Ka, access comes from Zyvania Bagh in
-[Newland City](/guides/locations/newland-city).
+Access comes from Zyvania Bagh in [Newland City](/guides/locations/newland-city).
 
 ![The eye that opens the dungeon](images/steps-of-madness/entrance.png)
 
@@ -75,8 +74,8 @@ alone.
 | {{icon:274971}} | {{link:274971}} | Notum Habit, Mind Shard, Neleb | belt memory: NCU +20, max health +50; needs level 20 and Computer Literacy 145 |
 | {{icon:152031}} | {{link:152031}} | Suppressed Emotion | makes a creature forget who it was angry with |
 | {{icon:152030}} | {{link:152030}} | Jealousy | upgrades an {{item:83920}} |
-| {{icon:500028}} | {{link:500028}} | Jealousy | added on Project Rubi-Ka; needs Bow 321, Fling Shot 151 and Aimed Shot 151 |
-| {{icon:500108}} | {{link:500108}} | the Acorash-type Figments of Imagination | added on Project Rubi-Ka; needs MG/SMG 201 and Burst 151; combine it with the {{item:156770}} from the [Bodyguards](/guides/mobs/bodyguard) for the {{item:500109}} |
+| {{icon:500028}} | {{link:500028}} | Jealousy | needs Bow 321, Fling Shot 151 and Aimed Shot 151 |
+| {{icon:500108}} | {{link:500108}} | the Acorash-type Figments of Imagination | needs MG/SMG 201 and Burst 151; combine it with the {{item:156770}} from the [Bodyguards](/guides/mobs/bodyguard) for the {{item:500109}} |
 
 Creatures all through the dungeon also drop two kinds of pills:
 
@@ -101,8 +100,7 @@ The Foundations of Sanity stand in the passage outside the Childhood Horrors' ro
 slow to come back. Moving through the whole dungeon finds a full set faster than waiting in
 one spot.
 
-Project Rubi-Ka also turns each ether into a bow special arrow, made the way bow special
-arrows usually are. Each needs a bow equipped and 171 Bow Special Attack:
+Each ether also makes a bow special arrow, built the way bow special arrows usually are. Each needs a bow equipped and 171 Bow Special Attack:
 
 | Icon | Arrow | Ether | Effect |
 | --- | --- | --- | --- |

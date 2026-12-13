@@ -19,7 +19,7 @@ The last step, the adjustment kit, makes the weapon NoDrop: you can't trade it a
 
 ## Weapon Data Fragments
 
-On Project Rubi-Ka you get the weapons and kits with
+You get the weapons and kits with
 {{item:500000 label="Weapon Data Fragments"}}. They drop in the
 [Condemned Subway](/guides/locations/condemned-subway) and the
 [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds).

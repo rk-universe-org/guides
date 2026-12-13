@@ -29,7 +29,7 @@ Not every Cultist is slim: some are big brutes who fight with two-handed blunt w
 | {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |
 | | sections of the martial artist books, see [the Hermit's books](/guides/questlines/the-hermit) |
 
-Project Rubi-Ka gave three kinds of Cultist a weapon of their own:
+Three kinds of Cultist carry a weapon of their own:
 
 | Icon | Drop | From |
 | --- | --- | --- |

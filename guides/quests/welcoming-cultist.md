@@ -1,6 +1,6 @@
 ---
 type: quest
-description: A Project Rubi-Ka quest from the Welcoming Cultist outside the Temple of the Three Winds; clear the bosses of each path, then earn a HUD that stops the cultists attacking you.
+description: A quest from the Welcoming Cultist outside the Temple of the Three Winds; clear the bosses of each path, then earn a HUD that stops the cultists attacking you.
 parent: temple-of-the-three-winds
 era: [classic]
 level: 1-60
@@ -9,7 +9,7 @@ items: [223375, 287069, 287066, 223351, 223383, 223389, 223357, 223367, 287060, 
 
 # Welcoming Cultist
 
-Project Rubi-Ka added the Welcoming Cultist, who waits outside the
+The Welcoming Cultist waits outside the
 [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). The temple turns
 away anyone past level 60, and the cultist stops taking hand-ins after level 65.
 

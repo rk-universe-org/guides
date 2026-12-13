@@ -31,7 +31,7 @@ same in an alley of [Rome Green](/guides/locations/rome-green).
 
 ![Windcaller Karrec and the Temple of Three Winds Gateway in Newland Desert](images/temple-of-the-three-winds/karrec.png)
 
-On Project Rubi-Ka, the Welcoming Cultist outside the temple gives a mission for each path,
+The Welcoming Cultist outside the temple gives a mission for each path,
 and a HUD that stops the cultists attacking you once all three are done: see
 [Welcoming Cultist](/guides/quests/welcoming-cultist).
 

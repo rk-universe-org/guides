@@ -24,5 +24,5 @@ Cyber Armor Sleeves.
 | {{icon:160051}} | {{link:160051}} |
 | {{icon:163426}} | {{link:163426}} |
 | {{icon:163430}} | {{link:163430}} |
-| {{icon:500016}} | {{link:500016}}, the start of the Sentient Targeting Goggles (see [PRK differences](/guides/gameplay/prk-differences#items)) |
+| {{icon:500016}} | {{link:500016}}, the start of the Sentient Targeting Goggles (see [the goggles' recipe](/guides/gameplay/prk-differences#items)) |
 | {{icon:500000}} | {{link:500000}}, for the [-000 weapons](/guides/tradeskills/000-weapons) |

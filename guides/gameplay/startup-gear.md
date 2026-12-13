@@ -11,8 +11,8 @@ related: [brandon-thorn, icc-shuttleport-terminal, newcomer-weapon-upgrades, adr
 # Startup gear by profession
 
 When you first talk to [Brandon Thorn](/guides/questlines/brandon-thorn) on ICC
-Shuttleport, he hands you your startup gear. On Project Rubi-Ka, Keepers and Shades can
-start on the island too.
+Shuttleport, he hands you your startup gear. Keepers and Shades can start on the island
+too.
 
 Everyone gets a {{item:116629}} for a
 quick top-up of health and nano, and a

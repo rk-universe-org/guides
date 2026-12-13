@@ -33,8 +33,8 @@ In Preferences, under Behavior, tick the box that disables experience gains as s
 the character reaches its target level. A single stray level can ruin a twink built for
 a level limit, and undoes every credit and hour spent on it.
 
-On Project Rubi-Ka, Shadowlands and Alien Invasion are open to everyone, so their gear
-can go into a twink too, and so can the
+Shadowlands and Alien Invasion are open to everyone, so their gear can go into a twink
+too, and so can the
 [-000 weapons](/guides/tradeskills/000-weapons).
 
 ## How twinking works

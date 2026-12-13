@@ -20,7 +20,7 @@ Reverend Dashell is one of the named Reverends who lead the ordinary cultists in
 | --- | --- |
 | {{icon:204762}} | {{link:204762}} |
 | {{icon:204715}} | {{link:204715}}, for [Ape Fist of Khalum](/guides/quests/ape-fist-of-khalum) |
-| {{icon:500022}} | {{link:500022}}, a rifle added on Project Rubi-Ka that also uses Fling Shot and Aimed Shot |
+| {{icon:500022}} | {{link:500022}}, a rifle that also uses Fling Shot and Aimed Shot |
 
 The book sections are for martial artists: see
 [the Hermit's books](/guides/questlines/the-hermit).

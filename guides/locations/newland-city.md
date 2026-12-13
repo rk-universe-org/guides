@@ -23,7 +23,7 @@ Anyone can step through a whom-pah; it needs no skill.
   [Stolt's Trading Outpost](/guides/locations/stolts-trading-outpost), in
   [Newland Desert](/guides/locations/newland-desert).
 
-## Project Rubi-Ka
+## Services
 
 - `.stuck` brings you here, once every 30 minutes, from wherever you are stuck.
 - Zyvania Bagh gives access to the [Steps of Madness](/guides/locations/steps-of-madness).

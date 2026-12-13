@@ -1,6 +1,6 @@
 ---
 type: gameplay
-description: How to roll missions at Rubi-Ka's mission terminals, set the sliders, run them, and use Project Rubi-Ka's Chosen reward mode to pick the item you want.
+description: How to roll missions at Rubi-Ka's mission terminals, set the sliders, run them, and use the Chosen reward mode to pick the item you want.
 era: [classic]
 related: [prk-differences]
 ---
@@ -9,7 +9,7 @@ related: [prk-differences]
 
 Mission terminals in every city on Rubi-Ka hand out missions: dungeons built for you, with
 a goal, a cash or experience reward, and often an item. They are good for experience and
-money at any level, and on Project Rubi-Ka you can pick the reward item before you roll.
+money at any level, and you can pick the reward item before you roll.
 
 ## The terminals
 
@@ -26,7 +26,7 @@ and accept it.
 - You get missions at several QLs around your level: a level 100 character sees QL 70 to
   QL 180. `/tell helpbot level <your level>` lists them.
 - You can roll again every 2 seconds. Tools like Clicksaver, which read the rewards and
-  roll for you, are allowed on Project Rubi-Ka.
+  roll for you, are allowed.
 
 ## The sliders
 
@@ -58,7 +58,7 @@ Get as close as you can by Grid or whom-pah, then run, fly or warp the rest of t
 uploaded mission shows on your compass. Locked doors and chests need a lock pick and
 Breaking and Entering; a failed try can simply be repeated.
 
-On Project Rubi-Ka:
+Worth knowing:
 
 - Mission size grows with the mission's QL, so low-level missions are small.
 - Chests roll loot close to the mission's QL.
@@ -69,8 +69,7 @@ On Project Rubi-Ka:
 
 ## Choosing your reward
 
-Rolling over and over for one item is the old way. Project Rubi-Ka's terminals have a
-**Chosen reward** mode:
+Instead of rolling over and over for one item, use the terminals' **Chosen reward** mode:
 
 1. Search for the item you want and pick its QL. A minimum QL applies, and the price
    follows the QL.

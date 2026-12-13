@@ -66,7 +66,7 @@ Your six Alien Invasion perk points at alien level 6:
 
 ## Buff pills
 
-Project Rubi-Ka's Empty Nano Buff Pills hold a captured nano, which you take whenever you
+Empty Nano Buff Pills hold a captured nano, which you take whenever you
 like. The buff breaks as soon as you enter combat, so pills are for putting gear on. The
 doctor needs:
 

@@ -10,7 +10,7 @@ items: [288206, 288567]
 # Uncle Pumpkin Head
 
 Uncle Pumpkin Heads of level 1 to 15 roam outside the south-eastern, southern and
-north-western sides of [Borealis](/guides/locations/borealis) on Project Rubi-Ka. They are
+north-western sides of [Borealis](/guides/locations/borealis). They are
 easy prey for new characters of any faction and one of the best early sources of credits:
 stay with the ones below level 10 if the others are too much for you.
 

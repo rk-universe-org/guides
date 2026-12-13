@@ -28,13 +28,13 @@ faction meets and hangs out, leaving the faction war outside.
   [Recapture Beacon](/guides/quests/recapture-beacon) quest only works in Borealis, and takes
   you to the dungeon's door.
 
-## Project Rubi-Ka
+## People and creatures
 
 - **Levon Karubian** waits right outside the Borealis subway entrance. Clan and neutral
   characters can take [his quest](/guides/quests/levon-karubian-camelot) to reach Sir
   Bedivere in Camelot Castle, again and again.
 - **Derek Pofier**, outside the Fair Trade shop, sells empty buff pills that a caster fills
-  for you; see [PRK differences](/guides/gameplay/prk-differences#trading-and-services).
+  for you; see [how buff pills work](/guides/gameplay/prk-differences#trading-and-services).
 - **[Uncle Pumpkin Heads](/guides/mobs/uncle-pumpkin-head)** of level 1 to 15 roam outside
   the city's south-eastern, southern and north-western sides. Their drops sell well, so
   they are a good source of credits at low levels.

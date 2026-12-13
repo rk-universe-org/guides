@@ -27,4 +27,4 @@ reach the far side of the trench and [Vergil Aeneid](/guides/encounters/vergil-a
 | --- | --- |
 | {{icon:202717}} | {{link:202717}}, a rare NCU ring that needs Treatment to wear and upgrades when you right-click it |
 | {{icon:163430}} | {{link:163430}} |
-| {{icon:500030}} | {{link:500030}}, a Ranged Energy weapon added on Project Rubi-Ka that also uses Burst |
+| {{icon:500030}} | {{link:500030}}, a Ranged Energy weapon that also uses Burst |

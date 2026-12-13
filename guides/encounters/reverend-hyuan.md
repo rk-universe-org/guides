@@ -23,4 +23,4 @@ isn't recorded yet.
 | {{icon:130084}} | {{link:130084}} |
 | {{icon:204745}} | {{link:204745}} |
 | {{icon:204614}} | {{link:204614}} |
-| {{icon:500020}} | {{link:500020}}, a Melee Energy weapon added on Project Rubi-Ka that also uses Fast Attack, Sneak Attack and Dimach |
+| {{icon:500020}} | {{link:500020}}, a Melee Energy weapon that also uses Fast Attack, Sneak Attack and Dimach |

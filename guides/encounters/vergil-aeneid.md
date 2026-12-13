@@ -17,7 +17,7 @@ team of 20 or more makes it easy.
 
 He wanders [the sewers](/guides/locations/condemned-subway-sewers) between the back and
 the room of Shadows across the trench. If he isn't there, he's at the back or was killed
-not long ago, and he'll be back. On Project Rubi-Ka, the
+not long ago, and he'll be back. The
 [Integrated Emissary](/guides/encounters/integrated-emissary) stands on the way to him.
 
 He spawns in a corner of the last room, near
