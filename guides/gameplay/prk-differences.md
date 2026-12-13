@@ -178,10 +178,10 @@ normally made. They need a bow equipped and 171 Bow Special Attack:
 
 ## Quests
 
-The Welcoming Cultist, outside the
+The [Welcoming Cultist](/guides/quests/welcoming-cultist), outside the
 [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds), gives three
 missions: kill the main bosses of each of the temple's paths. Each pays experience, tokens
-and long-lasting composite nanos, and after all three he gives a HUD item that stops the
+and nano crystals of two-hour composite buffs, and after all three he gives a HUD item that stops the
 cultists attacking you. His hand-ins close after level 65.
 
 ## Professions
