@@ -3,7 +3,7 @@ type: encounter
 description: The second of the Temple of the Three Winds' last three bosses, who appears when Uklesh dies.
 parent: temple-of-the-three-winds-right-path
 era: [classic]
-items: [204598, 204608]
+items: [204598, 204608, 500026]
 ---
 
 # Khalum
@@ -21,3 +21,4 @@ about level 72, as dangerous as Uklesh but doesn't stun. When he dies,
 | --- | --- |
 | {{icon:204598}} | {{link:204598}} |
 | {{icon:204608}} | {{link:204608}} |
+| {{icon:500026}} | {{link:500026}}, a Ranged Energy weapon added on Project Rubi-Ka that also uses Burst and Full Auto |

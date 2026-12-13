@@ -4,7 +4,7 @@ description: The runaway level 100 slayerdroid in Biomare, who drops two HUD upg
 parent: foremans-office
 era: [classic]
 level: 100
-items: [156773, 156774, 258770]
+items: [156773, 156774, 258770, 500110]
 related: [shut-down-tim]
 ---
 
@@ -41,6 +41,7 @@ Both upgrades are NoDrop.
 | --- | --- | --- | --- |
 | {{icon:156773}} | {{link:156773}} | Rifle 394, Aimed Shot 317 | critical chance +1%, Rifle +19, Aimed Shot +23, Ranged Init +180 |
 | {{icon:156774}} | {{link:156774}} | Engineers only: Quantum FT 391, Electrical Engineering 341 | Quantum FT and Electrical Engineering +35 |
+| {{icon:500110}} | {{link:500110}} | Ranged Energy 751, Burst 451 | a Ranged Energy weapon added on Project Rubi-Ka |
 
 He can also carry the {{item:258770}} for the
 [Recapture Beacon](/guides/quests/recapture-beacon).

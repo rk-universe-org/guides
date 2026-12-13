@@ -146,13 +146,13 @@ Weapons added on Project Rubi-Ka:
 | {{icon:500030}} | {{link:500030}} | Ranged Energy | [Eumenides](/guides/encounters/eumenides), in the subway |
 | {{icon:500026}} | {{link:500026}} | Ranged Energy | [Khalum](/guides/encounters/khalum) |
 | {{icon:500110}} | {{link:500110}} | Ranged Energy | [T.I.M.](/guides/encounters/tim), in the Foreman's Office |
-| {{icon:500108}} | {{link:500108}} | MG/SMG | the Acorash-type Figment of Imagination, in the Steps of Madness |
+| {{icon:500108}} | {{link:500108}} | MG/SMG | the Acorash-type Figment of Imagination, in the [Steps of Madness](/guides/locations/steps-of-madness) |
 | {{icon:500109}} | {{link:500109}} | MG/SMG | combine the Beta Ejector with the {{item:156770}} from the [Bodyguards](/guides/mobs/bodyguard) |
 | {{icon:500022}} | {{link:500022}} | Rifle | [Reverend Dashell](/guides/encounters/reverend-dashell), in the [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds) |
-| {{icon:500027}} | {{link:500027}} | Shotgun | the healing female cultists with shotguns in the temple |
-| {{icon:500028}} | {{link:500028}} | Bow | Jealousy, in the Steps of Madness |
-| {{icon:500021}} | {{link:500021}} | Pistol | the nuking male nanomage cultists with pistols in the temple |
-| {{icon:500025}} | {{link:500025}} | 2h Blunt | the Atrox cultists with hammers in the temple |
+| {{icon:500027}} | {{link:500027}} | Shotgun | the healing female [cultists](/guides/mobs/cultist) with shotguns in the temple |
+| {{icon:500028}} | {{link:500028}} | Bow | Jealousy, in the [Steps of Madness](/guides/locations/steps-of-madness) |
+| {{icon:500021}} | {{link:500021}} | Pistol | the nuking male nanomage [cultists](/guides/mobs/cultist) with pistols in the temple |
+| {{icon:500025}} | {{link:500025}} | 2h Blunt | the Atrox [cultists](/guides/mobs/cultist) with hammers in the temple |
 | {{icon:500111}} | {{link:500111}} | Piercing | the Research Technicians past the last teleporter in the [Foreman's Office](/guides/locations/foremans-office) |
 
 ## Items
