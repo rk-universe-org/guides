@@ -30,13 +30,18 @@ The door is at 1930 x 775 in The Longest Road, in a mining camp ringed by hills.
 into the camp is from the northwest. Several doors there look alike; the right one is
 labelled Foreman's Office.
 
-- **Omni and neutral**: take the whompah from Outpost 10-3 or 4 Holes to 2HO, and the next
-  one from 2HO to The Longest Road, whose whompah stands close to the camp.
+- **Omni and neutral**: take the whompah from Outpost 10-3 or 4 Holes to
+  [2HO](/guides/locations/2ho), and the next one from 2HO to The Longest Road, whose whompah
+  stands close to the camp.
 - **Clan**: take the Grid to 2HO and run to the same whompah, past Omni-Tek guards who shoot
   on sight. The safer way is the whompah from Old Athen to Bliss and a long run.
 - **Fixers**: exit 6-L of the Fixer Grid is just outside the camp.
 - **From Borealis**: a {{item:259431}} takes you straight to the door. You can
   [earn one inside](/guides/quests/recapture-beacon).
+
+**PvP warning:** 2HO is a PvP zone, and Omni players used to camp its whompahs for PvP
+status, safe among their own guards while clan and neutral characters passing through were
+not. If you aren't Omni, don't linger there; take the next whompah straight away.
 
 Omni-Tek guards patrol the camp and attack clan characters. Fighting them flags you for PvP,
 even if only your pet joins in, so run for the door.

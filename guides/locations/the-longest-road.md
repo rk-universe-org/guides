@@ -8,7 +8,7 @@ related: [collar-of-amplification, jacks-rings]
 
 # The Longest Road
 
-Close to the mining camp, a whompah goes to 2HO.
+Close to the mining camp, a whompah goes to [2HO](/guides/locations/2ho), a PvP zone.
 
 - **Foreman's Office:** [the door to Biomare](/guides/locations/foremans-office) is in the camp, at
   1930 x 775. Omni-Tek guards patrol there and attack clan characters.
