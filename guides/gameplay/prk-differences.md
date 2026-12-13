@@ -23,9 +23,43 @@ and fixes. This page gathers what is particular to the server. The
 
 The original game client works on Project Rubi-Ka through the PRK launcher. Spiritech, the
 server's own client, is in open beta for Windows, Linux and macOS, with its own launcher. It
-adds a scalable interface, settings that follow you to any PC, a bank shared by all your
-characters (use it at the terminal in [Newland City](/guides/locations/newland-city)), a
-search box for your inventory, bank and shop windows, and backpacks you can rename.
+adds a scalable interface, a search box for your inventory, bank and shop windows, and
+backpacks you can rename, with the names kept on the server.
+
+Spiritech also has:
+
+- **Account bank:** credits and items in one bank that all your characters reach, on every
+  game account you have. Its terminal is in [Newland City](/guides/locations/newland-city).
+- **Settings Sync:** the server keeps your settings, hotbars and macros, so they're the same
+  on every PC. Another character's settings can be copied over too.
+- **Screenshots:** one key hides the whole interface.
+- **Local map** you can zoom.
+- **Options:** windows and the HUD snap into place, Ctrl+Alt+F shows the frame rate, which
+  you can cap at up to 200, and there's a Control Center minibar and inverted mouse look.
+
+- **Weather** outdoors: rain, wind and thunderstorms. Rain leaves puddles, but not under
+  roofs or bridges. Options > Graphics > Weather turns the rain effects down or off.
+- **AFK:** `/afk`, and you go AFK by yourself after 3 minutes idle. Turn that off in
+  Options > Gameplay.
+- **Camera:** the numpad turns, zooms and resets it.
+- **Planet Map:** double left-click zooms in and double right-click zooms out, keeping your
+  view. You can drag it past the window edge, and its mission button greys out when your
+  mission is on another map.
+- **Perks:** Shift-click a perk to see what it does, with a link to the special it unlocks.
+- **Chat:**
+  - Channel colours from a colour picker, and the font and size of your choice.
+  - Filters for nano you receive and for health and nano you give, shown in the Combat
+    window to begin with.
+  - Faction changes and rank changes in System chat.
+  - A line when a nano program runs out.
+  - Loot lines that say whether they're team or vicinity loot.
+  - Clicking a window's messages moves you to its input box, where you can click to place
+    the cursor and drag or Shift-click to select.
+  - Transparent windows fade only the background, and come back while your mouse is over
+    them.
+- **NPC trade:** items you put in the trade window leave your inventory until they're
+  taken back or refused.
+- **Macros:** `/macro` puts the new macro on your cursor, so you choose where it goes.
 
 Accounts are made on the [Player Portal](https://portal.project-rk.com/). It also has an
 item search covering your account bank and every character on your accounts.
@@ -88,10 +122,11 @@ you can run one chain at a time. Find an item's id in the [item database](/items
 - Alien Invasion, including city raids. Only one piece of alien armour can be worn at a
   time.
 - The static dungeons on Rubi-Ka and in the Shadowlands.
-- Pandemonium, and an instanced copy of it for each raid with an 18-hour lockout.
+- Pandemonium, and an instanced copy of it for each raid with an 18-hour lockout. All the teams
+  in a raid are listed in the Raid window.
 - Battle Stations for levels 20 to 49. The sign-up terminals are in Borealis, Newland
   City, Newland and Andromeda. A battle there won't mark you for PvP, and a death there
-  loses you no experience.
+  loses you no experience. Battles give no Victory Points yet.
 - Dark Ruins, the Biodome and the Crypt of Home.
 - The Rubi-Ka placeholder bosses and the Mercs camp.
 
@@ -163,6 +198,8 @@ Weapons added on Project Rubi-Ka:
 
 ## Items
 
+- Shift + right-click tradeskilling bumps the result as high as your Tradeskill allows. Use
+  the Tradeskill window to pick a lower QL.
 - {{item:500015}}: a HUD for shotgun and rifle users that lowers every other weapon skill.
   Its recipe starts with a {{item:500016}} from the [Neural Burnouts](/guides/mobs/neural-burnout)
   and [Melded Patterns](/guides/mobs/melded-patterns) in the subway; the other parts are sold
@@ -203,8 +240,8 @@ cultists attacking you. His hand-ins close after level 65.
 
 ## Commands
 
-- `/tell roz help`: the server's helper bot, with levels, whom-pah routes, reminders and
-  more.
+- `/tell roz help`: the server's helper bot and its command list, including `level`,
+  `whompah`, `whereis`, `info`, `stats`, reminders and playfield IDs for map waypoints.
 - `/tell roz find <search>`: the Player Portal's item search, run from the game.
 - `/tell roz guide <words>`: search AO-Universe guides in the game; `/tell roz guide` alone
   to browse them.
@@ -215,5 +252,6 @@ cultists attacking you. His hand-ins close after level 65.
 - `.roll <number>`: roll from 1 to that number, shown to people near you or your team.
 - `.leaderboard`: the highest-levelled characters on the server.
 - `.morph off`: keep the benefits of shape-changing nanos without the new shape.
-- `/ignore <name>`: hides that player on all their characters, alts included, for all of
-  yours.
+- `/ignore <name>`: blocks that player's tells, chat, invites and duel challenges on all
+  their characters, alts included, for all of yours. `/ignore list` shows who you ignore,
+  and the same command again lets them back.
