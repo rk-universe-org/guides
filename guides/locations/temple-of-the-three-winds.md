@@ -22,10 +22,12 @@ The temple stands in the north of Greater Tir County, north of the city of Tir, 
 ![The temple in Greater Tir County](images/temple-of-the-three-winds/totw_outside.jpg)
 ![The temple's entrance](images/temple-of-the-three-winds/totw_entrance.png)
 
-The quick way is from Newland Desert. Windcaller Karrec, a cultist at 2203 x 1551, hands
+The quick way is from [Stolt's Trading Outpost](/guides/locations/stolts-trading-outpost)
+in Newland Desert. Windcaller Karrec, a cultist at 2203 x 1551, hands
 out a {{item:207023}} in thanks
 for a 1000-credit donation to the cult. Right-click the key on the Temple of the Three Winds
-Gateway, the blue vortex beside him, to be taken to the temple.
+Gateway, the blue vortex beside him, to be taken to the temple. On Project Rubi-Ka, another
+Windcaller does the same in Rome Green, in [Rome](/guides/locations/rome).
 
 ![Windcaller Karrec and the Temple of Three Winds Gateway in Newland Desert](images/temple-of-the-three-winds/karrec.png)
 

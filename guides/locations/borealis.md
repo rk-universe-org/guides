@@ -20,13 +20,24 @@ faction meets and hangs out, leaving the faction war outside.
 - **Newland City:** a whom-pah goes to [Newland City](/guides/locations/newland-city), and
   from there another whom-pah goes
   to ICC Headquarters, the way into the alien missions.
-- **Jobe:** the neutral whom-pah to the Jobe Platform stands here; see
-  [Jobe](/guides/locations/jobe).
+- **Jobe:** the neutral whom-pah to the Jobe Platform stands here, near where the
+  Smuggler's Den lets you out; see [Jobe](/guides/locations/jobe).
 - **Smuggler's Den:** the teleporter behind Ash in the
   [Smuggler's Den](/guides/locations/smugglers-den) brings you back here, one way only.
 - **Foreman's Office:** the {{item:259431}} from the
   [Recapture Beacon](/guides/quests/recapture-beacon) quest only works in Borealis, and takes
   you to the dungeon's door.
+
+## Project Rubi-Ka
+
+- **Levon Karubian** waits right outside the Borealis subway entrance. Clan and neutral
+  characters can take [his quest](/guides/quests/levon-karubian-camelot) to reach Sir
+  Bedivere in Camelot Castle, again and again.
+- **Derek Pofier**, outside the Fair Trade shop, sells empty buff pills that a caster fills
+  for you; see [PRK differences](/guides/gameplay/prk-differences#trading-and-services).
+- **[Uncle Pumpkin Heads](/guides/mobs/uncle-pumpkin-head)** of level 1 to 15 roam outside
+  the city's south-eastern, southern and north-western sides. Their drops sell well, so
+  they are a good source of credits at low levels.
 
 ## Shops
 

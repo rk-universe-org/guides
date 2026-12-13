@@ -18,8 +18,16 @@ Anyone can step through a whom-pah; it needs no skill.
 - **ICC Headquarters:** a whom-pah goes to ICC Headquarters, the way into the alien
   missions.
 - **Borealis:** a whom-pah goes to [Borealis](/guides/locations/borealis).
-- **Newland Desert:** the whom-pah at Stolt's Trading Outpost, in
+- **Newland Desert:** the whom-pah at
+  [Stolt's Trading Outpost](/guides/locations/stolts-trading-outpost), in
   [Newland Desert](/guides/locations/newland-desert), comes here.
+
+## Project Rubi-Ka
+
+- `.stuck` brings you here, once every 30 minutes, from wherever you are stuck.
+- Zyvania Bagh gives access to the [Steps of Madness](/guides/locations/steps-of-madness).
+- A target drone range has six dummies, each with a different Armour Class. Hit one and it
+  tells you your damage after 60 seconds.
 
 ## The Grid
 

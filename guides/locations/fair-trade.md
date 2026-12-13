@@ -78,7 +78,8 @@ Neutral shops come in two grades:
 ## Where to find one
 
 - **Borealis:** the Advanced and Superior shop has the Fair Trade sign.
-- **Newland Desert:** at Stolt's Trading Outpost, with Advanced and Superior vendors.
+- **Newland Desert:** at [Stolt's Trading Outpost](/guides/locations/stolts-trading-outpost),
+  with Advanced and Superior vendors.
 - **Tir:** the general shop in the city centre.
 - **Clondyke:** the omni shop by the southern town carries the Fair Trade sign.
 

@@ -16,7 +16,10 @@ Green and Rome Red.
 - **[Rome Blue](/guides/locations/rome-blue):** where Omni characters start after
   leaving ICC Shuttleport, with a Condemned Subway entrance just outside the eastern gate.
 - **Rome Green:** Omni's whom-pah to the Jobe Platform; see
-  [Jobe](/guides/locations/jobe).
+  [Jobe](/guides/locations/jobe). On Project Rubi-Ka, a Windcaller here sends you to the
+  [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds), as Windcaller
+  Karrec does at [Stolt's Trading Outpost](/guides/locations/stolts-trading-outpost) in
+  Newland Desert.
 - **Rome Red:** the third district.
 
 ## Shops
