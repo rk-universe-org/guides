@@ -3,7 +3,7 @@ type: mob
 description: A droid on ICC Shuttleport's docks that drops weapon upgrade parts.
 found_in: [icc-shuttleport-docks]
 era: [classic]
-items: [248307, 248318]
+items: [248307, 248318, 259988]
 ---
 
 # Cargo Droid
@@ -25,3 +25,4 @@ around 900 x 900.
 | --- | --- |
 | {{icon:248307}} | {{link:248307}} |
 | {{icon:248318}} | {{link:248318}} |
+| {{icon:259988}} | {{link:259988}}, worth nothing but a shop's price, which makes these droids a good early source of credits |

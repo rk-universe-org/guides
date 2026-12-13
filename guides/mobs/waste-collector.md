@@ -3,7 +3,7 @@ type: mob
 description: A robot on ICC Shuttleport's docks that drops weapon upgrade parts.
 found_in: [icc-shuttleport-docks]
 era: [classic]
-items: [248315, 248319, 248334]
+items: [248315, 248319, 248334, 259988]
 ---
 
 # Waste Collector
@@ -26,3 +26,4 @@ Shuttleport, around 950 x 950.
 | {{icon:248315}} | {{link:248315}} |
 | {{icon:248319}} | {{link:248319}} |
 | {{icon:248334}} | {{link:248334}} |
+| {{icon:259988}} | {{link:259988}}, worth nothing but a shop's price, which makes these robots a good early source of credits |
