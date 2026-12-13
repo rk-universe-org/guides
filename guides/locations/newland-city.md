@@ -16,8 +16,8 @@ leave the faction war outside.
 
 Anyone can step through a whom-pah; it needs no skill.
 
-- **ICC Headquarters:** a whom-pah goes to ICC Headquarters, the way into the alien
-  missions.
+- **ICC Headquarters:** a whom-pah goes to ICC Headquarters, the way into Sector 10 and
+  the other alien sectors.
 - **Borealis:** a whom-pah goes to [Borealis](/guides/locations/borealis).
 - **Newland Desert:** the whom-pah at
   [Stolt's Trading Outpost](/guides/locations/stolts-trading-outpost), in

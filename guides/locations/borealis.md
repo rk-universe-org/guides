@@ -18,8 +18,8 @@ faction meets and hangs out, leaving the faction war outside.
 - **Condemned Subway:** an entrance in the city leads into the
   [Condemned Subway](/guides/locations/condemned-subway).
 - **Newland City:** a whom-pah goes to [Newland City](/guides/locations/newland-city), and
-  from there another whom-pah goes
-  to ICC Headquarters, the way into the alien missions.
+  from there another whom-pah goes to ICC Headquarters, the way into Sector 10 and the other
+  alien sectors.
 - **Jobe:** the neutral whom-pah to the Jobe Platform stands here, near where the
   Smuggler's Den lets you out; see [Jobe](/guides/locations/jobe).
 - **Smuggler's Den:** the teleporter behind Ash in the
