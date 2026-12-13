@@ -1,6 +1,7 @@
 ---
 type: location
 category: city
+parent: newland
 description: The neutrals' main city and the hub where every faction meets, with the whom-pah to ICC Headquarters.
 era: [classic]
 ---

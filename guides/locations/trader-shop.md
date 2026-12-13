@@ -26,7 +26,7 @@ Omni:
 - **Omni-1 Entertainment:** 845 x 430
 - **Omni-1 Trade:** 230 x 490
 - **Rome Blue:** 540 x 330
-- **Rome Green:** 410 x 340
+- **[Rome Green](/guides/locations/rome-green):** 410 x 340
 
 Clan:
 

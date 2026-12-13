@@ -16,7 +16,7 @@ Each faction has its own whom-pah to the Jobe Platform:
 
 | Faction | Whom-pah |
 | --- | --- |
-| Omni | Rome Green |
+| Omni | [Rome Green](/guides/locations/rome-green) |
 | Clan | Old Athen |
 | Neutral | Borealis |
 

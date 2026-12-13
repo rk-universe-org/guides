@@ -49,11 +49,13 @@ later.
 ## Getting around
 
 - `.stuck` takes you to Newland City, once every 30 minutes.
-- **Jobe:** the whom-pahs to the Jobe Platform are in Borealis, Rome Green and Old Athen
+- **Jobe:** the whom-pahs to the Jobe Platform are in Borealis,
+  [Rome Green](/guides/locations/rome-green) and Old Athen
   (see [Jobe](/guides/locations/jobe)).
 - **Temple of the Three Winds:** Windcaller Karrec, by the whom-pahs at
   [Stolt's Trading Outpost](/guides/locations/stolts-trading-outpost) in Newland Desert, lets
-  you use the temple portal for 1,000 credits. Another Windcaller stands in Rome Green. See
+  you use the temple portal for 1,000 credits. Windcaller Cerrak does the same in
+  [Rome Green](/guides/locations/rome-green). See
   [the temple](/guides/locations/temple-of-the-three-winds).
 - **Steps of Madness:** Zyvania Bagh in Newland City gives access to the
   [Steps of Madness](/guides/locations/steps-of-madness).

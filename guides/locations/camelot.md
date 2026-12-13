@@ -1,9 +1,10 @@
 ---
 type: location
 category: city
+parent: avalon
 description: The clan city of the Knights of Avalon, with Camelot Castle and the dragon Tarasque beneath it.
 era: [classic]
-related: [avalon, camelot-castle]
+related: [camelot-castle]
 ---
 
 # Camelot

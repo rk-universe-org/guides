@@ -25,8 +25,8 @@ Hope.
 Windcaller Karrec, a cultist, stands by the whom-pahs at 2203 x 1551. Give the cult 1000
 credits and he hands you a {{item:207023}}. Right-click it on the Temple of the Three Winds
 Gateway, the blue vortex beside him, to go straight to the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). On Project
-Rubi-Ka, another Windcaller does the same in Rome Green, in [Rome](/guides/locations/rome).
+[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Windcaller
+Cerrak does the same in [Rome Green](/guides/locations/rome-green).
 
 ## Shops
 

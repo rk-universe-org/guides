@@ -18,8 +18,10 @@ Omni-Tek's main city by far.
 
 - **Condemned Subway:** the entrance stands just outside the eastern gate and leads into
   the [Condemned Subway](/guides/locations/condemned-subway).
-- **Jobe:** Omni's whom-pah to the Jobe Platform is in Rome Green, not Rome Blue; see
+- **Jobe:** Omni's whom-pah to the Jobe Platform is in
+  [Rome Green](/guides/locations/rome-green), not Rome Blue; see
   [Jobe](/guides/locations/jobe).
+- **Grid and whom-pahs:** in [Rome Red](/guides/locations/rome-red).
 
 ## Shops
 
