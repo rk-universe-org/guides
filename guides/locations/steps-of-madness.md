@@ -28,6 +28,9 @@ Right-click the eye to go in.
 Any faction can enter, but clan characters should keep clear of the Omni-Tek guards on the
 way.
 
+On Project Rubi-Ka, access comes from Zyvania Bagh in
+[Newland City](/guides/locations/newland-city).
+
 ![The eye that opens the dungeon](images/steps-of-madness/entrance.png)
 
 ## Inside
@@ -97,6 +100,17 @@ traded, so a team can pool them.
 The Foundations of Sanity stand in the passage outside the Childhood Horrors' room and are
 slow to come back. Moving through the whole dungeon finds a full set faster than waiting in
 one spot.
+
+Project Rubi-Ka also turns each ether into a bow special arrow, made the way bow special
+arrows usually are. Each needs a bow equipped and 171 Bow Special Attack:
+
+| Icon | Arrow | Ether | Effect |
+| --- | --- | --- | --- |
+| {{icon:500039}} | {{link:500039}} | {{item:274961}} | lowers the target's attack rating for 15 seconds |
+| {{icon:500038}} | {{link:500038}} | {{item:274960}} | fire damage over time to everything within 20 m |
+| {{icon:500040}} | {{link:500040}} | {{item:274959}} | roots the target for 7 seconds |
+| {{icon:500042}} | {{link:500042}} | {{item:274879}} | drains health and nano every second |
+| {{icon:500041}} | {{link:500041}} | {{item:274958}} | damage over time that may make the target flee |
 
 ## Named encounters
 
