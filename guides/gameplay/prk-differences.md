@@ -140,7 +140,7 @@ Weapons added on Project Rubi-Ka:
 
 | Icon | Weapon | Skill | Drops from |
 | --- | --- | --- | --- |
-| {{icon:500031}} | {{link:500031}} | Melee Energy | the Integrated Emissary, before Vergil Aeneid in the [subway sewers](/guides/locations/condemned-subway-sewers) |
+| {{icon:500031}} | {{link:500031}} | Melee Energy | the [Integrated Emissary](/guides/encounters/integrated-emissary), before Vergil Aeneid in the [subway sewers](/guides/locations/condemned-subway-sewers) |
 | {{icon:500020}} | {{link:500020}} | Melee Energy | [Reverend Hyuan](/guides/encounters/reverend-hyuan), in the [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds) |
 | {{icon:500107}} | {{link:500107}} | Melee Energy | Commander Jocasta, in the Cyborg Barracks |
 | {{icon:500030}} | {{link:500030}} | Ranged Energy | [Eumenides](/guides/encounters/eumenides), in the subway |
@@ -161,7 +161,8 @@ Weapons added on Project Rubi-Ka:
   Its recipe starts with a {{item:500016}} from the [Neural Burnouts](/guides/mobs/neural-burnout)
   and [Melded Patterns](/guides/mobs/melded-patterns) in the subway; the other parts are sold
   in Fair Trade's tradeskill department.
-- {{item:500034}}: a social coat from the Integrated Emissary, very rarely.
+- {{item:500034}}: a social coat from the
+  [Integrated Emissary](/guides/encounters/integrated-emissary), very rarely.
 
 Five special arrows are made from the Nightmare Ethers of the
 [Steps of Madness](/guides/locations/steps-of-madness), the way bow special arrows are

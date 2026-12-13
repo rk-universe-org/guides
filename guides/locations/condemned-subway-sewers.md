@@ -69,5 +69,6 @@ The Living Cyber Armor in the Drops column levels up with you.
 | Encounter | Notes |
 | --- | --- |
 | [Eumenides](/guides/encounters/eumenides) | a tough soldier at the back of the Slum Runners' cave |
+| [Integrated Emissary](/guides/encounters/integrated-emissary) | a Project Rubi-Ka mini-boss on the way to Vergil Aeneid |
 | [Vergil Aeneid](/guides/encounters/vergil-aeneid) | a nanomage who wanders between the Shadows' room and the back |
 | [Abmouth Supremus](/guides/encounters/abmouth-supremus) | the subway's last boss, in the big room at the end of the sewers |
