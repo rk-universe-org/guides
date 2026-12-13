@@ -32,6 +32,14 @@ Spiritech also has:
   game account you have. Its terminal is in [Newland City](/guides/locations/newland-city).
 - **Settings Sync:** the server keeps your settings, hotbars and macros, so they're the same
   on every PC. Another character's settings can be copied over too.
+- **Add-ons:** windows can be swapped for add-on versions. Modern UI, Spiritech's own
+  suite, restyles nearly every window, from the hotbar and chat to the inventory, maps and
+  team window. Community add-ons work the same way. The Spiritech launcher installs
+  published add-ons; a package folder can also go in the client's `UI/Addons` folder by
+  hand. Restart the client afterwards, then pick which package draws each window under
+  Options > Interface & HUD > UI packages. The choice is kept on that PC and starts with
+  your next login, and Options can put every window back to the built-in one. Add-ons that
+  open windows of their own appear in the Control Center under Actions > Addons.
 - **Screenshots:** one key hides the whole interface.
 - **Local map** you can zoom.
 - **Options:** windows and the HUD snap into place, Ctrl+Alt+F shows the frame rate, which
