@@ -31,7 +31,7 @@ into the camp is from the northwest. Several doors there look alike; the right o
 labelled Foreman's Office.
 
 - **Omni and neutral**: take the whompah from Outpost 10-3 or 4 Holes to 2HO, and the next
-  one from 2HO to The Longest Road. It stops close to the camp.
+  one from 2HO to The Longest Road, whose whompah stands close to the camp.
 - **Clan**: take the Grid to 2HO and run to the same whompah, past Omni-Tek guards who shoot
   on sight. The safer way is the whompah from Old Athen to Bliss and a long run.
 - **Fixers**: exit 6-L of the Fixer Grid is just outside the camp.

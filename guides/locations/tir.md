@@ -14,8 +14,8 @@ with the Temple of the Three Winds, to the north.
 
 ## Getting around
 
-- **Varmint Woods:** the clan whom-pah in [Varmint Woods](/guides/locations/varmint-woods)
-  comes here.
+- **Varmint Woods:** a clan whom-pah goes to
+  [Varmint Woods](/guides/locations/varmint-woods).
 - **Named leets and reets:** some wander Tir County just outside the west and south gates;
   see
   [named leets](/guides/encounters/named-leets) and

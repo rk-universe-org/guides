@@ -11,7 +11,7 @@ related: [dyna-camps]
 Cyborgs took over this old Omni-Tek mining area. Their hideout is in the northeast, and mantises have a
 hive in the north. Both attack on sight.
 
-- **Whompah:** the neutral one from Hope goes to Sabulum, the only whompah stop here.
+- **Whompah:** Sabulum, the only whompah stop here, has the neutral one to Hope.
 - **On foot:** come from Mort in the west, the only zone next to it.
 - **Fixers:** the Fixer Grid has exits here.
 

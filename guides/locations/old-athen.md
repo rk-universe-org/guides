@@ -18,8 +18,8 @@ make Old Athen their home: it has far better transport, and West Athen is a bit 
   [Jobe](/guides/locations/jobe).
 - **Bliss:** a whom-pah goes to Bliss, the safer clan route towards the
   [Foreman's Office](/guides/locations/foremans-office).
-- **Wailing Wastes:** the whom-pah at Duhndur, in
-  [Wailing Wastes](/guides/locations/wailing-wastes), comes here.
+- **Wailing Wastes:** a whom-pah goes to Duhndur, in
+  [Wailing Wastes](/guides/locations/wailing-wastes).
 
 ## Shops
 

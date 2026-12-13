@@ -18,7 +18,7 @@ trees stand among rocks, ravines and pits of magma, and in the north rises the c
 
 ## Getting there
 
-Camelot's whom-pahs come from Wailing Wastes and from Bliss, in The Longest Road, and the
+Camelot's whom-pahs go to Wailing Wastes and to Bliss, in The Longest Road, and the
 Grid has an exit to Camelot. See [Camelot](/guides/locations/camelot).
 
 ## Worth knowing

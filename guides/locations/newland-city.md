@@ -19,9 +19,9 @@ Anyone can step through a whom-pah; it needs no skill.
 - **ICC Headquarters:** a whom-pah goes to ICC Headquarters, the way into Sector 10 and
   the other alien sectors.
 - **Borealis:** a whom-pah goes to [Borealis](/guides/locations/borealis).
-- **Newland Desert:** the whom-pah at
+- **Newland Desert:** a whom-pah goes to
   [Stolt's Trading Outpost](/guides/locations/stolts-trading-outpost), in
-  [Newland Desert](/guides/locations/newland-desert), comes here.
+  [Newland Desert](/guides/locations/newland-desert).
 
 ## Project Rubi-Ka
 
