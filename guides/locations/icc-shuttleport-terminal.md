@@ -37,6 +37,8 @@ for missions and gear.
   [missions for armour and shoulderpads](/guides/questlines/travis-molen).
 - **Antonio Stacklund** (933 x 873) sells weapons, Newcomer's Armor and his Adaptation
   Factory for [upgrading your startup weapon](/guides/tradeskills/newcomer-weapon-upgrades).
+  Bringing him [Blackmane's Belt](/guides/quests/blackmanes-belt) also earns you the
+  {{item:295705}}, a ground vehicle.
 - **The faction recruiters** and the two faction vendors, for
   [choosing a side](/guides/gameplay/starting-a-faction). If you plan to switch sides later,
   get both application forms before you use either: after you join, the other recruiter

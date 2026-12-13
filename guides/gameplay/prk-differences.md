@@ -44,7 +44,9 @@ Leaving ICC Shuttleport takes you to your side's starting city:
 [West Athen](/guides/locations/west-athen) for the Clans and
 [Borealis](/guides/locations/borealis) for neutrals (see
 [choosing a side](/guides/gameplay/starting-a-faction)). Leave the island at level 9 or
-later.
+later. On the island, bringing Antonio Stacklund
+[Blackmane's Belt](/guides/quests/blackmanes-belt) also earns you the {{item:295705}}, a
+ground vehicle.
 
 ## Getting around
 

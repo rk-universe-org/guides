@@ -36,7 +36,14 @@ The island has two levels joined by ramps:
 The Teleport Tower by Travis Molen takes you to the mainland, and there is no way back.
 Finish the quests you want and pick your side first. Past about level 10 the island has
 little left to give: few creatures are worth any experience, and they take a long time
-to kill.
+to kill. Still, reach level 9 before you go, hunting the robots on
+[the Docks](/guides/locations/icc-shuttleport-docks) if you need to.
+
+Take a {{item:248374}} with you. The Bio-Inspector gives one for
+[tagging the leaders](/guides/quests/icc-bio-inspector-leaders), though that hunt is slow
+when the island is busy. Otherwise the [Cargo Droids](/guides/mobs/cargo-droid) drop a
+{{item:248318}} and a {{item:248307}}: run both through Antonio's Adaptation Factory and
+combine the results (see [Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades)).
 
 **Planning to switch sides?** Collect both application forms before you use either one.
 Once you join a side, the other side's recruiter won't talk to you, and you can't get his
