@@ -27,7 +27,8 @@ adds a scalable interface, settings that follow you to any PC, a bank shared by 
 characters (use it at the terminal in [Newland City](/guides/locations/newland-city)), a
 search box for your inventory, bank and shop windows, and backpacks you can rename.
 
-Accounts are made on the [Player Portal](https://portal.project-rk.com/).
+Accounts are made on the [Player Portal](https://portal.project-rk.com/). It also has an
+item search covering your account bank and every character on your accounts.
 
 ## Where you start
 
@@ -204,6 +205,9 @@ cultists attacking you. His hand-ins close after level 65.
 
 - `/tell roz help`: the server's helper bot, with levels, whom-pah routes, reminders and
   more.
+- `/tell roz find <search>`: the Player Portal's item search, run from the game.
+- `/tell roz guide <words>`: search AO-Universe guides in the game; `/tell roz guide` alone
+  to browse them.
 - `.bug`: report a bug. Check the issue list first, and say exactly how to make it happen.
 - `.stuck`: go to Newland City, once every 30 minutes.
 - `.mishroll`: choose a mission reward (see Missions).
