@@ -139,7 +139,7 @@ The {{item:164515}} needs title level 7 and Pistol 1001 to wield.
 
 | Icon | Item | Where to get it |
 | --- | --- | --- |
-| {{icon:164598}} | {{link:164598}} | Brood Champions on Hollow Island. |
+| {{icon:164598}} | {{link:164598}} | [Brood Champions](/guides/raidbosses/brood-champions) on [Hollow Island](/guides/locations/hollow-island). |
 | {{icon:95518}} | {{link:95518}} | Missions, at least 90% of the memory's quality level. |
 | {{icon:95520}} | {{link:95520}} | Missions, at quality level 180 or higher. |
 | {{icon:95577}} | {{link:95577}} | The [Tools terminal](/guides/locations/tools-terminal). |

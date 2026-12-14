@@ -15,3 +15,5 @@ This forest is for high levels, and has no normal Grid exit:
 - **On foot:** come from Deep Artery Valley in the north or Southern Artery Valley in the northwest.
 
 [Dynabosses](/guides/gameplay/dyna-camps) here run from level 135 to 210.
+
+[Hollow Island](/guides/locations/hollow-island), a raid for levels 150 to 220, is in this forest.
