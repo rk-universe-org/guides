@@ -11,7 +11,8 @@ related: [dyna-camps]
 
 The minibulls here leave you alone until you attack one of them or the boss. Then they all come.
 
-The camp is behind the ridge at the desert's eastern end, just past the tunnel at 3248 x 1959. ICC
+The camp is at the [Rhino Cockpit Oasis](/guides/locations/rhino-cockpit-oasis), behind the ridge
+at the desert's eastern end, just past the tunnel at 3248 x 1959. ICC
 guards on that side attack creatures that are fighting players.
 
 | Zone | Where | Boss level | Others |

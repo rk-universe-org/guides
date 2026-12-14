@@ -16,6 +16,8 @@ related: [rhinoman-dynabosses, sentinels-outpost, mort]
   [Newland Desert](/guides/locations/newland-desert): Apprentices, Bashers, Mothers, Smashers and
   more, level 15 to 50, with [dyna camps](/guides/dynabosses/rhinoman-dynabosses) and
   [Professor Van Horn](/guides/encounters/professor-van-horn).
+- **[Rhino Cockpit Oasis](/guides/locations/rhino-cockpit-oasis)** in Newland Desert: a level 55
+  village boss at 3490 x 1300, with Rhinomen of 40 to 45.
 - **[Sentinels Outpost](/guides/locations/sentinels-outpost)** in [Mort](/guides/locations/mort):
   the large building, level 110 to 150, with [Medusae](/guides/mobs/medusa),
   [Onagi](/guides/mobs/onagi), [Bileswarm Dominators](/guides/mobs/bileswarm-dominator), cyborgs and

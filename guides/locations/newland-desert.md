@@ -19,6 +19,7 @@ related: [dyna-camps, temple-of-the-three-winds, fair-trade]
   through the ravine east of the whompahs, home of
   [Professor Van Horn](/guides/encounters/professor-van-horn).
 - **The eastern end:** a high ridge closes it off. Go through the tunnel at 3248 x 1959, or around the
-  ridge in the north or south. Rhinomen live behind it.
+  ridge in the north or south. Behind it is the
+  [Rhino Cockpit Oasis](/guides/locations/rhino-cockpit-oasis), with minibulls and Rhinomen.
 
 [Dynabosses](/guides/gameplay/dyna-camps) here run from level 15 to 65, and no zone has more camps.
