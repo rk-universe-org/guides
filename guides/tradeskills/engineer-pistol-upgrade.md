@@ -35,5 +35,5 @@ Smithing 1000, Electrical Engineering 1800 and Mechanical Engineering 1800.
 
 ## Further upgrades
 
-Either infused pistol can be upgraded again with a {{item:274975}}, which Escaped Prisoners
-drop.
+The {{item:274557}} can be upgraded again with a {{item:274975}}, which Escaped Prisoners drop:
+see [Crude upgrades](/guides/tradeskills/crude-upgrades).
