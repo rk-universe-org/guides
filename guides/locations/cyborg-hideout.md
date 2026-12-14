@@ -24,7 +24,7 @@ sight.
 
 ## What's here
 
-- **Cyborgs** from level 180 to over 200. They shoot from range, and if you let them close
+- **Cyborgs** from level 180 to over 200. They shoot from range, and if you let them get close
   they kick and punch as well. Bring a team that can handle mixed damage types. Snares,
   roots and drains work on them.
 - **Colonel Niala Dekrun**, a level 230 cyborg boss and one of the strongest on Rubi-Ka.
