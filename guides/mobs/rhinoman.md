@@ -1,21 +1,28 @@
 ---
 type: mob
-description: Rhinomen of level 110 to 150 in the large building at Mort's Sentinels Outpost, which drop Rhinoman Leather Armor.
-parent: sentinels-outpost
+description: Rhinomen, found in villages across Newland Desert's Rhinoman Valley and in the large building at Mort's Sentinels Outpost, which drop Rhinoman Leather Armor.
+parent: rhinoman-valley
 era: [classic]
-level: 110-150
+level: 15-150
 items: [268523]
-related: [mort]
+related: [rhinoman-dynabosses, sentinels-outpost, mort]
 ---
 
 # Rhinoman
 
-Rhinomen live in the large building at the [Sentinels Outpost](/guides/locations/sentinels-outpost)
-in [Mort](/guides/locations/mort), at level 110 to 150, with [Medusae](/guides/mobs/medusa),
-[Onagi](/guides/mobs/onagi), [Bileswarm Dominators](/guides/mobs/bileswarm-dominator), cyborgs and
-NPCs.
+## Where to find them
+
+- **[Rhinoman Valley](/guides/locations/rhinoman-valley)** in
+  [Newland Desert](/guides/locations/newland-desert): Apprentices, Bashers, Mothers, Smashers and
+  more, level 15 to 50, with [dyna camps](/guides/dynabosses/rhinoman-dynabosses) and
+  [Professor Van Horn](/guides/encounters/professor-van-horn).
+- **[Sentinels Outpost](/guides/locations/sentinels-outpost)** in [Mort](/guides/locations/mort):
+  the large building, level 110 to 150, with [Medusae](/guides/mobs/medusa),
+  [Onagi](/guides/mobs/onagi), [Bileswarm Dominators](/guides/mobs/bileswarm-dominator), cyborgs and
+  NPCs.
 
 ## Drops
 
 Rhinomen drop Rhinoman Leather Armor, such as the {{item:268523}}. Each piece adds to one melee
-weapon or hand-to-hand skill.
+weapon or hand-to-hand skill. In Rhinoman Valley they also drop the Restorative Herbs Herbalist
+Gerard wants, and monster junk.

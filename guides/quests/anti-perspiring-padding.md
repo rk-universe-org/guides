@@ -16,7 +16,7 @@ items: [246924]
 - **Reward:** an {{item:246924}}, for the {{item:247164}}
 
 Ask Divenchy about the padding and he sends you to Herbalist Gerard, at the rhino camps in
-[Newland Desert](/guides/locations/newland-desert), 2800 x 1690.
+[Rhinoman Valley](/guides/locations/rhinoman-valley), Newland Desert, 2800 x 1690.
 
 Gerard sells you an {{item:154329}} filled with {{item:251930}} for 1000 credits. If you bring your
 own empty jar, it's 100 credits. Take the extract back to Divenchy within about 15 minutes, and he

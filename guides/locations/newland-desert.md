@@ -16,6 +16,8 @@ related: [dyna-camps, temple-of-the-three-winds, fair-trade]
 - **[Meetmedere](/guides/locations/meetmedere):** a small city in the north, with a Grid exit.
   [Mort](/guides/locations/mort) is just north of it.
 - **The eastern end:** a high ridge closes it off. Go through the tunnel at 3248 x 1959, or around the
-  ridge in the north or south. Rhinomen live behind it.
+  ridge in the north or south. Behind it is
+  [Rhinoman Valley](/guides/locations/rhinoman-valley), home of
+  [Professor Van Horn](/guides/encounters/professor-van-horn).
 
 [Dynabosses](/guides/gameplay/dyna-camps) here run from level 15 to 65, and no zone has more camps.
