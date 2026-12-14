@@ -9,7 +9,8 @@ related: [newcomer-weapon-upgrades, startup-gear]
 # Improved Solar-Powered Pistol
 
 Start from a plain {{item:121567}}, not one already upgraded at the adaptation factory in
-[Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades). Every pistol in this
+[Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades). If you don't have one,
+[make a new one](/guides/tradeskills/solar-powered-pistol). Every pistol in this
 line is NoDrop, and so are most of the parts you make, so you do each step yourself. Only the
 hacked items and the {{item:164564}} can be traded, so a friend with enough Breaking and Entry
 can make those for you.
