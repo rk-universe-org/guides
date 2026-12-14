@@ -12,7 +12,7 @@ items: [246932]
 
 ![Penelope Magistrale](images/multi-grip-cybernetic-soles/penelope_magistrale.jpg)
 
-- **From:** Penelope Magistrale, an acrobat southwest of Meetmedere in
+- **From:** Penelope Magistrale, an acrobat southwest of [Meetmedere](/guides/locations/meetmedere) in
   [Newland Desert](/guides/locations/newland-desert), 790 x 2310
 - **Reward:** her old {{item:246932}}, for the {{item:247167}}
 

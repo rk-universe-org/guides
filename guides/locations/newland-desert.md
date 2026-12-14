@@ -13,7 +13,8 @@ related: [dyna-camps, temple-of-the-three-winds, fair-trade]
   by the whom-pahs, with the quick way to the
   [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds).
 - **The oasis:** Young Brontos live around the water, south of the whompah.
-- **Meetmedere:** a small city in the north, with a Grid exit.
+- **[Meetmedere](/guides/locations/meetmedere):** a small city in the north, with a Grid exit.
+  [Mort](/guides/locations/mort) is just north of it.
 - **The eastern end:** a high ridge closes it off. Go through the tunnel at 3248 x 1959, or around the
   ridge in the north or south. Rhinomen live behind it.
 

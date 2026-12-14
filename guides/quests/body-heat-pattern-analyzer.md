@@ -12,7 +12,7 @@ items: [246929]
 
 ![Investigator Marciello](images/body-heat-pattern-analyzer/investigator_marciello.jpg)
 
-- **From:** Investigator Marciello, at the Grid exit in Meetmedere,
+- **From:** Investigator Marciello, at the Grid exit in [Meetmedere](/guides/locations/meetmedere),
   [Newland Desert](/guides/locations/newland-desert), 1590 x 2817
 - **Reward:** the {{item:246929}}, a tool you keep, which regulates Bio Mesh
 

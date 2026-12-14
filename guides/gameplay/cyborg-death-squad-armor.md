@@ -38,9 +38,12 @@ energy attacks suits a Fixer fighting from a distance. Radiation is the weak spo
   cyborgs from level 180 up, the best drop rate and the QL 200 pieces.
 - **[Cyborg dynabosses](/guides/dynabosses/cyborg-dynabosses)** and their camps, including
   the level 235 and 245 pair at 3460 x 2940 in the Perpetual Wastelands.
-- **The ruined outpost at Mort crater:** cyborgs from level 160 to 190 on the crater's south
-  bank, with a good drop rate. From Meetmedere in
-  [Newland Desert](/guides/locations/newland-desert), head straight north.
+- **[The ruined outpost at Mort crater](/guides/locations/ruined-omni-tek-mining-outpost):**
+  the [Mort borgs](/guides/mobs/mort-cyborg), cyborgs from level 160 to 190 on the south bank of
+  [Mort Crater](/guides/locations/mort-crater), with a good drop rate. From
+  [Meetmedere](/guides/locations/meetmedere) in
+  [Newland Desert](/guides/locations/newland-desert), head straight north into
+  [Mort](/guides/locations/mort).
 - **Cyborg Barracks** in the northeast of
   [Greater Tir County](/guides/locations/greater-tir-county): a small dungeon with cyborgs
   from level 70 to 100. They drop plenty of other loot, so the armour is rare here.

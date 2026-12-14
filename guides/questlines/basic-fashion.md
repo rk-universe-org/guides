@@ -55,7 +55,7 @@ times: two for each sleeve.
 
 Combine a Basic piece with the fashion kit for the same piece to make a social garment, which needs
 Computer Literacy 30. For example, the {{item:249753}} on a {{item:247164}} makes the
-{{item:248839}}. Bazzit's shops in Meetmedere and the trade departments of Fair Trade shops sell
+{{item:248839}}. Bazzit's shops in [Meetmedere](/guides/locations/meetmedere) and the trade departments of Fair Trade shops sell
 the kits. The {{item:247169}} is only for social clothing.
 
 ## Alien armour
