@@ -55,14 +55,17 @@ on, and the first wave comes when it reaches level 25.
 
 ## The raid
 
-1. [Brood Champions](/guides/raidbosses/brood-champions): ten waves of Brood and Brute Eremites,
-   each led by a Brood Champion, from level 165 to 255.
-2. When the tenth Brood Champion dies, the sapling is fully grown: the
-   [Hollow Island Weed](/guides/raidbosses/hollow-island-weed). A raid with enough damage
-   kills it within five minutes; otherwise it takes on the
-   [Hollow Island Suzerain](/guides/raidbosses/hollow-island-suzerain) and
-   [The Brood Mother](/guides/raidbosses/the-brood-mother) instead. The weed despawns after
-   30 minutes.
+Ten waves of Brood and Brute Eremites come first, each led by a Brood Champion. When the tenth
+champion dies, the sapling is fully grown: the Hollow Island Weed. A raid with enough damage kills
+it within five minutes; otherwise it takes on the Hollow Island Suzerain and The Brood Mother
+instead. The weed despawns after 30 minutes.
+
+| Raid boss | Level | Notes | Drops |
+| --- | --- | --- | --- |
+| [Brood Champions](/guides/raidbosses/brood-champions) | 165-255 | one leads each of the ten waves; kill each before it retreats | {{item:216277 label="Lion's Leather"}} pieces, {{item:164598}}, {{item:216450}}, {{item:216449}}, {{item:216448}}, {{item:163632}}, {{item:163636}}, {{item:163634}}, {{item:216373}}, rings |
+| [Hollow Island Weed](/guides/raidbosses/hollow-island-weed) | 275 | the sapling, fully grown; Eremites cover its corpse | merit boards such as the {{item:216284}}, {{item:223466}}, {{item:223467}}, {{item:216430}}, {{item:163713}} |
+| [Hollow Island Suzerain](/guides/raidbosses/hollow-island-suzerain) | 260 | five quick hits for 30,000 damage | {{item:216373}}, {{item:163638}}, {{item:216277 label="Lion's Leather"}} pieces, {{item:163640}}, {{item:163642}} |
+| [The Brood Mother](/guides/raidbosses/the-brood-mother) | 260 | drains nano and health from everyone near her | {{item:216450}}, {{item:163640}}, {{item:216282}} |
 
 ## Vegetarian Leets
 
