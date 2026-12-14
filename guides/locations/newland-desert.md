@@ -15,9 +15,10 @@ related: [dyna-camps, temple-of-the-three-winds, fair-trade]
 - **The oasis:** Young Brontos live around the water, south of the whompah.
 - **[Meetmedere](/guides/locations/meetmedere):** a small city in the north, with a Grid exit.
   [Mort](/guides/locations/mort) is just north of it.
-- **The eastern end:** a high ridge closes it off. Go through the tunnel at 3248 x 1959, or around the
-  ridge in the north or south. Behind it is
-  [Rhinoman Valley](/guides/locations/rhinoman-valley), home of
+- **[Rhinoman Valley](/guides/locations/rhinoman-valley):** a green crater full of Rhinomen,
+  through the ravine east of the whompahs, home of
   [Professor Van Horn](/guides/encounters/professor-van-horn).
+- **The eastern end:** a high ridge closes it off. Go through the tunnel at 3248 x 1959, or around the
+  ridge in the north or south. Rhinomen live behind it.
 
 [Dynabosses](/guides/gameplay/dyna-camps) here run from level 15 to 65, and no zone has more camps.
