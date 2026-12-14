@@ -3,7 +3,7 @@ type: tradeskill
 description: Turn the Solar-Powered Pistol into the Master Engineer Pistol in six tradeskill stages, levelling it with Weapon Smithing in between.
 era: [classic]
 items: [164489, 164497, 164500, 164510, 164512, 164515, 164526, 164530, 164535, 164540, 164548, 164549, 164553, 164559, 164561, 164564, 164574, 164599, 164602, 164603, 164620]
-related: [newcomer-weapon-upgrades, startup-gear]
+related: [newcomer-weapon-upgrades, startup-gear, engineer-pistol-upgrade]
 ---
 
 # Improved Solar-Powered Pistol
