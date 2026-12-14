@@ -14,7 +14,9 @@ Medusae float along with tentacles at their sides that flex as if they were swim
 male and Atrox characters on sight, but leave women alone unless they fight the Medusae's allies.
 
 In [Mort](/guides/locations/mort) they're in the large building at the
-[Sentinels Outpost](/guides/locations/sentinels-outpost), at level 110 to 150.
+[Sentinels Outpost](/guides/locations/sentinels-outpost), at level 110 to 150. Their own territory is
+the rocky plateau in the east of [Deep Artery Valley](/guides/locations/deep-artery-valley), with
+its floating cocoon buildings.
 
 ## Drops
 

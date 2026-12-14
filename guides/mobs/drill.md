@@ -14,7 +14,9 @@ platform. When they attack they uncoil and splay their arms out. Outside mission
 level 100 and 220.
 
 In [Mort](/guides/locations/mort) they're in the [Mask of Tragedy](/guides/locations/mask-of-tragedy)
-crater, at level 129 to 143, with [Aquaans](/guides/mobs/aquaan).
+crater, at level 129 to 143, with [Aquaans](/guides/mobs/aquaan). In
+[Deep Artery Valley](/guides/locations/deep-artery-valley) they roam
+[Golem Island](/guides/locations/golem-island) with golems and anuns.
 
 ## Drops
 
