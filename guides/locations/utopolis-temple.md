@@ -82,8 +82,9 @@ The [Nero Temple](/guides/locations/nero-temple) has catacombs with the same lay
 ## Maps
 
 The spirit room map marks the entrance from the temple (E) and the passages to the
-catacombs. The catacombs map names where each boss stands.
+catacombs. The catacombs map marks both entrances from the spirit room, the exit and where
+each boss stands.
 
 ![Utopolis Temple, spirit room](images/utopolis-temple/spirit_room.jpg)
 
-![Utopolis Temple, catacombs](images/utopolis-temple/catacombs.jpg)
+![Utopolis Temple, catacombs](images/utopolis-temple/catacombs.png)
