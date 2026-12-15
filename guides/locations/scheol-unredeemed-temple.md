@@ -69,8 +69,8 @@ catacombs layout.
 ## Maps
 
 The spirit room map marks the entrance from the temple and the passages to the catacombs. The
-catacombs map names where each boss stands and marks the exit.
+catacombs map marks both entrances from the spirit room, the exit and where each boss stands.
 
 ![Scheol Unredeemed Temple, spirit room](images/scheol-unredeemed-temple/spirit_room.jpg)
 
-![Scheol Unredeemed Temple, catacombs](images/scheol-unredeemed-temple/catacombs.jpg)
+![Scheol Unredeemed Temple, catacombs](images/scheol-unredeemed-temple/catacombs.png)
