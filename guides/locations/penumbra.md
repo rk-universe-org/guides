@@ -31,3 +31,19 @@ What the markers mean:
 - **Green squares:** where to jump off to land in
   [Southern Artery Valley](/guides/locations/southern-artery-valley) or
   [Belial Forest](/guides/locations/belial-forest) on Rubi-Ka.
+
+## Dungeons
+
+Every dungeon except the two temples ends with [Rancid](/guides/encounters/rancid) in the boss
+room.
+
+- **Temples:** the [Unredeemed Temple](/guides/locations/penumbra-unredeemed-temple) by the
+  White Citadel and the [Redeemed Temple](/guides/locations/penumbra-redeemed-temple) at
+  Yutto's Wastelands, each with a spirit room and catacombs (levels 220 to 230).
+- **Penumbra Valley:** the [northern dungeon](/guides/locations/penumbra-valley-north-dungeon)
+  (160 to 178) and the [southern dungeon](/guides/locations/penumbra-valley-south-dungeon)
+  (169 to 189).
+- **White Citadel:** the Unredeemed
+  [White Citadel dungeon](/guides/locations/white-citadel-dungeon) (186 to 197).
+- **Main Vein:** the [southern dungeon](/guides/locations/main-vein-south-dungeon) and the
+  [northern dungeon](/guides/locations/main-vein-north-dungeon) (both 178 to 199).
