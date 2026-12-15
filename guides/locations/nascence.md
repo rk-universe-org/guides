@@ -36,24 +36,19 @@ needs.
 
 ## Map
 
-![Map of Nascence with its areas named](images/nascence/nascense_map_s.jpg)
+![Map of Nascence with its bosses, dungeon doors, garden statues and area borders marked](images/nascence/map.png)
 
-![Map of Nascence with its bosses, teleporters, statues and villages marked](images/nascence/zone_map.jpg)
+What the markers mean:
 
-What the markers on the second map mean:
-
-- **Red dot:** a boss.
-- **Blue dot:** a teleporter. **Yellow dot:** an incarnator.
-- **Dark green dot:** Ergo. **Light green dot:** Ergo's quest.
-- **Magenta dot:** a dungeon. **Magenta square:** Ergo's dungeon.
-- **Grey dot:** a Training Ground quest.
-- **Orange dot:** an Aban statue. **Cyan dot:** a Thrak statue.
-- **Green square:** the Yuttos.
-- **Orange square:** a Redeemed NPC. **Cyan square:** an Unredeemed NPC.
-- **Orange pentagon:** the Redeemed village. **Cyan pentagon:** the Unredeemed village.
-- **Dark squares:** where to jump off to land in
-  [Jobe Research](/guides/locations/jobe-research),
-  [Omni Forest](/guides/locations/omni-forest) or [Athen Shire](/guides/locations/athen-shire).
+- **Red diamond:** a boss, with its level in brackets and its drops below the name.
+- **Blue square:** a dungeon door.
+- **Blue star:** a Garden of Aban statue. **Orange shield:** a Garden of Thrak statue.
+  Each garden lists the statues its teleport statue reaches.
+- **White square:** a landmark, such as Ergo, the portal to Elysium, the incarnator and
+  the warp to Jobe Harbor.
+- **Green square:** where you land when you jump off nearby, for example in
+  [Jobe Research](/guides/locations/jobe-research) or one of the gardens.
+- **White lines:** area borders.
 
 ## Where to go at what level
 
