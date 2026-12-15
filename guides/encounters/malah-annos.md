@@ -8,6 +8,8 @@ level: 40
 
 # Malah-Annos
 
+![A Malah](images/malahi/malahi.jpg)
+
 Malah-Annos is a level 40 boss of [Nascence Swamps](/guides/locations/nascence-swamps),
 found in two areas:
 

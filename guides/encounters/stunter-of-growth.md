@@ -8,6 +8,8 @@ level: 35
 
 # Stunter of Growth
 
+![A Crippler](images/cripplers/crippler.jpg)
+
 The Stunter of Growth is a level 35 crippler boss, at 700 x 1404 in
 [Nascence Wilds](/guides/locations/nascence-wilds).
 

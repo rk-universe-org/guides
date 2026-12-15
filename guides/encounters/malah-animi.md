@@ -8,5 +8,7 @@ level: 32
 
 # Malah-Animi
 
+![A Malah](images/malahi/malahi.jpg)
+
 Malah-Animi is a level 32 boss in the Wetland, at 1590 x 1523 in
 [Nascence Swamps](/guides/locations/nascence-swamps).

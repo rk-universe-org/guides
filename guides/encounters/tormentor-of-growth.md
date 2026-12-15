@@ -8,5 +8,7 @@ level: 28
 
 # Tormentor of Growth
 
+![A Crippler](images/cripplers/crippler.jpg)
+
 The Tormentor of Growth is a level 28 crippler boss in the Steppe of Despair, at
 161 x 1783 in [Nascence Wilds](/guides/locations/nascence-wilds).
