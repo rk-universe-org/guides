@@ -23,13 +23,15 @@ counter.
 What the markers mean:
 
 - **Red diamond:** a boss, with its level in brackets and its drops below the name.
-- **Blue square:** a dungeon door.
-- **Blue star:** an Enel statue. **Orange shield:** a Shere statue. Each garden and
-  sanctuary lists the statues its teleport statue reaches.
+- **Blue square:** a dungeon door. M is the level of the mobs inside and B the level of the
+  boss. MR means Redeemed mobs, MU Unredeemed.
+- **Blue icon:** an Enel statue. **Orange icon:** a Shere statue. The small garden and
+  sanctuary maps list the statues you can reach from each.
 - **White square:** a landmark, such as Ergo, the portals to Scheol and Nascence, the
   temples, the incarnators and the portals to Jobe Plaza and Jobe Market.
-- **Green square:** where you land when you jump off nearby, in a Rubi-Ka zone or one of
-  the gardens and sanctuaries.
+- **Green square:** a place to jump off, named after where you land on Rubi-Ka, such as
+  [Lush Fields](/guides/locations/lush-fields) or [Clondyke](/guides/locations/clondyke). The
+  ones marked "landingspot" are where you arrive when you jump off that garden or sanctuary.
 - **White lines:** area borders.
 
 ## Dungeons

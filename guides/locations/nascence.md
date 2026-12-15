@@ -41,13 +41,15 @@ needs.
 What the markers mean:
 
 - **Red diamond:** a boss, with its level in brackets and its drops below the name.
-- **Blue square:** a dungeon door.
-- **Blue star:** a Garden of Aban statue. **Orange shield:** a Garden of Thrak statue.
-  Each garden lists the statues its teleport statue reaches.
+- **Blue square:** a dungeon door. M or QL is the level of the mobs inside and B the level of
+  the boss. MU means Unredeemed mobs.
+- **Blue icon:** a Garden of Aban statue. **Orange icon:** a Garden of Thrak statue. The small
+  garden maps list the statues you can reach from each.
 - **White square:** a landmark, such as Ergo, the portal to Elysium, the incarnator and
   the warp to Jobe Harbor.
-- **Green square:** where you land when you jump off nearby, for example in
-  [Jobe Research](/guides/locations/jobe-research) or one of the gardens.
+- **Green square:** a place to jump off, named after where you land, such as
+  [Jobe Research](/guides/locations/jobe-research). The ones marked "landingspot" are where
+  you arrive when you jump off that garden.
 - **White lines:** area borders.
 
 ## Where to go at what level
