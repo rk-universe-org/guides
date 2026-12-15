@@ -32,6 +32,31 @@ What the markers mean:
 - **Orange square:** Acolyte Enel-Wei. **Cyan square:** Ardent Pi-Shere.
 - **Orange pentagon:** a Redeemed village. **Cyan pentagon:** an Unredeemed village.
 
+## Dungeons
+
+Every dungeon except the two temples ends with [Abominus](/guides/encounters/abominus) in
+the boss room.
+
+- **South:** [Silt Lakes](/guides/locations/silt-lakes-dungeon) (levels 65 to 73),
+  [Myriad](/guides/locations/myriad-dungeon) (71 to 80) and the Redeemed
+  [Cold Rock](/guides/locations/cold-rock-dungeon) (96 to 108).
+- **Central:** the Redeemed [Utopolis Temple](/guides/locations/utopolis-temple) and its
+  catacombs, the Redeemed [Chronos Canyon](/guides/locations/chronos-canyon-dungeon) (61 to
+  68), the Unredeemed [Black Peaks (central)](/guides/locations/black-peaks-central-dungeon)
+  (77 to 87), [Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon) (77 to
+  87) and [Corona](/guides/locations/corona-dungeon) (151 to 167).
+- **West:** the Unredeemed [Black Peaks (west)](/guides/locations/black-peaks-west-dungeon)
+  (68 to 76), the Redeemed [Sabre's Cradle](/guides/locations/sabres-cradle-dungeon) (68 to
+  75) and the [Heckler dungeon](/guides/locations/heckler-dungeon) (74 to 84).
+- **East:** [Cavity Court](/guides/locations/cavity-court-dungeon) (64 to 70), the Redeemed
+  [Ripwell](/guides/locations/ripwell-dungeon) (82 to 92) and the Unredeemed
+  [Stormshelter](/guides/locations/stormshelter-dungeon) (82 to 92).
+- **North:** the Unredeemed [Nero Temple](/guides/locations/nero-temple) and its catacombs,
+  [Domeview](/guides/locations/domeview-dungeon) (82 to 92), the Unredeemed
+  [Remnans](/guides/locations/remnans-dungeon) (82 to 92),
+  [Monopolis](/guides/locations/monopolis-dungeon) (81 to 91) and
+  [Tinker Tower](/guides/locations/tinker-tower-dungeon) (146 to 163).
+
 ## Quests
 
 - [One Who Has Taken Vow of Truth](/guides/questlines/vow-of-truth): the Yuttos at The
