@@ -17,21 +17,22 @@ counter.
 
 ## Map
 
-![Map of Adonis with its bosses, teleporters, statues and villages marked](images/adonis/zone_map.jpg)
+![Map of Adonis with its bosses, Hecklers, dungeon doors and garden statues marked](images/adonis/map.png)
 
 What the markers mean:
 
-- **Red dot:** a boss. **Red cross:** Hecklers.
-- **Blue dot:** a teleporter. **Yellow dot:** an incarnator.
-- **Dark green dot:** Ergo. **Light green dot:** Ergo's quest. **Dark red dot:** a garden
-  quest.
-- **Magenta dot:** a dungeon.
-- **White dot:** Yuttos' quests. **White square:** the Yuttos.
-- **Orange dot:** a Gilthar statue. **Cyan dot:** a Dalja statue.
-- **Orange square:** a Redeemed NPC. **Cyan square:** an Unredeemed NPC.
-- **Orange pentagon:** a Redeemed village. **Cyan pentagon:** an Unredeemed village.
-- **Green square:** where to jump off to land in
-  [Wailing Wastes](/guides/locations/wailing-wastes) on Rubi-Ka.
+- **Red diamond or triangle:** a boss, with its level in brackets and its drops below the
+  name.
+- **Red cross:** Hecklers. The red labels name the spots.
+- **Blue marker:** a dungeon door. M is the level of the mobs inside and B the level of the
+  boss. MR means Redeemed mobs, MU Unredeemed.
+- **Blue icon:** a Gilthar statue. **Orange icon:** a Dalja statue. The small garden and
+  sanctuary maps list the statues you can reach from each.
+- **White marker:** a landmark, such as Ergo, the portal to Penumbra, the temples, the
+  incarnators, the bridges and the slopes.
+- **Green marker:** a place to jump off, named after where you land, such as
+  [Wailing Wastes](/guides/locations/wailing-wastes) on Rubi-Ka. The ones marked
+  "landingspot" are where you arrive when you jump off that garden or sanctuary.
 
 ## Dungeons
 
