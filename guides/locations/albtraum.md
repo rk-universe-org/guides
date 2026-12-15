@@ -56,7 +56,7 @@ You have to be in a team to get it. Everyone who wants the reward needs the ques
 | Mutant Shadow Eremite | east side, hidden in the ground at an opening | stuns everyone around it. Keep doctors and ranged attackers back, and bring something against stuns and snares. |
 | Wing of Despair | north of the Eremite | drains the nano of everyone around it, from far away. Keep nano stims ready, above all for the doctor. |
 | Overwhelming Horror | west side | hits everyone around it for up to 18,000. Only the tank stays close; the others attack from far back. If it goes wrong, run, so that the copy stays open. |
-| Keeper of Tortured Souls | north end, by the Altar of Summoning | does all of the above, forgets its target and calls Soul Stealers of level 205. Kite it, with stuns and roots to help. Use the bombs on the Soul Stealers. |
+| Keeper of Tortured Souls | north end, by the Altar of Summoning | does all of the above, forgets its target and calls Soul Stealers of level 205. Stun and root it. Use the bombs on the Soul Stealers. |
 
 A meta-physicist or engineer who stays out of the Keeper's fight can warp the dead back in.
 

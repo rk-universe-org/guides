@@ -23,11 +23,8 @@ here, the [Cyborg Lieutenant Colonel](/guides/mobs/cyborg-lieutenant-colonel) an
 ## Fighting them
 
 Cyborgs open with a fast ranged attack and follow it with melee, so they hit hard if you aren't
-ready. A common way to take them:
-
-1. The tank pulls a cyborg and gets its attention.
-2. The tank runs in a big circle, kiting it, so it can't land its melee attacks.
-3. The rest of the team kills it while it chases.
+ready. Have the tank pull them one at a time and hold their attention while the rest of the team
+kills them.
 
 The spawn is quick. Clear the outpost, run a lap of the crater killing the cyborgs that wander
 there, and a full spawn is waiting when you get back. Or clear the

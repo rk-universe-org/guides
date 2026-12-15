@@ -51,4 +51,4 @@ for a few minutes.
 | The Beast | Judecca |
 
 The west and east Zodiacs are off the way to the Beast. All of these bosses call waves of
-helpers and pull back anyone who tries to kite them.
+helpers and pull back anyone who runs away from them.

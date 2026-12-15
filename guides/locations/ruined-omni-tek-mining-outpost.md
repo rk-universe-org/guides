@@ -51,7 +51,7 @@ there.
 
 | Creature | Level | Where | Notes | Drops |
 | --- | --- | --- | --- | --- |
-| [Mort Cyborg](/guides/mobs/mort-cyborg) | 160-190 | the ruins and the crater rim | fast ranged attack, then melee; kite them | {{item:164820}} {{item:164817}} {{item:164801}} {{item:164809}} {{item:164813}} {{item:164810}} |
+| [Mort Cyborg](/guides/mobs/mort-cyborg) | 160-190 | the ruins and the crater rim | fast ranged attack, then melee | {{item:164820}} {{item:164817}} {{item:164801}} {{item:164809}} {{item:164813}} {{item:164810}} |
 | [Cyborg Lieutenant Colonel](/guides/mobs/cyborg-lieutenant-colonel) | | wandering the ruins | one of Uncle Bazzit's targets | {{item:164820}} {{item:164817}} {{item:164801}} {{item:164809}} {{item:164813}} {{item:164810}} |
 | [Cyborg Brigadier General](/guides/mobs/cyborg-brigadier-general) | | wandering the ruins | one of Uncle Bazzit's targets | {{item:164820}} {{item:164817}} {{item:164801}} {{item:164809}} {{item:164813}} {{item:164810}} |
 | [Hellhound](/guides/mobs/hellhound) | 140-160 | the central building | | ordinary loot |

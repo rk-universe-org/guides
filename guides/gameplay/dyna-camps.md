@@ -63,6 +63,6 @@ Bosses of team missions on Rubi-Ka use the same colours.
   interest and stay where they are, and since they're alive, no new ones take their place.
 - **With a pet:** don't send it straight at the boss. It can't hold the whole camp, and the rest come
   for you.
-- **Kiting:** roots and snares work on the boss. Run away from the camp, not around it.
+- **On the boss:** roots and snares work.
 - **Bosses that don't move:** some, mostly at higher levels, stay put and warp you back when you run.
   Clear the camp around those.
