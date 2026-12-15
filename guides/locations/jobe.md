@@ -12,7 +12,7 @@ Shadowlands zones starts here.
 
 ## Getting there
 
-Each faction has its own whom-pah to the Jobe Platform:
+Each faction has its own whom-pah to the [Jobe Platform](/guides/locations/jobe-platform):
 
 | Faction | Whom-pah |
 | --- | --- |
