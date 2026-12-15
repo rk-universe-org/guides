@@ -47,6 +47,8 @@ Most dungeons end with [Eradicus](/guides/encounters/eradicus) in the boss room.
 - **East Pivot:** the [spirit dungeon](/guides/locations/east-pivot-spirit-dungeon) (127 to
   143) and the [high-level spirit dungeon](/guides/locations/east-pivot-high-spirit-dungeon)
   (164 to 184).
+- **Solo:** [Dark Ruins](/guides/locations/dark-ruins) near City South, a quest dungeon for
+  levels 150 to 200.
 - **Elsewhere:** the Unredeemed [Sacellum dungeon](/guides/locations/sacellum-dungeon) (118
   to 133), the Redeemed [Lament Lagoon dungeon](/guides/locations/lament-lagoon-dungeon) (121
   to 136), the Unredeemed [Vortex dungeon](/guides/locations/vortex-dungeon) (127 to 142), the
