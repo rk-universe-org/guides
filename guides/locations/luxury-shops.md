@@ -44,7 +44,7 @@ Omni:
 
 - **Rome Blue:** luxury shops at 545 x 340 and 545 x 289.
 - **[Rome Green](/guides/locations/rome-green):** at 413 x 340 and 413 x 289, by the whom-pah to Jobe.
-- **Lush Fields:** the Lush Hills Resort shop at 1528 x 539.
+- **[Lush Fields](/guides/locations/lush-fields):** the Lush Hills Resort shop at 1528 x 539.
 - **[Omni-1 Trade](/guides/locations/omni-1-trade):** the Finest Edition shop in the west at 231 x 492, with a Trader shop,
   and luxury stores in the south at 335 x 204 and in the east at 573 x 222.
 

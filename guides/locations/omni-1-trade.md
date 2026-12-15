@@ -19,7 +19,7 @@ town in the north of the city.
 - **Whom-pahs:** on the Omni-Tek network, to
   [Omni-1 Entertainment](/guides/locations/omni-1-entertainment), [Galway Castle](/guides/locations/galway-county) and ICC.
 - **Ferry:** the terminal by the river, outside the west gate, takes you straight to Harry's
-  trading outpost in Lush Fields.
+  trading outpost in [Lush Fields](/guides/locations/lush-fields).
 - **Omni-1 HQ:** reached on foot from the west side; see [Omni-1 HQ](/guides/locations/omni-1-hq).
 
 ## Shops

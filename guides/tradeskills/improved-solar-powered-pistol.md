@@ -123,7 +123,7 @@ The {{item:164515}} needs title level 7 and Pistol 1001 to wield.
 
 | Icon | Item | Where to get it |
 | --- | --- | --- |
-| {{icon:164568}} | {{link:164568}} | Slayerdroids, in missions of level 180 and up, or outdoors such as in Pleasant Meadows and Lush Hills. |
+| {{icon:164568}} | {{link:164568}} | Slayerdroids, in missions of level 180 and up, or outdoors such as in [Pleasant Meadows](/guides/locations/pleasant-meadows) and [Lush Hills](/guides/locations/lush-fields). |
 | {{icon:164565}} | {{link:164565}} | Chests in missions, at quality level 90 or higher. |
 
 ### Making the Engineer Pistol

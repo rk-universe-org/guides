@@ -50,7 +50,7 @@ have to loot your own. The rings need level 130.
 | {{icon:165468}} | {{link:165468}} | Enforcer | Bonzo, in the Beer and Booze bar in Hope, Mort |
 | {{icon:165473}} | {{link:165473}} | Engineer | Janella Gheron, in the Cyborg Barracks, 3232 x 2340 in Greater Tir County |
 | {{icon:165469}} | {{link:165469}} | Fixer | Ted "Gridman" Johnson, on the top floor of the Fixer Grid |
-| {{icon:165467}} | {{link:165467}} | Martial Artist | Daedra Iberra, in the top spire of the castle, 1510 x 720 in Pleasant Meadows |
+| {{icon:165467}} | {{link:165467}} | Martial Artist | Daedra Iberra, in the top spire of the castle, 1510 x 720 in [Pleasant Meadows](/guides/locations/pleasant-meadows) |
 | {{icon:165471}} | {{link:165471}} | Meta-Physicist | Elmer Raag, 1730 x 940 in Mort |
 | {{icon:165471}} | {{link:165471}} | Nano-Technician | Robin Raag, at the far end of the [Smuggler's Den](/guides/locations/smugglers-den#the-outpost) |
 | {{icon:165466}} | {{link:165466}} | Soldier | Captain Lewison, in Reet's Retreat in [Stret West Bank](/guides/locations/stret-west-bank) |

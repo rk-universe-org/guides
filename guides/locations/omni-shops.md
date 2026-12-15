@@ -101,5 +101,5 @@ also buy what a neutral wants to sell.
 
 - **[Omni-1 Trade](/guides/locations/omni-1-trade):** Basic, Advanced and Superior shops under the Emporium Equipment name,
   plus a Basic General Store and a Basic Nano Department.
-- **Clondyke:** the omni shop by the southern town, which has the
+- **[Clondyke](/guides/locations/clondyke):** the omni shop by the southern town, which has the
   [Fair Trade](/guides/locations/fair-trade) sign over its door.

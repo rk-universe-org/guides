@@ -36,9 +36,9 @@ Clan:
 Neutral:
 
 - **Borealis:** 652 x 576
-- **Harry's Outpost**, Lush Fields: 3040 x 3030
+- **Harry's Outpost**, [Lush Fields](/guides/locations/lush-fields): 3040 x 3030
 - **Newland City:** 290 x 315
-- **20K Outpost**, Pleasant Meadows: 1190 x 2350
+- **20K Outpost**, [Pleasant Meadows](/guides/locations/pleasant-meadows): 1190 x 2350
 
 ## Stock
 

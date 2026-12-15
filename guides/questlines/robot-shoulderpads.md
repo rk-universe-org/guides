@@ -13,7 +13,7 @@ Two agents want to know what a gang of rogue robots is up to:
 take you across Rubi-Ka and pay with shoulderpads that you upgrade after each part.
 Neutrals can work for either agent, or both.
 
-- **Alvin Odeleder:** in an omni outpost in Lush Fields at 1540 x 2500, up the road north
+- **Alvin Odeleder:** in an omni outpost in [Lush Fields](/guides/locations/lush-fields) at 1540 x 2500, up the road north
   from Lush Hills Resort. Pick his most eager answers, or the first quest won't start.
 - **Dodga Demercel:** in the Rising Sun clan outpost on a mountain in
   [Aegean](/guides/locations/aegean), at 609 x 1121. Swim through the waterfall at

@@ -22,4 +22,4 @@ Trade in the north, Omni-1 HQ on an island and Omni-1 Entertainment in the south
 - **[Omni-1 HQ](/guides/locations/omni-1-hq):** Omni-Tek's headquarters on Rubi-Ka, a guarded
   PvP island.
 - **[Omni-1 Trade](/guides/locations/omni-1-trade):** a district of shops, with all three grades
-  of omni shop side by side and a ferry to Lush Fields.
+  of omni shop side by side and a ferry to [Lush Fields](/guides/locations/lush-fields).

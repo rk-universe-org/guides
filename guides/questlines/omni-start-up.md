@@ -58,7 +58,7 @@ needed.
 
 - **From:** the OT Tailor, who is out of leather
 - **Task:** take the {{item:258254}} to the Bronto Drover Apprentice at Harry's trading outpost in
-  Lush Fields, 2890 x 2905, and bring the {{item:258255}} back to the tailor
+  [Lush Fields](/guides/locations/lush-fields), 2890 x 2905, and bring the {{item:258255}} back to the tailor
 - **Reward:** a piece of Enhanced Leather Armor, such as the {{item:85601}}
 
 Leave Omni-1 Trade by its west gate: the ferry terminal by the river takes you straight to

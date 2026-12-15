@@ -29,7 +29,8 @@ outside.
 
 - **Omni and neutral**: leave [Omni-1 Entertainment](/guides/locations/omni-1-entertainment) into Omni Forest, and go on through
   [Greater Omni Forest](/guides/locations/greater-omni-forest) to Southern Fouls Hills.
-- **Clan**: take the Grid to Harry's, then go through Pleasant Meadows, Omni Forest and
+- **Clan**: take the Grid to Harry's in [Lush Fields](/guides/locations/lush-fields), then go
+  through [Pleasant Meadows](/guides/locations/pleasant-meadows), Omni Forest and
   Greater Omni Forest.
 - **Fixers**: take exit 7-L of the Fixer Grid and run a short way west.
 

@@ -81,7 +81,7 @@ Neutral shops come in two grades:
 - **Newland Desert:** at [Stolt's Trading Outpost](/guides/locations/stolts-trading-outpost),
   with Advanced and Superior vendors.
 - **Tir:** the general shop in the city centre.
-- **Clondyke:** the omni shop by the southern town carries the Fair Trade sign.
+- **[Clondyke](/guides/locations/clondyke):** the omni shop by the southern town carries the Fair Trade sign.
 
 ## Inside
 
