@@ -35,15 +35,28 @@ What the markers mean:
   ones marked "landingspot" are where you arrive when you jump off that garden or sanctuary.
 - **White lines:** area borders.
 
+## Areas
+
+Each area's page has a table of its bosses with their level, coordinates and loot, and its
+statues, portals and dungeons.
+
+| Area | Level | Bosses |
+| --- | --- | --- |
+| [South Elysium](/guides/locations/south-elysium) | 50-115 | dryads, lost souls, eremites, Mortiigs, spiders |
+| [Central Elysium](/guides/locations/central-elysium) | 62-105 | predators, Splintered Girders, dryads, Waning Soul |
+| [West Elysium](/guides/locations/west-elysium) | 65-115 | predators, Hiathlins, imps and minxes |
+| [East Elysium](/guides/locations/east-elysium) | 57-115 | lost souls, Hiathlins, Mortiigs |
+| [North Elysium](/guides/locations/north-elysium) | 75-115 | eremites, Arachno Frigida, imps and minxes |
+
 ## Dungeons
 
 Every dungeon except the two temples ends with [Abominus](/guides/encounters/abominus) in
 the boss room.
 
-- **South:** [Silt Lakes](/guides/locations/silt-lakes-dungeon) (levels 65 to 73),
+- **[South](/guides/locations/south-elysium):** [Silt Lakes](/guides/locations/silt-lakes-dungeon) (levels 65 to 73),
   [Myriad](/guides/locations/myriad-dungeon) (71 to 80) and the Redeemed
   [Cold Rock](/guides/locations/cold-rock-dungeon) (96 to 108).
-- **Central:** the Redeemed [Utopolis Temple](/guides/locations/utopolis-temple) and its
+- **[Central](/guides/locations/central-elysium):** the Redeemed [Utopolis Temple](/guides/locations/utopolis-temple) and its
   catacombs, the Redeemed [Chronos Canyon](/guides/locations/chronos-canyon-dungeon) (61 to
   68), the Unredeemed [Black Peaks (central)](/guides/locations/black-peaks-central-dungeon)
   (77 to 87), [Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon) (77 to
@@ -51,20 +64,15 @@ the boss room.
 - **[West](/guides/locations/west-elysium):** the Unredeemed [Black Peaks (west)](/guides/locations/black-peaks-west-dungeon)
   (68 to 76), the Redeemed [Sabre's Cradle](/guides/locations/sabres-cradle-dungeon) (68 to
   75) and the [Heckler dungeon](/guides/locations/heckler-dungeon) (74 to 84).
-- **East:** [Cavity Court](/guides/locations/cavity-court-dungeon) (64 to 70), the Redeemed
-  [Ripwell](/guides/locations/ripwell-dungeon) (82 to 92) and the Unredeemed
-  [Stormshelter](/guides/locations/stormshelter-dungeon) (82 to 92).
-- **North:** the Unredeemed [Nero Temple](/guides/locations/nero-temple) and its catacombs,
+- **[East](/guides/locations/east-elysium):** [Cavity Court](/guides/locations/cavity-court-dungeon) (64 to 70), the Redeemed
+  [Ripwell](/guides/locations/ripwell-dungeon) (82 to 92), the Unredeemed
+  [Stormshelter](/guides/locations/stormshelter-dungeon) (82 to 92) and Whispervale (90 to
+  105), which the map calls Sprinklecove.
+- **[North](/guides/locations/north-elysium):** the Unredeemed [Nero Temple](/guides/locations/nero-temple) and its catacombs,
   [Domeview](/guides/locations/domeview-dungeon) (82 to 92), the Unredeemed
   [Remnans](/guides/locations/remnans-dungeon) (82 to 92),
   [Monopolis](/guides/locations/monopolis-dungeon) (81 to 91) and
   [Tinker Tower](/guides/locations/tinker-tower-dungeon) (146 to 163).
-
-## Named encounters
-
-| Encounter | Where | Notes |
-| --- | --- | --- |
-| Howling, Limping, Pained and Wounded Predator | in the west by Archbile, and in the centre by Shattered Heartlands | level 75; drop [Predator Armor](/guides/gameplay/predator-armor) |
 
 ## Quests
 

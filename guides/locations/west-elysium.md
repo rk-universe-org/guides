@@ -5,7 +5,7 @@ description: The west of Elysium, from The Sink down to the coast below Archbile
 parent: elysium
 era: [shadowlands]
 level: 65-115
-items: [246312, 246314, 246316, 246317, 246318, 246319, 226965, 226967, 226969, 226971, 226973, 226329, 227026, 227028, 227030, 227032, 227034, 246209, 246309, 246207, 226476, 246289, 223655, 223657, 223659, 223661, 223663, 223665, 226825, 226827, 226829, 226831, 226833, 226835, 230417, 223445, 225775, 225777, 225779, 231414, 231415, 231416, 231417, 231396, 231397, 231398, 231399, 231477, 231478, 231479, 231480, 231774, 231775, 231776, 231777, 239689, 239690, 239691, 239692]
+items: [246312, 246314, 246316, 246317, 246318, 246319, 226965, 226967, 226969, 226971, 226973, 226329, 227026, 227028, 227030, 227032, 227034, 226672, 226674, 226676, 226670, 226590, 246310, 246209, 246309, 246207, 226476, 246289, 223655, 223657, 223659, 223661, 223663, 223665, 226825, 226827, 226829, 226831, 226833, 226835, 230417, 223445, 225775, 225777, 225779, 231414, 231415, 231416, 231417, 231396, 231397, 231398, 231399, 231477, 231478, 231479, 231480, 231774, 231775, 231776, 231777, 239689, 239690, 239691, 239692]
 ---
 
 # West Elysium
@@ -23,16 +23,16 @@ are level 65 to 84, and the imps around Archbile go up to 110.
 | Pained Predator | 75 | 692 x 904 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
 | Wounded Predator | 75 | 740 x 940 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
 | Limping Predator | 75 | 790 x 972 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
-| Athlar | 80 | 920 x 797, 1100 x 758 | Killer's Armor, {{link:246209}} (love), {{link:223445}}, Ungulera patterns |
-| Ossuz | 80 | 1100 x 758 | Killer's Armor, {{link:246209}} (love), {{link:223445}}, Ungulera patterns |
-| Tdecin | 85 | 922 x 800 | Killer's Armor, {{link:246209}} (love), {{link:223445}}, Ungulera patterns |
-| Zias | 85 | 962 x 777 | Killer's Armor, {{link:246209}} (love), {{link:223445}}, Ungulera patterns |
-| Asperous Imp | 115 | 553 x 1361 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, Archbile Queen and Achbile Guardian patterns |
-| Cacophonous Imp | 115 | 554 x 1418 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, Archbile Queen and Achbile Guardian patterns |
-| Disturbing Imp | 115 | 629 x 1373 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, Archbile Queen and Achbile Guardian patterns |
-| Screeching Imp | 115 | 704 x 1372 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, Archbile Queen and Achbile Guardian patterns |
-| Catervauling Minx | 115 | 576 x 1394 | Sanguisugent armour, Thar's armour, {{link:246289}}, {{link:230417}}, Archbile Queen and Achbile Guardian patterns |
-| Howling Minx | 115 | 518 x 1366 | Sanguisugent armour, Thar's armour, {{link:246289}}, {{link:230417}}, Archbile Queen and Achbile Guardian patterns |
+| Athlar | 80 | 920 x 797, 1100 x 758 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
+| Ossuz | 80 | 1100 x 758 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
+| Tdecin | 85 | 922 x 800 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
+| Zias | 85 | 962 x 777 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
+| Asperous Imp | 115 | 553 x 1361 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Cacophonous Imp | 115 | 554 x 1418 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Disturbing Imp | 115 | 629 x 1373 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Screeching Imp | 115 | 704 x 1372 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Catervauling Minx | 115 | 576 x 1394 | Sanguisugent armour, Thar's armour, {{link:246289}}, {{link:230417}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Howling Minx | 115 | 518 x 1366 | Sanguisugent armour, Thar's armour, {{link:246289}}, {{link:230417}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
 
 They move around a little, so look near the spot.
 
@@ -43,6 +43,7 @@ They move around a little, so look near the spot.
 | [Predator Armor](/guides/gameplay/predator-armor) | every profession | {{link:246312}}, {{link:246314}}, {{link:246316}}, {{link:246317}}, {{link:246318}}, {{link:246319}} |
 | Outsider's Armor | Martial Artist, Shade | {{link:226969}}, {{link:226971}}, {{link:226973}}, {{link:226967}}, {{link:226965}} |
 | Killer's Armor | Agent, Nano-Technician | {{link:227030}}, {{link:227032}}, {{link:227034}}, {{link:227028}}, {{link:227026}} |
+| Sombreous Tattoos | Omni-Tek Shade, Meta-Physicist | {{link:226672}}, {{link:226674}}, {{link:226676}}, {{link:226670}}, {{link:226590}} |
 | Sanguisugent armour | Enforcer, Adventurer | {{link:226829}}, {{link:226831}}, {{link:226833}}, {{link:226827}}, {{link:226825}}, {{link:226835}} |
 | Thar's armour | every profession | {{link:223665}}, {{link:223659}}, {{link:223661}}, {{link:223663}}, {{link:223657}}, {{link:223655}} |
 
@@ -73,7 +74,7 @@ They move around a little, so look near the spot.
 | Sabre's Cradle, Shere statue | 848 x 1179 |
 | Archbile, Shere sanctuary statue | 296 x 1478 |
 | Archbile, Enel sanctuary statue | 420 x 1000 |
-| Warp to The Outer Isles in the east | 524 x 962 |
+| Warp to The Outer Isles in [East Elysium](/guides/locations/east-elysium) | 524 x 962 |
 
 ## Dungeons
 
