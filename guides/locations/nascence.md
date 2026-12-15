@@ -41,6 +41,8 @@ needs.
 What the markers mean:
 
 - **Red diamond:** a boss, with its level in brackets and its drops below the name.
+- **Red cross:** [Hecklers](/guides/mobs/nascence-hecklers), which teams hunt to level quickly.
+  The red labels name the spots.
 - **Blue square:** a dungeon door. M or QL is the level of the mobs inside and B the level of
   the boss. MU means Unredeemed mobs.
 - **Blue icon:** a Garden of Aban statue. **Orange icon:** a Garden of Thrak statue. The small

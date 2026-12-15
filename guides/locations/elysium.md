@@ -23,6 +23,7 @@ counter.
 What the markers mean:
 
 - **Red diamond:** a boss, with its level in brackets and its drops below the name.
+- **Red cross:** Hecklers, which teams hunt to level quickly. The red labels name the spots.
 - **Blue square:** a dungeon door. M is the level of the mobs inside and B the level of the
   boss. MR means Redeemed mobs, MU Unredeemed.
 - **Blue icon:** an Enel statue. **Orange icon:** a Shere statue. The small garden and

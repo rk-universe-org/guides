@@ -24,6 +24,7 @@ markers mean:
 
 - **Red diamond or triangle:** a boss, with its level in brackets and its drops below the
   name. The numbered ones around Necropolis are listed at the top of the map.
+- **Red cross:** Hecklers, which teams hunt to level quickly.
 - **Blue square:** a dungeon door. M is the level of the mobs inside and B the level of the
   boss. MR means Redeemed mobs, MU Unredeemed.
 - **Blue icon:** an Ocra statue. **Orange icon:** a Roch statue. The small garden and
