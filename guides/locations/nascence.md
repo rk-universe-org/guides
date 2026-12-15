@@ -38,6 +38,23 @@ needs.
 
 ![Map of Nascence with its areas named](images/nascence/nascense_map_s.jpg)
 
+![Map of Nascence with its bosses, teleporters, statues and villages marked](images/nascence/zone_map.jpg)
+
+What the markers on the second map mean:
+
+- **Red dot:** a boss.
+- **Blue dot:** a teleporter. **Yellow dot:** an incarnator.
+- **Dark green dot:** Ergo. **Light green dot:** Ergo's quest.
+- **Magenta dot:** a dungeon. **Magenta square:** Ergo's dungeon.
+- **Grey dot:** a Training Ground quest.
+- **Orange dot:** an Aban statue. **Cyan dot:** a Thrak statue.
+- **Green square:** the Yuttos.
+- **Orange square:** a Redeemed NPC. **Cyan square:** an Unredeemed NPC.
+- **Orange pentagon:** the Redeemed village. **Cyan pentagon:** the Unredeemed village.
+- **Dark squares:** where to jump off to land in
+  [Jobe Research](/guides/locations/jobe-research),
+  [Omni Forest](/guides/locations/omni-forest) or [Athen Shire](/guides/locations/athen-shire).
+
 ## Where to go at what level
 
 | Level | Areas |
