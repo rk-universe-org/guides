@@ -17,7 +17,7 @@ of the chat box.
 
 ## Sydney Finn's recipe
 
-- **From:** Sydney Finn, in Galway Shire at 205 x 880, just outside Rome Blue
+- **From:** Sydney Finn, in [Galway Shire](/guides/locations/galway-shire) at 205 x 880, just outside Rome Blue
 - **Task:** take the {{item:258251}} to the OT Bronto Chef at the Bronto Burger stand, east along
   the road at 485 x 870
 - **Reward:** a {{item:36782}}

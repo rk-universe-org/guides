@@ -20,6 +20,6 @@ city by Grid or whom-pah.
 - **Grid:** the terminal stands at 250 x 320 and needs Computer Literacy 90, the level
   for Rome's tier of Grid city.
 - **Whom-pahs:** at 350 x 320, on the Omni-Tek network, to [Omni-1 Entertainment](/guides/locations/omni-1-entertainment), Broken
-  Shores and Galway Castle.
+  Shores and [Galway Castle](/guides/locations/galway-county).
 - **Jobe:** Omni's whom-pah to the Jobe Platform is in
   [Rome Green](/guides/locations/rome-green), not here.

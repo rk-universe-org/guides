@@ -28,13 +28,13 @@ use a bug on it and wait for the second update.
 
 | Order | Robot | Where |
 | --- | --- | --- |
-| 1 | Trash King | Athen Shire, 1600 x 940 |
+| 1 | Trash King | [Athen Shire](/guides/locations/athen-shire), 1600 x 940 |
 | 2 | Trash King Lackey | always beside the Trash King |
 | 3 | Electro Unique | [Wailing Wastes](/guides/locations/wailing-wastes), 660 x 1935; roams the crater between about 600 x 2000 and 700 x 1820 |
 | 4 | Nuts & Bolts | Wartorn Valley, 700 x 650, east of Athen; roams a lot |
 | 5 | Greasy Joints | Newland, 900 x 950, north-west of Newland City above the big lake; roams the plateau |
 | 6 | Live Metal | [Greater Tir County](/guides/locations/greater-tir-county), 1500 x 2100, in the Mine; mostly in its north-west part |
-| 7 | Best in Brass | Galway Shire, 400 x 800, by the road east of Rome Blue; Clan characters should keep away from the Omni guards |
+| 7 | Best in Brass | [Galway Shire](/guides/locations/galway-shire), 400 x 800, by the road east of Rome Blue; Clan characters should keep away from the Omni guards |
 | 8 | Metalomania | Lush Fields, 2949 x 3032, at Harry's; the guards there leave Clan characters alone |
 | 9 | Galvano | [Greater Omni Forest](/guides/locations/greater-omni-forest), 2000 x 2300, on a small mountain |
 

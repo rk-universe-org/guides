@@ -41,7 +41,7 @@ in these places:
 
 - **The Junkyard**, north-east of [Rome](/guides/locations/rome): Patrol Mech Dogs and
   Waste Collectors. Omni territory; Omni characters have to target the dogs by hand.
-- **The Ruins**, south-west of [West Athen](/guides/locations/west-athen) in Athen Shire:
+- **The Ruins**, south-west of [West Athen](/guides/locations/west-athen) in [Athen Shire](/guides/locations/athen-shire):
   Buzzsaw and Buckethead Techno scavengers and Junkbot Tech Scavengers. Clan territory.
   The Trash King stands here: he leaves you alone, but hitting him or anything near him
   that isn't grey to you starts a fight.

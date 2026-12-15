@@ -35,7 +35,7 @@ All three stand around the Teleport Tower on the
 - **Token boards** start giving bonuses once they hold 10 tokens.
 - **Access cards** let the Teleport Tower send you to your side's city: Rome Blue for
   Omni-Tek, West Athens for the Clans, Borealis for neutrals.
-- **Startup maps** add your side's areas to your map: Rome, [Omni-1](/guides/locations/omni-1) and Galway for
+- **Startup maps** add your side's areas to your map: Rome, [Omni-1](/guides/locations/omni-1) and [Galway](/guides/locations/galway-county) for
   Omni-Tek; Tir, Athens and Aegan for the Clans; Newland, Borealis and
   [Stret West Bank](/guides/locations/stret-west-bank) for neutrals.
 

@@ -22,7 +22,8 @@ cities.
 - **Whom-pahs:** Last Ditch has whom-pahs to [Borealis](/guides/locations/borealis) and Hope, at
   1280 x 2890.
 - **Fixers:** the Fixer Grid has exits 3-L and 3-R here.
-- **On foot:** Athen Shire lies to the north, Holes in the Wall to the west, 4 Holes to the south
+- **On foot:** [Athen Shire](/guides/locations/athen-shire) lies to the north,
+  [Holes in the Wall](/guides/locations/holes-in-the-wall) to the west, 4 Holes to the south
   and [Upper Stret East Bank](/guides/locations/upper-stret-east-bank) across the water to the
   east.
 

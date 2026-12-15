@@ -44,7 +44,7 @@ have to loot your own. The rings need level 130.
 | Icon | Bring | Profession | Contact |
 | --- | --- | --- | --- |
 | {{icon:165469}} | {{link:165469}} | Adventurer | Kendric Kuzio, 1550 x 1000 in Deep Artery Valley |
-| {{icon:165474}} | {{link:165474}} | Agent | Susan Furor, 1220 x 1940 in Galway County |
+| {{icon:165474}} | {{link:165474}} | Agent | Susan Furor, 1220 x 1940 in [Galway County](/guides/locations/galway-county) |
 | {{icon:165472}} | {{link:165472}} | Bureaucrat | Nolan Deslandes, in Neuters 'R' Us in Newland City |
 | {{icon:165470}} | {{link:165470}} | Doctor | Quintus Romulus, 2115 x 795 in The Longest Road |
 | {{icon:165468}} | {{link:165468}} | Enforcer | Bonzo, in the Beer and Booze bar in Hope, Mort |

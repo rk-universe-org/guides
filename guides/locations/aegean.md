@@ -9,7 +9,7 @@ related: [dyna-camps]
 
 # Aegean
 
-There is no whompah or Grid exit here, so you walk in: from Varmint Woods in the east, Athen Shire in
+There is no whompah or Grid exit here, so you walk in: from Varmint Woods in the east, [Athen Shire](/guides/locations/athen-shire) in
 the west or [Stret West Bank](/guides/locations/stret-west-bank) in the southwest.
 
 Most of the zone is flat. Hills rise in the east and south, where a river cuts a deep ravine, with a
