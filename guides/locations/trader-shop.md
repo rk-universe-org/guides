@@ -23,8 +23,8 @@ side. Cast your Computer Literacy buffs before you sell to squeeze out a little 
 
 Omni:
 
-- **Omni-1 Entertainment:** 845 x 430
-- **Omni-1 Trade:** 230 x 490
+- **[Omni-1 Entertainment](/guides/locations/omni-1-entertainment):** 845 x 430
+- **[Omni-1 Trade](/guides/locations/omni-1-trade):** 230 x 490
 - **Rome Blue:** 540 x 330
 - **[Rome Green](/guides/locations/rome-green):** 410 x 340
 

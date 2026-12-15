@@ -37,4 +37,4 @@ them.
 | {{icon:152415}} | {{link:152415}} | [Morty](/guides/encounters/morty) | Tir County, 300 x 1200 | fire reflection |
 | {{icon:151743}} | {{link:151743}} | [Ownz](/guides/encounters/ownz) | Tir County, 2200 x 700 | Body Development |
 | {{icon:152795}} | {{link:152795}} | [Powa](/guides/encounters/powa) | Greater Tir County, 1200 x 2300 | Body Development |
-| {{icon:152794}} | {{link:152794}} | [Stumpy](/guides/encounters/stumpy) | Greater Omni Forest, 2200 x 1300 | Brawl |
+| {{icon:152794}} | {{link:152794}} | [Stumpy](/guides/encounters/stumpy) | [Greater Omni Forest](/guides/locations/greater-omni-forest), 2200 x 1300 | Brawl |

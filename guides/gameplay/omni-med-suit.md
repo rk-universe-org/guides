@@ -34,7 +34,7 @@ Treatment gear.
 The suit is sold by the [OT Clothes terminal](/guides/locations/ot-clothes-terminal) in
 omni shops, which only serves omni characters. Its stock changes over time, so if a piece is
 missing, check another shop or come back later.
-Omni-1 Trade has all three grades of omni shop side by side; see
+[Omni-1 Trade](/guides/locations/omni-1-trade) has all three grades of omni shop side by side; see
 [Omni shops](/guides/locations/omni-shops) for other places.
 
 ## Getting it as clan or neutral

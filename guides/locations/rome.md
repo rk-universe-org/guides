@@ -21,7 +21,7 @@ Green and Rome Red.
   Blue, with Omni's whom-pah to Jobe and Windcaller Cerrak's portal to the
   [Temple of Three Winds](/guides/locations/temple-of-three-winds).
 - **[Rome Red](/guides/locations/rome-red):** the centre, with the parks, the Grid and the
-  whom-pahs to Omni Entertainment, Broken Shores and Galway Castle.
+  whom-pahs to [Omni-1 Entertainment](/guides/locations/omni-1-entertainment), Broken Shores and Galway Castle.
 
 ## Shops
 

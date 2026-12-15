@@ -21,7 +21,7 @@ The dungeon is one long, winding cave of bad dreams, and
 
 ## Getting in
 
-The entrance is in Omni Forest at 800 x 2800. From the east gate of Omni Entertainment, go
+The entrance is in Omni Forest at 800 x 2800. From the east gate of [Omni-1 Entertainment](/guides/locations/omni-1-entertainment), go
 north until two rows of standing stones lead you to a boulder with a huge, rolling eye.
 Right-click the eye to go in.
 

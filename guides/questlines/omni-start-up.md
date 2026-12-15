@@ -41,7 +41,7 @@ departments sell it, though not every one has it in stock: try the shop next to 
 two a little south of him.
 
 To reach the barracks, go west into [Rome Red](/guides/locations/rome-red) and take the whompah
-by the pond to Omni-1 Entertainment. Leave through its east gate and head southeast to the fenced
+by the pond to [Omni-1 Entertainment](/guides/locations/omni-1-entertainment). Leave through its east gate and head southeast to the fenced
 outpost. Echholt stands by the big satellite dish.
 
 An {{item:208312}}, found in missions, turns the helmet into the {{item:245661}} with no skill
@@ -50,7 +50,7 @@ needed.
 ## The tailor's gloves
 
 - **From:** Lieutenant Echholt
-- **Task:** take the {{item:258253}} to the OT Tailor in Omni-1 Trade, 433 x 359. Go back to
+- **Task:** take the {{item:258253}} to the OT Tailor in [Omni-1 Trade](/guides/locations/omni-1-trade), 433 x 359. Go back to
   Omni-1 Entertainment and take the whompah to Omni-1 Trade.
 - **Reward:** a {{item:27312}}
 
