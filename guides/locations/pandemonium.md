@@ -30,7 +30,8 @@ What the markers mean:
 - **Blue icon:** the statue of the Redeemed garden. **Orange icon:** the statue of the
   Unredeemed garden. The map calls the gardens Dante's Sanctuary and Macciavelli's Sanctuary.
 - **White square:** a landmark, such as the portal to [Inferno](/guides/locations/inferno), the
-  incarnator and the entrance to the instanced Pandemonium.
+  incarnator and the entrances to the instanced Pandemonium and to
+  [the Collector](/guides/locations/the-collector).
 - **Green square:** a place to jump off, named after where you land, such as
   [Omni-1 HQ](/guides/locations/omni-1-hq). From the gardens, you land where you last saved.
 
