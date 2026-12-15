@@ -14,7 +14,8 @@ related: [dyna-camps, jacks-rings]
   [Jack's rings](/guides/quests/jacks-rings).
 - **Whompah:** the clan one at 2487 x 2098 goes to Tir, Wailing Wastes and Wine.
 - **On foot:** Newland Desert is to the north, Greater Tir County to the east and Aegean to the west. A
-  narrow passage in the southwest leads through Upper Stret East Bank to Central Artery Valley.
+  narrow passage in the southwest leads through
+  [Upper Stret East Bank](/guides/locations/upper-stret-east-bank) to Central Artery Valley.
 
 [Dynabosses](/guides/gameplay/dyna-camps) here run from level 20 to 130.
 

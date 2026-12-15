@@ -8,8 +8,8 @@ related: [nascence-insipid-ring]
 
 # Insipid Ring on Rubi-Ka
 
-- **From:** Ergo, Rubi-Ka Guardian of Shadows, Stret West Bank (1500 x 2700), near Last
-  Ditch: `/waypoint 1500 2700 790`
+- **From:** Ergo, Rubi-Ka Guardian of Shadows,
+  [Stret West Bank](/guides/locations/stret-west-bank) (1500 x 2700), near Last Ditch: `/waypoint 1500 2700 790`
 - **Bring:** a
   {{item:234876 label="Burnt Out Memory Chip"}}, a
   {{item:234875 label="Circuit Board"}},

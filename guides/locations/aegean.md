@@ -10,7 +10,7 @@ related: [dyna-camps]
 # Aegean
 
 There is no whompah or Grid exit here, so you walk in: from Varmint Woods in the east, Athen Shire in
-the west or Stret West Bank in the southwest.
+the west or [Stret West Bank](/guides/locations/stret-west-bank) in the southwest.
 
 Most of the zone is flat. Hills rise in the east and south, where a river cuts a deep ravine, with a
 bridge across it in the southwest. Watch for the anun that patrols around 2100 x 2340: it attacks
