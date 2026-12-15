@@ -97,11 +97,11 @@ ground vehicle.
 - **Jobe:** the whom-pahs to the Jobe Platform are in Borealis,
   [Rome Green](/guides/locations/rome-green) and Old Athen
   (see [Jobe](/guides/locations/jobe)).
-- **Temple of the Three Winds:** Windcaller Karrec, by the whom-pahs at
+- **Temple of Three Winds:** Windcaller Karrec, by the whom-pahs at
   [Stolt's Trading Outpost](/guides/locations/stolts-trading-outpost) in Newland Desert, lets
   you use the temple portal for 1,000 credits. Windcaller Cerrak does the same in
   [Rome Green](/guides/locations/rome-green). See
-  [the temple](/guides/locations/temple-of-the-three-winds).
+  [the temple](/guides/locations/temple-of-three-winds).
 - **Steps of Madness:** Zyvania Bagh in Newland City gives access to the
   [Steps of Madness](/guides/locations/steps-of-madness).
 
@@ -182,7 +182,7 @@ you can run one chain at a time. Find an item's id in the [item database](/items
 
 [-000 weapons](/guides/tradeskills/000-weapons) are bought with Weapon Data Fragments, which
 drop from the humanoids in the [Condemned Subway](/guides/locations/condemned-subway) and the
-cultists in the [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds).
+cultists in the [Temple of Three Winds](/guides/locations/temple-of-three-winds).
 Upgrading them needs half the usual Weapon Smithing.
 
 Weapons added on Project Rubi-Ka:
@@ -190,14 +190,14 @@ Weapons added on Project Rubi-Ka:
 | Icon | Weapon | Skill | Drops from |
 | --- | --- | --- | --- |
 | {{icon:500031}} | {{link:500031}} | Melee Energy | the [Integrated Emissary](/guides/encounters/integrated-emissary), before Vergil Aeneid in the [subway sewers](/guides/locations/condemned-subway-sewers) |
-| {{icon:500020}} | {{link:500020}} | Melee Energy | [Reverend Hyuan](/guides/encounters/reverend-hyuan), in the [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds) |
+| {{icon:500020}} | {{link:500020}} | Melee Energy | [Reverend Hyuan](/guides/encounters/reverend-hyuan), in the [Temple of Three Winds](/guides/locations/temple-of-three-winds) |
 | {{icon:500107}} | {{link:500107}} | Melee Energy | Commander Jocasta, in the Cyborg Barracks |
 | {{icon:500030}} | {{link:500030}} | Ranged Energy | [Eumenides](/guides/encounters/eumenides), in the subway |
 | {{icon:500026}} | {{link:500026}} | Ranged Energy | [Khalum](/guides/encounters/khalum) |
 | {{icon:500110}} | {{link:500110}} | Ranged Energy | [T.I.M.](/guides/encounters/tim), in the Foreman's Office |
 | {{icon:500108}} | {{link:500108}} | MG/SMG | the Acorash-type Figment of Imagination, in the [Steps of Madness](/guides/locations/steps-of-madness) |
 | {{icon:500109}} | {{link:500109}} | MG/SMG | combine the Beta Ejector with the {{item:156770}} from the [Bodyguards](/guides/mobs/bodyguard) |
-| {{icon:500022}} | {{link:500022}} | Rifle | [Reverend Dashell](/guides/encounters/reverend-dashell), in the [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds) |
+| {{icon:500022}} | {{link:500022}} | Rifle | [Reverend Dashell](/guides/encounters/reverend-dashell), in the [Temple of Three Winds](/guides/locations/temple-of-three-winds) |
 | {{icon:500027}} | {{link:500027}} | Shotgun | the healing female [cultists](/guides/mobs/cultist) with shotguns in the temple |
 | {{icon:500028}} | {{link:500028}} | Bow | Jealousy, in the [Steps of Madness](/guides/locations/steps-of-madness) |
 | {{icon:500021}} | {{link:500021}} | Pistol | the nuking male nanomage [cultists](/guides/mobs/cultist) with pistols in the temple |
@@ -230,7 +230,7 @@ normally made. They need a bow equipped and 171 Bow Special Attack:
 ## Quests
 
 The [Welcoming Cultist](/guides/quests/welcoming-cultist), outside the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds), gives three
+[Temple of Three Winds](/guides/locations/temple-of-three-winds), gives three
 missions: kill the main bosses of each of the temple's paths. Each pays experience, tokens
 and nano crystals of two-hour composite buffs, and after all three he gives a HUD item that stops the
 cultists attacking you. His hand-ins close after level 65.

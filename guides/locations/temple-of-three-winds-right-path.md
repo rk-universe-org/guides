@@ -1,11 +1,11 @@
 ---
 type: location
-description: The Temple of the Three Winds' right path, past the Guardian of Tomorrow to Uklesh, Khalum and Aztur.
-parent: temple-of-the-three-winds
+description: The Temple of Three Winds' right path, past the Guardian of Tomorrow to Uklesh, Khalum and Aztur.
+parent: temple-of-three-winds
 era: [classic]
 ---
 
-# The right path (Temple of the Three Winds)
+# The right path (Temple of Three Winds)
 
 Bring a full team. This path holds the temple's hardest fights, and its last three bosses
 come one after another.
@@ -22,7 +22,7 @@ When Uklesh dies, [Khalum](/guides/encounters/khalum) appears, and after Khalum,
 [Aztur the Immortal](/guides/encounters/aztur-the-immortal), the god the cultists
 worship.
 
-![Uklesh's room](images/temple-of-the-three-winds-right-path/totw5.jpg)
+![Uklesh's room](images/temple-of-three-winds-right-path/totw5.jpg)
 
 ## Creatures
 
@@ -59,4 +59,4 @@ worship.
 | [Exarch Truan](/guides/encounters/exarch-truan) | one of the three Exarchs guarding Uklesh |
 
 The named cultists here, and what they drop, are on the
-[temple's page](/guides/locations/temple-of-the-three-winds#named-cultists).
+[temple's page](/guides/locations/temple-of-three-winds#named-cultists).

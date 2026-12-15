@@ -8,7 +8,7 @@ level: 10-60
 instanced: true
 ---
 
-# Temple of the Three Winds
+# Temple of Three Winds
 
 Past level 60 you can no longer enter. Almost everything the cultists drop is NoDrop, so
 you can't trade it: loot what you need yourself. The bosses need a team, and so does most
@@ -19,17 +19,17 @@ of the temple below level 40.
 The temple stands in the north of Greater Tir County, north of the city of Tir, at
 1803.6 x 2695.5. Any faction can enter.
 
-![The temple in Greater Tir County](images/temple-of-the-three-winds/totw_outside.jpg)
-![The temple's entrance](images/temple-of-the-three-winds/totw_entrance.png)
+![The temple in Greater Tir County](images/temple-of-three-winds/totw_outside.jpg)
+![The temple's entrance](images/temple-of-three-winds/totw_entrance.png)
 
 The quick way is from [Stolt's Trading Outpost](/guides/locations/stolts-trading-outpost)
 in Newland Desert. Windcaller Karrec, a cultist at 2203 x 1551, hands
 out a {{item:207023}} in thanks
-for a 1000-credit donation to the cult. Right-click the key on the Temple of the Three Winds
+for a 1000-credit donation to the cult. Right-click the key on the Temple of Three Winds
 Gateway, the blue vortex beside him, to be taken to the temple. Windcaller Cerrak does the
 same in an alley of [Rome Green](/guides/locations/rome-green).
 
-![Windcaller Karrec and the Temple of Three Winds Gateway in Newland Desert](images/temple-of-the-three-winds/karrec.png)
+![Windcaller Karrec and the Temple of Three Winds Gateway in Newland Desert](images/temple-of-three-winds/karrec.png)
 
 The Welcoming Cultist outside the temple gives a mission for each path,
 and a HUD that stops the cultists attacking you once all three are done: see
@@ -45,18 +45,18 @@ doors to three paths. [Caska the Faithful](/guides/encounters/caska-the-faithful
 by the door to the left path, with the
 {{item:275083}} that [Like Fine Wine](/guides/quests/like-fine-wine) sends you for.
 
-- [The right path](/guides/locations/temple-of-the-three-winds-right-path): the Guardian of
+- [The right path](/guides/locations/temple-of-three-winds-right-path): the Guardian of
   Tomorrow, Gartua the Doorkeeper, and Uklesh, Khalum and Aztur at the end.
-- [The middle path](/guides/locations/temple-of-the-three-winds-middle-path): the Curator and
+- [The middle path](/guides/locations/temple-of-three-winds-middle-path): the Curator and
   Nematet the Custodian of Time.
-- [The left path](/guides/locations/temple-of-the-three-winds-left-path): Windcaller Yatila,
+- [The left path](/guides/locations/temple-of-three-winds-left-path): Windcaller Yatila,
   the Re-Animator and Lien the Memorystalker.
 
 Pulled creatures only follow you so far before going back to where they stand.
 
-![The temple's map, with where each boss and cultist stands](images/temple-of-the-three-winds/temple_map.png)
-![A cultist](images/temple-of-the-three-winds/cultist.jpg)
-![Toward the Defender of the Three](images/temple-of-the-three-winds/totw4.jpg)
+![The temple's map, with where each boss and cultist stands](images/temple-of-three-winds/temple_map.png)
+![A cultist](images/temple-of-three-winds/cultist.jpg)
+![Toward the Defender of the Three](images/temple-of-three-winds/totw4.jpg)
 
 ## Creatures
 
@@ -106,11 +106,11 @@ The cultists' robes go on the back. Each rank wears a better one, and each needs
 | {{icon:204760}} | {{link:204760}} | level 20 | 315 | 20 | resists snares and roots 4% |
 | {{icon:204759}} | {{link:204759}} | level 20 | 430 | 34 | resists snares, roots and initiative debuffs 5%; nano cost -1% |
 
-![Robe of the Faithful](images/temple-of-the-three-winds/faithful.jpg)
-![Acolyte Robe](images/temple-of-the-three-winds/acolyte.jpg)
-![Reverend Robe](images/temple-of-the-three-winds/reverend.jpg)
-![Windcaller Robe](images/temple-of-the-three-winds/windcaller.jpg)
-![Exarch Robe](images/temple-of-the-three-winds/exarch.png)
+![Robe of the Faithful](images/temple-of-three-winds/faithful.jpg)
+![Acolyte Robe](images/temple-of-three-winds/acolyte.jpg)
+![Reverend Robe](images/temple-of-three-winds/reverend.jpg)
+![Windcaller Robe](images/temple-of-three-winds/windcaller.jpg)
+![Exarch Robe](images/temple-of-three-winds/exarch.png)
 
 ## Named cultists
 
@@ -119,7 +119,7 @@ The cult's named [Faithfuls](/guides/mobs/faithful), [Acolytes](/guides/mobs/aco
 [Exarchs](/guides/mobs/exarch) lead the ordinary [Cultists](/guides/mobs/cultist), and
 can drop the items in the table below. The map shows where each of them stands, by number:
 
-![Where each named cultist stands, numbered as in the map's lists](images/temple-of-the-three-winds/named_cultists_map.png)
+![Where each named cultist stands, numbered as in the map's lists](images/temple-of-three-winds/named_cultists_map.png)
 
 | Cultist | Drops |
 | --- | --- |

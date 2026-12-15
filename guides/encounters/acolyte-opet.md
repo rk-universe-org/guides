@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A named Acolyte in the Temple of the Three Winds who can drop an Acolyte Robe and four martial artist book sections.
-parent: temple-of-the-three-winds-middle-path
+description: A named Acolyte in the Temple of Three Winds who can drop an Acolyte Robe and four martial artist book sections.
+parent: temple-of-three-winds-middle-path
 era: [classic]
 items: [204763, 204713, 204715, 204723, 204724]
 ---
@@ -9,10 +9,10 @@ items: [204763, 204713, 204715, 204723, 204724]
 # Acolyte Opet
 
 Acolyte Opet is one of the named Acolytes who lead the ordinary cultists in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Opet is about
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). Opet is about
 level 32 and stands in
 [Nematet the Custodian of Time](/guides/encounters/nematet-the-custodian-of-time)'s room
-on [the middle path](/guides/locations/temple-of-the-three-winds-middle-path).
+on [the middle path](/guides/locations/temple-of-three-winds-middle-path).
 
 ## Drops
 

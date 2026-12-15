@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A named Reverend in the Temple of the Three Winds who can drop Shadowfade sleeves and two Ape Fist of Khalum sections.
-parent: temple-of-the-three-winds
+description: A named Reverend in the Temple of Three Winds who can drop Shadowfade sleeves and two Ape Fist of Khalum sections.
+parent: temple-of-three-winds
 era: [classic]
 items: [204700, 204712, 204714]
 ---
@@ -9,7 +9,7 @@ items: [204700, 204712, 204714]
 # Reverend Oluay
 
 Reverend Oluay is one of the named Reverends who lead the ordinary cultists in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Oluay stands at
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). Oluay stands at
 the end of the passage from the first room, where the two ways around split. Their level
 isn't recorded yet.
 

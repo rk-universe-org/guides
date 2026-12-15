@@ -21,7 +21,7 @@ Lock your experience at level 25 before you start, as the
 longer enter the [Condemned Subway](/guides/locations/condemned-subway).
 
 Two pieces come from the [Guardian of Tomorrow](/guides/encounters/guardian-of-tomorrow)
-in the Temple of the Three Winds: the
+in the Temple of Three Winds: the
 {{item:204601}} and the
 {{item:204748}}. Both are NoDrop, so you have to
 loot them yourself; a ToTW escort can take you there. The

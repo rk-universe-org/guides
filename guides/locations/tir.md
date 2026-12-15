@@ -10,7 +10,7 @@ faction: Clan
 
 Tir is the Clans' second city, close behind [Old Athen](/guides/locations/old-athen).
 Tir County lies around it, and [Greater Tir County](/guides/locations/greater-tir-county),
-with the Temple of the Three Winds, to the north.
+with the Temple of Three Winds, to the north.
 
 ## Getting around
 

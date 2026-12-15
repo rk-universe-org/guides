@@ -1,7 +1,7 @@
 ---
 type: mob
-description: The three dolls Lien the Memorystalker calls in the Temple of the Three Winds, about level 30, gone when he dies.
-found_in: [temple-of-the-three-winds-left-path]
+description: The three dolls Lien the Memorystalker calls in the Temple of Three Winds, about level 30, gone when he dies.
+found_in: [temple-of-three-winds-left-path]
 era: [classic]
 ---
 
@@ -11,7 +11,7 @@ era: [classic]
 
 [Lien the Memorystalker](/guides/encounters/lien-the-memorystalker) calls three Ju-ju
 Dolls when you attack him, at the end of the
-[left path](/guides/locations/temple-of-the-three-winds-left-path) of the Temple of the
+[left path](/guides/locations/temple-of-three-winds-left-path) of the Temple of the
 Three Winds. They look like tiny Deathless Legionnaires and are about level 30.
 
 Each one doesn't hit hard, but three of them wear a weaker team down. Killing them is no

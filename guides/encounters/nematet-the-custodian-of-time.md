@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: The madman guarded by Exarchs on the Temple of the Three Winds' middle path.
-parent: temple-of-the-three-winds-middle-path
+description: The madman guarded by Exarchs on the Temple of Three Winds' middle path.
+parent: temple-of-three-winds-middle-path
 era: [classic]
 items: [204595, 204706, 204613, 204647, 204651]
 ---
@@ -13,7 +13,7 @@ items: [204595, 204706, 204613, 204647, 204651]
 Cult leaders, Exarchs among them, guard Nematet: clear them first.
 
 He is level 68 and waits in the room past the Curator on
-[the middle path](/guides/locations/temple-of-the-three-winds-middle-path). {{item:204613}} and the
+[the middle path](/guides/locations/temple-of-three-winds-middle-path). {{item:204613}} and the
 {{item:204647}} drop rarely; the
 {{item:204651}} drops often.
 

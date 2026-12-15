@@ -1,9 +1,9 @@
 ---
 type: location
 category: outdoor
-description: The desert around Stolt's Trading Outpost, with the quick way to the Temple of the Three Winds and dynabosses from level 15 to 65.
+description: The desert around Stolt's Trading Outpost, with the quick way to the Temple of Three Winds and dynabosses from level 15 to 65.
 era: [classic]
-related: [dyna-camps, temple-of-the-three-winds, fair-trade]
+related: [dyna-camps, temple-of-three-winds, fair-trade]
 ---
 
 # Newland Desert
@@ -11,7 +11,7 @@ related: [dyna-camps, temple-of-the-three-winds, fair-trade]
 - **[Stolt's Trading Outpost](/guides/locations/stolts-trading-outpost):** the desert's town,
   with the whom-pah to Newland City and Hope and a Fair Trade shop. Windcaller Karrec stands
   by the whom-pahs, with the quick way to the
-  [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds).
+  [Temple of Three Winds](/guides/locations/temple-of-three-winds).
 - **The oasis:** Young Brontos live around the water, south of the whompah.
 - **[Meetmedere](/guides/locations/meetmedere):** a small city in the north, with a Grid exit.
   [Mort](/guides/locations/mort) is just north of it.

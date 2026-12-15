@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A named Acolyte in the Temple of the Three Winds with six martial artist book sections among the drops.
-parent: temple-of-the-three-winds
+description: A named Acolyte in the Temple of Three Winds with six martial artist book sections among the drops.
+parent: temple-of-three-winds
 era: [classic]
 items: [204713, 204714, 204722, 204723, 204724, 204725]
 ---
@@ -9,7 +9,7 @@ items: [204713, 204714, 204722, 204723, 204724, 204725]
 # Acolyte Dominic
 
 Acolyte Dominic is one of the named Acolytes who lead the ordinary cultists in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Dominic stands in
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). Dominic stands in
 the [Defender of the Three](/guides/encounters/defender-of-the-three)'s room, between the
 Defender and the left path. Their level isn't recorded yet.
 

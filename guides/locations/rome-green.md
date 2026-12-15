@@ -1,7 +1,7 @@
 ---
 type: location
 category: city
-description: The district of Rome beside the Outzones, laid out like Rome Blue, with Omni's whom-pah to Jobe and a Windcaller to the Temple of the Three Winds.
+description: The district of Rome beside the Outzones, laid out like Rome Blue, with Omni's whom-pah to Jobe and a Windcaller to the Temple of Three Winds.
 parent: rome
 era: [classic]
 faction: Omni
@@ -18,8 +18,8 @@ are in [Rome Red](/guides/locations/rome-red).
 
 - **Jobe:** Omni's whom-pah to the Jobe Platform stands at 415 x 315; see
   [Jobe](/guides/locations/jobe).
-- **Temple of the Three Winds:** Windcaller Cerrak waits in an alley at 425 x 225 beside a
-  portal to the [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds).
+- **Temple of Three Winds:** Windcaller Cerrak waits in an alley at 425 x 225 beside a
+  portal to the [Temple of Three Winds](/guides/locations/temple-of-three-winds).
   Donate 1000 credits to the cult and he gives you the key for it, for characters of level
   60 and below. Windcaller Karrec does the same at
   [Stolt's Trading Outpost](/guides/locations/stolts-trading-outpost) in Newland Desert.

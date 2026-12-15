@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A named Windcaller in the Temple of the Three Winds who can drop the Red Berry Wine for Like Fine Wine, three Shadowfade pieces, two weapons and two Tree of Enlightenment sections.
-parent: temple-of-the-three-winds-middle-path
+description: A named Windcaller in the Temple of Three Winds who can drop the Red Berry Wine for Like Fine Wine, three Shadowfade pieces, two weapons and two Tree of Enlightenment sections.
+parent: temple-of-three-winds-middle-path
 era: [classic]
 items: [275083, 204699, 204703, 204704, 204747, 204745, 204724, 204725]
 ---
@@ -9,10 +9,10 @@ items: [275083, 204699, 204703, 204704, 204747, 204745, 204724, 204725]
 # Windcaller Rendal
 
 Windcaller Rendal is one of the named Windcallers who lead the ordinary cultists in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Rendal is level 35
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). Rendal is level 35
 to 36 and stands in
 [Nematet the Custodian of Time](/guides/encounters/nematet-the-custodian-of-time)'s room
-on [the middle path](/guides/locations/temple-of-the-three-winds-middle-path).
+on [the middle path](/guides/locations/temple-of-three-winds-middle-path).
 
 ## Drops
 

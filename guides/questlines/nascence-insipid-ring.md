@@ -66,7 +66,7 @@ Each ring is meant for a group of professions:
 | {{icon:225759}} | {{link:225759}} | Adventurer, Doctor, Meta-Physicist |
 
 Worn, the ring gives some bonuses. Its description lists the gates it works on: Condemned
-Subway, Temple of the Three Winds, Camelot and Nascence.
+Subway, Temple of Three Winds, Camelot and Nascence.
 
 ## Using the portal
 

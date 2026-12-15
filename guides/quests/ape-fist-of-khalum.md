@@ -1,7 +1,7 @@
 ---
 type: quest
-description: Collect the five sections of the Ape Fist of Khalum book in the Temple of the Three Winds and have the Hermit translate it.
-parent: temple-of-the-three-winds
+description: Collect the five sections of the Ape Fist of Khalum book in the Temple of Three Winds and have the Hermit translate it.
+parent: temple-of-three-winds
 line: the-hermit
 step: 1
 era: [classic]
@@ -21,7 +21,7 @@ The attack is for martial artists only.
 ## Steps
 
 1. Kill the named cultists in the
-   [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds) that carry the sections
+   [Temple of Three Winds](/guides/locations/temple-of-three-winds) that carry the sections
    (see the table).
 2. Combine the sections in order:
    - Section 1 and section 2 make {{item:204716 label="the incomplete book (sections 1 and 2)"}}.

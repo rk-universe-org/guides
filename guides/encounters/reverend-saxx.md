@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A named Reverend in the Temple of the Three Winds who can drop Shadowfade pants and sleeves and three martial artist book sections.
-parent: temple-of-the-three-winds-right-path
+description: A named Reverend in the Temple of Three Winds who can drop Shadowfade pants and sleeves and three martial artist book sections.
+parent: temple-of-three-winds-right-path
 era: [classic]
 items: [204702, 204700, 204714, 204715, 204724]
 ---
@@ -9,10 +9,10 @@ items: [204702, 204700, 204714, 204715, 204724]
 # Reverend Saxx
 
 Reverend Saxx is one of the named Reverends who lead the ordinary cultists in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Saxx is about
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). Saxx is about
 level 45 and stands in the great hall past
 [Gartua the Doorkeeper](/guides/encounters/gartua-the-doorkeeper), on
-[the right path](/guides/locations/temple-of-the-three-winds-right-path).
+[the right path](/guides/locations/temple-of-three-winds-right-path).
 
 ## Drops
 

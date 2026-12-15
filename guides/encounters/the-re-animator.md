@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: The necromancer of the Temple of the Three Winds' left path, with skeleton minions and a nano that turns you into one.
-parent: temple-of-the-three-winds-left-path
+description: The necromancer of the Temple of Three Winds' left path, with skeleton minions and a nano that turns you into one.
+parent: temple-of-three-winds-left-path
 era: [classic]
 items: [204653, 204698, 204752, 204751, 204708, 204608]
 ---
@@ -15,7 +15,7 @@ for a while. When you attack her she raises two Reanimated Corpses, and if you k
 she raises new ones straight away, so fight her rather than the corpses.
 
 She is level 58 and waits on
-[the left path](/guides/locations/temple-of-the-three-winds-left-path), past Windcaller
+[the left path](/guides/locations/temple-of-three-winds-left-path), past Windcaller
 Yatila.
 
 ## Drops

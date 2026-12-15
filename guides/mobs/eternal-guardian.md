@@ -1,7 +1,7 @@
 ---
 type: mob
-description: The three robot guards of the Guardian of Tomorrow on the Temple of the Three Winds' right path, level 50 to 52, who drop the Wind Katanas.
-found_in: [temple-of-the-three-winds-right-path]
+description: The three robot guards of the Guardian of Tomorrow on the Temple of Three Winds' right path, level 50 to 52, who drop the Wind Katanas.
+found_in: [temple-of-three-winds-right-path]
 era: [classic]
 items: [160216, 160210, 160213, 160273]
 ---
@@ -12,7 +12,7 @@ items: [160216, 160210, 160213, 160273]
 
 Three Eternal Guardians stand with the
 [Guardian of Tomorrow](/guides/encounters/guardian-of-tomorrow) in his round room on the
-[right path](/guides/locations/temple-of-the-three-winds-right-path) of the Temple of the
+[right path](/guides/locations/temple-of-three-winds-right-path) of the Temple of the
 Three Winds. These robots are about level 50 to 52 and keep the huge Guardian from
 charging through the temple. Deal with them before you take him on. His room is often
 camped, so you may have to wait for them too.

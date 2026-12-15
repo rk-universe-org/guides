@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: The guardian of the three paths in the Temple of the Three Winds' great room.
-parent: temple-of-the-three-winds
+description: The guardian of the three paths in the Temple of Three Winds' great room.
+parent: temple-of-three-winds
 era: [classic]
 items: [204595, 204750, 204745, 204649]
 ---
@@ -11,7 +11,7 @@ items: [204595, 204750, 204745, 204649]
 ![Defender of the Three](images/defender-of-the-three/defender_of_the_three.png)
 
 The Defender of the Three stands in the middle of the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds)' big room, guarding the
+[Temple of Three Winds](/guides/locations/temple-of-three-winds)' big room, guarding the
 doors to its three paths, with two cult leaders in the same room.
 
 ## Drops

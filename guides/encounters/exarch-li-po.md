@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A named Exarch in Nematet's room on the Temple of the Three Winds' middle path, with an Exarch Robe and three rings among the drops.
-parent: temple-of-the-three-winds-middle-path
+description: A named Exarch in Nematet's room on the Temple of Three Winds' middle path, with an Exarch Robe and three rings among the drops.
+parent: temple-of-three-winds-middle-path
 era: [classic]
 items: [204759, 204579, 204598, 204595, 204750, 204715, 204724, 204725]
 ---
@@ -9,11 +9,11 @@ items: [204759, 204579, 204598, 204595, 204750, 204715, 204724, 204725]
 # Exarch Li-Po
 
 Exarch Li-Po is one of the named Exarchs who lead the ordinary cultists in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Li-Po is level 44
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). Li-Po is level 44
 to 46 and stands in
 [Nematet the Custodian of Time](/guides/encounters/nematet-the-custodian-of-time)'s room,
 next to [the Curator](/guides/encounters/the-curator)'s, on
-[the middle path](/guides/locations/temple-of-the-three-winds-middle-path): take the middle
+[the middle path](/guides/locations/temple-of-three-winds-middle-path): take the middle
 door after the [Defender of the Three](/guides/encounters/defender-of-the-three).
 
 ## Drops

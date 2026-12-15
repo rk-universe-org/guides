@@ -22,7 +22,7 @@ The last step, the adjustment kit, makes the weapon NoDrop: you can't trade it a
 You get the weapons and kits with
 {{item:500000 label="Weapon Data Fragments"}}. They drop in the
 [Condemned Subway](/guides/locations/condemned-subway) and the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds).
+[Temple of Three Winds](/guides/locations/temple-of-three-winds).
 Using a fragment gives you one point to spend at the -000 terminals in ICC HQ:
 
 - **000 - Melee Weapons** and **000 - Ranged Weapons** sell the weapons.

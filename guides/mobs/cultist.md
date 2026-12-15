@@ -1,7 +1,7 @@
 ---
 type: mob
-description: The ordinary cultists in purple who fill the Temple of the Three Winds, level 20 to 35.
-found_in: [temple-of-the-three-winds]
+description: The ordinary cultists in purple who fill the Temple of Three Winds, level 20 to 35.
+found_in: [temple-of-three-winds]
 era: [classic]
 items: [204571, 500000, 500027, 500021, 500025]
 ---
@@ -11,11 +11,11 @@ items: [204571, 500000, 500027, 500021, 500025]
 ![Cultist](images/cultist/cultist.png)
 
 Cultists stand everywhere in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds), and their purple
+[Temple of Three Winds](/guides/locations/temple-of-three-winds), and their purple
 clothes make them easy to spot. They are about level 20 to 35, so they are mostly a
 danger to low-level newcomers, but don't take them lightly: there are a lot of them
 between you and the inner rooms. Their leaders are the
-[named cultists](/guides/locations/temple-of-the-three-winds#named-cultists).
+[named cultists](/guides/locations/temple-of-three-winds#named-cultists).
 
 Not every Cultist is slim: some are big brutes who fight with two-handed blunt weapons.
 

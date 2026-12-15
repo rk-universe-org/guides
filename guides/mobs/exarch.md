@@ -1,7 +1,7 @@
 ---
 type: mob
-description: The Temple of the Three Winds' Exarchs in black robes, level 43 to 56, the top of the cult and the source of the wanted Exarch Robe.
-found_in: [temple-of-the-three-winds]
+description: The Temple of Three Winds' Exarchs in black robes, level 43 to 56, the top of the cult and the source of the wanted Exarch Robe.
+found_in: [temple-of-three-winds]
 era: [classic]
 items: [204759, 204747, 204745, 204750, 204577, 204578, 204579, 500000]
 ---
@@ -11,7 +11,7 @@ items: [204759, 204747, 204745, 204750, 204577, 204578, 204579, 500000]
 ![An Exarch](images/exarch/exarch.png)
 
 The Exarchs are the top of the cult's career ladder in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds), above the
+[Temple of Three Winds](/guides/locations/temple-of-three-winds), above the
 [Windcallers](/guides/mobs/windcaller). A [Cultist](/guides/mobs/cultist) has to stand
 around for a very long time to get there, and the Exarchs make sure everyone knows it:
 they always stand a little higher and look down on the rest. They are about level 43
@@ -26,7 +26,7 @@ Each Exarch has a name and a page of its own:
 [Li-Po](/guides/encounters/exarch-li-po),
 [Pilvar](/guides/encounters/exarch-pilvar) and
 [Truan](/guides/encounters/exarch-truan). The
-[map of the named cultists](/guides/locations/temple-of-the-three-winds#named-cultists)
+[map of the named cultists](/guides/locations/temple-of-three-winds#named-cultists)
 shows where each one stands.
 
 ## Drops

@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A named Acolyte in the Temple of the Three Winds who can drop an Acolyte Robe and four martial artist book sections.
-parent: temple-of-the-three-winds-right-path
+description: A named Acolyte in the Temple of Three Winds who can drop an Acolyte Robe and four martial artist book sections.
+parent: temple-of-three-winds-right-path
 era: [classic]
 items: [204763, 204713, 204715, 204724, 204725]
 ---
@@ -9,10 +9,10 @@ items: [204763, 204713, 204715, 204724, 204725]
 # Acolyte Verona
 
 Acolyte Verona is one of the named Acolytes who lead the ordinary cultists in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Verona is about
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). Verona is about
 level 37 and stands in the great hall past
 [Gartua the Doorkeeper](/guides/encounters/gartua-the-doorkeeper), on
-[the right path](/guides/locations/temple-of-the-three-winds-right-path).
+[the right path](/guides/locations/temple-of-three-winds-right-path).
 
 ## Drops
 

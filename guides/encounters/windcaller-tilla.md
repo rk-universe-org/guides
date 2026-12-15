@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A named Windcaller on the Temple of the Three Winds' right path who can drop the Red Berry Wine for Like Fine Wine, Shadowfade body armour and helmet, and a Windcaller Robe.
-parent: temple-of-the-three-winds-right-path
+description: A named Windcaller on the Temple of Three Winds' right path who can drop the Red Berry Wine for Like Fine Wine, Shadowfade body armour and helmet, and a Windcaller Robe.
+parent: temple-of-three-winds-right-path
 era: [classic]
 items: [275083, 204699, 204704, 204760, 204715]
 ---
@@ -11,10 +11,10 @@ items: [275083, 204699, 204704, 204760, 204715]
 ![Windcaller Tilla](images/windcaller-tilla/windcaller_tilla.png)
 
 Windcaller Tilla is one of the named Windcallers who lead the ordinary cultists in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Tilla is about
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). Tilla is about
 level 49 and stands in the great hall past
 [Gartua the Doorkeeper](/guides/encounters/gartua-the-doorkeeper), on
-[the right path](/guides/locations/temple-of-the-three-winds-right-path).
+[the right path](/guides/locations/temple-of-three-winds-right-path).
 
 ## Drops
 

@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A named Reverend in the Temple of the Three Winds who can drop a Reverend Robe and an Ape Fist of Khalum section.
-parent: temple-of-the-three-winds-right-path
+description: A named Reverend in the Temple of Three Winds who can drop a Reverend Robe and an Ape Fist of Khalum section.
+parent: temple-of-three-winds-right-path
 era: [classic]
 items: [204762, 204715, 500022]
 ---
@@ -9,10 +9,10 @@ items: [204762, 204715, 500022]
 # Reverend Dashell
 
 Reverend Dashell is one of the named Reverends who lead the ordinary cultists in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Dashell is level
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). Dashell is level
 42 to 45 and stands in the great hall past
 [Gartua the Doorkeeper](/guides/encounters/gartua-the-doorkeeper), on
-[the right path](/guides/locations/temple-of-the-three-winds-right-path).
+[the right path](/guides/locations/temple-of-three-winds-right-path).
 
 ## Drops
 

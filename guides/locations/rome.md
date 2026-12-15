@@ -17,7 +17,7 @@ Green and Rome Red.
   leaving ICC Shuttleport, with a Condemned Subway entrance just outside the eastern gate.
 - **[Rome Green](/guides/locations/rome-green):** beside the Outzones, a mirror of Rome
   Blue, with Omni's whom-pah to Jobe and Windcaller Cerrak's portal to the
-  [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds).
+  [Temple of Three Winds](/guides/locations/temple-of-three-winds).
 - **[Rome Red](/guides/locations/rome-red):** the centre, with the parks, the Grid and the
   whom-pahs to Omni Entertainment, Broken Shores and Galway Castle.
 

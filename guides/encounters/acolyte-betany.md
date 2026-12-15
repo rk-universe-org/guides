@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A named Acolyte on the Temple of the Three Winds' left path, with five martial artist book sections among the drops.
-parent: temple-of-the-three-winds-left-path
+description: A named Acolyte on the Temple of Three Winds' left path, with five martial artist book sections among the drops.
+parent: temple-of-three-winds-left-path
 era: [classic]
 items: [204763, 204572, 204714, 204715, 204722, 204724, 204725]
 ---
@@ -11,8 +11,8 @@ items: [204763, 204572, 204714, 204715, 204722, 204724, 204725]
 ![Acolyte Betany](images/acolyte-betany/acolyte_betany.jpg)
 
 Acolyte Betany is one of the named Acolytes who lead the ordinary cultists in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Betany is about
-level 33 and stands on [the left path](/guides/locations/temple-of-the-three-winds-left-path),
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). Betany is about
+level 33 and stands on [the left path](/guides/locations/temple-of-three-winds-left-path),
 with a few cultists past [the Re-Animator](/guides/encounters/the-re-animator). Betany
 shoots anyone outside the cult.
 

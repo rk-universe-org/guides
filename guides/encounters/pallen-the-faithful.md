@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A named Faithful in the Temple of the Three Winds who can drop an Ape Fist of Khalum and a Tree of Enlightenment section.
-parent: temple-of-the-three-winds-right-path
+description: A named Faithful in the Temple of Three Winds who can drop an Ape Fist of Khalum and a Tree of Enlightenment section.
+parent: temple-of-three-winds-right-path
 era: [classic]
 items: [204712, 204720]
 ---
@@ -9,9 +9,9 @@ items: [204712, 204720]
 # Pallen the Faithful
 
 Pallen is one of the named Faithfuls who lead the ordinary cultists in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Pallen stands in
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). Pallen stands in
 the great hall past [Gartua the Doorkeeper](/guides/encounters/gartua-the-doorkeeper), on
-[the right path](/guides/locations/temple-of-the-three-winds-right-path). Their level
+[the right path](/guides/locations/temple-of-three-winds-right-path). Their level
 isn't recorded yet.
 
 ## Drops

@@ -1,7 +1,7 @@
 ---
 type: quest
-description: A quest from the Welcoming Cultist outside the Temple of the Three Winds; clear the bosses of each path, then earn a HUD that stops the cultists attacking you.
-parent: temple-of-the-three-winds
+description: A quest from the Welcoming Cultist outside the Temple of Three Winds; clear the bosses of each path, then earn a HUD that stops the cultists attacking you.
+parent: temple-of-three-winds
 era: [classic]
 level: 1-60
 items: [223375, 287069, 287066, 223351, 223383, 223389, 223357, 223367, 287060, 287061, 500059]
@@ -10,7 +10,7 @@ items: [223375, 287069, 287066, 223351, 223383, 223389, 223357, 223367, 287060, 
 # Welcoming Cultist
 
 The Welcoming Cultist waits outside the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). The temple turns
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). The temple turns
 away anyone past level 60, and the cultist stops taking hand-ins after level 65.
 
 ## The missions
@@ -18,11 +18,11 @@ away anyone past level 60, and the cultist stops taking hand-ins after level 65.
 The cultist hands out three missions, one for each of the temple's paths. Each one asks you
 to kill the major bosses along that path:
 
-- [The left path](/guides/locations/temple-of-the-three-winds-left-path): Windcaller
+- [The left path](/guides/locations/temple-of-three-winds-left-path): Windcaller
   Yatila, the Re-Animator and Lien the Memorystalker.
-- [The middle path](/guides/locations/temple-of-the-three-winds-middle-path): the Curator
+- [The middle path](/guides/locations/temple-of-three-winds-middle-path): the Curator
   and Nematet the Custodian of Time.
-- [The right path](/guides/locations/temple-of-the-three-winds-right-path): the Guardian
+- [The right path](/guides/locations/temple-of-three-winds-right-path): the Guardian
   of Tomorrow, Gartua the Doorkeeper, and Uklesh, Khalum and Aztur at the end.
 
 Every finished mission pays experience and tokens, and gives the two-hour composite nano

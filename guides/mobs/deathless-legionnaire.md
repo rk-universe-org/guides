@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Tough, near-blind skeletons on the Temple of the Three Winds' left path, level 48 to 50, guarding Lien the Memorystalker.
-found_in: [temple-of-the-three-winds-left-path]
+description: Tough, near-blind skeletons on the Temple of Three Winds' left path, level 48 to 50, guarding Lien the Memorystalker.
+found_in: [temple-of-three-winds-left-path]
 era: [classic]
 items: [204746]
 ---
@@ -11,7 +11,7 @@ items: [204746]
 ![Deathless Legionnaire](images/deathless-legionnaire/deathless_legionnaire.png)
 
 Deathless Legionnaires are skeletons near the end of the
-[left path](/guides/locations/temple-of-the-three-winds-left-path) of the Temple of the
+[left path](/guides/locations/temple-of-three-winds-left-path) of the Temple of the
 Three Winds, past the Re-Animator and Acolyte Betany. They are the Re-Animator's best
 work, much tougher than her small skeletons, and about level 48 to 50. At least three of
 them stand around [Lien the Memorystalker](/guides/encounters/lien-the-memorystalker) in

@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A named Reverend in the Temple of the Three Winds who can drop Shadowfade gloves, a Howling Skull and a Phase Blade.
-parent: temple-of-the-three-winds-left-path
+description: A named Reverend in the Temple of Three Winds who can drop Shadowfade gloves, a Howling Skull and a Phase Blade.
+parent: temple-of-three-winds-left-path
 era: [classic]
 items: [204701, 204750, 204745]
 ---
@@ -9,9 +9,9 @@ items: [204701, 204750, 204745]
 # Reverend Gulard
 
 Reverend Gulard is one of the named Reverends who lead the ordinary cultists in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Gulard is level 38
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). Gulard is level 38
 to 39 and stands in [the Re-Animator](/guides/encounters/the-re-animator)'s room on
-[the left path](/guides/locations/temple-of-the-three-winds-left-path).
+[the left path](/guides/locations/temple-of-three-winds-left-path).
 
 ## Drops
 

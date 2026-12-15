@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A named Acolyte in the Temple of the Three Winds who can drop an Acolyte Robe and three martial artist book sections.
-parent: temple-of-the-three-winds
+description: A named Acolyte in the Temple of Three Winds who can drop an Acolyte Robe and three martial artist book sections.
+parent: temple-of-three-winds
 era: [classic]
 items: [204763, 204714, 204715, 204722]
 ---
@@ -11,7 +11,7 @@ items: [204763, 204714, 204715, 204722]
 ![Acolyte Kellian](images/acolyte-kellian/acolyte_kellian.png)
 
 Acolyte Kellian is one of the named Acolytes who lead the ordinary cultists in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Kellian stands in
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). Kellian stands in
 the [Defender of the Three](/guides/encounters/defender-of-the-three)'s room, on the right
 path's side. Their level isn't recorded yet.
 

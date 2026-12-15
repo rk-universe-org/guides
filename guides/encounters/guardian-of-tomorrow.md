@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: The Temple of the Three Winds' most camped boss, guarded by three Eternal Guardians and known for the Guardian Tank Armor.
-parent: temple-of-the-three-winds-right-path
+description: The Temple of Three Winds' most camped boss, guarded by three Eternal Guardians and known for the Guardian Tank Armor.
+parent: temple-of-three-winds-right-path
 era: [classic]
 items: [204748, 204756, 204596, 204598, 204593, 204595, 204601, 204608, 160216, 160210, 160213, 160273]
 ---
@@ -14,7 +14,7 @@ Kill his three Eternal Guardians before you take him on. His room is often campe
 his drops are the most wanted in the temple.
 
 The Guardian of Tomorrow is about level 68 and waits in the round room on
-[the right path](/guides/locations/temple-of-the-three-winds-right-path). His rare
+[the right path](/guides/locations/temple-of-three-winds-right-path). His rare
 {{item:204748}} is a strong back armor for a low
 level: only a little better than an
 {{item:204759}}, but far rarer. He always drops a

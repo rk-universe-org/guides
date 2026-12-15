@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A named Reverend in the Temple of the Three Winds who can drop Shadowfade gloves and pants and three Tree of Enlightenment sections.
-parent: temple-of-the-three-winds-right-path
+description: A named Reverend in the Temple of Three Winds who can drop Shadowfade gloves and pants and three Tree of Enlightenment sections.
+parent: temple-of-three-winds-right-path
 era: [classic]
 items: [204701, 204702, 204722, 204724, 204725]
 ---
@@ -11,10 +11,10 @@ items: [204701, 204702, 204722, 204724, 204725]
 ![Reverend Julaan](images/reverend-julaan/reverend_julaan.png)
 
 Reverend Julaan is one of the named Reverends who lead the ordinary cultists in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Julaan is about
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). Julaan is about
 level 40 and stands just before the
 [Guardian of Tomorrow](/guides/encounters/guardian-of-tomorrow)'s round room on
-[the right path](/guides/locations/temple-of-the-three-winds-right-path).
+[the right path](/guides/locations/temple-of-three-winds-right-path).
 
 ## Drops
 

@@ -2,7 +2,7 @@
 type: gameplay
 description: Twinking is the game within the game. Build a character that wears gear far above its level, for dungeon escorts, PvP and the fun of the puzzle.
 era: [classic]
-related: [temple-of-the-three-winds, condemned-subway]
+related: [temple-of-three-winds, condemned-subway]
 ---
 
 # Twinking
@@ -74,9 +74,9 @@ worn a little over-equipped can still be worth it.
 An escort is a twink built for a dungeon with a level limit, so it stays at that level for
 good. Each escort's page gives the exact steps, buffs and gear for that profession.
 
-### Temple of the Three Winds
+### Temple of Three Winds
 
-The [Temple of the Three Winds](/guides/locations/temple-of-the-three-winds) won't let
+The [Temple of Three Winds](/guides/locations/temple-of-three-winds) won't let
 anyone past level 60 in, so its escorts are level 60. Almost all temple loot is NoDrop,
 so the low levels must be there to loot it themselves. Team up with them before you go
 in, so you all land in the same copy of the temple.

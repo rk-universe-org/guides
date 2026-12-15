@@ -50,7 +50,7 @@ in these places:
 - **Wartorn Valley**, east of [Old Athen](/guides/locations/old-athen): Buckethead Techno
   scavengers and Waste Disposers. Clan territory.
 - **The Mine**, in [Greater Tir County](/guides/locations/greater-tir-county) between Tir
-  and the Temple of the Three Winds: Buzzsaw Techno scavengers, 34-V Workers and Junkbot
+  and the Temple of Three Winds: Buzzsaw Techno scavengers, 34-V Workers and Junkbot
   Tech Scavengers.
 
 ## Steps

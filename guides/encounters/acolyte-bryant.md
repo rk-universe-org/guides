@@ -1,7 +1,7 @@
 ---
 type: encounter
-description: A named Acolyte in the Temple of the Three Winds who can drop a Tree of Enlightenment section.
-parent: temple-of-the-three-winds-right-path
+description: A named Acolyte in the Temple of Three Winds who can drop a Tree of Enlightenment section.
+parent: temple-of-three-winds-right-path
 era: [classic]
 items: [204724]
 ---
@@ -9,10 +9,10 @@ items: [204724]
 # Acolyte Bryant
 
 Acolyte Bryant is one of the named Acolytes who lead the ordinary cultists in the
-[Temple of the Three Winds](/guides/locations/temple-of-the-three-winds). Bryant is about
+[Temple of Three Winds](/guides/locations/temple-of-three-winds). Bryant is about
 level 39 and stands in the great hall past
 [Gartua the Doorkeeper](/guides/encounters/gartua-the-doorkeeper), on
-[the right path](/guides/locations/temple-of-the-three-winds-right-path).
+[the right path](/guides/locations/temple-of-three-winds-right-path).
 
 ## Drops
 
