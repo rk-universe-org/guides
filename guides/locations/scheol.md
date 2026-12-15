@@ -32,3 +32,20 @@ markers mean:
 - **Orange pentagon:** a Redeemed village. **Cyan pentagon:** an Unredeemed village.
 - **Green squares:** where to jump off to land in [4 Holes](/guides/locations/4-holes) or
   [Greater Tir County](/guides/locations/greater-tir-county) on Rubi-Ka.
+
+## Dungeons
+
+Every dungeon except the two temples ends with [Scorchid](/guides/encounters/scorchid) in the
+boss room.
+
+- **Temples:** the [Redeemed Temple](/guides/locations/scheol-redeemed-temple) at The Court
+  and the [Unredeemed Temple](/guides/locations/scheol-unredeemed-temple) at The Temple Bog,
+  each with a spirit room and catacombs (levels 160 to 170).
+- **Scheol Upper** (levels 100 to 112): the Redeemed
+  [Mirador dungeon](/guides/locations/mirador-dungeon), the Unredeemed
+  [Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon) and the
+  [Highlands dungeon](/guides/locations/highlands-dungeon).
+- **Scheol Lower** (levels 114 to 128): the Unredeemed
+  [Adieu dungeon](/guides/locations/adieu-dungeon), the Redeemed
+  [Approach dungeon](/guides/locations/approach-dungeon) and the
+  [Brink of Madness dungeon](/guides/locations/brink-of-madness-dungeon).
