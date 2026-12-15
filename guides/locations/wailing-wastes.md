@@ -17,3 +17,5 @@ Most animals here don't help each other, so this is a good zone for hunting betw
 
 [Dynabosses](/guides/gameplay/dyna-camps) here run from level 45 to 90. Three hound camps are close
 together south of Duhndur.
+
+![Map of Wailing Wastes](images/wailing-wastes/zone_map.jpg)

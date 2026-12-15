@@ -12,6 +12,8 @@ Newland City is the neutrals' main city, ahead of [Borealis](/guides/locations/b
 It is also the hub for every faction: players from all sides meet and hang out here and
 leave the faction war outside.
 
+![Map of Newland City](images/newland-city/zone_map.jpg)
+
 ## Whom-pahs
 
 Anyone can step through a whom-pah; it needs no skill.

@@ -16,3 +16,5 @@ bridge across it in the southwest. Watch for the anun that patrols around 2100 x
 anyone, whatever their level.
 
 [Dynabosses](/guides/gameplay/dyna-camps) here run from level 20 to 75.
+
+![Map of Aegean](images/aegean/zone_map.jpg)

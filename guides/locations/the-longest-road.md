@@ -16,3 +16,5 @@ Close to the mining camp, a whompah goes to [2HO](/guides/locations/2ho), a PvP 
   [Collar of Amplification](/guides/questlines/collar-of-amplification) quests start here.
 - **Quintus Romulus:** in the camp, at 2115 x 795. Doctors trade in their item for
   [Jack's rings](/guides/quests/jacks-rings) here.
+
+![Map of The Longest Road](images/the-longest-road/zone_map.jpg)

@@ -16,6 +16,8 @@ mantises. [Newland Desert](/guides/locations/newland-desert) is to the south and
 Mort has no normal Grid exit, only Fixer Grid exits. The quickest way in is the Grid to
 [Meetmedere](/guides/locations/meetmedere), just south of the border, then north on foot or by air.
 
+![Map of Mort](images/mort/zone_map.jpg)
+
 ## Places
 
 - **[Mort Crater](/guides/locations/mort-crater):** the great acid crater, ringed by the

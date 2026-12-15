@@ -12,6 +12,8 @@ Tir is the Clans' second city, close behind [Old Athen](/guides/locations/old-at
 Tir County lies around it, and [Greater Tir County](/guides/locations/greater-tir-county),
 with the Temple of Three Winds, to the north.
 
+![Map of Tir](images/tir/zone_map.jpg)
+
 ## Getting around
 
 - **Varmint Woods:** a clan whom-pah goes to

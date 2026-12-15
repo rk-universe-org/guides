@@ -11,6 +11,8 @@ faction: Omni
 Rome is Omni-Tek's main city by far. It is split into three districts: Rome Blue, Rome
 Green and Rome Red.
 
+![Map of Rome, with its Green, Red and Blue districts](images/rome/zone_map.jpg)
+
 ## Districts
 
 - **[Rome Blue](/guides/locations/rome-blue):** where Omni characters start after

@@ -20,3 +20,5 @@ in the north. Both attack on sight. The cyborgs here drop
 - **Fixers:** the Fixer Grid has exits here.
 
 [Dynabosses](/guides/gameplay/dyna-camps) here run from level 105 to 245.
+
+![Map of the Perpetual Wastelands](images/perpetual-wastelands/zone_map.jpg)

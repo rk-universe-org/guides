@@ -16,6 +16,8 @@ trees stand among rocks, ravines and pits of magma, and in the north rises the c
 [Camelot](/guides/locations/camelot), with the castle where the dragon
 [Tarasque](/guides/encounters/tarasque) lives.
 
+![Map of Avalon](images/avalon/zone_map.jpg)
+
 ## Getting there
 
 Camelot's whom-pahs go to Wailing Wastes and to Bliss, in The Longest Road, and the

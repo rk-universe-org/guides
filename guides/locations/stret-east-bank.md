@@ -12,6 +12,8 @@ its west side and rocky ravines in the south. It holds the Omni-Tek outpost
 [2HO](/guides/locations/2ho), a PvP zone, where most players change whom-pahs on the way to
 the [Foreman's Office](/guides/locations/foremans-office).
 
+![Map of Stret East Bank](images/stret-east-bank/zone_map.jpg)
+
 ## Getting around
 
 - **2HO:** the outpost's Omni-Tek whom-pahs and Grid exit are the usual way in. A ferry

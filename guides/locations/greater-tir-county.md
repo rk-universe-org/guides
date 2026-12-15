@@ -16,6 +16,8 @@ related: [the-hermit, jacks-rings]
   barracks.
 - **Tir Desert:** [Powa](/guides/encounters/powa) roams here, from about 1200 x 2300.
 
+![Map of Greater Tir County and Tir County](images/greater-tir-county/zone_map.jpg)
+
 ## Named encounters
 
 | Encounter | Where | Notes |

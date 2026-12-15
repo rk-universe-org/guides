@@ -12,6 +12,8 @@ Old Athen is the Clans' main city, with [Tir](/guides/locations/tir) close behin
 characters start in [West Athen](/guides/locations/west-athen) instead, but most players
 make Old Athen their home: it has far better transport, and West Athen is a bit of a maze.
 
+![Map of Old Athen and West Athen](images/old-athen/zone_map.jpg)
+
 ## Getting around
 
 - **Jobe:** the Clans' whom-pah to the Jobe Platform stands here; see

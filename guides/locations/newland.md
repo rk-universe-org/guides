@@ -11,6 +11,8 @@ Newland is the zone around [Newland City](/guides/locations/newland-city), the n
 main city. [Newland Desert](/guides/locations/newland-desert) lies to its north and east.
 No dynabosses live here.
 
+![Map of Newland, with Newland Desert above it](images/newland/zone_map.jpg)
+
 ## Places and people
 
 - **The Crash Site**, north-west of the city around Master Divenchy, where Buckethead

@@ -11,3 +11,5 @@ The way in on foot is through Greater Omni Forest. Fixers can take exit 7-L of t
 
 The [Smuggler's Den](/guides/locations/smugglers-den) is in the south, at 1740 x 880, and mantises
 often stand outside it.
+
+![Map of Southern Fouls Hills](images/southern-fouls-hills/zone_map.jpg)

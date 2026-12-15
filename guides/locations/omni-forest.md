@@ -18,6 +18,8 @@ Omni-Tek guards.
 Greater Omni Forest comes next on the way to
 [Southern Fouls Hills](/guides/locations/southern-fouls-hills).
 
+![Map of Omni Forest](images/omni-forest/zone_map.jpg)
+
 ## Named encounters
 
 | Encounter | Where | Notes |

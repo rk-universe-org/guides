@@ -16,6 +16,8 @@ Tower sends you straight here. It isn't the Clans' main city: that is
 Most players move on to Old Athen. West Athen has few ways to travel onwards, and its
 streets are a bit of a maze.
 
+![Map of West Athen and Old Athen](images/old-athen/zone_map.jpg)
+
 ## Getting around
 
 - **Condemned Subway:** the entrance stands between the city's two clan shops and leads

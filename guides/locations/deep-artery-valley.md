@@ -13,6 +13,8 @@ Players call it DAV. It's a valley of lakes and wooded islands, with the Medusae
 their floating cocoon buildings in the east. Three of Rubi-Ka's unique bosses live here, each
 spawned by killing a placeholder, and the land control areas run from level 100 to 300.
 
+![Map of Deep Artery Valley](images/deep-artery-valley/zone_map.jpg)
+
 ## Getting there
 
 There's no Grid exit or whompah in the valley, only Fixer Grid exits (9-L, 9-M and 9-R). Everyone

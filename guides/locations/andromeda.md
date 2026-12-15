@@ -15,3 +15,5 @@ It borders 4 Holes in the north, Stret East Bank in the northwest, Milky Way in 
 in the southwest. The ICC has its headquarters here.
 
 [Dynabosses](/guides/gameplay/dyna-camps) here run from level 40 to 105.
+
+![Map of Andromeda](images/andromeda/zone_map.jpg)

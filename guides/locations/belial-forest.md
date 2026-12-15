@@ -17,3 +17,5 @@ This forest is for high levels, and has no normal Grid exit:
 [Dynabosses](/guides/gameplay/dyna-camps) here run from level 135 to 210.
 
 [Hollow Island](/guides/locations/hollow-island), a raid for levels 150 to 220, is in this forest.
+
+![Map of Belial Forest](images/belial-forest/zone_map.jpg)

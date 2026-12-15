@@ -13,6 +13,8 @@ card can take the Teleport Tower straight here. It is the second city of the neu
 [Newland City](/guides/locations/newland-city) is the main one, and the place where every
 faction meets and hangs out, leaving the faction war outside.
 
+![Map of Borealis](images/borealis/zone_map.jpg)
+
 ## Getting around
 
 - **Condemned Subway:** an entrance in the city leads into the

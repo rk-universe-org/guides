@@ -14,6 +14,8 @@ built as a mirror of [Rome Blue](/guides/locations/rome-blue), so most shops and
 you know from one stand in the same place in the other. The Grid and the other whom-pahs
 are in [Rome Red](/guides/locations/rome-red).
 
+![Map of Rome, with Rome Green in the west](images/rome/zone_map.jpg)
+
 ## Getting around
 
 - **Jobe:** Omni's whom-pah to the Jobe Platform stands at 415 x 315; see

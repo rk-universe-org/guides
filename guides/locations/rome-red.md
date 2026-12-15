@@ -13,6 +13,8 @@ Rome Red is the middle district of [Rome](/guides/locations/rome), between Rome 
 Rome Green. Most of the city's open spaces and parks are here, and so is the way out of the
 city by Grid or whom-pah.
 
+![Map of Rome, with Rome Red in the middle](images/rome/zone_map.jpg)
+
 ## Getting around
 
 - **Grid:** the terminal stands at 250 x 320 and needs Computer Literacy 90, the level

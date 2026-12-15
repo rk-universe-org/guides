@@ -23,3 +23,5 @@ related: [dyna-camps, temple-of-three-winds, fair-trade]
   [Rhino Cockpit Oasis](/guides/locations/rhino-cockpit-oasis), with minibulls and Rhinomen.
 
 [Dynabosses](/guides/gameplay/dyna-camps) here run from level 15 to 65, and no zone has more camps.
+
+![Map of Newland Desert, with Newland in the southwest corner](images/newland/zone_map.jpg)

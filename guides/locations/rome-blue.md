@@ -14,6 +14,8 @@ Rome Blue is where Omni characters start after leaving
 Tower sends you straight here. It is one district of [Rome](/guides/locations/rome),
 Omni-Tek's main city by far.
 
+![Map of Rome, with Rome Blue in the east](images/rome/zone_map.jpg)
+
 ## Getting around
 
 - **Condemned Subway:** the entrance stands just outside the eastern gate and leads into

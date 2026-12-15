@@ -17,6 +17,8 @@ related: [dyna-camps, jacks-rings]
 
 [Dynabosses](/guides/gameplay/dyna-camps) here run from level 20 to 130.
 
+![Map of Varmint Woods](images/varmint-woods/zone_map.jpg)
+
 ## Named encounters
 
 | Encounter | Level | Where | Notes |
