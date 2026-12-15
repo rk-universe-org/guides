@@ -37,8 +37,8 @@ What the markers mean:
 
 ## Dungeons
 
-Every dungeon except the two temples ends with [Rancid](/guides/encounters/rancid) in the boss
-room.
+Every dungeon except the two temples and Alappaa ends with
+[Rancid](/guides/encounters/rancid) in the boss room.
 
 - **Temples:** the [Unredeemed Temple](/guides/locations/penumbra-unredeemed-temple) by the
   White Citadel and the [Redeemed Temple](/guides/locations/penumbra-redeemed-temple) at
@@ -48,5 +48,7 @@ room.
   (169 to 189).
 - **White Citadel:** the Unredeemed
   [White Citadel dungeon](/guides/locations/white-citadel-dungeon) (186 to 197).
+- **Team:** [Alappaa](/guides/locations/alappaa) near Blue Mist, a quest dungeon for levels 160
+  to 220 with bosses of its own.
 - **Main Vein:** the [southern dungeon](/guides/locations/main-vein-south-dungeon) and the
   [northern dungeon](/guides/locations/main-vein-north-dungeon) (both 178 to 199).
