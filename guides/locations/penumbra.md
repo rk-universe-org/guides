@@ -9,7 +9,7 @@ era: [shadowlands]
 # Penumbra
 
 Penumbra is the Shadowlands zone after Adonis. The Redeemed keep the Garden of Cama and
-Cama's Sanctuary, the Unredeemed the Garden of Vanja and Vanja's Sanctuary.
+Cama's Sanctuary, the Unredeemed the Garden of Vanya and Vanya's Sanctuary.
 
 Every garden and sanctuary has a nano shop. It only sells to characters who hold that
 garden's or sanctuary's key: an insignia gets you through the door, but not to the
@@ -42,7 +42,7 @@ Every dungeon except the two temples and Alappaa ends with
 
 - **Temples:** the [Unredeemed Temple](/guides/locations/penumbra-unredeemed-temple) by the
   White Citadel and the [Redeemed Temple](/guides/locations/penumbra-redeemed-temple) at
-  Yutto's Wastelands, each with a spirit room and catacombs (levels 220 to 230).
+  Purity, each with a spirit room and catacombs (levels 220 to 230).
 - **Penumbra Valley:** the [northern dungeon](/guides/locations/penumbra-valley-north-dungeon)
   (160 to 178) and the [southern dungeon](/guides/locations/penumbra-valley-south-dungeon)
   (169 to 189).

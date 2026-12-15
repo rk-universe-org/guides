@@ -13,7 +13,7 @@ sells: [226430, 230385, 236509, 224122, 231021, 222707, 223316, 233096, 223332, 
 
 The nano shop is at the edge of the garden by a group of buildings, straight ahead from
 where you arrive. It only sells to characters holding the Garden of Cama key; an insignia
-lets you in but not buy. The Garden of Vanja sells the same crystals.
+lets you in but not buy. The Garden of Vanya sells the same crystals.
 
 ## Crystals for sale
 

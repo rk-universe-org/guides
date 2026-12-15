@@ -1,18 +1,18 @@
 ---
 type: location
 category: shop
-description: The nano crystals for sale in the Garden of Vanja, Penumbra.
-parent: garden-of-vanja
+description: The nano crystals for sale in the Garden of Vanya, Penumbra.
+parent: garden-of-vanya
 era: [shadowlands]
 faction: Omni
-playfields: [Garden of Vanja]
+playfields: [Garden of Vanya]
 sells: [226430, 230385, 236509, 224122, 231021, 222707, 223316, 233096, 223332, 227673, 223138, 224411, 234076, 223744, 218079, 233850, 227110, 227150, 233848, 218123, 220348, 218131, 218125, 259347, 223214, 233050, 223250]
 ---
 
-# Garden of Vanja nano shop
+# Garden of Vanya nano shop
 
 The nano shop is on the east edge of the garden. It only sells to characters holding the
-Garden of Vanja key; an insignia lets you in but not buy. The Garden of Cama sells the
+Garden of Vanya key; an insignia lets you in but not buy. The Garden of Cama sells the
 same crystals.
 
 ## Crystals for sale

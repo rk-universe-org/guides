@@ -1,17 +1,17 @@
 ---
 type: location
 category: shop
-description: The nano crystals for sale in Vanja's Sanctuary, Penumbra.
-parent: vanjas-sanctuary
+description: The nano crystals for sale in Vanya's Sanctuary, Penumbra.
+parent: vanyas-sanctuary
 era: [shadowlands]
 faction: Omni
-playfields: [Vanja's Sanctuary]
+playfields: [Vanya's Sanctuary]
 sells: [226416, 224138, 230387, 223264, 226274, 223318, 223130, 227393, 224413, 234078, 210505, 225895, 218133, 253381, 259347, 218135, 210394, 210368, 229099, 223194, 233052, 233019, 226712, 223232, 235284, 235282]
 ---
 
-# Vanja's Sanctuary nano shop
+# Vanya's Sanctuary nano shop
 
-The nano shop only sells to characters holding the key to Vanja's Sanctuary; an insignia
+The nano shop only sells to characters holding the key to Vanya's Sanctuary; an insignia
 lets you in but not buy. Cama's Sanctuary sells the same crystals.
 
 ## Crystals for sale

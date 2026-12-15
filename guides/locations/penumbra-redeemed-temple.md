@@ -1,7 +1,7 @@
 ---
 type: location
 category: dungeon
-description: The Redeemed temple at Yutto's Wastelands in Penumbra, with a spirit room and the catacombs below.
+description: The Redeemed temple at Purity in Penumbra, with a spirit room and the catacombs below.
 parent: penumbra
 era: [shadowlands]
 level: 160-230
@@ -9,7 +9,7 @@ level: 160-230
 
 # Penumbra Redeemed Temple
 
-The Redeemed temple stands at 922 x 2054, at Yutto's Wastelands in
+The Redeemed temple stands at 922 x 2054, beside the Purity statue in
 [Penumbra](/guides/locations/penumbra). Kuir-Mare, El-Karat and Cur-Baat of level 160 to 170
 fill it. Below it are a spirit room and the catacombs.
 

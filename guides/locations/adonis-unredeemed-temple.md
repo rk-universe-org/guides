@@ -42,7 +42,7 @@ Cascading and Slinking Spirits of level 135 drop spirit siphons, small pieces of
 
 The catacombs are level 200 to 209: Archaic Guardians, Commanders and War Machines, Jikininki,
 and Chthonian Guardians and Ravagers. Their bosses, all level 210, are Shi-Ryo, Iki-Ryo, Blood
-of Styx, Amatsu, Emissary of Yolm, Ekibiogami and Hisa-Me. The catacombs drop
+of Styx, Amatsu, Emissary of Yomi, Ekibiogami and Hisa-Me. The catacombs drop
 {{item:231389}}, {{item:231394}}, {{item:231391}}, {{item:225997}}, jewels, gems and monster
 parts, and the bosses can also drop the {{item:238914}}.
 

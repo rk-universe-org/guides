@@ -12,7 +12,7 @@ sells: [226416, 224138, 230387, 223264, 226274, 223318, 223130, 227393, 224413, 
 # Cama's Sanctuary nano shop
 
 The nano shop only sells to characters holding the key to Cama's Sanctuary; an insignia
-lets you in but not buy. Vanja's Sanctuary sells the same crystals.
+lets you in but not buy. Vanya's Sanctuary sells the same crystals.
 
 ## Crystals for sale
 
