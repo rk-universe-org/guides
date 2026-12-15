@@ -14,9 +14,12 @@ Players call it CAV. A river loops through the north of the valley, and the wall
 and stairs onto the large trees here. If you fly a Yalmaha on autorun, watch out for the Lookout
 Tree.
 
+![Map of Central Artery Valley](images/central-artery-valley/cav_map.jpg)
+
 ## Getting there
 
-You can walk in from three sides:
+Fixers can use the Fixer Grid exits 8-L in the west, 8-M north of Enigma Forest and 8-R in the
+east. Everyone else walks in from three sides:
 
 - **From Southern Artery Valley** in the south.
 - **From Upper Stret East Bank** in the west.
@@ -35,6 +38,7 @@ leave by the northwest corner into Upper Stret East Bank and take the narrow pas
   creatures around it are level 140 to 180, so mine it from a Yalmaha.
 - **Rock Shrine:** on the west side of Enigma Forest.
 - **Radar Station:** in the far northwest.
+- **Mines and a village:** in the northeast, beyond the river.
 
 ## People
 

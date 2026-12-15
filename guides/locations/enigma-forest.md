@@ -22,7 +22,10 @@ easy to get lost in, so keep your map open.
   the trees.
 - **Enigma Garden:** split into the Inner, Outer and Lower Garden.
 - **Enigma River:** the stream that runs through the forest.
-- **Enigma Forest Outpost:** marked on the map on the west side of the forest.
+- **Enigma Forest Outpost:** a Clan guarded location inside the forest, west of the round lake.
+  Older maps don't show it.
+
+![Map of Central Artery Valley, with Enigma Forest in the middle](images/central-artery-valley/cav_map.jpg)
 
 ## Creatures
 
