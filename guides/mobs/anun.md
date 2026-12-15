@@ -16,4 +16,6 @@ most creatures of their level.
 
 - **[Golem Island](/guides/locations/golem-island)** in
   [Deep Artery Valley](/guides/locations/deep-artery-valley): high level, with golems and drills.
+- **[Central Artery Valley](/guides/locations/central-artery-valley):** two
+  [dynaboss](/guides/dynabosses/anun-dynabosses) camps, in the west and the far northeast.
 - **[Wailing Wastes](/guides/locations/wailing-wastes):** many in the north.
