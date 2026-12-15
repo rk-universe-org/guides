@@ -31,6 +31,9 @@ Home to Dr. Rosenblatt and his crew, Salina Florenta and Libbie Hynan. Predator 
 and Weavers of Malice live a short way off to the left, towards Nascence Frontier proper.
 Two mini-bosses, [The Lady](/guides/encounters/the-lady) and
 [The Lord](/guides/encounters/the-lord), also roam here and are far stronger than the rest.
+The two small Old Frontier dungeons open at 887 x 1404
+([eastern](/guides/locations/old-frontier-east-dungeon)) and 834 x 1413
+([western](/guides/locations/old-frontier-west-dungeon)).
 
 ## Elsewhere in the Frontier
 
@@ -50,7 +53,9 @@ Two mini-bosses, [The Lady](/guides/encounters/the-lady) and
   ![The Yuttos village by Mil](images/nascence-frontier/yuttos_in_nascence.jpg)
   ![A Yuttos trader](images/nascence-frontier/yutto_in_nascence.jpg)
 - **Papageno's Paradise** (650 x 1275) has Tempterus, and **Papagena's Paradise**
-  (950 x 1270) has Hai-Tempterus.
+  (950 x 1270) has Hai-Tempterus. Each has a dungeon:
+  [Papageno's Paradise dungeon](/guides/locations/papagenos-paradise-dungeon) and
+  [Papagena's Paradise dungeon](/guides/locations/papagenas-paradise-dungeon).
 - **Frontier Border** has a garden exit for each faction, though not in the same spot.
 
 ## Named encounters

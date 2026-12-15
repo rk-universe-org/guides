@@ -27,12 +27,15 @@ exit is Misty Dreams Border.
 ## The Core
 
 Malah-Anas crowd The Core. Omni characters come here at about level 50 to fight the
-[Hecklers](/guides/mobs/nascence-hecklers), and the entrance to a static dungeon is at 1855 x 898.
+[Hecklers](/guides/mobs/nascence-hecklers), and the entrance to [The Core dungeon](/guides/locations/the-core-dungeon) is at 1855 x 898.
+The [Kolaanas dungeon](/guides/locations/kolaanas-dungeon) is nearby, and the
+[Wetlands dungeon](/guides/locations/wetlands-dungeon) is in The Wetlands to the north.
 
 ## Misty Dreams Border
 
 Two Yuttos live here: The One Who Walks In Circles, who points travellers towards Ergo,
-and Long Stare at Danger (1447 x 686).
+and Long Stare at Danger (1447 x 686). The
+[Misty Dreams dungeon](/guides/locations/misty-dreams-dungeon) opens here too.
 
 ![Long Stare at Danger, with a map of Misty Dreams Border](images/nascence-swamps/longstare.jpg)
 

@@ -25,17 +25,21 @@ only one inside. A Weaver of Decay roams near Brawl.
 Unredeemed fighters such as Craig-Or, Calan-Cur, Sun-Len, Barad-Or and Orad-Or hold this
 part of the Wilds,
 and named Thrak followers stand between 88 and 276 east and 827 and 1023 north. From the
-Garden of Aban, the nearest exits are Nascence Wilds and Two Mountains.
+Garden of Aban, the nearest exits are Nascence Wilds and Two Mountains. The
+[Brawl dungeon](/guides/locations/brawl-dungeon) opens nearby.
 
 ## Two Mountains
 
 Clan characters come here at about level 50 for the
 [Hecklers](/guides/mobs/nascence-hecklers). Croakers of Night gather on
-the way.
+the way. The [Two Mountains dungeon](/guides/locations/two-mountains-dungeon) opens here.
 
 ## Other spots
 
 - **Cripplers of Growth** live towards the Wilds and inside Crippler Cave.
+- **Dungeons:** [The Weaver's Dungeon](/guides/locations/the-weavers-dungeon), the best in
+  Nascence for loot, and the tougher
+  [Nascence Wilds dungeon](/guides/locations/nascence-wilds-dungeon).
 - **The Unredeemed statue** has a three-headed dragon, the [Lord of the Void](/guides/encounters/lord-of-the-void), circling
   nearby. It flies out of reach and is far beyond most characters.
 
