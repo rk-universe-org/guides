@@ -17,23 +17,30 @@ Eastfang.
 
 ![Map of East Elysium with its bosses, Heckler spots, statues and dungeon doors](images/east-elysium/map.png)
 
+## Regions
+
+The zone is large, so players go by the names of its regions: Anunite Reservoir, Cavity's
+Court, Chapel of Chants, Eastfang, Excalibur's End, Fission Fissure, Linger Echo, Port Seven,
+Ripwell, Stormshelter, Temple of the Abandoned, Temple of the Untended, The Brink, The Hanging
+Henge, The Jagged Coast, The Melting Pot, The Outer Isles, Veranda and Whispervale.
+
 ## Bosses
 
 | Boss | Level | Where | Drops |
 | --- | --- | --- | --- |
-| Comatosed Soul | 80 | 703 x 899 | Ectoplasm Tattoos, {{link:246277}}, {{link:246278}}, {{link:246276}}, {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
-| Lost Soul | 80 | 657 x 887 | Ectoplasm Tattoos, {{link:246277}}, {{link:246278}}, {{link:246276}}, {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
-| Waning Soul | 80 | 773 x 961 | Ectoplasm Tattoos, {{link:246277}}, {{link:246278}}, {{link:246276}}, {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
-| Sadistic Soul Dredge | 85 | 700 x 940 | Killer's Armor, Sombreous Tattoos, {{link:246211}} (hate), {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
-| Athlar | 80 | 490 x 1510 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
-| Ossuz | 80 | 502 x 1520 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
-| Tdecin | 85 | 490 x 1510 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
-| Zias | 85 | 490 x 1460 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
-| Chiit | 110 | 753 x 2376, and one that walks around the pyramids at 860 x 2427 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
-| Aniuchach | 115 | 822 x 2450 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
-| Ichiachich | 115 | 850 x 2429 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
-| Inicha | 115 | 893 x 2450, 887 x 2345 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
-| Tuaninnik | 115 | 839 x 2450 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
+| Comatosed Soul | 80 | Linger Echo, 703 x 899 | Ectoplasm Tattoos, {{link:246277}}, {{link:246278}}, {{link:246276}}, {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
+| Lost Soul | 80 | Linger Echo, 657 x 887 | Ectoplasm Tattoos, {{link:246277}}, {{link:246278}}, {{link:246276}}, {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
+| Waning Soul | 80 | Linger Echo, 773 x 961 | Ectoplasm Tattoos, {{link:246277}}, {{link:246278}}, {{link:246276}}, {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
+| Sadistic Soul Dredge | 85 | Linger Echo, 700 x 940 | Killer's Armor, Sombreous Tattoos, {{link:246211}} (hate), {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
+| Athlar | 80 | Fission Fissure, 490 x 1510 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
+| Ossuz | 80 | Fission Fissure, 502 x 1520 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
+| Tdecin | 85 | Fission Fissure, 490 x 1510 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
+| Zias | 85 | Fission Fissure, 490 x 1460 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
+| Chiit | 110 | Eastfang, 753 x 2376, and one that walks around the pyramids at 860 x 2427 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
+| Aniuchach | 115 | Eastfang, 822 x 2450 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
+| Ichiachich | 115 | Eastfang, 850 x 2429 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
+| Inicha | 115 | Eastfang, 893 x 2450, 887 x 2345 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
+| Tuaninnik | 115 | Eastfang, 839 x 2450 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
 
 They move around a little, so look near the spot.
 

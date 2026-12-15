@@ -15,24 +15,30 @@ are level 65 to 84, and the imps around Archbile go up to 110.
 
 ![Map of West Elysium with its bosses, statues and dungeon doors](images/west-elysium/map.png)
 
+## Regions
+
+The zone is large, so players go by the names of its regions: Archbile, Bacilli Basilica,
+Boneyard, Callous, Catnip Crest, Cauldron Palace, Grimwood Glade, Sabre's Cradle, The Black
+Peaks, The Brink, The Fallen Forest, The Sink and The Windblown Gorge.
+
 ## Bosses
 
 | Boss | Level | Where | Drops |
 | --- | --- | --- | --- |
-| Howling Predator | 75 | 646 x 862 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
-| Pained Predator | 75 | 692 x 904 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
-| Wounded Predator | 75 | 740 x 940 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
-| Limping Predator | 75 | 790 x 972 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
-| Athlar | 80 | 920 x 797, 1100 x 758 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
-| Ossuz | 80 | 1100 x 758 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
-| Tdecin | 85 | 922 x 800 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
-| Zias | 85 | 962 x 777 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
-| Asperous Imp | 115 | 553 x 1361 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-| Cacophonous Imp | 115 | 554 x 1418 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-| Disturbing Imp | 115 | 629 x 1373 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-| Screeching Imp | 115 | 704 x 1372 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-| Catervauling Minx | 115 | 576 x 1394 | Sanguisugent armour, Thar's armour, {{link:246289}}, {{link:230417}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-| Howling Minx | 115 | 518 x 1366 | Sanguisugent armour, Thar's armour, {{link:246289}}, {{link:230417}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Howling Predator | 75 | Sabre's Cradle, 646 x 862 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
+| Pained Predator | 75 | Sabre's Cradle, 692 x 904 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
+| Wounded Predator | 75 | Catnip Crest, 740 x 940 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
+| Limping Predator | 75 | Catnip Crest, 790 x 972 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
+| Athlar | 80 | Cauldron Palace, 920 x 797, 1100 x 758 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
+| Ossuz | 80 | Cauldron Palace, 1100 x 758 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
+| Tdecin | 85 | Cauldron Palace, 922 x 800 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
+| Zias | 85 | Cauldron Palace, 962 x 777 | Killer's Armor, Sombreous Tattoos, {{link:246310}}, {{link:246209}} (love), {{link:223445}}, a Grey Glyph, Ungulera patterns |
+| Asperous Imp | 115 | Bacilli Basilica, 553 x 1361 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Cacophonous Imp | 115 | Bacilli Basilica, 554 x 1418 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Disturbing Imp | 115 | Bacilli Basilica, 629 x 1373 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Screeching Imp | 115 | Bacilli Basilica, 704 x 1372 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Catervauling Minx | 115 | Bacilli Basilica, 576 x 1394 | Sanguisugent armour, Thar's armour, {{link:246289}}, {{link:230417}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Howling Minx | 115 | Bacilli Basilica, 518 x 1366 | Sanguisugent armour, Thar's armour, {{link:246289}}, {{link:230417}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
 
 They move around a little, so look near the spot.
 
@@ -61,8 +67,8 @@ They move around a little, so look near the spot.
 
 | Name | Side | Where | Notes |
 | --- | --- | --- | --- |
-| Acolyte Enel Wei | Redeemed | walks between 290 x 1500 and 490 x 1400 | Enel garden quest |
-| Ardent Pi-Shere | Unredeemed | 930 x 1480 | Shere garden quest; drops {{item:225775}}, {{item:225777}} and {{item:225779}} |
+| Acolyte Enel Wei | Redeemed | Archbile, walks between 290 x 1500 and 490 x 1400 | Enel garden quest |
+| Ardent Pi-Shere | Unredeemed | Grimwood Glade, 930 x 1480 | Shere garden quest; drops {{item:225775}}, {{item:225777}} and {{item:225779}} |
 
 ## Getting around
 

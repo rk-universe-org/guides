@@ -16,30 +16,36 @@ the creatures on the east coast go up to 110.
 
 ![Map of South Elysium with its bosses, statues and dungeon doors](images/south-elysium/map.png)
 
+## Regions
+
+The zone is large, so players go by the names of its regions: Barter, Callous, Cape Callous,
+Cold Rock, Enig, Godstrand, Myriad, Myriad Core, Nascence Portal, Silt Lakes, Southmire,
+Spade, The Brink, The Scoop, Time's Tide, Vue Delta and Whitepass.
+
 ## Bosses
 
 | Boss | Level | Where | Drops |
 | --- | --- | --- | --- |
-| Brutish Dryad | 75 | walks between 1222 x 1300 and 1078 x 1031 | {{link:246287}}, Bootlegger's Armor, {{link:227643}}, {{link:223445}}, Circumbendibus and Circumbendibum patterns |
-| Limber Dryad | 75 | walks between 1091 x 1456, 1212 x 1327 and 1255 x 1462 | {{link:246287}}, Bootlegger's Armor, {{link:227643}}, {{link:223445}}, Circumbendibus and Circumbendibum patterns |
-| Comatosed Soul | 80 | 1442 x 960 | Ectoplasm Tattoos, {{link:246277}}, {{link:246278}}, {{link:246276}}, {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
-| Lost Soul | 80 | 1459 x 948 | Ectoplasm Tattoos, {{link:246277}}, {{link:246278}}, {{link:246276}}, {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
-| Waning Soul | 80 | 1435 x 937 | Ectoplasm Tattoos, {{link:246277}}, {{link:246278}}, {{link:246276}}, {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
-| Sadistic Soul Dredge | 85 | walks between 1550 x 951 and 1516 x 1011 | Killer's Armor, Sombreous Tattoos, {{link:246211}} (hate), {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
-| Bending Eremite | 85 | 1819 x 1039 | Smuggler's Armor, {{link:246279}}, {{link:246281}}, {{link:246280}}, {{link:229605}}, Dune Suzerain and Talus Suzerain patterns |
-| Coiling Eremite | 85 | 2003 x 986 | Smuggler's Armor, {{link:246279}}, {{link:246281}}, {{link:246280}}, {{link:229605}}, Dune Suzerain and Talus Suzerain patterns |
-| Swirling Eremite | 85 | 1932 x 1058 | Smuggler's Armor, {{link:246279}}, {{link:246281}}, {{link:246280}}, {{link:229605}}, Dune Suzerain and Talus Suzerain patterns |
-| Mortiig Chieftain | 100 | 860 x 1425 | not known |
-| Crusher | 100 | 860 x 1425 | not known |
-| Squasher | 100 | 860 x 1425 | not known |
-| Aniuchach | 115 | 588 x 656 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
-| Chiit | 115 | 576 x 615 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
-| Ichiachich | 115 | 535 x 655 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
-| Inicha | 115 | 617 x 698 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
-| Suininnik | 115 | 523 x 694 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
-| Tuaninnik | 115 | 525 x 610 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
-| Arachno Frigida | 115 | 1926 x 743 | {{link:243742}}, {{link:230417}}, {{link:136622}}, White patterns |
-| Arachno Gelida | 115 | 1868 x 720 | {{link:243742}}, {{link:230417}}, {{link:136622}}, White patterns |
+| Brutish Dryad | 75 | Southmire, walks between 1222 x 1300 and 1078 x 1031 | {{link:246287}}, Bootlegger's Armor, {{link:227643}}, {{link:223445}}, Circumbendibus and Circumbendibum patterns |
+| Limber Dryad | 75 | Southmire, walks between 1091 x 1456, 1212 x 1327 and 1255 x 1462 | {{link:246287}}, Bootlegger's Armor, {{link:227643}}, {{link:223445}}, Circumbendibus and Circumbendibum patterns |
+| Comatosed Soul | 80 | Myriad Core, 1442 x 960 | Ectoplasm Tattoos, {{link:246277}}, {{link:246278}}, {{link:246276}}, {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
+| Lost Soul | 80 | Myriad Core, 1459 x 948 | Ectoplasm Tattoos, {{link:246277}}, {{link:246278}}, {{link:246276}}, {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
+| Waning Soul | 80 | Myriad Core, 1435 x 937 | Ectoplasm Tattoos, {{link:246277}}, {{link:246278}}, {{link:246276}}, {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
+| Sadistic Soul Dredge | 85 | Myriad, walks between 1550 x 951 and 1516 x 1011 | Killer's Armor, Sombreous Tattoos, {{link:246211}} (hate), {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
+| Bending Eremite | 85 | Silt Lakes, 1819 x 1039 | Smuggler's Armor, {{link:246279}}, {{link:246281}}, {{link:246280}}, {{link:229605}}, Dune Suzerain and Talus Suzerain patterns |
+| Coiling Eremite | 85 | Silt Lakes, 2003 x 986 | Smuggler's Armor, {{link:246279}}, {{link:246281}}, {{link:246280}}, {{link:229605}}, Dune Suzerain and Talus Suzerain patterns |
+| Swirling Eremite | 85 | Silt Lakes, 1932 x 1058 | Smuggler's Armor, {{link:246279}}, {{link:246281}}, {{link:246280}}, {{link:229605}}, Dune Suzerain and Talus Suzerain patterns |
+| Mortiig Chieftain | 100 | Southmire, 860 x 1425 | not known |
+| Crusher | 100 | Southmire, 860 x 1425 | not known |
+| Squasher | 100 | Southmire, 860 x 1425 | not known |
+| Aniuchach | 115 | Cape Callous, 588 x 656 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
+| Chiit | 115 | Cape Callous, 576 x 615 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
+| Ichiachich | 115 | Cape Callous, 535 x 655 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
+| Inicha | 115 | Cape Callous, 617 x 698 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
+| Suininnik | 115 | Cape Callous, 523 x 694 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
+| Tuaninnik | 115 | Cape Callous, 525 x 610 | Saboteur's Armor, {{link:226838}}, {{link:246389}}, {{link:246387}}, {{link:246404}}, Mortiig weapons, a Grey Glyph, Enrapt One and Numb One patterns |
+| Arachno Frigida | 115 | Whitepass, 1926 x 743 | {{link:243742}}, {{link:230417}}, {{link:136622}}, White patterns |
+| Arachno Gelida | 115 | Whitepass, 1868 x 720 | {{link:243742}}, {{link:230417}}, {{link:136622}}, White patterns |
 
 They move around a little, so look near the spot.
 

@@ -35,12 +35,13 @@ What the markers mean:
   ones marked "landingspot" are where you arrive when you jump off that garden or sanctuary.
 - **White lines:** area borders.
 
-## Areas
+## Zones
 
-Each area's page has a table of its bosses with their level, coordinates and loot, and its
-statues, portals and dungeons.
+Elysium is split into zones, and each zone into regions, which the garden statues are named
+after. Each zone's page lists its regions, its bosses with their level, coordinates and loot,
+and its statues, portals and dungeons.
 
-| Area | Level | Bosses |
+| Zone | Level | Bosses |
 | --- | --- | --- |
 | [South Elysium](/guides/locations/south-elysium) | 50-115 | dryads, lost souls, eremites, Mortiigs, spiders |
 | [Central Elysium](/guides/locations/central-elysium) | 62-105 | predators, Splintered Girders, dryads, Waning Soul |

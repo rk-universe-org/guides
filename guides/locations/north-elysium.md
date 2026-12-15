@@ -17,20 +17,27 @@ level 200.
 
 ![Map of North Elysium with its bosses, statues and dungeon doors](images/north-elysium/map.png)
 
+## Regions
+
+The zone is large, so players go by the names of its regions: Beach Heart, Cave of Trials,
+Domeview, Eastwing, Invertigo, Monopolis, Monopolis Core, Nero, Northmire, Port Five, Remnans,
+Shattered Heartlands, Shell Beach, The Black Peaks, The Brink, The Chaos Engine, The Divide,
+The Searing Spirit, Tinker Tower, Triton Retreat and Westwing.
+
 ## Bosses
 
 | Boss | Level | Where | Drops |
 | --- | --- | --- | --- |
-| Bending Eremite | 85 | 466 x 702 | Smuggler's Armor, {{link:246279}}, {{link:246281}}, {{link:246280}}, {{link:229605}}, Dune Suzerain and Talus Suzerain patterns |
-| Coiling Eremite | 85 | 302 x 1259 | Smuggler's Armor, {{link:246279}}, {{link:246281}}, {{link:246280}}, {{link:229605}}, Dune Suzerain and Talus Suzerain patterns |
-| Swirling Eremite | 85 | 734 x 1490 | Smuggler's Armor, {{link:246279}}, {{link:246281}}, {{link:246280}}, {{link:229605}}, Dune Suzerain and Talus Suzerain patterns |
-| Arachno Frigida | 115 | 1750 x 935 | {{link:243742}}, {{link:230417}}, {{link:136622}}, White patterns |
-| Asperous Imp | 115 | 1148 x 1537 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-| Cacophonous Imp | 115 | 1165 x 1566, 1169 x 1565 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-| Disturbing Imp | 115 | 1110 x 1533, 1132 x 1535 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-| Screeching Imp | 115 | 1112 x 1452, 1106 x 1483 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-| Catervauling Minx | 115 | 1106 x 1427 | Sanguisugent armour, Thar's armour, {{link:246289}}, {{link:230417}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-| Howling Minx | 115 | 1144 x 1549 | Sanguisugent armour, Thar's armour, {{link:246289}}, {{link:230417}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Bending Eremite | 85 | Shell Beach, 466 x 702 | Smuggler's Armor, {{link:246279}}, {{link:246281}}, {{link:246280}}, {{link:229605}}, Dune Suzerain and Talus Suzerain patterns |
+| Coiling Eremite | 85 | Shell Beach, 302 x 1259 | Smuggler's Armor, {{link:246279}}, {{link:246281}}, {{link:246280}}, {{link:229605}}, Dune Suzerain and Talus Suzerain patterns |
+| Swirling Eremite | 85 | Shell Beach, 734 x 1490 | Smuggler's Armor, {{link:246279}}, {{link:246281}}, {{link:246280}}, {{link:229605}}, Dune Suzerain and Talus Suzerain patterns |
+| Arachno Frigida | 115 | The Divide, 1750 x 935 | {{link:243742}}, {{link:230417}}, {{link:136622}}, White patterns |
+| Asperous Imp | 115 | Invertigo, 1148 x 1537 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Cacophonous Imp | 115 | Invertigo, 1165 x 1566, 1169 x 1565 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Disturbing Imp | 115 | Invertigo, 1110 x 1533, 1132 x 1535 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Screeching Imp | 115 | Invertigo, 1112 x 1452, 1106 x 1483 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Catervauling Minx | 115 | Invertigo, 1106 x 1427 | Sanguisugent armour, Thar's armour, {{link:246289}}, {{link:230417}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
+| Howling Minx | 115 | Invertigo, 1144 x 1549 | Sanguisugent armour, Thar's armour, {{link:246289}}, {{link:230417}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
 
 They move around a little, so look near the spot. The imps and minxes line the path up to
 Ergo.

@@ -16,18 +16,25 @@ Grove and the Cripplers of Growth at The Silver Teeth are level 105.
 
 ![Map of Central Elysium with its bosses, statues and dungeon doors](images/central-elysium/map.png)
 
+## Regions
+
+The zone is large, so players go by the names of its regions: Acme, Chronos Canyon, Corona,
+Glade of Gold, Glitterglade, Gnarly Glade, Lake Elysium, Shattered Heartlands, Spiderdust
+Grove, The Black Peaks, The Shunpike, The Silver Teeth, Time's Tide, Utopian Enclave,
+Utopolis, Wall of the Enthroned and Whispervale.
+
 ## Bosses
 
 | Boss | Level | Where | Drops |
 | --- | --- | --- | --- |
-| Howling Predator | 75 | 853 x 1924 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
-| Pained Predator | 75 | 852 x 1893 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
-| Wounded Predator | 75 | 941 x 1799 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
-| Limping Predator | 75 | 956 x 1763 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
-| Splintered Girder | 75 | 480 x 1695, 460 x 1669, 480 x 1427, 440 x 1369, 655 x 1279, 627 x 1221, and one that walks between 544 x 1750 and 470 x 1631 | {{link:246274}}, Nonpartisan Armor, a Grey Glyph, Scratch and Screech patterns |
-| Brutish Dryad | 75 | 739 x 963, 701 x 914, 510 x 788, 516 x 763 | {{link:246287}}, Bootlegger's Armor, {{link:227643}}, {{link:223445}}, Circumbendibus and Circumbendibum patterns |
-| Limber Dryad | 75 | 790 x 1169, 683 x 1122, 525 x 816, 512 x 795 | {{link:246287}}, Bootlegger's Armor, {{link:227643}}, {{link:223445}}, Circumbendibus and Circumbendibum patterns |
-| Waning Soul | 80 | walks between 912 x 1916, 852 x 1859 and 928 x 1823 | Ectoplasm Tattoos, {{link:246277}}, {{link:246278}}, {{link:246276}}, {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
+| Howling Predator | 75 | Shattered Heartlands, 853 x 1924 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
+| Pained Predator | 75 | Shattered Heartlands, 852 x 1893 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
+| Wounded Predator | 75 | Shattered Heartlands, 941 x 1799 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
+| Limping Predator | 75 | Shattered Heartlands, 956 x 1763 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
+| Splintered Girder | 75 | The Black Peaks, 480 x 1695, 460 x 1669, 480 x 1427 and 440 x 1369, and one that walks between 544 x 1750 and 470 x 1631; Chronos Canyon, 655 x 1279 and 627 x 1221 | {{link:246274}}, Nonpartisan Armor, a Grey Glyph, Scratch and Screech patterns |
+| Brutish Dryad | 75 | Chronos Canyon, 739 x 963 and 701 x 914; The Shunpike, 510 x 788 and 516 x 763 | {{link:246287}}, Bootlegger's Armor, {{link:227643}}, {{link:223445}}, Circumbendibus and Circumbendibum patterns |
+| Limber Dryad | 75 | Chronos Canyon, 790 x 1169 and 683 x 1122; The Shunpike, 525 x 816 and 512 x 795 | {{link:246287}}, Bootlegger's Armor, {{link:227643}}, {{link:223445}}, Circumbendibus and Circumbendibum patterns |
+| Waning Soul | 80 | Shattered Heartlands, walks between 912 x 1916, 852 x 1859 and 928 x 1823 | Ectoplasm Tattoos, {{link:246277}}, {{link:246278}}, {{link:246276}}, {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
 
 They move around a little, so look near the spot.
 
