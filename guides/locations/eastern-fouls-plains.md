@@ -24,7 +24,7 @@ There's no Grid exit and no whom-pah here.
 - **Fixers:** the Fixer Grid has exits 10-M in the west, 10-L in the middle and 10-R in the
   south.
 - **On foot:** [Pleasant Meadows](/guides/locations/pleasant-meadows) lies to the west and
-  Milky Way to the northwest. [Belial Forest](/guides/locations/belial-forest) lies along the
+  [Milky Way](/guides/locations/milky-way) to the northwest. [Belial Forest](/guides/locations/belial-forest) lies along the
   north, but that border can't be crossed.
 
 ## Places

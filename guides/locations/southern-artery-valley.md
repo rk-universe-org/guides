@@ -27,7 +27,7 @@ dynabosses.
   7-L in the east.
 - **On foot:** [Stret East Bank](/guides/locations/stret-east-bank) lies to the west,
   [Central Artery Valley](/guides/locations/central-artery-valley) to the north and
-  [Belial Forest](/guides/locations/belial-forest) to the southeast. The border with Milky Way
+  [Belial Forest](/guides/locations/belial-forest) to the southeast. The border with [Milky Way](/guides/locations/milky-way)
   to the south can't be crossed.
 
 There's no Grid exit.

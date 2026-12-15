@@ -10,7 +10,7 @@ related: [engineer-pistol-upgrade]
 # Crude upgrades
 
 The {{item:274975}} drops from the Escaped Prisoners, the targets of Warden Ystanes' prisoner
-missions in Milky Way. The prisoners also drop the {{item:274977}} and the {{item:274974}}. Each
+missions in [Milky Way](/guides/locations/milky-way). The prisoners also drop the {{item:274977}} and the {{item:274974}}. Each
 upgrade uses up one kit.
 
 ## Upgrades

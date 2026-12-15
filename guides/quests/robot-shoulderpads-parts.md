@@ -47,7 +47,7 @@ in these places:
   that isn't grey to you starts a fight.
 - **The Crash Site**, north-west of [Newland City](/guides/locations/newland-city) around
   Master Divenchy: Buckethead Techno scavengers and 34-II handymen.
-- **Wartorn Valley**, east of [Old Athen](/guides/locations/old-athen): Buckethead Techno
+- **[Wartorn Valley](/guides/locations/wartorn-valley)**, east of [Old Athen](/guides/locations/old-athen): Buckethead Techno
   scavengers and Waste Disposers. Clan territory.
 - **The Mine**, in [Greater Tir County](/guides/locations/greater-tir-county) between Tir
   and the Temple of Three Winds: Buzzsaw Techno scavengers, 34-V Workers and Junkbot

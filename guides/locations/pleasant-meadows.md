@@ -25,7 +25,7 @@ the north, and Omni-Tek has outposts in the northeast and southeast.
   gunship base on the Lush Fields shore, which is close to certain death for low and mid-level
   Clan characters: the only way out is through the base.
 - **Fixers:** the Fixer Grid has exits 5-L and 5-R here.
-- **On foot:** Milky Way lies to the north, [Eastern Fouls Plains](/guides/locations/eastern-fouls-plains) to the east, Lush Fields to
+- **On foot:** [Milky Way](/guides/locations/milky-way) lies to the north, [Eastern Fouls Plains](/guides/locations/eastern-fouls-plains) to the east, Lush Fields to
   the west, [Omni Forest](/guides/locations/omni-forest) to the southwest and
   [Greater Omni Forest](/guides/locations/greater-omni-forest) to the southeast. There's no
   Grid exit, so Clan players on the way to the

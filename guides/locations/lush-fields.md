@@ -24,7 +24,7 @@ hunting grounds for low-level teams in the early days.
 
 - **Grid:** two exits on floor 2, each needing 120 Computer Literacy.
   - **Harry's** in the northeast is neutral and the best choice for Clan players. It's also
-    close to missions in Milky Way and [Eastern Fouls Plains](/guides/locations/eastern-fouls-plains), and the nearest exit when you come
+    close to missions in [Milky Way](/guides/locations/milky-way) and [Eastern Fouls Plains](/guides/locations/eastern-fouls-plains), and the nearest exit when you come
     back from the [Steps of Madness](/guides/locations/steps-of-madness).
   - **Lush Hills Resort** in the south is Omni. A Scourge Class Slayerdroid sometimes patrols it,
     so it isn't safe for Clan players, but it's by far the most southern Grid exit.
@@ -34,7 +34,7 @@ hunting grounds for low-level teams in the early days.
   - The Omni outpost on the southeast shore, around 3388 x 800, has a ferry to Pleasant Meadows.
 - **Fixers:** the Fixer Grid has an exit here, on floor 3.
 - **On foot:** [Clondyke](/guides/locations/clondyke) lies to the west, Pleasant Meadows to the
-  east and Milky Way to the north.
+  east and [Milky Way](/guides/locations/milky-way) to the north.
 
 ## Harry's
 
