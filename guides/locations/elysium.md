@@ -48,7 +48,7 @@ the boss room.
   68), the Unredeemed [Black Peaks (central)](/guides/locations/black-peaks-central-dungeon)
   (77 to 87), [Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon) (77 to
   87) and [Corona](/guides/locations/corona-dungeon) (151 to 167).
-- **West:** the Unredeemed [Black Peaks (west)](/guides/locations/black-peaks-west-dungeon)
+- **[West](/guides/locations/west-elysium):** the Unredeemed [Black Peaks (west)](/guides/locations/black-peaks-west-dungeon)
   (68 to 76), the Redeemed [Sabre's Cradle](/guides/locations/sabres-cradle-dungeon) (68 to
   75) and the [Heckler dungeon](/guides/locations/heckler-dungeon) (74 to 84).
 - **East:** [Cavity Court](/guides/locations/cavity-court-dungeon) (64 to 70), the Redeemed
