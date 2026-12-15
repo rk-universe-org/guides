@@ -41,7 +41,17 @@ Novictum and spirits.
 
 The catacombs are level 220 to 230: Archaic Guardians, Commanders, War Machines and Drones,
 Gallu Champions, and Chthonian Guardians and Ravagers. They drop {{item:231389}},
-{{item:231394}}, {{item:231391}}, {{item:225997}}, jewels, gems and monster parts, and the
-catacomb bosses can also drop the {{item:238914}}.
+{{item:231394}}, {{item:231391}}, {{item:225997}}, jewels, gems and monster parts.
 
-The [Penumbra Redeemed Temple](/guides/locations/penumbra-redeemed-temple) has catacombs too.
+The catacomb bosses are Sursunabu, Ershkigal, Humbada, Emissary of Arallu, Kur, Blood of
+Eridan and Edimmu, level 210 to 230. They can also drop the {{item:238914}}.
+
+The [Penumbra Redeemed Temple](/guides/locations/penumbra-redeemed-temple) leads to the same
+catacombs layout.
+
+## Maps
+
+The catacombs map marks both entrances from the spirit room, the exit and where each boss
+stands.
+
+![Penumbra Unredeemed Temple, catacombs](images/penumbra-unredeemed-temple/catacombs.png)
