@@ -11,3 +11,8 @@ level: 40
 
 Ahwere is a level 40 boss at 673 x 1193 in
 [Nascence Wilds](/guides/locations/nascence-wilds).
+
+## Drops
+
+- Symbiants.
+- Unpolluted Crystals.

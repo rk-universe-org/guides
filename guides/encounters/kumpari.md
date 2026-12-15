@@ -4,7 +4,7 @@ description: A named spinetooth in the Wetland, wanted on one of Seeker Aban Kal
 parent: nascence-swamps
 era: [shadowlands]
 level: 28
-items: [259979]
+items: [259979, 223445]
 related: [datadiscs-aban-kald-nuir]
 ---
 
@@ -15,3 +15,11 @@ Kumpari is a level 28 spinetooth in the Wetland, at 1550 x 1539 in
 [Compact Message Datadiscs for Seeker Aban Kald-Nuir](/guides/quests/datadiscs-aban-kald-nuir)
 sends you after it for its
 {{item:259979}}.
+
+## Drops
+
+- Pernicious Armor pieces, for soldiers.
+- Sombreous Tattoo's pieces, for meta-physicists and shades.
+- {{item:223445}}
+- Symbiants.
+- Pattern pieces for the 'Wala'.

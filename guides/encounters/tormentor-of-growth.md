@@ -12,3 +12,9 @@ level: 28
 
 The Tormentor of Growth is a level 28 crippler boss in the Steppe of Despair, at
 161 x 1783 in [Nascence Wilds](/guides/locations/nascence-wilds).
+
+## Drops
+
+- Exploiter's Armor pieces, for fixers and bureaucrats.
+- Unpolluted Crystals.
+- Pattern pieces for the 'Canceroid Cupid'.

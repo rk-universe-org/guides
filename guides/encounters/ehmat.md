@@ -10,3 +10,8 @@ level: 40
 
 Ehmat is a level 40 boss at 530 x 1492 in
 [Nascence Wilds](/guides/locations/nascence-wilds).
+
+## Drops
+
+- Symbiants.
+- Unpolluted Crystals.

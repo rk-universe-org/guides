@@ -11,3 +11,8 @@ level: 40
 
 Heru-Maat is a level 40 boss at 520 x 1458 in
 [Nascence Wilds](/guides/locations/nascence-wilds).
+
+## Drops
+
+- Symbiants.
+- Unpolluted Crystals.
