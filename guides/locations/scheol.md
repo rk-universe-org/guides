@@ -17,21 +17,25 @@ counter.
 
 ## Map
 
-![Map of Scheol with its bosses, teleporters, statues and villages marked](images/scheol/zone_map.jpg)
+![Map of Scheol with its bosses, dungeon doors, garden statues and area borders marked](images/scheol/map.png)
 
 Scheol Lower is the northern half of the map and Scheol Upper the southern half. What the
 markers mean:
 
-- **Red dot:** a boss.
-- **Blue dot:** a teleporter; blue lines join teleporters that lead to each other.
-  **Yellow dot:** an incarnator.
-- **Dark green dot:** Ergo. **Light green dot:** Ergo's quest.
-- **Magenta dot:** a dungeon. **Magenta square:** Ergo's dungeon.
-- **White dot:** a light source.
-- **Orange dot:** an Ocra statue. **Cyan dot:** a Roch statue.
-- **Orange pentagon:** a Redeemed village. **Cyan pentagon:** an Unredeemed village.
-- **Green squares:** where to jump off to land in [4 Holes](/guides/locations/4-holes) or
-  [Greater Tir County](/guides/locations/greater-tir-county) on Rubi-Ka.
+- **Red diamond or triangle:** a boss, with its level in brackets and its drops below the
+  name. The numbered ones around Necropolis are listed at the top of the map.
+- **Blue square:** a dungeon door. M is the level of the mobs inside and B the level of the
+  boss. MR means Redeemed mobs, MU Unredeemed.
+- **Blue icon:** an Ocra statue. **Orange icon:** a Roch statue. The small garden and
+  sanctuary maps list the statues you can reach from each.
+- **White square:** a landmark, such as Ergo, the portal to Adonis, the temples, the
+  incarnators and the warps between Upper and Lower Scheol.
+- **White triangle:** a teleporter.
+- **Green square:** a place to jump off, named after where you land, such as
+  [4 Holes](/guides/locations/4-holes) or
+  [Greater Tir County](/guides/locations/greater-tir-county) on Rubi-Ka. The ones marked
+  "landingspot" are where you arrive when you jump off that garden.
+- **White lines:** area borders.
 
 ## Dungeons
 
