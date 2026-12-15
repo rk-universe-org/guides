@@ -39,6 +39,9 @@ What the markers mean:
 
 ## Dungeons
 
+- **Temples:** the [Redeemed Temple](/guides/locations/inferno-redeemed-temple) and the
+  [Unredeemed Temple](/guides/locations/inferno-unredeemed-temple), each with catacombs (levels
+  250 to 260).
 - **Team:** [Albtraum](/guides/locations/albtraum), near the Penumbra portal, for levels 200 to
   220.
 
