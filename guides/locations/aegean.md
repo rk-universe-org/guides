@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: Dry, rocky land around Wartorn Valley, with dynabosses from level 20 to 75.
 era: [classic]
 related: [dyna-camps]

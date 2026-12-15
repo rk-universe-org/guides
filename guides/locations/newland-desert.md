@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: The desert around Stolt's Trading Outpost, with the quick way to the Temple of Three Winds and dynabosses from level 15 to 65.
 era: [classic]
 related: [dyna-camps, temple-of-three-winds, fair-trade]

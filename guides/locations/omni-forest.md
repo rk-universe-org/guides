@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: The forest outside Omni Entertainment's east gate, with the Steps of Madness in the north.
 era: [classic]
 ---

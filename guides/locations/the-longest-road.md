@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: The zone with the Foreman's Office in its mining camp, a whompah ride from 2HO.
 era: [classic]
 related: [collar-of-amplification, jacks-rings]

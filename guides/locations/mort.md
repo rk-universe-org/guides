@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: A vast deep desert north of Newland Desert, full of cyborgs, with the Sentinels' town of Sparta and the cyborg-held mining outpost by the acid crater.
 era: [classic]
 related: [cyborg-death-squad-armor]

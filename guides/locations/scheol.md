@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: shadowlands
 description: The third Shadowlands zone, after Elysium.
 era: [shadowlands]
 ---

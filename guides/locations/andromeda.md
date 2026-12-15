@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: Green hills and long lakes, with dynabosses from level 40 to 105.
 era: [classic]
 related: [dyna-camps]

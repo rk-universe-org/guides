@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: The open land around Newland City, between its big lake and Newland Desert.
 era: [classic]
 ---

@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: A stormy coastal zone around the city of Home, with the Crypt of Home in its northwest.
 era: [classic]
 ---

@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: A lava-scarred clan zone in Rubi-Ka's far north-west, home to the city of Camelot and the dragon Tarasque.
 era: [classic]
 related: [camelot, camelot-castle]

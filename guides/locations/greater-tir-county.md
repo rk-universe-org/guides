@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: The zone north of the city of Tir, with the Temple of Three Winds and the Cyborg Barracks.
 era: [classic]
 related: [the-hermit, jacks-rings]

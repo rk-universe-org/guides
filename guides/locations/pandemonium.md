@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: shadowlands
 description: The last Shadowlands zone, after Inferno, where the Beast waits.
 era: [shadowlands]
 ---

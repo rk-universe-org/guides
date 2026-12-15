@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: shadowlands
 description: The fourth Shadowlands zone, after Scheol.
 era: [shadowlands]
 ---

@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: Good hunting for levels 45 to 90 around the clan outpost of Duhndur, with dynabosses in the same range.
 era: [classic]
 related: [dyna-camps, clan-shops]

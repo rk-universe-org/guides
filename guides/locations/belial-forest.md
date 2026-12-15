@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: A high-level forest on Rubi-Ka's eastern edge, with dynabosses from level 135 to 210.
 era: [classic]
 related: [dyna-camps]

@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: Woods and grassland east of the Stret River, home of the Stalkers and the Omni-Tek outpost 2HO.
 era: [classic]
 ---

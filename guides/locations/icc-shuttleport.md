@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: The island where new characters start, with first quests, gear and a way to the mainland.
 era: [classic]
 level: 1-15

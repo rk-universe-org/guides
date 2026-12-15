@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: Cyborg and mantis country east of Mort, with dynabosses from level 105 to 245.
 era: [classic]
 related: [dyna-camps, sabulum, cyborg-hideout, cyborg-death-squad-armor]

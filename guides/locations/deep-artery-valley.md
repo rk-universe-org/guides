@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: A high-level valley of lakes, islands and Medusa territory, with three unique bosses to raid, Ljotur the Lunatic, Special Agent Lamb and The Pest.
 era: [classic]
 level: 100-300

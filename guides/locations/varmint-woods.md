@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: The woods where Jack "The Leg-chopper" and his clones live, with dynabosses from level 20 to 130.
 era: [classic]
 related: [dyna-camps, jacks-rings]

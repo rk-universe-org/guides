@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: The high-level home of the enigmas, with Enigma Forest at its heart and dynabosses from level 120 to 275.
 era: [classic]
 level: 120-275

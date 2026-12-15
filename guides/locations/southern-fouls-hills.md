@@ -1,6 +1,7 @@
 ---
 type: location
 category: outdoor
+world: rubi-ka
 description: The hills past Greater Omni Forest, with the Smuggler's Den in the south.
 era: [classic]
 ---
