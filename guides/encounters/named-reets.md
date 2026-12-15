@@ -20,7 +20,7 @@ foot until one attacks you.
 
 | Icon | Drop | From | Where | Gives |
 | --- | --- | --- | --- | --- |
-| {{icon:151745}} | {{link:151745}} | [Cuty](/guides/encounters/cuty) | Tir County, 1500 x 600 | Pistol, Fling Shot and projectile damage |
+| {{icon:151745}} | {{link:151745}} | [Cuty](/guides/encounters/cuty) | [Tir County](/guides/locations/tir-county), 1500 x 600 | Pistol, Fling Shot and projectile damage |
 | {{icon:152278}} | {{link:152278}} | [George](/guides/encounters/george) | Greater Tir County, 3200 x 2300 | Treatment and First Aid, for Doctors |
 | {{icon:152796}} | {{link:152796}} | [Oscar](/guides/encounters/oscar) | [Greater Omni Forest](/guides/locations/greater-omni-forest), 1100 x 1300 | Bow and Bow Special Attack |
 | {{icon:152411}} | {{link:152411}} | [Polly](/guides/encounters/polly) | Omni Forest, 450 x 1280 | Heavy Weapons |

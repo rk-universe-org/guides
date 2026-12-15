@@ -17,7 +17,7 @@ the line, and have to do them again.
 - **Clan**: Investigator Ace Starr, by the abandoned buildings north of the
   [Foreman's Office](/guides/locations/foremans-office), at 1855 x 1215 in The Longest Road
 - **Omni**: Dr. Hercules Lincoln, near the whompahs of Outpost 10-3, at 1135 x 2375 in
-  Southern Artery Valley
+  [Southern Artery Valley](/guides/locations/southern-artery-valley)
 - **Neutral**: either one, but stay with the one you choose
 
 ![Investigator Ace Starr](images/collar-of-amplification/ace.jpg)

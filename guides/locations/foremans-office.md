@@ -30,7 +30,7 @@ The door is at 1930 x 775 in The Longest Road, in a mining camp ringed by hills.
 into the camp is from the northwest. Several doors there look alike; the right one is
 labelled Foreman's Office.
 
-- **Omni and neutral**: take the whompah from Outpost 10-3 or [4 Holes](/guides/locations/4-holes) to
+- **Omni and neutral**: take the whompah from [Outpost 10-3](/guides/locations/southern-artery-valley) or [4 Holes](/guides/locations/4-holes) to
   [2HO](/guides/locations/2ho), and the next one from 2HO to The Longest Road, whose whompah
   stands close to the camp.
 - **Clan**: take the Grid to 2HO and run to the same whompah, past Omni-Tek guards who shoot

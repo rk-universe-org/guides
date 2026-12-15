@@ -101,7 +101,7 @@ The {{item:164515}} needs title level 7 and Pistol 1001 to wield.
 
 | Icon | Item | Where to get it |
 | --- | --- | --- |
-| {{icon:164563}} | {{link:164563}} | Medusas, in missions or at their camps in Eastern Fouls Plains and Deep Artery Valley. |
+| {{icon:164563}} | {{link:164563}} | Medusas, in missions or at their camps in [Eastern Fouls Plains](/guides/locations/eastern-fouls-plains) and [Deep Artery Valley](/guides/locations/deep-artery-valley). |
 | {{icon:87810}} | {{link:87810}} | The superior [Devices terminal](/guides/locations/devices-terminal). |
 | {{icon:164557}} | {{link:164557}} | Two of them, from the [General Tools and Bases terminal](/guides/locations/general-tools-and-bases-terminal), at quality level 70 or higher. |
 

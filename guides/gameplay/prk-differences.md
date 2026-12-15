@@ -135,7 +135,7 @@ you can run one chain at a time. Find an item's id in the [item database](/items
 - Battle Stations for levels 20 to 49. The sign-up terminals are in Borealis, Newland
   City, Newland and Andromeda. A battle there won't mark you for PvP, and a death there
   loses you no experience. Battles give no Victory Points yet.
-- Dark Ruins, the Biodome and the Crypt of Home.
+- Dark Ruins, the [Biodome](/guides/locations/biodome) and the Crypt of Home.
 - The Rubi-Ka placeholder bosses and the Mercs camp.
 
 - Notum Wars {prk-unsupported}

@@ -12,7 +12,7 @@ related: [named-leets]
 ![Ownz](images/ownz/ownz.jpg)
 
 Ownz is the easiest named leet to recognise: he's white, with red eyes. Look for him in Crownhead
-Forest in Tir County, around 2200 x 700, a little way outside the west and south gates of Tir.
+Forest in [Tir County](/guides/locations/tir-county), around 2200 x 700, a little way outside the west and south gates of Tir.
 The [named leets](/guides/encounters/named-leets) page has tips for finding one.
 
 ## Drop

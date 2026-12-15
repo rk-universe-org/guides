@@ -32,9 +32,9 @@ them.
 
 | Icon | Drop | From | Where | Gives |
 | --- | --- | --- | --- | --- |
-| {{icon:152413}} | {{link:152413}} | [Ding](/guides/encounters/ding) | Tir County, 3300 x 600 | Psychology and Tutoring |
+| {{icon:152413}} | {{link:152413}} | [Ding](/guides/encounters/ding) | [Tir County](/guides/locations/tir-county), 3300 x 600 | Psychology and Tutoring |
 | {{icon:152793}} | {{link:152793}} | [Joo](/guides/encounters/joo) | Omni Forest, 500 x 2700 | Biological Metamorphosis |
-| {{icon:152415}} | {{link:152415}} | [Morty](/guides/encounters/morty) | Tir County, 300 x 1200 | fire reflection |
-| {{icon:151743}} | {{link:151743}} | [Ownz](/guides/encounters/ownz) | Tir County, 2200 x 700 | Body Development |
+| {{icon:152415}} | {{link:152415}} | [Morty](/guides/encounters/morty) | [Tir County](/guides/locations/tir-county), 300 x 1200 | fire reflection |
+| {{icon:151743}} | {{link:151743}} | [Ownz](/guides/encounters/ownz) | [Tir County](/guides/locations/tir-county), 2200 x 700 | Body Development |
 | {{icon:152795}} | {{link:152795}} | [Powa](/guides/encounters/powa) | Greater Tir County, 1200 x 2300 | Body Development |
 | {{icon:152794}} | {{link:152794}} | [Stumpy](/guides/encounters/stumpy) | [Greater Omni Forest](/guides/locations/greater-omni-forest), 2200 x 1300 | Brawl |

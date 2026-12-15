@@ -18,13 +18,14 @@ the north, and Omni-Tek has outposts in the northeast and southeast.
 ## Getting there
 
 - **Whom-pahs:** 20K is on the Omni-Tek network, with routes including
-  [Omni-1 Entertainment](/guides/locations/omni-1-entertainment) and Outpost 10-3.
+  [Omni-1 Entertainment](/guides/locations/omni-1-entertainment) and
+  [Outpost 10-3](/guides/locations/southern-artery-valley).
 - **Ferries:** the west bank has two ferry terminals. One goes to Harry's in
   [Lush Fields](/guides/locations/lush-fields). The other goes to the Omni-Tek Juggernaut and
   gunship base on the Lush Fields shore, which is close to certain death for low and mid-level
   Clan characters: the only way out is through the base.
 - **Fixers:** the Fixer Grid has exits 5-L and 5-R here.
-- **On foot:** Milky Way lies to the north, Eastern Fouls Plains to the east, Lush Fields to
+- **On foot:** Milky Way lies to the north, [Eastern Fouls Plains](/guides/locations/eastern-fouls-plains) to the east, Lush Fields to
   the west, [Omni Forest](/guides/locations/omni-forest) to the southwest and
   [Greater Omni Forest](/guides/locations/greater-omni-forest) to the southeast. There's no
   Grid exit, so Clan players on the way to the

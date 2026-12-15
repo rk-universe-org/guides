@@ -11,7 +11,7 @@ related: [named-leets]
 
 ![Ding](images/ding/ding.jpg)
 
-Ding roams the Inquisitive Wasp area of Tir County. Start looking around 3300 x 600, and as far
+Ding roams the Inquisitive Wasp area of [Tir County](/guides/locations/tir-county). Start looking around 3300 x 600, and as far
 northwest as 2900 x 1100. The [named leets](/guides/encounters/named-leets) page has tips for
 finding one.
 

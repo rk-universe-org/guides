@@ -22,7 +22,7 @@ Tree.
 Fixers can use the Fixer Grid exits 8-L in the west, 8-M north of Enigma Forest and 8-R in the
 east. Everyone else walks in from three sides:
 
-- **From Southern Artery Valley** in the south.
+- **From [Southern Artery Valley](/guides/locations/southern-artery-valley)** in the south.
 - **From [Upper Stret East Bank](/guides/locations/upper-stret-east-bank)** in the west.
 - **From [Deep Artery Valley](/guides/locations/deep-artery-valley)** in the east.
 

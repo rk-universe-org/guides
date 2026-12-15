@@ -10,7 +10,7 @@ related: [clondyke, pleasant-meadows, omni-1-trade, robot-shoulderpads]
 # Lush Fields
 
 Lush Fields is a big, open zone of rolling grassland, with forest in the south and lakes in the
-north. It borders the Omni-Tek cities across the Stret River, and Mutant Domain sits inside it,
+north. It borders the Omni-Tek cities across the Stret River, and [Mutant Domain](/guides/locations/mutant-domain) sits inside it,
 in the east. The whole zone has 75% suppression gas and isn't a PvP zone, and with Grid exits
 for both sides it's something of a meeting ground between the factions.
 
@@ -24,7 +24,7 @@ hunting grounds for low-level teams in the early days.
 
 - **Grid:** two exits on floor 2, each needing 120 Computer Literacy.
   - **Harry's** in the northeast is neutral and the best choice for Clan players. It's also
-    close to missions in Milky Way and Eastern Fouls Plains, and the nearest exit when you come
+    close to missions in Milky Way and [Eastern Fouls Plains](/guides/locations/eastern-fouls-plains), and the nearest exit when you come
     back from the [Steps of Madness](/guides/locations/steps-of-madness).
   - **Lush Hills Resort** in the south is Omni. A Scourge Class Slayerdroid sometimes patrols it,
     so it isn't safe for Clan players, but it's by far the most southern Grid exit.
@@ -63,5 +63,5 @@ Harry's is a neutral trading outpost on the river in the northeast, under Omni-T
 
 | Encounter | Where | Notes | Drops |
 | --- | --- | --- | --- |
-| Omni-Pol Command Juggernaut | the road east of Lush Hills Resort, between 3100 x 800 and 2328 x 808 | two of them patrol from the southeast outpost west to near the corner of Mutant Domain | {{item:207249}} |
+| Omni-Pol Command Juggernaut | the road east of Lush Hills Resort, between 3100 x 800 and 2328 x 808 | two of them patrol from the southeast outpost west to near the corner of [Mutant Domain](/guides/locations/mutant-domain) | {{item:207249}} |
 | Metalomania | Harry's, 2949 x 3032 | level 130 robot, one of the Trash King's lackeys in the [robot shoulderpads](/guides/questlines/robot-shoulderpads) | {{item:158231}} |

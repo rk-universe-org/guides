@@ -17,7 +17,7 @@ apartments and shops. Its centre holds a PvP arena with no suppression gas.
 ## Getting around
 
 - **Grid:** there are Grid terminals at the eastern and southern ends of the district.
-- **Whom-pahs:** on the Omni-Tek network, to [Rome](/guides/locations/rome), Mutant Domain,
+- **Whom-pahs:** on the Omni-Tek network, to [Rome](/guides/locations/rome), [Mutant Domain](/guides/locations/mutant-domain),
   [Omni-1 Trade](/guides/locations/omni-1-trade) and 20K.
 - **On foot:** the east gate opens onto [Omni Forest](/guides/locations/omni-forest).
 

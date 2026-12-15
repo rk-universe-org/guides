@@ -38,7 +38,7 @@ For one egg:
 | {{icon:150930}} | {{link:150930}} | 4 | any | [Mechanical and Electrical Engineering Components](/guides/locations/mechanical-and-electrical-engineering-components-terminal) terminal |
 | {{icon:150919}} | {{link:150919}} | 1 | 95 or more | [General Components](/guides/locations/general-components-terminal) terminal |
 
-Look for Medusas in the northwest of Eastern Fouls Plains and the east of Deep Artery Valley. Gold
+Look for Medusas in the northwest of [Eastern Fouls Plains](/guides/locations/eastern-fouls-plains) and the east of Deep Artery Valley. Gold
 ingots from the Shadowlands don't work: the name has to be Small Gold Ingot.
 
 You also need three tools, which aren't used up. The

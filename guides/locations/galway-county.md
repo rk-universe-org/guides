@@ -19,7 +19,7 @@ Castle in the east. There are no dynaboss camps.
 
 - **Whom-pahs:** Galway Castle has Omni whom-pahs to
   [Omni-1 Trade](/guides/locations/omni-1-trade), [Rome Red](/guides/locations/rome-red) and
-  Outpost 10-3.
+  [Outpost 10-3](/guides/locations/southern-artery-valley).
 - **Grid:** the Galway exit stands by the Omni guard post in the middle of the zone. It needs
   100 Computer Literacy and is on floor 2.
 - **Fixers:** the Fixer Grid has an exit here, on floor 4.

@@ -24,7 +24,8 @@ Rubi-Ka, expect the same unless you know better.
 ## Getting around
 
 - **Whom-pahs:** the Omni-Tek whom-pahs stand in the middle of the base and go to The
-  Longest Road, for the Foreman's Office, to [4 Holes](/guides/locations/4-holes) and to Outpost 10-3.
+  Longest Road, for the Foreman's Office, to [4 Holes](/guides/locations/4-holes) and to
+  [Outpost 10-3](/guides/locations/southern-artery-valley).
 - **Grid:** the Grid exit is a short way west of the whom-pahs. The ground right around it
   is almost completely safe.
 - **Ferry:** the northern part of the base has a ferry terminal across the river to 4 Holes.

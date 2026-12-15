@@ -24,7 +24,7 @@ else walks in from a neighbouring zone:
 - **From [Belial Forest](/guides/locations/belial-forest):** take the whompah to Wine and head
   north.
 - **From [Central Artery Valley](/guides/locations/central-artery-valley)** to the west, or
-  Outpost 10-3.
+  [Outpost 10-3](/guides/locations/southern-artery-valley).
 
 ## Places
 

@@ -10,7 +10,7 @@ items: [154331, 36782, 26523, 168678, 168676, 168677, 258256, 156599, 95577]
 
 A long run of errands for new clan characters through [West Athen](/guides/locations/west-athen),
 where you arrive from ICC Shuttleport, [Old Athen](/guides/locations/old-athen),
-[Tir](/guides/locations/tir), Tir County and [Newland City](/guides/locations/newland-city). It
+[Tir](/guides/locations/tir), [Tir County](/guides/locations/tir-county) and [Newland City](/guides/locations/newland-city). It
 starts with Annie Kingsglade and Graham Simons on the main road of West Athen.
 
 Low-level omni monsters on the way attack you. Brock's Rings of Tir quest wants ten grunt dog tags
@@ -54,19 +54,19 @@ limit.
 ## Ghengis Pan's crate
 
 - **From:** Ghengis Pan
-- **Task:** take the {{item:165273}} to Sam Chin in the east of Tir County, 2720 x 620, within
+- **Task:** take the {{item:165273}} to Sam Chin in the east of [Tir County](/guides/locations/tir-county), 2720 x 620, within
   seven minutes
 - **Reward:** a {{item:26523}}
 
 ## Sam Chin's yummies
 
 - **From:** Sam Chin
-- **Task:** take the {{item:258263}} across Tir County to Inventor Bobic, in the small town at
+- **Task:** take the {{item:258263}} across [Tir County](/guides/locations/tir-county) to Inventor Bobic, in the small town at
   1910 x 1400
 
 ## Inventor Bobic
 
-Bobic has two jobs. Deliver the {{item:258264}} to High Commander Brock in Tir County at
+Bobic has two jobs. Deliver the {{item:258264}} to High Commander Brock in [Tir County](/guides/locations/tir-county) at
 2860 x 740 to go on with the run.
 
 His other job is worth the trouble below level 30: bring him three parts for a
@@ -74,15 +74,15 @@ His other job is worth the trouble below level 30: bring him three parts for a
 
 | Icon | Part | Drops from |
 | --- | --- | --- |
-| {{icon:165279}} | {{link:165279}} | Mutilated Shade Y-42, all over Tir County |
-| {{icon:165281}} | {{link:165281}} | Mutilated Eye-Q93, in the southwest of Tir County, the hardest of the three to find |
+| {{icon:165279}} | {{link:165279}} | Mutilated Shade Y-42, all over [Tir County](/guides/locations/tir-county) |
+| {{icon:165281}} | {{link:165281}} | Mutilated Eye-Q93, in the southwest of [Tir County](/guides/locations/tir-county), the hardest of the three to find |
 | {{icon:165280}} | {{link:165280}} | Mutilated Claw-C22, at a small camp east of Bobic |
 
 ## High Commander Brock
 
 Brock has three jobs: the Rings of Tir, and the two below.
 
-- **Locate Nodda Gregg:** use the {{item:258266}} on Nodda Gregg, at 1935 x 1500 in Tir County,
+- **Locate Nodda Gregg:** use the {{item:258266}} on Nodda Gregg, at 1935 x 1500 in [Tir County](/guides/locations/tir-county),
   then return it to Brock for a piece of armour.
 - **Requisition order:** take the {{item:258265}} to the Good Time Party Mixer in Newland City at
   465 x 340, for a {{item:258256}}.
@@ -91,7 +91,7 @@ Brock has three jobs: the Rings of Tir, and the two below.
 
 While you're with Nodda Gregg, he wants a bronto meal. Berta the Bronto Flipper in Tir, 450 x 370,
 can cook it but is out of meat, so bring her a {{item:165276}} from the Minibrontos and a
-{{item:165275}} from the Young Brontos. Both live in the southwest of Tir County and in Brainy
+{{item:165275}} from the Young Brontos. Both live in the southwest of [Tir County](/guides/locations/tir-county) and in Brainy
 Ant Woods in the middle of [Greater Tir County](/guides/locations/greater-tir-county), at
 1122 x 1689.
 

@@ -19,7 +19,7 @@ the [Foreman's Office](/guides/locations/foremans-office).
 
 - **2HO:** the outpost's Omni-Tek whom-pahs and Grid exit are the usual way in. A ferry
   terminal just north of the base takes you across to [4 Holes](/guides/locations/4-holes) at once.
-- **On foot:** [Upper Stret East Bank](/guides/locations/upper-stret-east-bank) lies to the north, Southern Artery Valley to the east,
+- **On foot:** [Upper Stret East Bank](/guides/locations/upper-stret-east-bank) lies to the north, [Southern Artery Valley](/guides/locations/southern-artery-valley) to the east,
   Milky Way to the south-east and [Andromeda](/guides/locations/andromeda) to the
   south-west. 4 Holes is across the river to the west.
 

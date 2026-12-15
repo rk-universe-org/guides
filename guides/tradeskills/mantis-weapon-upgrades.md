@@ -18,7 +18,7 @@ for the Scissors and 100 for the Queen Blade, and it uses up the mesh.
 
 - {{item:157761}}: from the [Den Mantis Queen](/guides/encounters/den-mantis-queen)
 - {{item:157760}}: from the Den Mantis Breeders in her cave
-- {{item:202266}}: from the Diamondine Soldier, at 1920 x 1445 in Eastern Fouls Plains. She's
+- {{item:202266}}: from the Diamondine Soldier, at 1920 x 1445 in [Eastern Fouls Plains](/guides/locations/eastern-fouls-plains). She's
   about level 300, so it takes a strong team, and she doesn't drop it every time. It can be traded.
 
 ## The upgrades
