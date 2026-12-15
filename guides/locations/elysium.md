@@ -60,6 +60,12 @@ the boss room.
   [Monopolis](/guides/locations/monopolis-dungeon) (81 to 91) and
   [Tinker Tower](/guides/locations/tinker-tower-dungeon) (146 to 163).
 
+## Named encounters
+
+| Encounter | Where | Notes |
+| --- | --- | --- |
+| Howling, Limping, Pained and Wounded Predator | in the west by Archbile, and in the centre by Shattered Heartlands | level 75; drop [Predator Armor](/guides/gameplay/predator-armor) |
+
 ## Quests
 
 - [One Who Has Taken Vow of Truth](/guides/questlines/vow-of-truth): the Yuttos at The
