@@ -30,12 +30,17 @@ What the markers mean:
   sanctuary maps list the statues you can reach from each.
 - **White marker:** a landmark, such as Ergo, the portals to Pandemonium and
   [Penumbra](/guides/locations/penumbra), the temples and their warps, the incarnators and the
-  entrance to Albtraum.
+  entrance to [Albtraum](/guides/locations/albtraum).
 - **Green square:** a place to jump off, named after where you land, such as
   [Eastern Fouls Plains](/guides/locations/eastern-fouls-plains) or
   [Perpetual Wastelands](/guides/locations/perpetual-wastelands) on Rubi-Ka. The ones marked
   "landingspot" are where you arrive when you jump off that garden or sanctuary.
 - **White lines:** area borders.
+
+## Dungeons
+
+- **Team:** [Albtraum](/guides/locations/albtraum), near the Penumbra portal, for levels 200 to
+  220.
 
 ## Named encounters
 
