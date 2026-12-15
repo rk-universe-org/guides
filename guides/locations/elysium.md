@@ -18,19 +18,19 @@ counter.
 
 ## Map
 
-![Map of Elysium with its bosses, teleporters, statues and villages marked](images/elysium/zone_map.jpg)
+![Map of Elysium with its bosses, dungeon doors, garden statues and area borders marked](images/elysium/map.png)
 
 What the markers mean:
 
-- **Red dot:** a boss.
-- **Blue dot:** a teleporter. **Yellow dot:** an incarnator.
-- **Dark green dot:** Ergo. **Light green dot:** Ergo's quest.
-- **Magenta dot:** a dungeon. **Magenta square:** Ergo's dungeon.
-- **White dot:** a light source.
-- **Orange dot:** an Enel statue. **Cyan dot:** a Shere statue.
-- **Green square:** the Yuttos.
-- **Orange square:** Acolyte Enel-Wei. **Cyan square:** Ardent Pi-Shere.
-- **Orange pentagon:** a Redeemed village. **Cyan pentagon:** an Unredeemed village.
+- **Red diamond:** a boss, with its level in brackets and its drops below the name.
+- **Blue square:** a dungeon door.
+- **Blue star:** an Enel statue. **Orange shield:** a Shere statue. Each garden and
+  sanctuary lists the statues its teleport statue reaches.
+- **White square:** a landmark, such as Ergo, the portals to Scheol and Nascence, the
+  temples, the incarnators and the portals to Jobe Plaza and Jobe Market.
+- **Green square:** where you land when you jump off nearby, in a Rubi-Ka zone or one of
+  the gardens and sanctuaries.
+- **White lines:** area borders.
 
 ## Dungeons
 
