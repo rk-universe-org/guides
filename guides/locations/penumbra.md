@@ -17,20 +17,23 @@ counter.
 
 ## Map
 
-![Map of Penumbra with its bosses, teleporters, statues and villages marked](images/penumbra/zone_map.jpg)
+![Map of Penumbra with its bosses, Hecklers, dungeon doors and garden statues marked](images/penumbra/map.png)
 
 What the markers mean:
 
-- **Red dot:** a boss. **Red cross:** Hecklers.
-- **Blue dot:** a teleporter. **Yellow dot:** an incarnator.
-- **Dark green dot:** Ergo.
-- **Magenta dot:** a dungeon.
-- **White square:** the Yuttos.
-- **Orange dot:** a Cama statue. **Cyan dot:** a Vanya statue.
-- **Orange pentagon:** a Redeemed village. **Cyan pentagon:** an Unredeemed village.
-- **Green squares:** where to jump off to land in
+- **Red diamond:** a boss, with its level in brackets and its drops below the name.
+- **Red cross:** Hecklers.
+- **Blue square:** a dungeon door. M is the level of the mobs inside and B the level of the
+  boss. MR means Redeemed mobs, MU Unredeemed.
+- **Blue icon:** a Cama statue. **Orange icon:** a Vanya statue. The small garden and
+  sanctuary maps list the statues you can reach from each.
+- **White square:** a landmark, such as Ergo, the portals to Inferno and Adonis, the temples,
+  the incarnators and the warps to and from the White Citadel's island.
+- **Green square:** a place to jump off, named after where you land, such as
   [Southern Artery Valley](/guides/locations/southern-artery-valley) or
-  [Belial Forest](/guides/locations/belial-forest) on Rubi-Ka.
+  [Belial Forest](/guides/locations/belial-forest) on Rubi-Ka. The ones marked "landingspot"
+  are where you arrive when you jump off those gardens and sanctuaries.
+- **White lines:** area borders.
 
 ## Dungeons
 
