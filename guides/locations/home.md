@@ -30,4 +30,5 @@ The Grid connects at 643 x 1314, out on the docks.
 - **The western gate** at 771 x 1479.
 - **The prison** at 591 x 1378.
 
-The [Crypt of Home](/guides/locations/crypt-of-home) dungeon is northwest of the city.
+The [Crypt of Home](/guides/locations/crypt-of-home) dungeon is northwest of the city. The
+[Pyramid of Home](/guides/locations/pyramid-of-home) dungeon starts in the temple.
