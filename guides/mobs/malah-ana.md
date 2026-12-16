@@ -4,7 +4,7 @@ description: The ordinary Malahs of Frontier Swamp and The Core, which drop data
 found_in: [frontier-swamp, the-core]
 era: [shadowlands]
 level: 15-38
-items: [259971]
+items: [259971, 226474, 223655, 223657, 223659, 223661, 223663, 223665, 226412, 222694, 223128, 218061, 220332, 210358, 210402, 210377, 223190, 223242]
 related: [aban-kald-nuir-gloves, datadiscs-aban-kald-nuir]
 ---
 
@@ -21,3 +21,20 @@ to 38 in [The Core](/guides/locations/the-core), which is full of them.
 | Icon | Drop |
 | --- | --- |
 | {{icon:259971}} | {{link:259971}}, for [Seeker Aban Kald-Nuir](/guides/quests/datadiscs-aban-kald-nuir) |
+| {{icon:226474}} | {{link:226474}}, for shades and enforcers |
+| {{icon:223655}} | {{link:223655}} |
+| {{icon:223657}} | {{link:223657}} |
+| {{icon:223659}} | {{link:223659}} |
+| {{icon:223661}} | {{link:223661}} |
+| {{icon:223663}} | {{link:223663}} |
+| {{icon:223665}} | {{link:223665}} |
+| {{icon:226412}} | {{link:226412}} |
+| {{icon:222694}} | {{link:222694}} |
+| {{icon:223128}} | {{link:223128}} |
+| {{icon:218061}} | {{link:218061}} |
+| {{icon:220332}} | {{link:220332}} |
+| {{icon:210358}} | {{link:210358}} |
+| {{icon:210402}} | {{link:210402}} |
+| {{icon:210377}} | {{link:210377}} |
+| {{icon:223190}} | {{link:223190}} |
+| {{icon:223242}} | {{link:223242}} |

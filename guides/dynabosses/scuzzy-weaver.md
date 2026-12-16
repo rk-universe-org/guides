@@ -4,7 +4,7 @@ description: Weavers of Papagena's Paradise, Misty Dreams and The Weaver's Dunge
 found_in: [papagenas-paradise, misty-dreams, the-weavers-dungeon]
 era: [shadowlands]
 level: 36+
-items: [227010, 227008, 227006, 227012, 227014, 226693, 226695, 226697, 226691, 226689, 242803, 239554, 239555, 239556, 242804, 239563, 239564, 239565, 243739, 42640]
+items: [227010, 227008, 227006, 227012, 227014, 226693, 226695, 226697, 226691, 226689, 242803, 239554, 239555, 239556, 242804, 239563, 239564, 239565, 243739]
 related: [direful-weaver, morbid-weaver]
 ---
 
@@ -45,6 +45,6 @@ meta-physicists and shades.
 | {{icon:239564}} | {{link:239564}} |
 | {{icon:239565}} | {{link:239565}} |
 | {{icon:243739}} | {{link:243739}}, in the dungeon |
-| {{icon:42640}} | {{link:42640}}, in the dungeon |
-| | [Half Digested Human parts](/items?q=Half+Digested+Human), in the dungeon |
-| | Gems, in the dungeon |
+
+The gems and parts the ones in the dungeon also drop are in the table of
+[The Weaver's Dungeon](/guides/locations/the-weavers-dungeon).

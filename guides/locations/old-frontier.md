@@ -4,7 +4,7 @@ description: The region of Nascence Frontier with The Lady, The Lord and two sma
 parent: nascence-frontier
 era: [shadowlands]
 level: 8-20
-items: [259956, 259949, 259957, 227030, 227032, 227034, 227028, 227026, 223434, 223436, 223438, 223440, 223442, 226705, 226703, 226701, 226707, 226709, 214940]
+items: [214788, 214789, 259956, 259949, 259957, 227030, 227032, 227034, 227028, 227026, 223434, 223436, 223438, 223440, 223442, 226705, 226703, 226701, 226707, 226709, 214940]
 ---
 
 # Old Frontier
@@ -21,7 +21,7 @@ its dynas are far stronger than everything around them and kill low-level charac
 | --- | --- | --- |
 | [Disease-Ridden Rafter](/guides/mobs/disease-ridden-rafter) | 8-10 | not known |
 | [Cascading Spirit](/guides/mobs/cascading-spirit) | 10 | {{item:259956}} |
-| [Crippler of Growth](/guides/mobs/crippler-of-growth) | 10 | not known |
+| [Crippler of Growth](/guides/mobs/crippler-of-growth) | 10 | {{item:214788}} {{item:214789}} |
 | [Predator Striker](/guides/mobs/predator-striker) | 10 | {{item:259949}} {{item:259957}} |
 | [Nascence Spirit Hunter](/guides/mobs/nascence-spirit-hunter) | 12 | not known |
 | [Menacing Spirit](/guides/mobs/menacing-spirit) | 15 | not known |
@@ -30,7 +30,7 @@ its dynas are far stronger than everything around them and kill low-level charac
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Soul Dredge](/guides/encounters/soul-dredge) | 15 | 870 x 1341 | {{item:227030}} {{item:227032}} {{item:227034}} {{item:227028}} {{item:227026}} {{item:223434}} {{item:223436}} {{item:223438}} {{item:223440}} {{item:223442}} [tattoos](/items?q=Tattoo) |
+| [Soul Dredge](/guides/encounters/soul-dredge) | 15 | 870 x 1341 | {{item:227030}} {{item:227032}} {{item:227034}} {{item:227028}} {{item:227026}} {{item:223434}} {{item:223436}} {{item:223438}} {{item:223440}} {{item:223442}} {{item:226705}} {{item:226703}} {{item:226701}} {{item:226707}} {{item:226709}} |
 | [The Lady](/guides/encounters/the-lady) | 15 | 819 x 1391 | {{item:226705}} {{item:226703}} {{item:226701}} {{item:226707}} {{item:226709}} {{item:214940}} [Symbiants](/items?q=Symbiant) |
 | [The Lord](/guides/encounters/the-lord) | 20 | 845 x 1402 | {{item:226705}} {{item:226703}} {{item:226701}} {{item:226707}} {{item:226709}} {{item:214940}} [Symbiants](/items?q=Symbiant) |
 

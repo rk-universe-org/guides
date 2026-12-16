@@ -25,5 +25,6 @@ They are level 22 to 26 and drop the same things:
 | Icon | Drop |
 | --- | --- |
 | {{icon:223445}} | {{link:223445}} |
-| | Shadowlands weapons and nanos |
-| | Gems |
+
+The weapons, nano crystals and gems they also drop are in the table of
+[Papagena's Paradise dungeon](/guides/locations/papagenas-paradise-dungeon).

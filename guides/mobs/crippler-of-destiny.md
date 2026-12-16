@@ -4,7 +4,6 @@ description: Cripplers of three Nascence dungeons, from level 18 up to 61.
 found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, kolaanas-dungeon]
 era: [shadowlands]
 level: 18-61
-items: [42640]
 related: [crippler-of-growth]
 ---
 
@@ -17,8 +16,7 @@ Cripplers of Destiny are level 18 to 20 in the
 
 ## Drops
 
-| Icon | Drop |
-| --- | --- |
-| {{icon:42640}} | {{link:42640}} |
-| | [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
-| | Gems |
+They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
+[Old Frontier (east)](/guides/locations/old-frontier-east-dungeon),
+[Papagena's Paradise](/guides/locations/papagenas-paradise-dungeon) and
+[Kolaanas](/guides/locations/kolaanas-dungeon).

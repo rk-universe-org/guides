@@ -4,6 +4,7 @@ description: Cripplers from level 10 in Nascence Frontier up to 28 in Steppe of 
 found_in: [frontier-bridge, old-frontier, steppe-of-despair, nascence-wilds]
 era: [shadowlands]
 level: 10-28
+items: [214788, 214789]
 related: [urga-pi-thrak-gloves, blighter-of-growth, tormentor-of-growth, stunter-of-growth]
 ---
 
@@ -19,3 +20,10 @@ Cripplers of Growth live in two parts of Nascence:
   Crippler Cave in [Nascence Wilds](/guides/locations/nascence-wilds).
 
 [Avatar Urga-Pi Thrak](/guides/quests/urga-pi-thrak-gloves) pays for thinning them out.
+
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| {{icon:214788}} | {{link:214788}} |
+| {{icon:214789}} | {{link:214789}} |

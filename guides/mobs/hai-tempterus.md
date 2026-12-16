@@ -25,4 +25,6 @@ Hai-Tempterus are Redeemed. They are level 6 and 7 in the training grounds of
 | Icon | Drop |
 | --- | --- |
 | {{icon:214789}} | {{link:214789}} |
-| | Shadowlands weapons |
+
+The weapons they also drop are in the table of
+[Papagena's Paradise](/guides/locations/papagenas-paradise).

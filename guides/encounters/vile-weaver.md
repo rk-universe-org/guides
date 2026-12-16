@@ -5,7 +5,7 @@ description: A level 35 weaver near the north exit of Brawl, in Steppe of Despai
 parent: steppe-of-despair
 era: [shadowlands]
 level: 35
-items: [227010, 227008, 227006, 227012, 227014, 226693, 226695, 226697, 226691, 226689, 236660, 242803, 239554, 239555, 239556, 242804, 239563, 239564, 239565]
+items: [227010, 227008, 227006, 227012, 227014, 226693, 226695, 226697, 226691, 226689, 236660, 242803, 239554, 239555, 239556, 242804, 239563, 239564, 239565, 235598, 235851, 236077]
 related: [hateful-weaver, weaver-of-decay]
 ---
 
@@ -14,7 +14,7 @@ related: [hateful-weaver, weaver-of-decay]
 The Vile Weaver is a level 35 weaver in
 [Steppe of Despair](/guides/locations/steppe-of-despair), at 221 x 1166, by the north exit of
 [Brawl](/guides/locations/brawl). The [Hateful Weaver](/guides/encounters/hateful-weaver), a little
-further north, drops the same things.
+further north, drops the same things apart from the symbiants.
 
 ## Drops
 
@@ -42,3 +42,6 @@ meta-physicists and shades.
 | {{icon:239563}} | {{link:239563}} |
 | {{icon:239564}} | {{link:239564}} |
 | {{icon:239565}} | {{link:239565}} |
+| {{icon:235598}} | {{link:235598}} |
+| {{icon:235851}} | {{link:235851}} |
+| {{icon:236077}} | {{link:236077}} |

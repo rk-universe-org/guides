@@ -4,7 +4,7 @@ description: Spirits of Old Frontier and the Wetlands dungeon, a datadisc target
 found_in: [old-frontier, wetlands-dungeon]
 era: [shadowlands]
 level: 10-51
-items: [259956, 214940]
+items: [259956, 214940, 236635]
 related: [datadiscs-dr-rosenblatt]
 ---
 
@@ -22,5 +22,7 @@ Cascading Spirits are level 10 in [Old Frontier](/guides/locations/old-frontier)
 | --- | --- |
 | {{icon:259956}} | {{link:259956}}, while you have Dr. Rosenblatt's mission |
 | {{icon:214940}} | {{link:214940}}, in the dungeon |
-| | [Small pieces of metal ore](/items?q=Small+Piece+of), in the dungeon |
-| | Spirits and siphons, in the dungeon |
+| {{icon:236635}} | {{link:236635}}, for shades, in the dungeon |
+
+The spirits and ore they also drop are in the table of the
+[Wetlands dungeon](/guides/locations/wetlands-dungeon).

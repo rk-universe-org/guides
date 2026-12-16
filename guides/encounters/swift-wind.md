@@ -5,7 +5,7 @@ description: The level 10 silvertail of Frontier Bridge in Nascence Frontier.
 parent: frontier-bridge
 era: [shadowlands]
 level: 10
-items: [226969, 226971, 226973, 226967, 226965, 226329]
+items: [226969, 226971, 226973, 226967, 226965, 226329, 235764]
 related: [swift-silvertail]
 ---
 
@@ -27,4 +27,5 @@ The Outsider's Armor is for martial artists and shades.
 | {{icon:226967}} | {{link:226967}} |
 | {{icon:226965}} | {{link:226965}} |
 | {{icon:226329}} | {{link:226329}} |
-| | [Symbiants](/items?q=Symbiant) |
+| {{icon:235764}} | {{link:235764}} |
+| | Other [symbiants](/items?q=Symbiant) |

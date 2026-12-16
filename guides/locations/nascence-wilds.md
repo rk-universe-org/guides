@@ -5,7 +5,7 @@ parent: nascence
 era: [shadowlands]
 level: 30-50
 playfields: [Nascense Wilds]
-items: [226959, 226961, 226963, 226957, 226955, 242801, 239536, 239537, 239538, 229605]
+items: [226959, 226961, 226963, 226957, 226955, 242801, 239536, 239537, 239538, 229605, 235648, 236237, 235940, 235923, 235408, 235685, 236287, 238922, 238933, 214788, 214789]
 ---
 
 # Nascence Wilds
@@ -36,11 +36,11 @@ two in the north.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Stunter of Growth](/guides/encounters/stunter-of-growth) | 35 | 700 x 1404 | {{item:226959}} {{item:226961}} {{item:226963}} {{item:226957}} {{item:226955}} {{item:242801}} {{item:239536}} {{item:239537}} {{item:239538}} |
-| [Ahwere](/guides/encounters/ahwere) | 40 | 673 x 1193 | {{item:229605}} [Symbiants](/items?q=Symbiant) |
+| [Ahwere](/guides/encounters/ahwere) | 40 | 673 x 1193 | {{item:229605}} {{item:235648}} {{item:236237}} {{item:235940}} {{item:235923}} {{item:235408}} {{item:235685}} {{item:236287}} [Symbiants](/items?q=Symbiant) |
 | [Ehmat](/guides/encounters/ehmat) | 40 | 530 x 1492 | {{item:229605}} [Symbiants](/items?q=Symbiant) |
-| [Heru-Maat](/guides/encounters/heru-maat) | 40 | 520 x 1458 | {{item:229605}} [Symbiants](/items?q=Symbiant) |
+| [Heru-Maat](/guides/encounters/heru-maat) | 40 | 520 x 1458 | {{item:229605}} {{item:235685}} [Symbiants](/items?q=Symbiant) |
 | [Ran-Roth-Or](/guides/encounters/ran-roth-or) | 110 | 480 x 1822, walks to Steppe of Despair too | not known |
-| [Lord of the Void](/guides/encounters/lord-of-the-void) | 250 | 368 x 1855, flies out of reach | not known |
+| [Lord of the Void](/guides/encounters/lord-of-the-void) | 250 | 368 x 1855, flies out of reach | {{item:238922}} {{item:238933}} |
 
 ## Mobs
 
@@ -48,7 +48,7 @@ Each region's page lists its own mobs. Outside the regions:
 
 | Mob | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Crippler of Growth](/guides/mobs/crippler-of-growth) | 22-28 | inside Crippler Cave | not known |
+| [Crippler of Growth](/guides/mobs/crippler-of-growth) | 22-28 | inside Crippler Cave | {{item:214788}} {{item:214789}} |
 
 ## Getting around
 

@@ -16,6 +16,9 @@ Mortiigs share five of the static dungeons of [Nascence](/guides/locations/nasce
 
 ## Drops
 
-- Shadowlands weapons and nanos.
-- Gems and jewels.
-- [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), in some of the dungeons.
+They drop nothing of their own. The weapons, nano crystals and gems are in each dungeon's table:
+[The Weaver's Dungeon](/guides/locations/the-weavers-dungeon),
+[Two Mountains](/guides/locations/two-mountains-dungeon),
+[Misty Dreams](/guides/locations/misty-dreams-dungeon),
+[Wetlands](/guides/locations/wetlands-dungeon) and
+[Nascence Wilds](/guides/locations/nascence-wilds-dungeon).

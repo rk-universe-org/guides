@@ -4,7 +4,6 @@ description: Shadows of ice in six of the static dungeons of Nascence, alongside
 found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon]
 era: [shadowlands]
 level: 18-61
-items: [42640]
 related: [burning-shadow]
 ---
 
@@ -18,8 +17,10 @@ and reach 54 to 61 in the [Kolaanas dungeon](/guides/locations/kolaanas-dungeon)
 
 ## Drops
 
-| Icon | Drop |
-| --- | --- |
-| {{icon:42640}} | {{link:42640}} |
-| | [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
-| | Gems |
+They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
+[Old Frontier (west)](/guides/locations/old-frontier-west-dungeon),
+[The Weaver's Dungeon](/guides/locations/the-weavers-dungeon),
+[Brawl](/guides/locations/brawl-dungeon),
+[Two Mountains](/guides/locations/two-mountains-dungeon),
+[Misty Dreams](/guides/locations/misty-dreams-dungeon) and
+[Kolaanas](/guides/locations/kolaanas-dungeon).

@@ -5,7 +5,7 @@ description: The level 18 Hiathlin in the north-west of Frontier Outskirts, Nasc
 parent: frontier-outskirts
 era: [shadowlands]
 level: 18
-items: [227030, 227032, 227034, 227028, 227026, 226672, 226674, 226676, 226670, 226590, 226474, 223434, 223436, 223438, 223440, 223442]
+items: [227030, 227032, 227034, 227028, 227026, 226672, 226674, 226676, 226670, 226590, 226474, 223434, 223436, 223438, 223440, 223442, 236368]
 related: [hiathlin, omathon]
 ---
 
@@ -13,7 +13,7 @@ related: [hiathlin, omathon]
 
 Hesosas is a level 18 Hiathlin in
 [Frontier Outskirts](/guides/locations/frontier-outskirts), at 710 x 1963.
-[Omathon](/guides/encounters/omathon) drops the same things.
+[Omathon](/guides/encounters/omathon) drops the same things apart from the symbiant.
 
 ## Drops
 
@@ -38,3 +38,4 @@ and shades.
 | {{icon:223438}} | {{link:223438}} |
 | {{icon:223440}} | {{link:223440}} |
 | {{icon:223442}} | {{link:223442}} |
+| {{icon:236368}} | {{link:236368}} |

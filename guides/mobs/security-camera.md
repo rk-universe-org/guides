@@ -4,7 +4,6 @@ description: Cameras that watch three of the static dungeons of Nascence.
 found_in: [papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon]
 era: [shadowlands]
 level: 22-61
-items: [42640]
 related: [guard-turret]
 ---
 
@@ -18,8 +17,7 @@ Security Cameras are always in dungeons that also have
 
 ## Drops
 
-| Icon | Drop |
-| --- | --- |
-| {{icon:42640}} | {{link:42640}} |
-| | [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
-| | Gems |
+They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
+[Papageno's Paradise](/guides/locations/papagenos-paradise-dungeon),
+[Brawl](/guides/locations/brawl-dungeon) and
+[Nascence Wilds](/guides/locations/nascence-wilds-dungeon).

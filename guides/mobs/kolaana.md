@@ -4,7 +4,7 @@ description: Residents of three Nascence dungeons that drop Insignias of Enel an
 found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon]
 era: [shadowlands]
 level: 22-61
-items: [214781, 214782, 223434, 223436, 223438, 223440, 223442, 42640]
+items: [214781, 214782, 223434, 223436, 223438, 223440, 223442]
 ---
 
 # Kolaana
@@ -16,8 +16,7 @@ Kolaanas are level 22 to 26 in
 
 ## Drops
 
-The insignias and the baubles come from the Wetlands and the Kolaanas dungeons. The ones in
-Papageno's Paradise drop the monster parts and the hide.
+These come from the Wetlands and the Kolaanas dungeons.
 
 | Icon | Drop |
 | --- | --- |
@@ -28,6 +27,8 @@ Papageno's Paradise drop the monster parts and the hide.
 | {{icon:223438}} | {{link:223438}} |
 | {{icon:223440}} | {{link:223440}} |
 | {{icon:223442}} | {{link:223442}} |
-| {{icon:42640}} | {{link:42640}} |
-| | [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
-| | Gems |
+
+The gems, parts and hides they also drop are in each dungeon's table:
+[Papageno's Paradise](/guides/locations/papagenos-paradise-dungeon),
+[Wetlands](/guides/locations/wetlands-dungeon) and
+[Kolaanas](/guides/locations/kolaanas-dungeon).

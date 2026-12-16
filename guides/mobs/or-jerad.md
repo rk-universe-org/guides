@@ -21,4 +21,6 @@ them.
 | Icon | Drop |
 | --- | --- |
 | {{icon:214789}} | {{link:214789}} |
-| | Shadowlands weapons, armour and nanos |
+
+The weapons, armour and nano crystals they also drop are in the table of
+[Silence](/guides/locations/silence).

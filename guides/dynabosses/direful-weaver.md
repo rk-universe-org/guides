@@ -4,7 +4,7 @@ description: Level 40 weavers that walk The Core and fill The Weaver's Dungeon i
 found_in: [the-core, the-weavers-dungeon]
 era: [shadowlands]
 level: 36-41
-items: [226693, 226695, 226697, 226691, 226689, 242803, 239554, 239555, 239556, 242804, 239563, 239564, 239565, 227010, 227008, 227006, 227012, 227014, 243739, 42640]
+items: [226693, 226695, 226697, 226691, 226689, 242803, 239554, 239555, 239556, 242804, 239563, 239564, 239565, 227010, 227008, 227006, 227012, 227014, 243739]
 related: [morbid-weaver, scuzzy-weaver]
 ---
 
@@ -44,6 +44,6 @@ meta-physicists and keepers.
 | {{icon:227012}} | {{link:227012}}, in the dungeon |
 | {{icon:227014}} | {{link:227014}}, in the dungeon |
 | {{icon:243739}} | {{link:243739}}, in the dungeon |
-| {{icon:42640}} | {{link:42640}}, in the dungeon |
-| | [Half Digested Human parts](/items?q=Half+Digested+Human), in the dungeon |
-| | Gems, in the dungeon |
+
+The gems and parts the ones in the dungeon also drop are in the table of
+[The Weaver's Dungeon](/guides/locations/the-weavers-dungeon).

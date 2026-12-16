@@ -5,7 +5,7 @@ description: The eastern of the two small dungeons at Old Frontier in Nascence F
 parent: old-frontier
 era: [shadowlands]
 level: 18-20
-items: [42640, 214940, 236660]
+items: [42640, 214940, 236660, 232726, 232732, 232738, 232744, 232750, 232756, 232762, 232768, 232774, 232780, 232786, 232792, 232798, 232804, 232810, 232816, 232822, 232828, 232834, 232839]
 ---
 
 # Old Frontier dungeon (east)
@@ -19,11 +19,11 @@ and a boss room. Its monsters are level 18 to 20, and the items they drop are ar
 
 | Mob | Level | Drops |
 | --- | --- | --- |
-| [Crippler of Destiny](/guides/mobs/crippler-of-destiny) | 18-20 | {{item:42640}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), gems |
-| [Croaker of Desolation](/guides/mobs/croaker-of-desolation) | 18-20 | {{item:42640}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), gems |
-| [Croaker of Solitude](/guides/mobs/croaker-of-solitude) | 18-20 | {{item:42640}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), gems |
-| [Panicked Coral Rafter](/guides/mobs/panicked-coral-rafter) | 18-20 | {{item:42640}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), gems |
-| [Wandering Coral Rafter](/guides/mobs/wandering-coral-rafter) | 18-20 | {{item:42640}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), gems |
+| [Crippler of Destiny](/guides/mobs/crippler-of-destiny) | 18-20 | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Croaker of Desolation](/guides/mobs/croaker-of-desolation) | 18-20 | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Croaker of Solitude](/guides/mobs/croaker-of-solitude) | 18-20 | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Panicked Coral Rafter](/guides/mobs/panicked-coral-rafter) | 18-20 | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Wandering Coral Rafter](/guides/mobs/wandering-coral-rafter) | 18-20 | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
 | [Wailing Spirit](/guides/mobs/wailing-spirit) | 18-20 | {{item:214940}} [metal ore](/items?q=Small+Piece+of) |
 
 ## Dynas and encounters

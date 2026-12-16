@@ -19,4 +19,6 @@ area among the [Tempterus](/guides/mobs/tempterus).
 | Icon | Drop |
 | --- | --- |
 | {{icon:214788}} | {{link:214788}} |
-| | Shadowlands weapons |
+
+The weapons it also drops are in the table of
+[Papageno's Paradise](/guides/locations/papagenos-paradise).

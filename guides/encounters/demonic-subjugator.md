@@ -5,7 +5,7 @@ description: An imp in Frontier Cauldron, Nascence Frontier, and a datadisc targ
 parent: frontier-cauldron
 era: [shadowlands]
 level: 20
-items: [227030, 227032, 227034, 227028, 227026, 226672, 226674, 226676, 226670, 226590]
+items: [227030, 227032, 227034, 227028, 227026, 226672, 226674, 226676, 226670, 226590, 236025, 236042, 235837]
 related: [datadiscs-dr-rosenblatt, corrupting-imp]
 ---
 
@@ -36,4 +36,7 @@ and shades.
 | {{icon:226676}} | {{link:226676}} |
 | {{icon:226670}} | {{link:226670}} |
 | {{icon:226590}} | {{link:226590}} |
-| | [Symbiants](/items?q=Symbiant) |
+| {{icon:236025}} | {{link:236025}} |
+| {{icon:236042}} | {{link:236042}} |
+| {{icon:235837}} | {{link:235837}} |
+| | Other [symbiants](/items?q=Symbiant) |

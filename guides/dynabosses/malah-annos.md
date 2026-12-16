@@ -41,4 +41,7 @@ and shades.
 | {{icon:226474}} | {{link:226474}} |
 | {{icon:223445}} | {{link:223445}} |
 | | [Symbiants](/items?q=Symbiant) |
-| | Shadowlands weapons and nanos |
+
+The weapons and nano crystals it also drops are in the tables of
+[The Core](/guides/locations/the-core) and
+[Papagena's Paradise](/guides/locations/papagenas-paradise).

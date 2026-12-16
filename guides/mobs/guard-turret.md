@@ -4,7 +4,6 @@ description: Turrets that guard four of the static dungeons of Nascence.
 found_in: [papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon]
 era: [shadowlands]
 level: 22-61
-items: [42640]
 related: [security-camera]
 ---
 
@@ -18,8 +17,8 @@ Guard Turrets are level 22 to 26 in the dungeons of
 
 ## Drops
 
-| Icon | Drop |
-| --- | --- |
-| {{icon:42640}} | {{link:42640}} |
-| | [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
-| | Gems |
+They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
+[Papagena's Paradise](/guides/locations/papagenas-paradise-dungeon),
+[Papageno's Paradise](/guides/locations/papagenos-paradise-dungeon),
+[Brawl](/guides/locations/brawl-dungeon) and
+[Nascence Wilds](/guides/locations/nascence-wilds-dungeon).

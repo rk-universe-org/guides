@@ -4,7 +4,7 @@ description: The level 20 Malah of Frontier Swamp in Nascence Frontier.
 parent: frontier-swamp
 era: [shadowlands]
 level: 20
-items: [226829, 226831, 226833, 226827, 226825, 226835, 242805, 239572, 239573, 239574]
+items: [226829, 226831, 226833, 226827, 226825, 226835, 242805, 239572, 239573, 239574, 214788, 214789]
 related: [malah-ana]
 ---
 
@@ -31,5 +31,8 @@ The Sanguisugent Armor is for enforcers and adventurers.
 | {{icon:239572}} | {{link:239572}} |
 | {{icon:239573}} | {{link:239573}} |
 | {{icon:239574}} | {{link:239574}} |
-| | [Insignias](/items?q=Insignia+of) |
-| | Shadowlands weapons and nanos |
+| {{icon:214788}} | {{link:214788}} |
+| {{icon:214789}} | {{link:214789}} |
+
+The weapons and nano crystals it also drops are in the table of
+[Frontier Swamp](/guides/locations/frontier-swamp).

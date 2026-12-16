@@ -5,7 +5,7 @@ description: A level 38 Malah in The Core, Nascence Swamps.
 parent: the-core
 era: [shadowlands]
 level: 38
-items: [226829, 226831, 226833, 226827, 226825, 226835, 226474, 223445]
+items: [226829, 226831, 226833, 226827, 226825, 226835, 226474, 223445, 235938, 235733]
 related: [malah-ana]
 ---
 
@@ -29,5 +29,9 @@ The Sanguisugent Armor is for enforcers and adventurers.
 | {{icon:226835}} | {{link:226835}} |
 | {{icon:226474}} | {{link:226474}} |
 | {{icon:223445}} | {{link:223445}} |
-| | [Symbiants](/items?q=Symbiant) |
-| | Shadowlands weapons and nanos |
+| {{icon:235938}} | {{link:235938}} |
+| {{icon:235733}} | {{link:235733}} |
+| | Other [symbiants](/items?q=Symbiant) |
+
+The weapons and nano crystals it also drops are in the table of
+[The Core](/guides/locations/the-core).

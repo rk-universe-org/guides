@@ -5,7 +5,7 @@ description: The level 38 spinetooth of The Core in Nascence Swamps and Papagena
 found_in: [the-core, papagenas-paradise]
 era: [shadowlands]
 level: 38
-items: [226457, 226459, 226461, 226453, 226455, 226463, 223445]
+items: [226457, 226459, 226461, 226453, 226455, 226463, 223445, 235887, 235767]
 related: [spinetooth-hatchling]
 ---
 
@@ -31,4 +31,6 @@ The Pernicious Armor is for soldiers.
 | {{icon:226455}} | {{link:226455}} |
 | {{icon:226463}} | {{link:226463}} |
 | {{icon:223445}} | {{link:223445}} |
-| | [Symbiants](/items?q=Symbiant) |
+| {{icon:235887}} | {{link:235887}} |
+| {{icon:235767}} | {{link:235767}} |
+| | Other [symbiants](/items?q=Symbiant) |

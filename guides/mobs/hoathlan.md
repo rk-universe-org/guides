@@ -24,4 +24,6 @@ the [Kolaanas](/guides/mobs/kolaana).
 | {{icon:223438}} | {{link:223438}} |
 | {{icon:223440}} | {{link:223440}} |
 | {{icon:223442}} | {{link:223442}} |
-| | Gems |
+
+The gems they also drop are in the table of the
+[Wetlands dungeon](/guides/locations/wetlands-dungeon).

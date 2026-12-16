@@ -16,6 +16,10 @@ and 54 to 61 in the toughest ones.
 
 ## Drops
 
-- Shadowlands weapons and nanos.
-- Gems and jewels.
-- [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), in the Nascence Wilds dungeon.
+They drop nothing of their own. The weapons, nano crystals and gems are in each dungeon's table:
+[Old Frontier (west)](/guides/locations/old-frontier-west-dungeon),
+[Papageno's Paradise](/guides/locations/papagenos-paradise-dungeon),
+[Brawl](/guides/locations/brawl-dungeon),
+[Two Mountains](/guides/locations/two-mountains-dungeon),
+[Kolaanas](/guides/locations/kolaanas-dungeon), [The Core](/guides/locations/the-core-dungeon) and
+[Nascence Wilds](/guides/locations/nascence-wilds-dungeon).

@@ -4,7 +4,6 @@ description: Rafters found in eight of the static dungeons of Nascence.
 found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, the-weavers-dungeon, brawl-dungeon, misty-dreams-dungeon, kolaanas-dungeon, the-core-dungeon]
 era: [shadowlands]
 level: 18-61
-items: [42640]
 related: [wandering-coral-rafter]
 ---
 
@@ -19,8 +18,12 @@ Panicked Coral Rafters often share a dungeon with
 
 ## Drops
 
-| Icon | Drop |
-| --- | --- |
-| {{icon:42640}} | {{link:42640}} |
-| | [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
-| | Gems |
+They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
+[Old Frontier (east)](/guides/locations/old-frontier-east-dungeon),
+[Papagena's Paradise](/guides/locations/papagenas-paradise-dungeon),
+[Papageno's Paradise](/guides/locations/papagenos-paradise-dungeon),
+[The Weaver's Dungeon](/guides/locations/the-weavers-dungeon),
+[Brawl](/guides/locations/brawl-dungeon),
+[Misty Dreams](/guides/locations/misty-dreams-dungeon),
+[Kolaanas](/guides/locations/kolaanas-dungeon) and
+[The Core](/guides/locations/the-core-dungeon).

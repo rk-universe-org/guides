@@ -30,4 +30,6 @@ Killing it is one of Dr. Rosenblatt's datadisc missions: the disc drops from
 | {{icon:227004}} | {{link:227004}} |
 | {{icon:227643}} | {{link:227643}} |
 | {{icon:214789}} | {{link:214789}} |
-| | Shadowlands weapons |
+
+The weapons it also drops are in the table of
+[Papagena's Paradise](/guides/locations/papagenas-paradise).

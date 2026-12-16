@@ -12,7 +12,7 @@ related: [hiathlin, hesosas]
 
 Omathon is a level 15 Hiathlin in
 [Frontier Outskirts](/guides/locations/frontier-outskirts), at 803 x 1748.
-[Hesosas](/guides/encounters/hesosas) drops the same things.
+[Hesosas](/guides/encounters/hesosas) drops the same things, and a symbiant.
 
 ## Drops
 

@@ -6,7 +6,7 @@ parent: two-mountains
 era: [shadowlands]
 level: 38
 related: [datadiscs-urga-pi-thrak, croaker-of-night]
-items: [226959, 226961, 226963, 226957, 226955, 226449, 229605, 242819, 239699, 239700, 239701, 242820, 239708, 239709, 239710]
+items: [226959, 226961, 226963, 226957, 226955, 226449, 229605, 242819, 239699, 239700, 239701, 242820, 239708, 239709, 239710, 235783, 235903, 235495, 235531, 235567, 235904, 236170, 236354, 236371]
 ---
 
 # Remur-Nefer
@@ -38,4 +38,13 @@ The Exploiter's Armor is for fixers and bureaucrats.
 | {{icon:239708}} | {{link:239708}} |
 | {{icon:239709}} | {{link:239709}} |
 | {{icon:239710}} | {{link:239710}} |
-| | [Symbiants](/items?q=Symbiant) |
+| {{icon:235783}} | {{link:235783}} |
+| {{icon:235903}} | {{link:235903}} |
+| {{icon:235495}} | {{link:235495}} |
+| {{icon:235531}} | {{link:235531}} |
+| {{icon:235567}} | {{link:235567}} |
+| {{icon:235904}} | {{link:235904}} |
+| {{icon:236170}} | {{link:236170}} |
+| {{icon:236354}} | {{link:236354}} |
+| {{icon:236371}} | {{link:236371}} |
+| | Other [symbiants](/items?q=Symbiant) |

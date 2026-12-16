@@ -5,7 +5,7 @@ description: A level 35 weaver in the south of Steppe of Despair, Nascence Wilds
 parent: steppe-of-despair
 era: [shadowlands]
 level: 35
-items: [227010, 227008, 227006, 227012, 227014, 226693, 226695, 226697, 226691, 226689, 236660, 242803, 239554, 239555, 239556, 242804, 239563, 239564, 239565]
+items: [227010, 227008, 227006, 227012, 227014, 226693, 226695, 226697, 226691, 226689, 236660, 242803, 239554, 239555, 239556, 242804, 239563, 239564, 239565, 235407]
 related: [vile-weaver, weaver-of-decay]
 ---
 
@@ -13,7 +13,7 @@ related: [vile-weaver, weaver-of-decay]
 
 The Hateful Weaver is a level 35 weaver in
 [Steppe of Despair](/guides/locations/steppe-of-despair), at 211 x 1263. The
-[Vile Weaver](/guides/encounters/vile-weaver), a little further south, drops the same things.
+[Vile Weaver](/guides/encounters/vile-weaver), a little further south, drops the same things apart from the symbiants.
 
 ## Drops
 
@@ -41,3 +41,4 @@ meta-physicists and shades.
 | {{icon:239563}} | {{link:239563}} |
 | {{icon:239564}} | {{link:239564}} |
 | {{icon:239565}} | {{link:239565}} |
+| {{icon:235407}} | {{link:235407}} |

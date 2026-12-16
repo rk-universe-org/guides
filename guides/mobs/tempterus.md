@@ -25,4 +25,6 @@ Tempterus are Unredeemed. They are level 6 and 7 in the training grounds of
 | Icon | Drop |
 | --- | --- |
 | {{icon:214788}} | {{link:214788}} |
-| | Shadowlands weapons |
+
+The weapons they also drop are in the table of
+[Papageno's Paradise](/guides/locations/papagenos-paradise).

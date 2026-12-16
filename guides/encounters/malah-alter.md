@@ -33,4 +33,6 @@ and shades.
 | {{icon:226590}} | {{link:226590}} |
 | {{icon:223445}} | {{link:223445}} |
 | | [Symbiants](/items?q=Symbiant) |
-| | Shadowlands weapons and nanos |
+
+The weapons and nano crystals it also drops are in the table of
+[The Wetlands](/guides/locations/the-wetlands).

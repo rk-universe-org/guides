@@ -5,7 +5,7 @@ description: A level 40 encounter by the entrance of The Weaver's Dungeon in Nas
 parent: nascence-wilds
 era: [shadowlands]
 level: 40
-items: [229605]
+items: [229605, 235685]
 related: [ehmat, ahwere]
 ---
 
@@ -20,4 +20,5 @@ Heru-Maat is level 40 and stands at 520 x 1458 in
 | Icon | Drop |
 | --- | --- |
 | {{icon:229605}} | {{link:229605}} |
-| | [Symbiants](/items?q=Symbiant) |
+| {{icon:235685}} | {{link:235685}} |
+| | Other [symbiants](/items?q=Symbiant) |

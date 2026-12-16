@@ -4,7 +4,6 @@ description: Croakers of both Old Frontier dungeons and the Nascence Wilds dunge
 found_in: [old-frontier-east-dungeon, old-frontier-west-dungeon, nascence-wilds-dungeon]
 era: [shadowlands]
 level: 18-61
-items: [42640]
 related: [croaker-of-solitude]
 ---
 
@@ -17,8 +16,7 @@ Croakers of Desolation are level 18 to 20 in the
 
 ## Drops
 
-| Icon | Drop |
-| --- | --- |
-| {{icon:42640}} | {{link:42640}} |
-| | [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
-| | Gems |
+They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
+[Old Frontier (east)](/guides/locations/old-frontier-east-dungeon),
+[Old Frontier (west)](/guides/locations/old-frontier-west-dungeon) and
+[Nascence Wilds](/guides/locations/nascence-wilds-dungeon).

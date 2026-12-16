@@ -5,7 +5,7 @@ description: A level 15 encounter that walks Papagena's Paradise in Nascence Fro
 parent: papagenas-paradise
 era: [shadowlands]
 level: 15
-items: [226959, 226961, 226963, 226957, 226955]
+items: [226959, 226961, 226963, 226957, 226955, 235615]
 related: [papagena]
 ---
 
@@ -27,3 +27,4 @@ The Exploiter's Armor is for fixers and bureaucrats.
 | {{icon:226963}} | {{link:226963}} |
 | {{icon:226957}} | {{link:226957}} |
 | {{icon:226955}} | {{link:226955}} |
+| {{icon:235615}} | {{link:235615}} |

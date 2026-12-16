@@ -4,7 +4,6 @@ description: Dryads found in seven of the static dungeons of Nascence.
 found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon]
 era: [shadowlands]
 level: 18-61
-items: [42640]
 ---
 
 # Bound Dryad
@@ -16,8 +15,10 @@ toughest ones.
 
 ## Drops
 
-| Icon | Drop |
-| --- | --- |
-| {{icon:42640}} | {{link:42640}} |
-| | [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
-| | Gems |
+They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
+[Old Frontier (west)](/guides/locations/old-frontier-west-dungeon),
+[Papageno's Paradise](/guides/locations/papagenos-paradise-dungeon),
+[Brawl](/guides/locations/brawl-dungeon),
+[Two Mountains](/guides/locations/two-mountains-dungeon),
+[Kolaanas](/guides/locations/kolaanas-dungeon), [The Core](/guides/locations/the-core-dungeon) and
+[Nascence Wilds](/guides/locations/nascence-wilds-dungeon).

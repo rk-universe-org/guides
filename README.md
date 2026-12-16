@@ -123,7 +123,11 @@ Temple of Three Winds pages:
 ```
 
 Write every drop as an `{{item:}}` tag, with a space between them, and repeat the full list in
-every row.
+every row. Name the items: no "weapons" or "gems" without saying which.
+
+An enemy's own page lists only what is special to it, in a `## Drops` table with an icon column.
+For the loot it shares with the enemies around it, such as weapons, armour, nano crystals, gems and
+parts, it links to the table on each location's page.
 
 A location's `sellers` list holds only the sellers standing in that place, not those in its
 sub-locations:

@@ -20,4 +20,5 @@ Sun-Lens are Unredeemed of level 31 to 34 and live at [Brawl](/guides/locations/
 | Icon | Drop |
 | --- | --- |
 | {{icon:214788}} | {{link:214788}} |
-| | Shadowlands weapons and armour |
+
+The weapons and armour they also drop are in the table of [Brawl](/guides/locations/brawl).

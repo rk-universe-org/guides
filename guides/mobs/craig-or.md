@@ -25,5 +25,9 @@ Unredeemed dungeons they are level 45 to 51.
 | {{icon:214788}} | {{link:214788}} |
 | {{icon:214781}} | {{link:214781}}, in the dungeons |
 | {{icon:223445}} | {{link:223445}}, in the dungeons |
-| | Shadowlands weapons, armour and nanos |
-| | Gems and jewels, in the dungeons |
+
+The weapons, armour, nano crystals and gems they also drop are in the tables of
+[Brawl](/guides/locations/brawl), [Steppe of Despair](/guides/locations/steppe-of-despair), the
+[Brawl dungeon](/guides/locations/brawl-dungeon), the
+[Two Mountains dungeon](/guides/locations/two-mountains-dungeon) and the
+[Wetlands dungeon](/guides/locations/wetlands-dungeon).

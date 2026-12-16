@@ -25,4 +25,6 @@ Elysian Spirit Hunters are level 54 to 61 and stand on all three floors of the
 | {{icon:223438}} | {{link:223438}} |
 | {{icon:223440}} | {{link:223440}} |
 | {{icon:223442}} | {{link:223442}} |
-| | Gems |
+
+The gems they also drop are in the table of the
+[Kolaanas dungeon](/guides/locations/kolaanas-dungeon).
