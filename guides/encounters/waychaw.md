@@ -1,6 +1,6 @@
 ---
 type: encounter
-description: A named boss in the Wetland, Nascence Swamps.
+description: A named boss in The Wetlands, Nascence Swamps.
 parent: nascence-swamps
 era: [shadowlands]
 level: 29
@@ -9,7 +9,7 @@ items: [223445]
 
 # Waychaw
 
-Waychaw is a level 29 boss in the Wetland, at 1595 x 1634 in
+Waychaw is a level 29 boss in The Wetlands, at 1595 x 1634 in
 [Nascence Swamps](/guides/locations/nascence-swamps).
 
 ## Drops

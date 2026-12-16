@@ -1,6 +1,6 @@
 ---
 type: encounter
-description: A named spinetooth in the Wetland, wanted on one of Seeker Aban Kald-Nuir's datadiscs.
+description: A named spinetooth in The Wetlands, wanted on one of Seeker Aban Kald-Nuir's datadiscs.
 parent: nascence-swamps
 era: [shadowlands]
 level: 25
@@ -10,7 +10,7 @@ related: [datadiscs-aban-kald-nuir]
 
 # Saliwata
 
-Saliwata is a level 25 spinetooth in the Wetland, at 1492 x 1466 in
+Saliwata is a level 25 spinetooth in The Wetlands, at 1492 x 1707 in
 [Nascence Swamps](/guides/locations/nascence-swamps). One of the
 [Compact Message Datadiscs for Seeker Aban Kald-Nuir](/guides/quests/datadiscs-aban-kald-nuir)
 sends you after it for its

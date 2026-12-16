@@ -36,11 +36,11 @@ needs.
 
 ## Map
 
-![Map of Nascence with its bosses, dungeon doors, garden statues and area borders marked](images/nascence/map.png)
+![Map of Nascence with its dynas and encounters, dungeon doors, garden statues and zone borders marked](images/nascence/map.png)
 
 What the markers mean:
 
-- **Red diamond:** a boss, with its level in brackets and its drops below the name.
+- **Red diamond:** a dyna or encounter, with its level in brackets and its drops below the name.
 - **Red cross:** [Hecklers](/guides/mobs/nascence-hecklers), which teams hunt to level quickly.
   The red labels name the spots.
 - **Blue square:** a dungeon door. M or QL is the level of the mobs inside and B the level of
@@ -52,11 +52,23 @@ What the markers mean:
 - **Green square:** a place to jump off, named after where you land, such as
   [Jobe Research](/guides/locations/jobe-research). The ones marked "landingspot" are where
   you arrive when you jump off that garden.
-- **White lines:** area borders.
+- **White lines:** zone borders.
+
+## Zones
+
+Nascence is split into zones, and each zone into regions, which most of the garden statues are
+named after. Each region has its own page with its dynas and encounters, their level, position and
+loot.
+
+| Zone | Level | Dynas and encounters |
+| --- | --- | --- |
+| [Nascence Frontier](/guides/locations/nascence-frontier) | 1-30 | silvertails, Hiathlins and predators for low levels, and a group of level 38 to 45 encounters |
+| [Nascence Wilds](/guides/locations/nascence-wilds) | 30-50 | cripplers, weavers and croakers |
+| [Nascence Swamps](/guides/locations/nascence-swamps) | 30-50 | Malahs, spinetooths and weavers |
 
 ## Where to go at what level
 
-| Level | Areas |
+| Level | Where |
 | --- | --- |
 | Up to 30 | Old Frontier and Nascence Frontier |
 | 30 to 40 | Nascence Swamps, Nascence Wilds, Brawl and Silence; bring a team |
@@ -78,5 +90,5 @@ the city shops sell.
 
 Ergo waits on the island furthest to the south-east (1428 x 196), with the portal to
 Elysium behind him. The portal needs an
-<span class="rk-item">![Insipid Ring](/items/icon/84063.png) [Insipid Ring](/guides/questlines/nascence-insipid-ring#the-rings)</span>, which he hands out after a
+{{item:225760 label="Insipid Ring" link="/guides/questlines/nascence-insipid-ring#the-rings"}}, which he hands out after a
 [trial](/guides/questlines/nascence-insipid-ring); characters above level 50 may skip it.

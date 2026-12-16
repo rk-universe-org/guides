@@ -1,16 +1,19 @@
 ---
 type: encounter
 mobs: [128]
-description: A spinetooth boss in The Core, Nascence Swamps.
+description: A spinetooth boss of The Core in Nascence Swamps and Papagena's Paradise in Nascence Frontier.
 parent: nascence-swamps
 era: [shadowlands]
-level: 37
+level: 38
 ---
 
 # Maynatsk
 
-Maynatsk is a level 37 spinetooth boss in The Core, at 1767 x 1135 in
-[Nascence Swamps](/guides/locations/nascence-swamps).
+Maynatsk is a level 38 spinetooth boss found in two places:
+
+- The Core in [Nascence Swamps](/guides/locations/nascence-swamps), at 1767 x 1135.
+- Papagena's Paradise in [Nascence Frontier](/guides/locations/nascence-frontier), at
+  1124 x 1231.
 
 ## Drops
 

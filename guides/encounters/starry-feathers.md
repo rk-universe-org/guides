@@ -10,5 +10,5 @@ level: 15
 # Starry Feathers
 
 Starry Feathers is a level 15 boss in Papageno's Paradise, in
-[Nascence Frontier](/guides/locations/nascence-frontier). Look for it at 672 x 1379 or at
-637 x 1293.
+[Nascence Frontier](/guides/locations/nascence-frontier). It walks between 669 x 1327 and
+677 x 1275.

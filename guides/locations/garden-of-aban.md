@@ -16,8 +16,13 @@ Frontier Bridge.
 ## Saving and travelling
 
 Save here early: the save point is under the tree straight ahead when you walk in. The
-garden's exits lead to Frontier Bridge, Old Frontier, Frontier Outskirts, Frontier Border,
-Silence, Nascence Wilds and Two Mountains.
+garden's exits lead to these regions:
+
+- **[Nascence Frontier](/guides/locations/nascence-frontier):** Frontier Bridge, Old Frontier and
+  Frontier Outskirts.
+- **[Nascence Wilds](/guides/locations/nascence-wilds):** Frontier Border, Nascence Wilds, Steppe
+  of Despair and Two Mountains.
+- **[Nascence Swamps](/guides/locations/nascence-swamps):** Silence, The Core and The Wetlands.
 
 ![The Garden of Aban on entering](images/garden-of-aban/06_aban_garden_saver1.jpg)
 ![The save point under the tree](images/garden-of-aban/06_aban_garden_saver2.jpg)

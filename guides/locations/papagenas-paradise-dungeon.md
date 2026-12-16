@@ -9,7 +9,7 @@ level: 22-26
 
 # Papagena's Paradise dungeon
 
-This Redeemed dungeon is in Papagena's Paradise, around 950 x 1270 in
+This Redeemed dungeon opens at 940 x 1181, in Papagena's Paradise in
 [Nascence Frontier](/guides/locations/nascence-frontier). It has two floors and a boss room.
 Its monsters are level 22 to 26, and the items they drop are around QL 33.
 

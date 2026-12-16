@@ -1,10 +1,10 @@
 ---
 type: encounter
-description: A named Malah boss of the Wetland and The Core, Nascence Swamps.
+description: A named Malah boss that walks across The Core, Nascence Swamps.
 parent: nascence-swamps
 era: [shadowlands]
 level: 35
-items: [226474, 223445]
+items: [211239, 226474, 223445]
 ---
 
 # Malah-Adsunt
@@ -12,10 +12,11 @@ items: [226474, 223445]
 ![A Malah](images/malahi/malahi.jpg)
 
 Malah-Adsunt is a level 35 boss of [Nascence Swamps](/guides/locations/nascence-swamps). It
-appears in the Wetland, and in The Core at 1462 x 1223 and 1538 x 1393.
+walks across The Core, between 1456 x 1229, 1555 x 1024 and 1742 x 827.
 
 ## Drops
 
+- {{item:211239}}
 - Sanguisugent Armor pieces, for enforcers and adventurers.
 - Sombreous Tattoo's pieces, for meta-physicists and shades.
 - {{item:226474}}

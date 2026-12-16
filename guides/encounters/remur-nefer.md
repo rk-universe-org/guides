@@ -11,8 +11,9 @@ items: [226449]
 
 # Remur-Nefer
 
-Remur-Nefer is a level 38 croaker in Two Mountains, at 251 x 561 in
-[Nascence Wilds](/guides/locations/nascence-wilds).
+Remur-Nefer is a level 38 croaker in Two Mountains, in
+[Nascence Wilds](/guides/locations/nascence-wilds). It walks between 106 x 671, 210 x 495 and
+236 x 563.
 
 Two of the [Compact Message Datadiscs for Avatar Urga-Pi Thrak](/guides/quests/datadiscs-urga-pi-thrak)
 name it. Hold both discs when you kill it, and the one kill completes both missions.

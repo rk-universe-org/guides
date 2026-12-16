@@ -16,7 +16,12 @@ Frontier Bridge.
 ## Saving and travelling
 
 Save here early: the save point is beneath the machine hanging in the air. The garden's
-exits lead to Frontier Bridge, Frontier Outskirts, Frontier Border and Misty Dreams Border.
+exits lead to these regions:
+
+- **[Nascence Frontier](/guides/locations/nascence-frontier):** Frontier Bridge, Old Frontier and
+  Frontier Outskirts.
+- **[Nascence Wilds](/guides/locations/nascence-wilds):** Brawl, Frontier Border and Mil.
+- **[Nascence Swamps](/guides/locations/nascence-swamps):** Misty Dreams Border and The Core.
 
 ![The machine hanging over the save point](images/garden-of-thrak/06_garden_saver1.jpg)
 ![The save point](images/garden-of-thrak/06_garden_saver2.jpg)

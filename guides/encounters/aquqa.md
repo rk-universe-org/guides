@@ -1,6 +1,6 @@
 ---
 type: encounter
-description: A named boss in the Wetland, Nascence Swamps.
+description: A named boss in The Wetlands, Nascence Swamps.
 parent: nascence-swamps
 era: [shadowlands]
 level: 34
@@ -9,7 +9,7 @@ items: [223445]
 
 # Aquqa
 
-Aquqa is a level 34 boss in the Wetland, at 1618 x 1603 in
+Aquqa is a level 34 boss in The Wetlands, at 1618 x 1603 in
 [Nascence Swamps](/guides/locations/nascence-swamps).
 
 ## Drops
