@@ -2,14 +2,15 @@
 type: location
 category: dungeon
 description: A high-level dungeon at Corona in central Elysium, with monsters of level 151 to 167 and Abominus in the boss room.
-parent: elysium
+parent: corona
 era: [shadowlands]
 level: 151-167
 ---
 
 # Corona dungeon
 
-This dungeon opens at 895 x 1431, at Corona in central [Elysium](/guides/locations/elysium).
+This dungeon opens at 895 x 1431, at [Corona](/guides/locations/corona) in
+[Central Elysium](/guides/locations/central-elysium).
 It has four floors and a boss room. Its monsters are level 151 to 167, and the items they drop
 are around QL 168.
 

@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: A level 80 soul of South, Central and East Elysium, who drops Problem Devices.
-found_in: [myriad-core, central-elysium, east-elysium]
+found_in: [myriad-core, shattered-heartlands-central, east-elysium]
 era: [shadowlands]
 level: 80
 items: [226705, 226703, 226701, 226707, 226709, 246277, 246278, 246276, 229659, 214940, 229198, 231451, 231452, 231453, 229234, 231487, 231488, 231489]
@@ -18,7 +18,7 @@ about 20 minutes after it dies.
 | Place | Where | Level |
 | --- | --- | --- |
 | [Myriad Core](/guides/locations/myriad-core) | 1435 x 937 | 80 |
-| Shattered Heartlands, [Central Elysium](/guides/locations/central-elysium) | walks between 912 x 1916, 852 x 1859 and 928 x 1823 | 80 |
+| [Shattered Heartlands](/guides/locations/shattered-heartlands-central), Central Elysium | walks between 912 x 1916, 852 x 1859 and 928 x 1823 | 80 |
 | Linger Echo, [East Elysium](/guides/locations/east-elysium) | 773 x 961 | 80 |
 
 ## Drops

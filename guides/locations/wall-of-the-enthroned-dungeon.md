@@ -2,15 +2,16 @@
 type: location
 category: dungeon
 description: A dungeon at the Wall of the Enthroned in central Elysium, with monsters of level 77 to 87 and Abominus in the boss room.
-parent: elysium
+parent: wall-of-the-enthroned
 era: [shadowlands]
 level: 77-87
 ---
 
 # Wall of the Enthroned dungeon
 
-This dungeon opens at 981 x 881, at the Wall of the Enthroned in central
-[Elysium](/guides/locations/elysium). It has three floors and a boss room. Its monsters are
+This dungeon opens at 981 x 881, at the
+[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned) in
+[Central Elysium](/guides/locations/central-elysium). It has three floors and a boss room. Its monsters are
 level 77 to 87, and the items they drop are QL 79 to 88.
 
 ## Inside

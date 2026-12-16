@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: The level 75 dryad of Southmire in South Elysium and of Central Elysium, who drops the Pelisse of the Elysian Nymph.
-found_in: [southmire, central-elysium]
+found_in: [southmire, chronos-canyon, the-shunpike]
 era: [shadowlands]
 level: 75
 items: [246287, 227000, 226998, 226996, 227002, 227004, 227643, 223445, 231405, 231406, 231407, 231408, 231441, 231442, 231443, 231444]
@@ -17,8 +17,8 @@ come back about 20 minutes after they die.
 | Place | Where | Level |
 | --- | --- | --- |
 | [Southmire](/guides/locations/southmire) | walks between 1222 x 1300 and 1078 x 1031 | 75 |
-| Chronos Canyon, [Central Elysium](/guides/locations/central-elysium) | 739 x 963 and 701 x 914 | 75 |
-| The Shunpike, [Central Elysium](/guides/locations/central-elysium) | 510 x 788 and 516 x 763 | 75 |
+| [Chronos Canyon](/guides/locations/chronos-canyon) | 739 x 963 and 701 x 914 | 75 |
+| [The Shunpike](/guides/locations/the-shunpike) | 510 x 788 and 516 x 763 | 75 |
 
 ## Drops
 

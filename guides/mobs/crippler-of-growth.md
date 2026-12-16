@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Cripplers from level 10 in Nascence Frontier up to 110 in South Elysium.
-found_in: [frontier-bridge, old-frontier, steppe-of-despair, nascence-wilds, south-elysium]
+description: Cripplers from level 10 in Nascence Frontier up to 110 in Elysium.
+found_in: [frontier-bridge, old-frontier, steppe-of-despair, nascence-wilds, south-elysium, the-silver-teeth]
 era: [shadowlands]
 level: 10-110
 items: [214788, 214789]
@@ -19,6 +19,7 @@ Cripplers of Growth live in two parts of Nascence and in Elysium:
 - Level 22 to 28 ones in [Steppe of Despair](/guides/locations/steppe-of-despair) and inside
   Crippler Cave in [Nascence Wilds](/guides/locations/nascence-wilds).
 - Level 100 to 110 ones in the east of [South Elysium](/guides/locations/south-elysium).
+- Level 105 ones at [The Silver Teeth](/guides/locations/the-silver-teeth) in Central Elysium.
 
 [Avatar Urga-Pi Thrak](/guides/quests/urga-pi-thrak-gloves) pays for thinning them out.
 

@@ -1,69 +1,60 @@
 ---
 type: location
 category: outdoor
-description: The centre of Elysium, from Shattered Heartlands past Acme's pyramid to Utopolis, with every named boss, where it stands and what it drops.
+description: The centre of Elysium, from Shattered Heartlands past Acme's pyramid to Utopolis, with the zone's regions, statues and dungeons.
 parent: elysium
 era: [shadowlands]
 level: 62-105
-items: [246312, 246314, 246316, 246317, 246318, 246319, 226969, 226971, 226973, 226967, 226965, 226329, 226866, 226864, 226862, 226868, 226870, 246274, 227000, 226998, 226996, 227002, 227004, 227643, 246287, 223445, 226705, 226703, 226701, 226707, 226709, 229659, 214940, 246276, 246277, 246278, 231414, 231415, 231416, 231417, 231396, 231397, 231398, 231399, 231423, 231424, 231425, 231426, 231432, 231433, 231434, 231435, 231405, 231406, 231407, 231408, 231441, 231442, 231443, 231444, 229198, 231451, 231452, 231453, 229234, 231487, 231488, 231489]
+items: [259869, 259866, 259868, 214781, 214782]
 ---
 
 # Central Elysium
 
 Central Elysium runs from Shattered Heartlands in the north to Utopolis in the south, around
-the long lake. Most of its creatures are level 62 to 80. The Weavers of Decay in Spiderdust
+the long lake. Most of its mobs are level 62 to 80. The Weavers of Decay in Spiderdust
 Grove and the Cripplers of Growth at The Silver Teeth are level 105.
 
-![Map of Central Elysium with its bosses, statues and dungeon doors](images/central-elysium/map.png)
+![Map of Central Elysium with its dynas and encounters, statues and dungeon doors](images/central-elysium/map.png)
 
 ## Regions
 
-The zone is large, so players go by the names of its regions: Acme, Chronos Canyon, Corona,
-Glade of Gold, Glitterglade, Gnarly Glade, Lake Elysium, Shattered Heartlands, Spiderdust
-Grove, The Black Peaks, The Shunpike, The Silver Teeth, Time's Tide, Utopian Enclave,
-Utopolis, Wall of the Enthroned and Whispervale.
+Each region's page lists its dynas and encounters with their level, position and loot.
 
-## Bosses
+| Region | What's there |
+| --- | --- |
+| [Acme](/guides/locations/acme) | the Unredeemed pyramid in the lake, with an exit from the Garden of Shere |
+| [The Black Peaks](/guides/locations/black-peaks-central) | Splintered Girders, an Unredeemed dungeon |
+| [Chronos Canyon](/guides/locations/chronos-canyon) | Splintered Girders, the Brutish and the Limber Dryad, a Redeemed dungeon, an exit from the Garden of Enel |
+| [Corona](/guides/locations/corona) | the Enel sanctuary statue, Bronto Mamas, a high-level dungeon |
+| [Glade of Gold](/guides/locations/glade-of-gold) | an exit from the Garden of Shere, close to the Utopolis Temple |
+| [Gnarly Glade](/guides/locations/gnarly-glade) | an exit from the Garden of Enel, south of Utopolis |
+| [Lake Elysium](/guides/locations/lake-elysium) | Cagey Hoathlans, Malah-Behns and Sparkling Eremites |
+| [Shattered Heartlands](/guides/locations/shattered-heartlands-central) | the four named predators, the Waning Soul, the Shere sanctuary statue |
+| [The Shunpike](/guides/locations/the-shunpike) | the Brutish and the Limber Dryad |
+| [The Silver Teeth](/guides/locations/the-silver-teeth) | Flagging Arcorashes, Cripplers of Growth, an exit from the Garden of Shere |
+| [Spiderdust Grove](/guides/locations/spiderdust-grove) | the spider hunting ground |
+| [Utopian Enclave](/guides/locations/utopian-enclave) | an exit from the Garden of Enel |
+| [Utopolis](/guides/locations/utopolis) | the Redeemed city and its temple, with the garden quest characters |
+| [Wall of the Enthroned](/guides/locations/wall-of-the-enthroned) | a dungeon |
+| [Whispervale](/guides/locations/whispervale-central) | a few Unredeemed, the road to East Elysium |
 
-| Boss | Level | Where | Drops |
-| --- | --- | --- | --- |
-| Howling Predator | 75 | Shattered Heartlands, 853 x 1924 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
-| Pained Predator | 75 | Shattered Heartlands, 852 x 1893 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
-| Wounded Predator | 75 | Shattered Heartlands, 941 x 1799 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
-| Limping Predator | 75 | Shattered Heartlands, 956 x 1763 | [Predator Armor](/guides/gameplay/predator-armor), Outsider's Armor, {{link:226329}}, Black Fang and Silver Fang patterns |
-| Splintered Girder | 75 | The Black Peaks, 480 x 1695, 460 x 1669, 480 x 1427 and 440 x 1369, and one that walks between 544 x 1750 and 470 x 1631; Chronos Canyon, 655 x 1279 and 627 x 1221 | {{link:246274}}, Nonpartisan Armor, a Grey Glyph, Scratch and Screech patterns |
-| Brutish Dryad | 75 | Chronos Canyon, 739 x 963 and 701 x 914; The Shunpike, 510 x 788 and 516 x 763 | {{link:246287}}, Bootlegger's Armor, {{link:227643}}, {{link:223445}}, Circumbendibus and Circumbendibum patterns |
-| Limber Dryad | 75 | Chronos Canyon, 790 x 1169 and 683 x 1122; The Shunpike, 525 x 816 and 512 x 795 | {{link:246287}}, Bootlegger's Armor, {{link:227643}}, {{link:223445}}, Circumbendibus and Circumbendibum patterns |
-| Waning Soul | 80 | Shattered Heartlands, walks between 912 x 1916, 852 x 1859 and 928 x 1823 | Ectoplasm Tattoos, {{link:246277}}, {{link:246278}}, {{link:246276}}, {{link:229659}}, {{link:214940}}, Brutal Soul Dredge and Elysian Soul Dredge patterns |
+Glitterglade is a small patch between The Black Peaks and Shattered Heartlands, and the south of the
+zone along the river belongs to [Time's Tide](/guides/locations/times-tide), which goes on into
+South Elysium.
 
-They move around a little, so look near the spot.
+## Mobs
 
-The {{item:246287}} from the dryads is a cloak that Agents hunt for. Only Agents can wear it,
-with 300 Agility and 300 Sense, and it adds 10 to Rifle, Concealment, Aimed Shot and
-projectile damage.
+Each region's page lists its own mobs. These live all over the zone:
 
-## Armour sets
-
-| Set | For | Pieces |
+| Mob | Level | Drops |
 | --- | --- | --- |
-| [Predator Armor](/guides/gameplay/predator-armor) | every profession | {{link:246312}}, {{link:246314}}, {{link:246316}}, {{link:246317}}, {{link:246318}}, {{link:246319}} |
-| Outsider's Armor | Martial Artist, Shade | {{link:226969}}, {{link:226971}}, {{link:226973}}, {{link:226967}}, {{link:226965}} |
-| Nonpartisan Armor | neutral Soldier, Enforcer, Adventurer, Keeper | {{link:226866}}, {{link:226864}}, {{link:226862}}, {{link:226868}}, {{link:226870}} |
-| Bootlegger's Armor | Adventurer, Doctor | {{link:227000}}, {{link:226998}}, {{link:226996}}, {{link:227002}}, {{link:227004}} |
-| Ectoplasm Tattoos | Shade, Meta-Physicist | {{link:226705}}, {{link:226703}}, {{link:226701}}, {{link:226707}}, {{link:226709}} |
+| [Crystal Rafter](/guides/mobs/crystal-rafter) | 65-75 | {{item:259868}} |
+| [Flux Rafter](/guides/mobs/flux-rafter) | 65-75 | {{item:259869}} |
+| [Mire Rafter](/guides/mobs/mire-rafter) | 65-75 | {{item:259866}} |
+| [Etheral Silvertail](/guides/mobs/etheral-silvertail) | 65-75 | {{item:214781}} {{item:214782}} |
+| [Majestic Silvertail](/guides/mobs/majestic-silvertail) | 65-75 | {{item:214781}} {{item:214782}} |
 
-## Pocket boss patterns
-
-| Pocket boss | Level | Pieces |
-| --- | --- | --- |
-| Black Fang | 80 | {{link:231414}}, {{link:231415}}, {{link:231416}}, {{link:231417}} |
-| Silver Fang | 80 | {{link:231396}}, {{link:231397}}, {{link:231398}}, {{link:231399}} |
-| Scratch | 80 | {{link:231423}}, {{link:231424}}, {{link:231425}}, {{link:231426}} |
-| Screech | 80 | {{link:231432}}, {{link:231433}}, {{link:231434}}, {{link:231435}} |
-| Circumbendibus | 80 | {{link:231405}}, {{link:231406}}, {{link:231407}}, {{link:231408}} |
-| Circumbendibum | 85 | {{link:231441}}, {{link:231442}}, {{link:231443}}, {{link:231444}} |
-| Brutal Soul Dredge | 85 | {{link:229198}}, {{link:231451}}, {{link:231452}}, {{link:231453}} |
-| The Elysian Soul Dredge | 90 | {{link:229234}}, {{link:231487}}, {{link:231488}}, {{link:231489}} |
+The silvertails are a good source of insignias.
 
 ## Garden quest characters
 

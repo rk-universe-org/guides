@@ -4,7 +4,7 @@ category: gear
 description: A light armour set from the predator bosses in Elysium, with evades, initiatives and solid protection for every profession from level 50.
 era: [shadowlands]
 items: [246312, 246313, 246314, 246316, 246317, 246318, 246319]
-related: [elysium, dyna-camps]
+related: [howling-predator, limping-predator, pained-predator, wounded-predator, elysium, dyna-camps]
 ---
 
 # Predator Armor
@@ -60,13 +60,15 @@ weak spots.
 
 ## Where to find it
 
-Four bosses of level 75 drop the set: the Howling, Limping, Pained and Wounded Predator. They stand
-in two places in Elysium, and each place has all four:
+Four bosses of level 75 drop the set: the [Howling](/guides/dynabosses/howling-predator),
+[Limping](/guides/dynabosses/limping-predator), [Pained](/guides/dynabosses/pained-predator) and
+[Wounded Predator](/guides/dynabosses/wounded-predator). They stand in two places in Elysium, and
+each place has all four:
 
 | Place | Where |
 | --- | --- |
 | West Elysium | around 745 x 953, in the grassland south-east of Archbile |
-| Central Elysium | around 861 x 1919, by the Shattered Heartlands statue |
+| Central Elysium | around 861 x 1919, by the statue in [Shattered Heartlands](/guides/locations/shattered-heartlands-central) |
 
 They come back after about 20 minutes. They are popular, so you may have to share or wait your
 turn. See [dyna camps](/guides/gameplay/dyna-camps) for how to take a boss out of its camp.
@@ -75,5 +77,5 @@ turn. See [dyna camps](/guides/gameplay/dyna-camps) for how to take a boss out o
 
 ![The predator bosses in Central Elysium, by the Shattered Heartlands statue](images/predator-armor/central_elysium.png)
 
-The bosses also drop the patterns of the pocket bosses Black Fang and Silver Fang, and the ones in
-the west Outsider's armour.
+The bosses also drop the patterns of the pocket bosses Black Fang and Silver Fang, and
+Outsider's Armor.

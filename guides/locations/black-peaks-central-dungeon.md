@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: An Unredeemed dungeon at The Black Peaks in central Elysium, with monsters of level 77 to 87 and Abominus in the boss room.
-parent: elysium
+parent: black-peaks-central
 era: [shadowlands]
 level: 77-87
 ---
 
 # Black Peaks dungeon (central)
 
-The Black Peaks have two Unredeemed dungeons. This one opens at 480 x 1722 in central
-[Elysium](/guides/locations/elysium); the
+[The Black Peaks](/guides/locations/black-peaks-central) have two Unredeemed dungeons. This one opens
+at 480 x 1722 in [Central Elysium](/guides/locations/central-elysium); the
 [other](/guides/locations/black-peaks-west-dungeon) is in the west. It has three floors and a
 boss room. Its monsters are level 77 to 87, and the items they drop are around QL 79.
 

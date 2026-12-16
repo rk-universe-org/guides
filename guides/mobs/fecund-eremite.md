@@ -1,18 +1,20 @@
 ---
 type: mob
-description: Level 50 to 70 Eremites all over South Elysium that drop Insignias of Enel and Shere.
-found_in: [south-elysium]
+description: Eremites of South and Central Elysium that drop Insignias of Enel and Shere.
+found_in: [south-elysium, chronos-canyon, the-shunpike]
 era: [shadowlands]
-level: 50-70
+level: 50-75
 items: [214781, 214782]
-related: [gelid-eremite, shell-eremite]
+related: [gelid-eremite, shell-eremite, rippled-eremite]
 ---
 
 # Fecund Eremite
 
 Fecund Eremites are level 50 to 70 and live all over
 [South Elysium](/guides/locations/south-elysium), like the
-[Gelid Eremites](/guides/mobs/gelid-eremite).
+[Gelid Eremites](/guides/mobs/gelid-eremite). In Central Elysium they are level 65 to 75, in
+[Chronos Canyon](/guides/locations/chronos-canyon) and
+[The Shunpike](/guides/locations/the-shunpike).
 
 ## Drops
 

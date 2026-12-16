@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: The Redeemed temple at Utopolis in central Elysium, with garden-quest Redeemed, a spirit room and the catacombs below.
-parent: elysium
+parent: utopolis
 era: [shadowlands]
 level: 65-130
 ---
 
 # Utopolis Temple
 
-The Redeemed temple opens at 785 x 915, at Utopolis in central
-[Elysium](/guides/locations/elysium). Several Redeemed you need for the
+The Redeemed temple opens at 785 x 915, at [Utopolis](/guides/locations/utopolis) in
+[Central Elysium](/guides/locations/central-elysium). Several Redeemed you need for the
 [Garden of Enel](/guides/locations/garden-of-enel) and
 [Garden of Shere](/guides/locations/garden-of-shere) quests stand around and inside it. Below
 it are a spirit room and the catacombs.

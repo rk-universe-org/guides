@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: A Redeemed dungeon at Chronos Canyon in central Elysium, with monsters of level 61 to 68 and Abominus in the boss room.
-parent: elysium
+parent: chronos-canyon
 era: [shadowlands]
 level: 61-68
 ---
 
 # Chronos Canyon dungeon
 
-This Redeemed dungeon opens at 667 x 1211, at Chronos Canyon in central
-[Elysium](/guides/locations/elysium). It has three floors and a boss room. Its monsters are
+This Redeemed dungeon opens at 667 x 1211, in [Chronos Canyon](/guides/locations/chronos-canyon) in
+[Central Elysium](/guides/locations/central-elysium). It has three floors and a boss room. Its monsters are
 level 61 to 68, and the items they drop are around QL 68.
 
 ## Inside
