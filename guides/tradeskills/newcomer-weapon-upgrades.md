@@ -9,9 +9,10 @@ related: [icc-shuttleport-terminal, adri-afeli-weapon-components]
 
 # Newcomer weapon upgrades
 
-Every startup weapon from ICC Shuttleport has an upgraded version. You can make it
-yourself with Antonio Stacklund's Adaptation Factory, or get the same weapon from
-[Adri Afeli's quest](/guides/quests/adri-afeli-weapon-components) for five creature parts.
+Every startup weapon from ICC Shuttleport has an upgraded version. The quickest way to it
+is to make it yourself with Antonio Stacklund's Adaptation Factory: you only need the one
+part for your own weapon. [Adri Afeli's quest](/guides/quests/adri-afeli-weapon-components)
+gives the same weapon for five creature parts.
 
 Antonio stands near the Teleport Tower on the
 [Terminal](/guides/locations/icc-shuttleport-terminal) (933 x 873) and sells

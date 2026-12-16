@@ -32,6 +32,20 @@ The island has two levels joined by ramps:
 ![Map of the Beach and Docks level](images/icc-shuttleport/beachmap.jpg)
 ![Map of the Terminal level](images/icc-shuttleport/terminalmap.jpg)
 
+## Upgrade your startup weapon
+
+Every startup weapon has an upgraded version. There are two ways to it, and both give you
+the same weapon:
+
+- **[Antonio Stacklund's Adaptation Factory](/guides/tradeskills/newcomer-weapon-upgrades)**
+  is the quicker way. Buy one from him at the
+  [Terminal](/guides/locations/icc-shuttleport-terminal) (933 x 873), kill the one kind of
+  creature that drops your weapon's part, and make the upgrade yourself. The guide shows
+  which part each weapon needs and who drops it.
+- **[Adri Afeli's quest](/guides/questlines/adri-afeli)** takes longer. He waits near the
+  Docks (900 x 840) and wants five different parts from all over the lower level, but he
+  also pays 400 XP and 400 credits.
+
 ## Before you leave
 
 The Teleport Tower by Travis Molen takes you to the mainland, and there is no way back.

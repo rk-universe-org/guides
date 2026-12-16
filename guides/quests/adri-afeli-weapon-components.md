@@ -31,6 +31,7 @@ Trade all five and your startup weapon to Adri.
 
 ## What your weapon becomes
 
-Adri's upgrade is the same one Antonio Stacklund's Adaptation Factory makes. See
-[Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades) for what each
-startup weapon becomes.
+Adri's upgrade is the same one Antonio Stacklund's Adaptation Factory makes, and the factory
+is quicker: it needs one part instead of five. See
+[Newcomer weapon upgrades](/guides/tradeskills/newcomer-weapon-upgrades) for how to use it
+and what each startup weapon becomes.

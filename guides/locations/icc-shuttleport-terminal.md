@@ -35,9 +35,11 @@ for missions and gear.
 - **The Teleport Tower** takes you to the mainland, and you can't come back.
 - **Manager Travis Molen** (927.5 x 887.3) has
   [missions for armour and shoulderpads](/guides/questlines/travis-molen).
-- **Antonio Stacklund** (933 x 873) sells weapons, Newcomer's Armor and his Adaptation
-  Factory for [upgrading your startup weapon](/guides/tradeskills/newcomer-weapon-upgrades).
-  Bringing him [Blackmane's Belt](/guides/quests/blackmanes-belt) also earns you the
+- **Antonio Stacklund** (933 x 873) sells weapons, Newcomer's Armor and his
+  {{item:248306}}. The factory is the quickest way to
+  [upgrade your startup weapon](/guides/tradeskills/newcomer-weapon-upgrades): you need one
+  creature part, where [Adri Afeli's quest](/guides/questlines/adri-afeli) wants five for
+  the same weapon. Bringing him [Blackmane's Belt](/guides/quests/blackmanes-belt) also earns you the
   {{item:295705}}, a ground vehicle.
 - **The faction recruiters** and the two faction vendors, for
   [choosing a side](/guides/gameplay/starting-a-faction). If you plan to switch sides later,

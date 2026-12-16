@@ -20,7 +20,10 @@ Lizards around you never attack first, so take your time.
 - **The ICC Bio Inspector** (835 x 755), further along the beach, with
   [a cull and a hunt for the creatures' leaders](/guides/questlines/icc-bio-inspector).
 - **Adri Afeli** (900 x 840), near the Docks, who
-  [upgrades your startup weapon](/guides/questlines/adri-afeli).
+  [upgrades your startup weapon](/guides/questlines/adri-afeli) for five parts. For a
+  quicker upgrade, buy Antonio Stacklund's Adaptation Factory up at the Terminal and
+  [make the same weapon yourself](/guides/tradeskills/newcomer-weapon-upgrades) from just
+  one part.
 
 ![Brandon Thorn](images/icc-shuttleport-beach/brandon.jpg)
 
