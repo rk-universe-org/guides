@@ -37,6 +37,6 @@ village. Lush Hills Resort lies to the south, and an entrance to
 | --- | --- | --- | --- |
 | Iron Reet | 857 x 986 | spawns about every 18 hours | {{item:152263}} (about one time in five), {{item:151692}} (most of the time) |
 
-## Creatures
+## Mobs
 
 - **Mutants:** across the whole zone, in the ruins, the mines and the cave.

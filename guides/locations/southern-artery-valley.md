@@ -67,7 +67,7 @@ taking back. Its planner says the troops he needed to hold off the swamp creatur
 - **Netrom:** a ruined clan city in the south, overrun by Nanofreaks. Assault Commander Pax
   lives there.
 
-## Creatures
+## Mobs
 
 - **Biledrinkers:** at the Swamp Dens in the Great Marsh.
 - **Swamp creatures:** Oozelurkers, Swampfiends, larvae and worms. One part of the marsh holds

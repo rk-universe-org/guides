@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Level 220 adds that surround Special Agent Lamb once you attack him on Enigma Island.
-parent: enigma-island
+found_in: [enigma-island]
 era: [classic]
 level: 220
 related: [special-agent-lamb]

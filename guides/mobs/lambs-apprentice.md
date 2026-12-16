@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Special Agent Lamb's level 255 placeholder on Enigma Island in Deep Artery Valley.
-parent: enigma-island
+found_in: [enigma-island]
 era: [classic]
 level: 255
 related: [special-agent-lamb]

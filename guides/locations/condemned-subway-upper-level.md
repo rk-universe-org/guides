@@ -24,9 +24,9 @@ right, the way continues down to [the station](/guides/locations/condemned-subwa
 ![Inside the upper level](images/condemned-subway-upper-level/condemned_subway9.jpg)
 ![Inside the upper level](images/condemned-subway-upper-level/condemned_subway10.jpg)
 
-## Creatures
+## Mobs
 
-| Creature | Level | Notes | Drops |
+| Mob | Level | Notes | Drops |
 | --- | --- | --- | --- |
 | [Filth Flea](/guides/mobs/filth-flea) | 5+ | a flea found all through the subway | {{item:42640}} |
 | [Discarded Pet](/guides/mobs/discarded-pet) | 6+ | may join a Mugger's attack | {{item:202726}}, an NCU that levels up as you right-click it; {{item:234877}}; random implant clusters |

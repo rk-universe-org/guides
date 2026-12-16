@@ -15,9 +15,9 @@ Frontier Swamp lies around a pool in the north-east of
 
 ![Map of Frontier Swamp](images/frontier-swamp/map.png)
 
-## Creatures
+## Mobs
 
-| Creature | Level |
+| Mob | Level |
 | --- | --- |
 | Weaver of Malice | 15 |
 | Malah-Ana | 15-17 |

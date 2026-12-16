@@ -68,9 +68,9 @@ The creatures are around level 100, apart from the bosses.
 ![Tarasque's lair](images/camelot-castle/camelot_castle20.jpg)
 ![Map of the basement](images/camelot-castle/camelot_castle_map.jpg)
 
-## Creatures
+## Mobs
 
-| Creature | Notes | Drops |
+| Mob | Notes | Drops |
 | --- | --- | --- |
 | [Ghasap's Minion](/guides/mobs/ghasaps-minion) | in the rooms of the basement | {{item:125427}} {{item:125429}} {{item:125431}} {{item:125433}} {{item:158322}} {{item:158295}} |
 | [Rider Lizard](/guides/mobs/rider-lizard) | in the caves | not recorded yet |

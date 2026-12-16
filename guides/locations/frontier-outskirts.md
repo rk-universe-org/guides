@@ -26,7 +26,7 @@ from Jobe Harbor lands here, and both gardens have an exit.
 ![Scientist Donna Red](images/nascence-frontier/02_donna_red.jpg)
 ![Map of Donna Red's spot in Frontier Outskirts](images/nascence-frontier/02_donna_red_map.jpg)
 
-## Creatures
+## Mobs
 
 Hiathlins and Predator Strikers spread across the region. A few
 [Hiathlin Primes](/guides/encounters/hiathlin-prime), level 22 to 25, keep close to the zone line to

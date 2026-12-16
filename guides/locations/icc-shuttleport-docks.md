@@ -15,9 +15,9 @@ Invasion, your first alien experience: come here before level 7 to reach alien l
 ![The Docks](images/icc-shuttleport-docks/docks.jpg)
 ![The tunnel to the Docks](images/icc-shuttleport-docks/tunnel_to_docks.jpg)
 
-## Creatures
+## Mobs
 
-| Creature | Notes | Drops |
+| Mob | Notes | Drops |
 | --- | --- | --- |
 | [Cargo Droid](/guides/mobs/cargo-droid) | a droid; its drops are weapon upgrade parts | {{item:248307}} {{item:248318}} |
 | [Waste Collector](/guides/mobs/waste-collector) | a robot; its drops are weapon upgrade parts | {{item:248315}} {{item:248319}} {{item:248334}} |

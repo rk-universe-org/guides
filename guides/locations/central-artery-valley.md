@@ -62,9 +62,9 @@ leave by the northwest corner into Upper Stret East Bank and take the narrow pas
 
 The double snake camp has bosses of level 245 and 275, the highest on Rubi-Ka.
 
-## Creatures
+## Mobs
 
-| Creature | Where | Notes | Drops |
+| Mob | Where | Notes | Drops |
 | --- | --- | --- | --- |
 | [Enigma](/guides/mobs/enigma) | [Enigma Forest](/guides/locations/enigma-forest), the Treehouse | Sprouts shield each other | |
 | [Nightcrawler](/guides/mobs/nightcrawler) | the west, the east and the south | large spiders | gems and rings, more often than most |

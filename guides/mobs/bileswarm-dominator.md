@@ -1,7 +1,7 @@
 ---
 type: mob
 description: High-level Bileswarms, floating cyclopean worms in a cloud of insects, found in the buildings at Mort Crater and the Sentinels Outpost.
-parent: ruined-omni-tek-mining-outpost
+found_in: [ruined-omni-tek-mining-outpost, sentinels-outpost]
 era: [classic]
 level: 110-160
 related: [mort-crater, sentinels-outpost]

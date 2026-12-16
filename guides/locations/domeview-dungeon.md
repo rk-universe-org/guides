@@ -16,7 +16,7 @@ Len-Dasa in the boss room. It has three floors and a boss room. Its monsters are
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Croakers of Desolation and of Solitude, Icy and Burning Shadows, Cripplers of Destiny, Mortiigs, Predators, Kolaanas | Kolaanas on floor 2 | gems, monster parts |
 | Wailing Spirits | floor 3 | small pieces of metal ore, {{item:214941}}, {{item:214940}} |

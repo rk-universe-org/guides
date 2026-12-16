@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Living plants of the Artery Valley that change shape as they grow, from Twigs to Saplings to Trees.
-parent: enigma-forest
+found_in: [enigma-forest, central-artery-valley, belial-forest]
 era: [classic]
 related: [central-artery-valley, enigma-dynabosses]
 ---

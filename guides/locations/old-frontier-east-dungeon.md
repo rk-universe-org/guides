@@ -16,7 +16,7 @@ and a boss room. Its monsters are level 18 to 20, and the items they drop are ar
 
 ## Inside
 
-| Creatures | Drops |
+| Mobs | Drops |
 | --- | --- |
 | Croakers of Desolation and of Solitude, Wandering and Panicked Coral Rafters, Cripplers of Destiny | gems, monster parts, Novictum-spangled hide |
 | Wailing Spirits | small pieces of metal ore, {{item:214940}} |

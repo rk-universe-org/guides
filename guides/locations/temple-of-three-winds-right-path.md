@@ -24,9 +24,9 @@ worship.
 
 ![Uklesh's room](images/temple-of-three-winds-right-path/totw5.jpg)
 
-## Creatures
+## Mobs
 
-| Creature | Notes | Drops |
+| Mob | Notes | Drops |
 | --- | --- | --- |
 | [Eternal Guardian](/guides/mobs/eternal-guardian) | the Guardian of Tomorrow's three guards | {{item:160210}} {{item:160213}} <span class="rk-item">{{icon:160216}} {{link:160216}} (adventurers)</span> <span class="rk-item">{{icon:160273}} {{link:160273}} (martial artists)</span> |
 

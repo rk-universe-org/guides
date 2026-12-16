@@ -15,7 +15,7 @@ level 100 to 112, and the items they drop are QL 99 to 121, mostly around QL 110
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Kolaanas (Tucan, Geiros and Behn among them) | | insignias, Spirit Baubles, gems, Novictum-spangled hide |
 | Mortiigs, Predators, Weavers of Decay, Guard Turrets | | {{item:223262}}, monster parts, Novictum-spangled hide, gems |

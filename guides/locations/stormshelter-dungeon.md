@@ -16,7 +16,7 @@ QL 92.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Unredeemed: Craz-Or, Coloss-Or, Dachu-Cur, Craz-Cur, Craz-El, Dach-Len, Lodoth-Len | | {{item:223445}}, {{item:214781}}, {{item:231204}}, Shadowlands weapons, gems, jewels |
 | Guard Turrets, Security Cameras, Mortiigs, Predators, Cripplers of Destiny | | monster parts, gems, jewels |

@@ -15,7 +15,7 @@ level 146 to 163, and the items they drop are around QL 162.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Bound Dryads, Cripplers of Destiny, Guard Turrets, Security Cameras, Weavers of Spirits, Hoathlans | | gems, monster parts, Novictum-spangled hide, jewels |
 | Infernal Vortexoids, Malah Fama | | gems, jewels, {{item:259380}}, {{item:259368}}, {{item:259378}}, {{item:56175}}, and Shadowlands weapons from the Vortexoids |

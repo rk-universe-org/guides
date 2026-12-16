@@ -40,11 +40,11 @@ the far side.
 ![On the way to the last room](images/condemned-subway-sewers/condemned_subway22.jpg)
 ![On the way to the last room](images/condemned-subway-sewers/condemned_subway23.jpg)
 
-## Creatures
+## Mobs
 
 The Living Cyber Armor in the Drops column levels up with you.
 
-| Creature | Level | Notes | Drops |
+| Mob | Level | Notes | Drops |
 | --- | --- | --- | --- |
 | [Filth Flea](/guides/mobs/filth-flea) | 15+ | a flea found all through the subway; doesn't fight as a group | {{item:42640}} |
 | [Stim Fiend](/guides/mobs/stim-fiend) | 15+ | an addict | {{item:23314}} {{item:85366}} (QL 5 to 15) |

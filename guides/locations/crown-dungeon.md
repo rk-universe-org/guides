@@ -15,7 +15,7 @@ This Redeemed dungeon opens at 2464 x 2204, at The Crown on Gilthar's Crest in
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Icy and Burning Shadows, Hoathlans, Cripplers of Destiny, Croakers of Solitude and of Desolation, Guard Turrets, Security Cameras | | gems, monster parts, Novictum-spangled hide |
 | Mortiigs, Predators | | Shadowlands weapons and nanos, gems, jewels, Novictum-spangled hide |

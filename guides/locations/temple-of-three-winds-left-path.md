@@ -25,9 +25,9 @@ dies, so focus on Lien, but several dolls on one player can be deadly.
 
 ![Acolyte Betany](images/temple-of-three-winds-left-path/acolyte_betany.jpg)
 
-## Creatures
+## Mobs
 
-| Creature | Notes | Drops |
+| Mob | Notes | Drops |
 | --- | --- | --- |
 | [Deathless Legionnaire](/guides/mobs/deathless-legionnaire) | tough skeletons guarding Lien the Memorystalker | {{item:204746}} |
 | [Ju-ju Doll](/guides/mobs/ju-ju-doll) | Lien calls them when attacked; they vanish when he dies | nothing |

@@ -15,7 +15,7 @@ level 65 to 73, and the items they drop are around QL 72.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Mortiigs, Predators, Infernal Vortexoids | | Shadowlands weapons, {{item:243739}}, gems, jewels, Novictum-spangled hide |
 | Bound Dryads, Icy and Burning Shadows, Malah Fama, Croakers of Solitude and of Desolation, Guard Turrets, Security Cameras | | gems, monster parts, jewels, Novictum-spangled hide |

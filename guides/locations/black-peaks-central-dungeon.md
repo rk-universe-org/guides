@@ -16,7 +16,7 @@ boss room. Its monsters are level 77 to 87, and the items they drop are around Q
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Unredeemed: Coloss-Or, Craz-Or, Dachu-Cur, Craz-Cur, Dach-Len, Lodoth-Len | | {{item:214781}}, {{item:223445}}, {{item:231204}}, Shadowlands weapons, gems, jewels |
 | Guard Turrets, Croakers of Desolation and of Solitude, Wandering and Panicked Coral Rafters | | monster parts, gems, Novictum-spangled hide |

@@ -15,7 +15,7 @@ level 114 to 128, and the items they drop are QL 112 to 133, mostly around QL 12
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Redeemed: Cur-Man, Cur-Beat, Cur-Baat, El-Karat, Sipius Enel Thar-Path, Or-Moda | Or-Moda in the boss room | {{item:214855}}, Inamorata weapons, Min-Ji Liu patterns, Shadowlands faction weapons and armour |
 | Cripplers of Destiny, Mortiigs, Predators, Guard Turrets | | monster parts, Novictum-spangled hide, gems |

@@ -109,11 +109,11 @@ the **Entrance**, and the **Door Lever** just past them opens it from inside.
 | [Cenobite Shadow](/guides/encounters/cenobite-shadow) | | three of them, each back an hour after it dies | {{item:246720}} {{item:246710}} {{item:246705}} {{item:246715}} |
 | [Cerubin the Rejected](/guides/encounters/cerubin-the-rejected) | 150 | the master of the crypt; kill his Tentacle of Cure first | {{item:246206}} {{item:245139}} {{item:246222}} {{item:246216}} {{item:245271}} {{item:246833}} {{item:246834}}, tentacle clothing |
 
-## Creatures
+## Mobs
 
 Most creatures are level 70 and up; the ones near Cerubin are stronger.
 
-| Creature | Level | Where | Notes | Drops |
+| Mob | Level | Where | Notes | Drops |
 | --- | --- | --- | --- | --- |
 | [Dark Cenobite](/guides/mobs/dark-cenobite) | 70+ | the entrance | | {{item:245135}} {{item:245223}} {{item:31837}} {{item:245170}} |
 | [Dark Summoner](/guides/mobs/dark-summoner) | 70+ | the entrance and the room behind the waterfall | guards Cerubin's capsule | {{item:245217}} {{item:246125}} |

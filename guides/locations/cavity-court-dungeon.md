@@ -16,7 +16,7 @@ around QL 72.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Mortiigs, Predators | | Shadowlands weapons and nanos, gems, jewels, Novictum-spangled hide |
 | Icy and Burning Shadows, Croakers of Solitude and of Desolation, Cripplers of Destiny, Guard Turrets, Majestic Silvertails | | gems, monster parts, jewels, Novictum-spangled hide |

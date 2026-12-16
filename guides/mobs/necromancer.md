@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Necromancers guarding the Crypt of Home's locked door and its deeper halls, who drop the Necromancer Cloak.
-parent: crypt-of-home
+found_in: [crypt-of-home]
 era: [classic]
 items: [245170, 246219]
 ---

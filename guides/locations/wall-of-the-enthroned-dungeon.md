@@ -15,7 +15,7 @@ level 77 to 87, and the items they drop are QL 79 to 88.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Bound Dryads, Cripplers of Destiny, Icy and Burning Shadows, Guard Turrets | | gems, monster parts, Novictum-spangled hide, jewels |
 | Mortiigs, Predators, Malah Fama, Infernal Vortexoids | | Novictum-spangled hide, gems, jewels, {{item:227654}} |

@@ -15,7 +15,7 @@ level 68 to 75, and the items they drop are around QL 75.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Redeemed: Or-Nodor, Or-Moda, Or-Igo, Or-Karat, Cur-Dosa | | {{item:214782}}, {{item:223445}}, {{item:231204}}, Shadowlands weapons |
 | Conservers Enel Gil-Cama and Enel Yeol-Nuir; Watchers Enel Fala-Path and Enel Gil-Wei; Sipius Enel Thar-Path, Aban Lux-Nuir, Aban Ulma-Kald, Enel Lux-Mara and Enel Duna-Path; Acolytes Aban Nuir and Dan Wei | | {{item:223445}}, Shadowlands weapons, gems, jewels |

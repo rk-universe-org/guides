@@ -33,7 +33,7 @@ a second tunnel leads on to the [Docks](/guides/locations/icc-shuttleport-docks)
 ![The tunnel west of the start](images/icc-shuttleport-beach/tunnel.jpg)
 ![The ramp up to the Terminal](images/icc-shuttleport-beach/ramp.jpg)
 
-## Creatures
+## Mobs
 
 Nearly all of them drop
 {{item:42640}} for Brandon, and items you can sell. The parts below
@@ -41,7 +41,7 @@ are what Antonio Stacklund's and Adri Afeli's weapon upgrades need.
 
 From Brandon west to the tunnel:
 
-| Creature | Notes | Drops |
+| Mob | Notes | Drops |
 | --- | --- | --- |
 | [Island Reet](/guides/mobs/island-reet) | a bird; never attacks first; one of Brandon Thorn's four animals | {{item:248328}} |
 | [Beach Leet](/guides/mobs/beach-leet) | never attacks first; one of Brandon Thorn's four animals | {{item:248323}} |
@@ -50,7 +50,7 @@ From Brandon west to the tunnel:
 
 Along the western strip of beach, south-west of the tunnel:
 
-| Creature | Notes | Drops |
+| Mob | Notes | Drops |
 | --- | --- | --- |
 | [Tropical Stalker](/guides/mobs/tropical-stalker) | a target of the Bio Inspector's cull | {{item:248314}} |
 | [Reef Salamander](/guides/mobs/reef-salamander) | wanted by the Bio Inspector and Elsa Oosta | {{item:248337}} {{item:248325}} |

@@ -34,9 +34,9 @@ piece of QL 200 to 300 armor.
 | --- | --- | --- | --- | --- |
 | [Ljotur the Lunatic](/guides/encounters/ljotur-the-lunatic) | 244 | among the Sabretooths | warps, stuns, summons Raging Leets | {{item:165364}} {{item:165363}} {{item:165365}} {{item:165366}} {{item:165361}} {{item:165362}} {{item:156599}} {{item:202263}} {{item:156576}} {{item:150503}} |
 
-## Creatures
+## Mobs
 
-| Creature | Level | Where | Notes | Drops |
+| Mob | Level | Where | Notes | Drops |
 | --- | --- | --- | --- | --- |
 | [Polymorphed Lunatic](/guides/mobs/polymorphed-lunatic) | | among the Sabretooths | Ljotur's placeholder, 20 minute timer | {{item:154916}} |
 | [Frothing Sabretooth](/guides/mobs/frothing-sabretooth) | 215 | inside the island | resist roots, snares and calms | random QL 200 to 300 armor |

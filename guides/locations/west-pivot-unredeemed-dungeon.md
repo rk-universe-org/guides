@@ -17,7 +17,7 @@ Its monsters are level 128 to 143, and its chests hold coils and spindles of QL 
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Magnanimous, Slinking, Cascading, Voluminous and Reprobate Spirits | floor 1 | spirits, spirit siphons, small pieces of metal ore, {{item:214941}}, {{item:214942}}, {{item:214974}} |
 | Kolaanas (Behn among them) | | {{item:214880}}, {{item:214881}}, Spirit Baubles, gems, Novictum-spangled hide |

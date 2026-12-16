@@ -15,7 +15,7 @@ Its monsters are level 22 to 26, and the items they drop are around QL 33.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Wandering and Panicked Coral Rafters, Guard Turrets, Cripplers of Destiny | | gems, monster parts, Novictum-spangled hide |
 | Redeemed: Diviner Aban Hume-Ocra, acolytes, sipii, watchers, Conserver Enel Yeol-Nuir, Or-Mada | floor 1 | {{item:223445}}, Shadowlands weapons and nanos, gems |

@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Crawlers in the dark of the Crypt of Home whose hides are used for Crawler Armor.
-parent: crypt-of-home
+found_in: [crypt-of-home]
 era: [classic]
 items: [245209, 245210, 245211, 245212, 245213, 245214, 245116]
 related: [alpha-skincrawler]

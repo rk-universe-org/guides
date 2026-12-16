@@ -58,7 +58,7 @@ and Bobic's {{item:168678}} is one of the best rewards a low-level clan characte
 | [Ownz](/guides/encounters/ownz) | Crownhead Forest, about 2200 x 700 | a named leet outside the west and south gates | {{item:151743}} |
 | Commander Kelly Frederickson | 1750 x 1100 | level 200; spawns about every 18 hours; about half the time drops one of the sleeves | {{item:150959}} {{item:152710}} {{item:207116}} |
 
-## Creatures
+## Mobs
 
 - **Mutants:** bio-, breed-, claw-, eye- and tac-mutants, with Shades and Wasteprowlers,
   across the county.

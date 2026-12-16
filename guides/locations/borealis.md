@@ -30,7 +30,7 @@ faction meets and hangs out, leaving the faction war outside.
   [Recapture Beacon](/guides/quests/recapture-beacon) quest only works in Borealis, and takes
   you to the dungeon's door.
 
-## People and creatures
+## People and mobs
 
 - **Levon Karubian** waits right outside the Borealis subway entrance. Clan and neutral
   characters can take [his quest](/guides/quests/levon-karubian-camelot) to reach Sir

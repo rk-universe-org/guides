@@ -16,7 +16,7 @@ Its monsters are level 54 to 61, and the items they drop are around QL 65.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Bound Dryads, Burning and Icy Shadows, Cripplers of Destiny, Panicked Coral Rafters | | gems, Novictum-spangled hide |
 | Kolaanas, Elysian Spirit Hunters | all three floors | {{item:214781}}, {{item:214782}}, Spirit Baubles, gems |

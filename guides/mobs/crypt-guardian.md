@@ -1,7 +1,7 @@
 ---
 type: mob
 description: The level 90 guards of Cerubin's throne room in the Crypt of Home.
-parent: crypt-of-home
+found_in: [crypt-of-home]
 era: [classic]
 level: 90
 items: [245278]

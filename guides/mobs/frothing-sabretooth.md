@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Sabretooths of about level 215 guarding Ljotur the Lunatic's spot on Drill Island in Deep Artery Valley.
-parent: drill-island
+found_in: [drill-island]
 era: [classic]
 level: 215
 related: [ljotur-the-lunatic]

@@ -1,6 +1,6 @@
 ---
 type: encounter
-group: named-leets
+parent: tir-county
 description: A named leet in the west of Tir County who always drops the Whistle-box, a shoulder item.
 era: [classic]
 items: [152415]
@@ -13,7 +13,7 @@ related: [named-leets]
 
 Morty lives in Kuroshio Forest, at the western edge of [Tir County](/guides/locations/tir-county) near the border with Varmint
 Woods. Start around 300 x 1200, in the sandy area south of the road. The
-[named leets](/guides/encounters/named-leets) page has tips for finding one.
+[named leets](/guides/mobs/named-leets) page has tips for finding one.
 
 ## Drop
 

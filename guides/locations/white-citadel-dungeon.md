@@ -15,7 +15,7 @@ level 186 to 197, and its chests hold coils and spindles of QL 175 to 214.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Hoathlans, Bound Dryads, Croakers of Solitude and of Desolation, Cripplers of Destiny, Kolaanas, Guard Turrets, Security Cameras | | gems, monster parts, Novictum-spangled hide, {{item:238947}} |
 | Infernal Vortexoids, Malah Fama | | Shadowlands weapons and nanos, Novictum-spangled hide, gems, jewels |

@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Social creatures in the lit room of the Crypt of Home that drop Gas Bladders and the Bundle of Twisting Nerves.
-parent: crypt-of-home
+found_in: [crypt-of-home]
 era: [classic]
 items: [245115, 246218]
 ---

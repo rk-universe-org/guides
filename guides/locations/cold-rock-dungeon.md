@@ -15,7 +15,7 @@ level 96 to 108, and the items they drop are around QL 106.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Redeemed: Cur-Baat, Len-Dasa, Len-Dosa, Len-We, Or-Igo, Or-Mada, Or-Farat, El-Korat | | {{item:214855}}, {{item:223445}}, Shadowlands weapons, Inamorata weapons, {{item:231204}}, {{item:243739}}, Weary Empath Min-Ji Liu patterns |
 | Conservers Aban Mara-Shan and Enel Gil-Cama, Watchers Aban Wei-Nuir and Enel Hume-Yeol, Diviners Enel Ilad-Hume and Aban Hume-Ocra, Sipius Enel Thar-Path, Acolytes Dan Wei and Gil Enel | floor 2 | {{item:223445}}, Shadowlands weapons, Inamorata weapons, Weary Empath Min-Ji Liu patterns |

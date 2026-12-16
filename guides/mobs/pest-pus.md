@@ -1,7 +1,7 @@
 ---
 type: mob
 description: The adds The Pest keeps spawning during his fight in Deep Artery Valley.
-parent: deep-artery-valley
+found_in: [deep-artery-valley]
 era: [classic]
 related: [the-pest]
 ---

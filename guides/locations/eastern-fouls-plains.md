@@ -65,7 +65,7 @@ placeholder, and the boss may spawn in its place.
 The mercenaries at Ace Camp also spawn from placeholders. Each one is a hard fight alone, so
 pull them one at a time.
 
-## Creatures
+## Mobs
 
 - **[Medusae](/guides/mobs/medusa):** in the Medusa Territory in the northwest. They drop Miy's
   Nano Armor and tradeskill parts, such as the parts for the

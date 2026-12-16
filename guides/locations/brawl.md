@@ -18,11 +18,11 @@ fortress next to it, where he is the only one inside. A Weaver of Decay roams ne
 ![Prophet Yutt Thrak](images/nascence-wilds/03_prophet.jpg)
 ![Map of Brawl and Prophet Yutt Thrak's fortress](images/nascence-wilds/03_prophet_map.jpg)
 
-## Creatures
+## Mobs
 
 All of them are Unredeemed.
 
-| Creature | Level |
+| Mob | Level |
 | --- | --- |
 | Craig-Or | 30 |
 | Sun-Len | 31-34 |

@@ -16,7 +16,7 @@ items they drop are around QL 55.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Unredeemed: Celeth-El, Craig-Or, Calan-El, Calan-Cur | floors 1 and 3 | {{item:223445}}, {{item:214788}}, {{item:214781}}, Shadowlands weapons and nanos, gems, jewels |
 | Bound Dryads, Burning and Icy Shadows | | gems, monster parts |

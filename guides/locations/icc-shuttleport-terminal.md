@@ -55,7 +55,7 @@ On a platform of the Terminal level, **Omni Unicorn Squadleader Fixx** (913.0 x 
 them the alien ship hovers over the island and keeps sending Kyr'Ozch out. The aliens
 leave you alone unless you attack them.
 
-| Creature | Notes | Drops |
+| Mob | Notes | Drops |
 | --- | --- | --- |
 | [Scout - Jaax'Sinuh](/guides/mobs/scout-jaaxsinuh) | around the alien ship | Kyr'Ozch weapons, with Alien Invasion |
 | [Specialist - Cha'Heru](/guides/mobs/specialist-chaheru) | around the alien ship | Kyr'Ozch weapons, with Alien Invasion |
@@ -69,7 +69,7 @@ The creatures for Travis's [armour missions](/guides/quests/newcomers-armor) liv
 shuttle platforms and the grass hill beyond them. Unlike most of the island, they fight
 back as a group.
 
-| Creature | Notes | Drops |
+| Mob | Notes | Drops |
 | --- | --- | --- |
 | [Cross Wired Junkbot](/guides/mobs/cross-wired-junkbot) | on two shuttle platforms by the bridge; attack if you come close | {{item:155664}} {{item:155683}} {{item:155687}} {{item:155686}} |
 | [Shuttle Saboteur](/guides/mobs/shuttle-saboteur) | on the next shuttle platform to the right | only items to sell |

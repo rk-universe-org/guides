@@ -10,7 +10,7 @@ related: [dyna-camps, named-leets]
 # Leet dynabosses
 
 Don't let the size fool you: the one that glows attacks on sight. These aren't the
-[named leets](/guides/encounters/named-leets), who roam alone and always drop the same item.
+[named leets](/guides/mobs/named-leets), who roam alone and always drop the same item.
 
 | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- |

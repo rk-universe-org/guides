@@ -27,9 +27,9 @@ easy to get lost in, so keep your map open.
 
 ![Map of Central Artery Valley, with Enigma Forest in the middle](images/central-artery-valley/cav_map.jpg)
 
-## Creatures
+## Mobs
 
-| Creature | Notes | Drops |
+| Mob | Notes | Drops |
 | --- | --- | --- |
 | [Enigma](/guides/mobs/enigma) | from small Twigs to full-grown Trees; Sprouts shield each other | |
 

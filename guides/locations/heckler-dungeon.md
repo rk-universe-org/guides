@@ -15,7 +15,7 @@ boss room. Its monsters are level 74 to 84, and the items they drop are around Q
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Hecklers of Stones, of Metals and of Earth | | Heckler weapons, ingots, {{item:226018}}, {{item:226020}}, half-digested human parts, monster parts, gems |
 | Wailing Spirits | | small pieces of metal ore, {{item:214940}} |

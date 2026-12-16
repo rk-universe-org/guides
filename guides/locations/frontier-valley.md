@@ -22,9 +22,9 @@ camp.
 | Libbie Hynan | 881 x 1574 | quests |
 | Salina Florenta | 884 x 1575 | quests |
 
-## Creatures
+## Mobs
 
-| Creature | Level |
+| Mob | Level |
 | --- | --- |
 | Swift Silvertail | 10 |
 | Stalking Predator | 11-12 |

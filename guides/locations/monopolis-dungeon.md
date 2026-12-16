@@ -15,7 +15,7 @@ Its monsters are level 81 to 91, and the items they drop are around QL 89.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Hoathlans (Cagey and Vivacious among them), Esoteric Hiathlins | | {{item:214781}}, {{item:214782}}, {{item:223445}}, Spirit Baubles, gems, Novictum-spangled hide |
 | Shifty, Wailing, Pained and Radiant Spirits | floor 3 and boss room | spirit siphons, small pieces of metal ore, {{item:214941}}, {{item:214940}}, spirits |

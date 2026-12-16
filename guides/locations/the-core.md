@@ -14,9 +14,9 @@ come here at about level 50 to fight the [Hecklers](/guides/mobs/nascence-heckle
 
 ![Map of The Core](images/the-core/map.png)
 
-## Creatures
+## Mobs
 
-| Creature | Level |
+| Mob | Level |
 | --- | --- |
 | Spinetooth Hatchling | 23-24 |
 | Malah-Ana | 32-38 |

@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Scorpiods of about level 205 just west of Hollow Island in Belial Forest, which drop the Scorpiod Droppings that start the Hollow Island raid.
-parent: belial-forest
+found_in: [belial-forest]
 era: [classic]
 level: 205
 items: [155679]

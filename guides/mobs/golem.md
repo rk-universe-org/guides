@@ -1,7 +1,7 @@
 ---
 type: mob
 description: The large, hard-hitting golems of Golem Island in Deep Artery Valley.
-parent: golem-island
+found_in: [golem-island]
 era: [classic]
 related: [deep-artery-valley]
 ---

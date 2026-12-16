@@ -17,7 +17,7 @@ level 118 to 133, and its chests hold coils and spindles of QL 117 to 130.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Kolaanas (Behn and Tucan among them) | | {{item:214855}}, {{item:214881}}, {{item:214840}}, {{item:214880}}, Novictum-spangled hide, gems |
 | Mortiigs, Predators | | Shadowlands weapons, {{item:259368}}, {{item:259371}}, Novictum-spangled hide, gems, jewels |

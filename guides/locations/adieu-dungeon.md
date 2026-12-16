@@ -15,7 +15,7 @@ level 114 to 128, and the items they drop are QL 112 to 133, mostly around QL 12
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Unredeemed: Craig-Or, Celeth-El | floors 2 and 3, boss room | {{item:214840}}, {{item:244205}}, Sacrosanct weapons, Shadowlands faction weapons and armour |
 | Croakers of Desolation and of Solitude, Mortiigs, Predators, Guard Turrets, Icy and Burning Shadows | | monster parts, Novictum-spangled hide, gems |

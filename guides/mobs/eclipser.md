@@ -1,7 +1,7 @@
 ---
 type: mob
 description: The shadowy creatures found all through the Crypt of Home, guarding Bane and wandering its rooms.
-parent: crypt-of-home
+found_in: [crypt-of-home]
 era: [classic]
 ---
 

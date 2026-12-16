@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Biomechanical Drills of level 129 to 143 in the Mask of Tragedy crater in Mort, which drop Miy's Armor.
-parent: mask-of-tragedy
+found_in: [mask-of-tragedy, golem-island]
 era: [classic]
 level: 129-143
 related: [mort]

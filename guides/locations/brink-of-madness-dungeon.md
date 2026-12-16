@@ -15,7 +15,7 @@ level 114 to 128, and the items they drop are QL 112 to 133, mostly around QL 12
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Infernal Vortexoids | | {{item:223262}} |
 | Bound Dryads, Panicked and Wandering Coral Rafters, Malah Fama, Croakers of Solitude and of Desolation, Cripplers of Destiny | | monster parts, Novictum-spangled hide, gems |

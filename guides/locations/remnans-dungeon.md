@@ -16,7 +16,7 @@ QL 92.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Unredeemed: Craig-Or, Celeth-El | floor 1 | {{item:214781}}, {{item:223445}}, {{item:231204}}, Shadowlands weapons, gems, jewels |
 | Guard Turrets, Security Cameras, Croakers of Desolation and of Solitude, Burning and Icy Shadows, Majestic Silvertails | | monster parts, gems, Novictum-spangled hide |

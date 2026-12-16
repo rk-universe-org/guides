@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Stinking creatures around The Pest's spot by Eremite Altar in Deep Artery Valley.
-parent: deep-artery-valley
+found_in: [deep-artery-valley]
 era: [classic]
 related: [the-pest]
 ---

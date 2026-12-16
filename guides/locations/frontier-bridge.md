@@ -22,13 +22,13 @@ of Thrak's on your left.
 ![The Garden of Aban statue by Frontier Bridge](images/nascence-frontier/00_aban_statue.jpg)
 ![The Garden of Thrak statue by Frontier Bridge](images/nascence-frontier/00_thrak_statue.jpg)
 
-## Creatures
+## Mobs
 
 Barking Chimeras and Swift Silvertails are the main source of the insignias for the
 [Garden of Aban key](/guides/quests/aban-garden-key) and the
 [Garden of Thrak key](/guides/quests/thrak-garden-key).
 
-| Creature | Level | Where | Drops |
+| Mob | Level | Where | Drops |
 | --- | --- | --- | --- |
 | Barking Chimera | 5-8 | everywhere | {{item:214788}} {{item:214789}} |
 | Swift Silvertail | 5-8 | everywhere | {{item:214788}} {{item:214789}} |

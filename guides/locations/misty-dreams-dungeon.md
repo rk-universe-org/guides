@@ -16,7 +16,7 @@ QL 55.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Icy and Burning Shadows | floor 1 | gems, monster parts, Novictum-spangled hide |
 | Wandering and Panicked Coral Rafters | | gems, monster parts, Novictum-spangled hide |

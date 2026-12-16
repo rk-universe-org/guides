@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Monsters in the side chambers at the Crypt of Home's entrance, where the levers for the first door are.
-parent: crypt-of-home
+found_in: [crypt-of-home]
 era: [classic]
 ---
 

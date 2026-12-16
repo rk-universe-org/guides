@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Onagi of level 110 to 150 in the large building at Mort's Sentinels Outpost.
-parent: sentinels-outpost
+found_in: [sentinels-outpost]
 era: [classic]
 level: 110-150
 related: [mort]

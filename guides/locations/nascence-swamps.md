@@ -33,9 +33,9 @@ Each region's page lists its dynas and encounters with their level, position and
 | --- | --- | --- | --- |
 | [The Mountain Claw](/guides/encounters/the-mountain-claw) | 35 | 1231 x 1685, on the way in from Frontier Swamp | {{item:226705}} {{item:226703}} {{item:226701}} {{item:226707}} {{item:226709}} [Symbiants](/items?q=Symbiant) |
 
-## Creatures
+## Mobs
 
-| Creature | Level | Notes |
+| Mob | Level | Notes |
 | --- | --- | --- |
 | [Nascence Hecklers](/guides/mobs/nascence-hecklers) | 50 | team hunting at The Core for omni (Two Mountains in Nascence Wilds for clan) |
 

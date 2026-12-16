@@ -1,6 +1,5 @@
 ---
 type: encounter
-group: named-leets
 parent: greater-tir-county
 description: A named leet in Greater Tir County who always drops the Starched Armbands, with 16 Body Development.
 era: [classic]
@@ -14,7 +13,7 @@ related: [named-leets]
 
 Powa runs around the Tir Desert in Greater Tir County and covers a lot of ground. Start at
 1200 x 2300, then try toward 800 x 2400. The
-[named leets](/guides/encounters/named-leets) page has tips for finding one.
+[named leets](/guides/mobs/named-leets) page has tips for finding one.
 
 ## Drop
 

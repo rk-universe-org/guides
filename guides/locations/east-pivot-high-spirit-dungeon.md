@@ -16,7 +16,7 @@ chests hold coils and spindles of QL 162 to 198.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Slinking, Magnanimous, Cascading and Wailing Spirits, and Voluminous Spirits Marked by Vanya | | {{item:214942}}, {{item:214974}}, {{item:214975}}, {{item:238947}}, spirits, spirit siphons, small pieces of metal ore |
 | Mortiigs, Predators | | Shadowlands weapons and nanos, Novictum-spangled hide, gems, jewels |

@@ -64,9 +64,9 @@ Live servers run two Halloween raids here. Both came after PRK's era.
 | [The Hollow Reaper](/guides/encounters/the-hollow-reaper) | 250 | [Golem Island](/guides/locations/golem-island), 1760 x 2840 | 9 hour respawn, area nukes | {{item:269199}} {{item:268875}} {{item:269189}} {{item:269191}} {{item:269185}} |
 | [Hidden Enigma Grove](/guides/locations/hidden-enigma-grove) | 300 | 3379 x 258 | defend the Grove from up to 50 waves of Entvined | {{item:269201}} {{item:269195}} {{item:269199}} {{item:269197}} {{item:269205}} {{item:269203}} {{item:269193}} |
 
-## Creatures
+## Mobs
 
-| Creature | Level | Where | Notes | Drops |
+| Mob | Level | Where | Notes | Drops |
 | --- | --- | --- | --- | --- |
 | [Polymorphed Lunatic](/guides/mobs/polymorphed-lunatic) | | [Drill Island](/guides/locations/drill-island) | Ljotur's placeholder | {{item:154916}} |
 | [Frothing Sabretooth](/guides/mobs/frothing-sabretooth) | 215 | [Drill Island](/guides/locations/drill-island) | | random QL 200 to 300 armor |

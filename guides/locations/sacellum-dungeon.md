@@ -16,7 +16,7 @@ drop the {{item:243739}}. It has four floors and a boss room. Its monsters are l
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Infernal Vortexoids, Malah Fama | | Shadowlands weapons, {{item:259368}}, {{item:259378}}, {{item:243739}}, gems, jewels |
 | Bound Dryads, Security Cameras, Guard Turrets, Panicked and Wandering Coral Rafters | | gems, monster parts, Novictum-spangled hide |

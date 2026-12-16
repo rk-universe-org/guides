@@ -17,7 +17,7 @@ spindles of QL 166 to 203.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Cripplers of Destiny, Bound Dryads, Croakers of Solitude and of Desolation, Panicked and Wandering Coral Rafters, Weavers of Spirits, Guard Turrets, Kolaanas | | gems, monster parts, Novictum-spangled hide, {{item:238947}} |
 | Infernal Vortexoids, Malah Fama | | Shadowlands weapons and nanos, Novictum-spangled hide, gems, jewels |

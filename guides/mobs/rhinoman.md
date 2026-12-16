@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Rhinomen, found in villages across Newland Desert's Rhinoman Valley and in the large building at Mort's Sentinels Outpost, which drop Rhinoman Leather Armor.
-parent: rhinoman-valley
+found_in: [rhinoman-valley, rhino-cockpit-oasis, sentinels-outpost]
 era: [classic]
 level: 15-150
 items: [268523]

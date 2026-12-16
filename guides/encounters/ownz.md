@@ -1,6 +1,6 @@
 ---
 type: encounter
-group: named-leets
+parent: tir-county
 description: A white leet outside Tir who always drops the Capsule of Thin Blood, a wrist item.
 era: [classic]
 items: [151743]
@@ -13,7 +13,7 @@ related: [named-leets]
 
 Ownz is the easiest named leet to recognise: he's white, with red eyes. Look for him in Crownhead
 Forest in [Tir County](/guides/locations/tir-county), around 2200 x 700, a little way outside the west and south gates of Tir.
-The [named leets](/guides/encounters/named-leets) page has tips for finding one.
+The [named leets](/guides/mobs/named-leets) page has tips for finding one.
 
 ## Drop
 

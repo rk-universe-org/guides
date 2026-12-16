@@ -58,9 +58,9 @@ Pulled creatures only follow you so far before going back to where they stand.
 ![A cultist](images/temple-of-three-winds/cultist.jpg)
 ![Toward the Defender of the Three](images/temple-of-three-winds/totw4.jpg)
 
-## Creatures
+## Mobs
 
-| Creature | Level | Notes | Drops |
+| Mob | Level | Notes | Drops |
 | --- | --- | --- | --- |
 | [Cultist](/guides/mobs/cultist) | 20-35 | everywhere, in purple | {{item:204571}} {{item:500000}}, book sections |
 | [Faithful](/guides/mobs/faithful) | 26-36 | the lowest named rank, in orange | {{item:204761}} {{item:204571}} {{item:500000}}, book sections |

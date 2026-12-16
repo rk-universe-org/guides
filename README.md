@@ -65,11 +65,11 @@ era: [shadowlands]
 | `prk_unsupported` | all | `true` shows a "Not available on Project Rubi-Ka yet" notice. |
 | `era` | all | List of tags: `classic`, `notum-wars`, `shadowlands`, `alien-invasion`, `lost-eden`, `legacy-of-xan`. |
 | `professions` | all | List of profession slugs the guide is for. |
-| `parent` | locations, enemies, quests, quest lines | Slug of the location containing it. Locations form a tree this way; files stay flat in `guides/locations/`, so moving a location never changes its URL. |
-| `found_in` | enemies, locations | List of location slugs, for an enemy found in several places, or a location reached from several places, such as a dungeon with an entrance in several cities. Each of those pages lists an enemy; the sidebar lists a location under each of them, and not at the top. Use `parent` for one place. |
+| `parent` | locations, encounters, raid bosses, quests, quest lines | Slug of the location containing it. Locations form a tree this way; files stay flat in `guides/locations/`, so moving a location never changes its URL. For enemies, see "Where enemies belong" below. |
+| `found_in` | mobs, dynabosses, locations | List of location slugs. A mob or dynaboss lists every region it is in; see "Where enemies belong" below. A location lists the places it is reached from, such as a dungeon with an entrance in several cities: the sidebar lists it under each of them, and not at the top. |
 | `category` | locations | `outdoor`, `garden` (sanctuaries too), `dungeon`, `raid` (an open area a raid takes place in), `city`, `building` (inside a city) or `shop`. It picks the menu's submenu. Without it a location takes its parent's, so every location at the top of the tree needs one. |
 | `category` | gameplay | `professions` (guides for one profession) or `gear` (getting or choosing equipment). It picks the menu's submenu. Without it the guide stays at the top of Gameplay. |
-| `group` | all but locations | Slug of the guide this one sits under in the menu, such as `named-leets`. Both have the same type, and a group can't be inside another. |
+| `group` | all but locations | Slug of the guide this one sits under in the menu. Both have the same type, and a group can't be inside another. |
 | `instanced` | locations | `true` for instanced dungeons. |
 | `playfields` | locations | Playfield names, spelled as in TinkerTools' mob data, used to place mobs. |
 | `line`, `step` | quests | The quest line's slug and the quest's place in it, from 1. |
@@ -90,10 +90,40 @@ Enemies have four types, each a submenu of Enemies:
 
 | Type | Folder | One page covers |
 | --- | --- | --- |
-| `mob` | `guides/mobs/` | A kind of ordinary creature. |
-| `dynaboss` | `guides/dynabosses/` | A creature family's dynabosses: unnamed outdoor bosses that come back in the same place. List every camp in a table. Loot that any dynaboss can drop has its own gameplay pages in the Gear category. |
+| `mob` | `guides/mobs/` | A kind of ordinary enemy. |
+| `dynaboss` | `guides/dynabosses/` | A mob family's dynabosses: outdoor bosses that come back in the same place, or a named one with camps in several regions. List every camp in a table. Loot that any dynaboss can drop has its own gameplay pages in the Gear category. |
 | `encounter` | `guides/encounters/` | One named enemy, dungeon bosses included. |
 | `raidboss` | `guides/raidbosses/` | One boss that you gather a raid for: a full team or several. |
+
+### Where enemies belong
+
+Every enemy page follows these rules, so players find the same structure everywhere:
+
+- **Mobs and dynabosses** use `found_in`, even for one place, and list every region they are in.
+  The menu shows them inside each of those regions.
+- **Named encounters and raid bosses** are unique. They use `parent`, with the one region they
+  are in. A named enemy with camps in several regions isn't unique: it is a `dynaboss`.
+- Use the smallest location that holds the spot: the region, not its zone. Use the zone only for
+  an enemy that stands outside every region.
+- Every mob, dynaboss and encounter named in a location's table has its own page, and the table
+  links to it.
+
+### Enemies in location tables
+
+Use the same names as the menu: the heading is `## Mobs` and the column `Mob`, never
+"Creatures". Each enemy has one row, and everything it drops goes in that row, as on the
+Temple of Three Winds pages:
+
+```markdown
+## Mobs
+
+| Mob | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Mob's Name](/guides/mobs/mobs-name) | 10 | 100 x 200 | {{item:12345}} {{item:23456}} |
+```
+
+Write every drop as an `{{item:}}` tag, with a space between them, and repeat the full list in
+every row.
 
 A location's `sellers` list holds only the sellers standing in that place, not those in its
 sub-locations:
@@ -137,7 +167,8 @@ plugin lists them in `classes/Skills.php`.
 
 The site rebuilds its guide index after every refresh and lists what it can't use under
 Settings > Guide index problems: unknown types, duplicate slugs, unknown `parent` or
-`related` slugs, loops in the location tree, a `parent` that isn't a location, a `line`
+`related` slugs, loops in the location tree, a `parent` that isn't a location, an enemy without a
+place or with `parent` and `found_in` the wrong way round, a `line`
 that isn't a quest line, missing or duplicate steps, a build whose `profession` isn't a
 profession hub, unordered, overlapping or malformed bands, unknown or repeated skill names,
 ids that aren't numbers, and item tags whose aoid isn't in the item database. The page still renders; only the broken link is left out.

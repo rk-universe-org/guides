@@ -14,9 +14,9 @@ Frontier Cauldron is the dark hollow north-west of Old Frontier in
 
 ![Map of Frontier Cauldron](images/frontier-cauldron/map.png)
 
-## Creatures
+## Mobs
 
-| Creature | Level |
+| Mob | Level |
 | --- | --- |
 | Stalking Predator | 12 |
 | Predator Striker | 12-15 |

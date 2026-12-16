@@ -17,7 +17,7 @@ QL 78.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Mortiigs, Predators, Infernal Vortexoids | | Shadowlands weapons, {{item:243739}}, gems, jewels, Novictum-spangled hide |
 | Kolaanas (Behn, Dren and Ana among them), Elysian Spirit Hunters | | insignias, Spirit Baubles, gems, Novictum-spangled hide |

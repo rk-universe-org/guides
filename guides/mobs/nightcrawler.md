@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Large spiders, from mid-level camps in Varmint Woods and Wailing Wastes to level 150 in Central Artery Valley.
-parent: central-artery-valley
+found_in: [central-artery-valley, wailing-wastes, varmint-woods, andromeda]
 era: [classic]
 related: [spider-dynabosses]
 ---

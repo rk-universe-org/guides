@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Serpents in the flooded corridor of the Crypt of Home.
-parent: crypt-of-home
+found_in: [crypt-of-home]
 era: [classic]
 ---
 

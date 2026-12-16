@@ -15,7 +15,7 @@ monsters are level 36 to 41, and the items they drop are around QL 40.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Icy and Burning Shadows | floor 1 | gems, monster parts, Novictum-spangled hide |
 | Mortiigs, Predators | floors 2 and 3 | Shadowlands weapons and nanos, jewels, gems, Novictum-spangled hide |

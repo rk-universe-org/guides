@@ -1,7 +1,7 @@
 ---
 type: mob
 description: The Pest's placeholder by Eremite Altar in Deep Artery Valley, with a 20 minute respawn and about a 20% chance of bringing The Pest.
-parent: deep-artery-valley
+found_in: [deep-artery-valley]
 era: [classic]
 related: [the-pest]
 ---

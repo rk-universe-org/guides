@@ -39,9 +39,9 @@ The buildings in the valley are mission buildings.
 | --- | --- | --- | --- | --- |
 | [Professor Van Horn](/guides/encounters/professor-van-horn) | 180 | 2860 x 1570 | hits hard and regenerates fast | {{item:151681}} {{item:151717}} {{item:84183}} {{item:84171}} |
 
-## Creatures
+## Mobs
 
-| Creature | Level | Where | Notes | Drops |
+| Mob | Level | Where | Notes | Drops |
 | --- | --- | --- | --- | --- |
 | [Rhinoman](/guides/mobs/rhinoman) | 15-50 | all through the valley | Apprentices, Bashers, Mothers, Smashers and more | {{item:268523}} |
 | [Rhinoman dynabosses](/guides/dynabosses/rhinoman-dynabosses) | 65 | 2810 x 1640 and 2820 x 1620 | village bosses, with Rhinomen of 50 to 55 around them | {{item:268523}} |

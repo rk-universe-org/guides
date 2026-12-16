@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Ljotur the Lunatic's placeholder on Drill Island in Deep Artery Valley, which can drop the Team Beacon Warp nano crystal.
-parent: drill-island
+found_in: [drill-island]
 era: [classic]
 items: [154916]
 related: [ljotur-the-lunatic]

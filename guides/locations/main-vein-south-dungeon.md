@@ -17,7 +17,7 @@ QL 175 to 214.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Croakers of Solitude and of Desolation, Bound Dryads, Kolaanas, Hoathlans, Panicked and Wandering Coral Rafters, Icy and Burning Shadows, Security Cameras, Cripplers of Destiny, Guard Turrets | | gems, monster parts, Novictum-spangled hide, {{item:238947}} |
 | Mortiigs, Predators, Infernal Vortexoids, Malah Fama | | Shadowlands weapons and nanos, Novictum-spangled hide, gems, jewels |

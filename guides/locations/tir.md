@@ -20,8 +20,8 @@ with the Temple of Three Winds, to the north.
   [Varmint Woods](/guides/locations/varmint-woods).
 - **Named leets and reets:** some wander [Tir County](/guides/locations/tir-county) just outside the west and south gates;
   see
-  [named leets](/guides/encounters/named-leets) and
-  [named reets](/guides/encounters/named-reets).
+  [named leets](/guides/mobs/named-leets) and
+  [named reets](/guides/mobs/named-reets).
 
 ## Shops
 

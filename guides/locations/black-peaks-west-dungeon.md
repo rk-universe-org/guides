@@ -17,7 +17,7 @@ QL 75.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Unredeemed: Craz-Or, Craig-Or, Cron-Or, Calun-Cur, Craz-Cur, Celeth-El, Craz-El, Son-Len, Dach-Len | | {{item:214781}}, {{item:223445}}, {{item:231204}}, Shadowlands weapons, gems, jewels |
 | Guard Turrets | | monster parts |

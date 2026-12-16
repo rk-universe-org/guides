@@ -19,7 +19,7 @@ Ecclesiast Aban Fala stands. From the Garden of Thrak, the closest exit is
 ![Ecclesiast Aban Fala at Silence](images/nascence-swamps/03_ecclesiast_aban_fala_at_silence.jpg)
 ![Map of the Garden of Aban exit to Silence](images/nascence-swamps/03_ecclesiast_aban_fala_at_silence_map.jpg)
 
-## Creatures
+## Mobs
 
 The Redeemed fighters Len-Dosa, Cur-Beat, Or-Farat and Or-Jerad, level 35 to 50, patrol the village.
 Or-Mada traders of level 30 sell goods here.

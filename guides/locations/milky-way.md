@@ -48,7 +48,7 @@ There's no Grid exit and no whom-pah here.
 - **Cyborg Valley:** in the east, by the Lookout Trees and the falls.
 - **The Caves:** in the foothills of the Erates mountains, in the far northeast. A few of them are inhabited.
 
-## Creatures
+## Mobs
 
 - **At the crash site:** Fearplanters (around level 80), Drill Surgeons (around level 85,
   which drop Miy's Armor), Chaos Beetles, which stay passive unless a Gunbeetle they can see is

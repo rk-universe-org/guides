@@ -15,9 +15,9 @@ encounters of level 38 and up, far stronger than anything else around.
 
 ![Map of Papagena's Paradise](images/papagenas-paradise/map.png)
 
-## Creatures
+## Mobs
 
-| Creature | Level | Notes | Drops |
+| Mob | Level | Notes | Drops |
 | --- | --- | --- | --- |
 | Swift Silvertail | 5-9 | | |
 | Hai-Tempterus | 8-10 | Redeemed | {{item:214789}} Shadowlands weapons |

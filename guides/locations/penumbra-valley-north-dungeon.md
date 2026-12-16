@@ -17,7 +17,7 @@ spindles of QL 157 to 192.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Cripplers of Destiny, Icy and Burning Shadows, Hoathlans, Bound Dryads | | gems, monster parts, Novictum-spangled hide, {{item:238947}} |
 | Mortiigs, Predators, Infernal Vortexoids, Malah Fama | | Shadowlands weapons and nanos, Novictum-spangled hide, gems, jewels |

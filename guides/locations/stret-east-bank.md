@@ -23,7 +23,7 @@ the [Foreman's Office](/guides/locations/foremans-office).
   [Milky Way](/guides/locations/milky-way) to the south-east and [Andromeda](/guides/locations/andromeda) to the
   south-west. 4 Holes is across the river to the west.
 
-## Creatures
+## Mobs
 
 Most creatures here are level 50 to 80: the tall Stalkers, all kinds of mutants, spiders in
 the south, snakes, hyenas and scorpiods. The T60s are tougher, and so are the Omni-Tek

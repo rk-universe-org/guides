@@ -15,7 +15,7 @@ level 82 to 92, and the items they drop are around QL 92.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Redeemed: Or-Afat, Or-Karat, Or-Moda, Or-Jerad, Or-Igo, El-Karat, Len-Dasa, Len-Lendar, Cur-Lendar | floors 1 and 3 | {{item:223445}}, {{item:231204}}, Shadowlands weapons, Inamorata weapons, Weary Empath Min-Ji Liu patterns |
 | Diviners Aban Gil-Yeol, Aban Hume-Ocra and Enel Ilad-Hume; Watchers Enel Mara-Cama and Enel Gil-Wei; Conserver Aban Mara-Shan; Acolyte Ocra Duna | floor 1 | {{item:223445}}, Shadowlands weapons, gems, jewels |

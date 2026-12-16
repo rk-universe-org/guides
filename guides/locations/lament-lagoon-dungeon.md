@@ -16,7 +16,7 @@ chests hold coils and spindles of QL 119 to 146.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Bound Dryads, Icy and Burning Shadows, Guard Turrets, Croakers of Solitude and of Desolation | | gems, monster parts, Novictum-spangled hide |
 | Malah Fama | | Shadowlands weapons and nanos, gems, jewels |

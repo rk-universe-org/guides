@@ -49,7 +49,7 @@ Last Ditch is a walled neutral city in the northwest, guarded by ICC Peacekeeper
 - **Omni-Pol Outpost:** an Omni-Tek post in the south, near the Salvage Yard.
 - **The beaches:** Pondus Beach, Boondock Beach and The Beach run along the east coast.
 
-## Creatures
+## Mobs
 
 Most creatures here are level 15 to 35. The exceptions are the Buckethead Alloy Grafter robots in
 the stone hills along the northern road, which are much tougher. There are no dynaboss camps: the

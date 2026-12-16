@@ -17,7 +17,7 @@ its chests hold coils and spindles of QL 175 to 214.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Wailing Spirits | every floor | {{item:214942}}, {{item:214974}}, {{item:214975}}, {{item:238947}}, small pieces of metal ore |
 | Mortiigs, Predators, Infernal Vortexoids, Malah Fama | | Shadowlands weapons and nanos, Novictum-spangled hide, gems, jewels |

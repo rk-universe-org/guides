@@ -38,7 +38,7 @@ Athen Road crosses the south of the zone and then turns north into West Athen.
 - **Shadowlands:** there's a Shadowlands zone-in point at the western edge, near Freedom
   Station.
 
-## Creatures
+## Mobs
 
 Most of the wildlife is leets, blubbags and reets. The danger is the minibulls around the
 northern bend of the Old Athen Road: the Virulent Minibulls there are too much for new

@@ -16,7 +16,7 @@ are level 54 to 61, and the items they drop are around QL 65. The Core's other d
 
 ## Inside
 
-| Creatures | Drops |
+| Mobs | Drops |
 | --- | --- |
 | Slinking Spirits, Wailing Spirits | small pieces of metal ore, {{item:214940}}, spirits, siphons |
 | Bound Dryads, Wandering and Panicked Coral Rafters | gems, monster parts, Novictum-spangled hide |

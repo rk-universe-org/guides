@@ -16,7 +16,7 @@ levels, is nearby.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Bound Dryads, Security Cameras, Guard Turrets, Croakers of Solitude and of Desolation | | gems, monster parts, Novictum-spangled hide |
 | Infernal Vortexoids, Malah Fama, Mortiigs, Predators | | Shadowlands weapons and nanos, jewels, gems, Novictum-spangled hide |

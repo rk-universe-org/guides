@@ -1,6 +1,5 @@
 ---
 type: encounter
-group: named-leets
 parent: omni-forest
 description: A named leet near the Steps of Madness in Omni Forest who always drops the White Sack, a head item.
 era: [classic]
@@ -14,7 +13,7 @@ related: [named-leets, steps-of-madness]
 
 Joo keeps to the Sunken Swamps in Omni Forest, around 500 x 2700, and wanders between there and
 the entrance of the [Steps of Madness](/guides/locations/steps-of-madness). The
-[named leets](/guides/encounters/named-leets) page has tips for finding one.
+[named leets](/guides/mobs/named-leets) page has tips for finding one.
 
 ## Drop
 

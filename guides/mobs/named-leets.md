@@ -1,5 +1,6 @@
 ---
-type: encounter
+type: mob
+found_in: [tir-county, greater-tir-county, omni-forest, greater-omni-forest]
 description: Six tiny bosses that wander around Tir and Omni Forest, each with an item that always drops.
 era: [classic]
 level: 1-15
@@ -14,7 +15,7 @@ health than one should. Most are below level 15. At a very low level, bring a fr
 
 Each of the six drops the same item every time. All of them can be traded, so they make good
 small upgrades for a new character, or presents for one. Four
-[named reets](/guides/encounters/named-reets) in the same areas work the same way.
+[named reets](/guides/mobs/named-reets) in the same areas work the same way.
 
 ## Finding one
 

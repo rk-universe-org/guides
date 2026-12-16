@@ -47,7 +47,7 @@ the north, and Omni-Tek has outposts in the northeast and southeast.
 - **Foggy Hills:** dungeon entrances in the northwest forest.
 - **Foggy Rock Shrine, a radar station and mines** are scattered among the villages.
 
-## Creatures
+## Mobs
 
 - **Eight by Eight:** a camp of Bot Hackers at 800 x 800.
 - **Eyemutants:** many, around level 60, inside a gated area with buildings northwest of 20K.

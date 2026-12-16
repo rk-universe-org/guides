@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Summoners at the Crypt of Home's entrance and around Cerubin's sealed capsule, who drop the Dark Pistol.
-parent: crypt-of-home
+found_in: [crypt-of-home]
 era: [classic]
 items: [245217, 246125]
 ---

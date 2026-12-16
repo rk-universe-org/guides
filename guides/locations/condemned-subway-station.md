@@ -25,9 +25,9 @@ down to [the sewers](/guides/locations/condemned-subway-sewers).
 ![Around the station](images/condemned-subway-station/condemned_subway13.jpg)
 ![Around the station](images/condemned-subway-station/condemned_subway14.jpg)
 
-## Creatures
+## Mobs
 
-| Creature | Level | Notes | Drops |
+| Mob | Level | Notes | Drops |
 | --- | --- | --- | --- |
 | [Shadow](/guides/mobs/shadow) | 13+ | a dark beast; fights as a group | {{item:42640}} {{item:500000}}, random weapons |
 | [Stim Fiend](/guides/mobs/stim-fiend) | 14+ | an addict | {{item:23314}} {{item:85366}} (QL 5 to 15) |

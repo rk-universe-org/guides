@@ -15,7 +15,7 @@ monsters are level 45 to 51, and the items they drop are around QL 60.
 
 ## Inside
 
-| Creatures | Drops |
+| Mobs | Drops |
 | --- | --- |
 | Wailing and Cascading Spirits | small pieces of metal ore, {{item:214940}}, spirits, siphons |
 | Kolaanas, Hoathlans | {{item:214781}}, {{item:214782}}, Spirit Baubles, gems |

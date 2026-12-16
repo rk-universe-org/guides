@@ -1,7 +1,7 @@
 ---
 type: mob
 description: The Mort borgs, cyborgs of level 160 to 190 that roam Mort Crater and hold the ruined outpost, hunted by teams for fast experience and Cyborg Death Squad Armor.
-parent: mort-crater
+found_in: [mort-crater, ruined-omni-tek-mining-outpost]
 era: [classic]
 level: 160-190
 items: [164820, 164817, 164801, 164809, 164813, 164810]

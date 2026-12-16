@@ -15,7 +15,7 @@ room. Its monsters are level 22 to 26, and the items they drop are around QL 27.
 
 ## Inside
 
-| Creatures | Drops |
+| Mobs | Drops |
 | --- | --- |
 | Kolaanas, Wandering and Panicked Coral Rafters, Bound Dryads, Guard Turrets, Security Cameras | gems, monster parts, Novictum-spangled hide |
 | Wailing Spirits | small pieces of metal ore, {{item:214940}} |

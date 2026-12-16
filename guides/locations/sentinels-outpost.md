@@ -31,7 +31,7 @@ Three buildings stand next to the Grid exit, at 1934 x 1257. One is a mission bu
 won't load. The third, the largest, can be entered: it's a one-level dungeon of a few rooms with
 monsters of level 110 to 150.
 
-| Creature | Level | Where | Notes | Drops |
+| Mob | Level | Where | Notes | Drops |
 | --- | --- | --- | --- | --- |
 | [Medusa](/guides/mobs/medusa) | 110-150 | the large building | | {{item:268837}} |
 | Cyborgs | 110-150 | the large building | lower level than the [Mort borgs](/guides/mobs/mort-cyborg) outside | {{item:164820}} {{item:164817}} {{item:164801}} {{item:164809}} {{item:164813}} {{item:164810}} |

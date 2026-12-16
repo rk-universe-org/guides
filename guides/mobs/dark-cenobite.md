@@ -1,7 +1,7 @@
 ---
 type: mob
 description: The robed cultists at the entrance of the Crypt of Home, who drop the Cloak of the Revoked and the Necromancer Cloak.
-parent: crypt-of-home
+found_in: [crypt-of-home]
 era: [classic]
 items: [245135, 245223, 31837, 245170]
 ---

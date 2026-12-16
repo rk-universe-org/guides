@@ -15,7 +15,7 @@ monsters are level 100 to 112, and the items they drop are QL 99 to 121, mostly 
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Kolaanas (Tucan, Geiros and Behn among them) | | insignias, Spirit Baubles, gems, Novictum-spangled hide |
 | Burning and Icy Shadows, Cripplers of Destiny, Esoteric Hiathlins, Hoathlans, Malah Fama, Bound Dryads | | monster parts, Novictum-spangled hide, jewels, gems |

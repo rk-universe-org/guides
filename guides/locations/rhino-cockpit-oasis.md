@@ -27,9 +27,9 @@ running alongside. The Rhino Cockpit Oasis lies just past the ridge, and around 
 East of the tunnel, ICC guards attack creatures that are fighting players, the way the guards in the
 backyards do.
 
-## Creatures
+## Mobs
 
-| Creature | Level | Where | Notes | Drops |
+| Mob | Level | Where | Notes | Drops |
 | --- | --- | --- | --- | --- |
 | [Minibull dynaboss](/guides/dynabosses/minibull-dynabosses) | 50 | the oasis, 3420 x 2100 | the only minibull camp on Rubi-Ka | ordinary loot |
 | [Minibull](/guides/mobs/minibull) | 40-45 | around the minibull boss | leave you alone until you attack one, then they all come | ordinary loot |

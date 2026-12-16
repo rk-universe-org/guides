@@ -108,9 +108,9 @@ mostly shop food, but once in a while it's an {{item:155198}} or an {{item:15520
 | [The Lab Director](/guides/encounters/lab-director) | 80 | the head of Biomare; drops the Customized IMI Desert Reet 1000 and the sealed orders for the bow tie and Bureaucrat suits |
 | [T.I.M.](/guides/encounters/tim) | 100 | the runaway slayerdroid; drops two HUD upgrades for riflemen and Engineers |
 
-## Creatures
+## Mobs
 
-| Creature | Level | Where | Notes | Drops |
+| Mob | Level | Where | Notes | Drops |
 | --- | --- | --- | --- | --- |
 | [Toxic Floater](/guides/mobs/toxic-floater) | 50-60 | the sewers | the first creatures in the sewers; attacks on sight | ordinary loot |
 | [Toxic Bloater](/guides/mobs/toxic-bloater) | 60-70 | deep in the sewers | a little stronger than the Floaters; attacks on sight | ordinary loot |

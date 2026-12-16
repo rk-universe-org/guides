@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Omni-aligned thugs of level 210 to 215 around Special Agent Lamb's spot on Enigma Island in Deep Artery Valley.
-parent: enigma-island
+found_in: [enigma-island]
 era: [classic]
 level: 210-215
 related: [special-agent-lamb]

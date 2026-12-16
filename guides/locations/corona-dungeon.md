@@ -15,7 +15,7 @@ are around QL 168.
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Bound Dryads, Cripplers of Destiny, Icy and Burning Shadows, Hoathlans, Mortiigs, Predators | | gems, monster parts, Novictum-spangled hide, jewels |
 | Cascading, Slinking, Magnanimous and Voluminous Spirits, some Marked by Vanya | floors 1 and 2 | {{item:214974}}, {{item:214942}}, {{item:238947}}, spirit siphons, small pieces of metal ore, spirits |

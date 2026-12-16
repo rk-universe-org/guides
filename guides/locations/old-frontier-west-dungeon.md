@@ -16,7 +16,7 @@ and a boss room. Its monsters are level 18 to 20, and the items they drop are ar
 
 ## Inside
 
-| Creatures | Drops |
+| Mobs | Drops |
 | --- | --- |
 | Croakers of Desolation, Icy and Burning Shadows, Bound Dryads | gems, monster parts, Novictum-spangled hide |
 | Weavers of Malice | {{item:214789}}, {{item:214788}}, {{item:236660}} |

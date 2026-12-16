@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Large, winged, flightless creatures from the mid-60s up, very aggressive, found in Wailing Wastes, Golem Island and many mid-level zones.
-parent: golem-island
+found_in: [golem-island, central-artery-valley, wailing-wastes]
 era: [classic]
 related: [deep-artery-valley]
 ---

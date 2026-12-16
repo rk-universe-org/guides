@@ -1,6 +1,5 @@
 ---
 type: encounter
-group: named-reets
 parent: greater-tir-county
 description: A named reet near the Cyborg Barracks who always drops the Standard Medical Epaulet, a shoulder item for Doctors.
 era: [classic]
@@ -14,7 +13,7 @@ related: [named-reets]
 
 Keep away from the cyborgs while you look: George flies around the Cyborg Barracks in Greater Tir
 County. Start near 3200 x 2300, then try south toward 3200 x 1600. The
-[named reets](/guides/encounters/named-reets) page tells you how they behave.
+[named reets](/guides/mobs/named-reets) page tells you how they behave.
 
 ## Drop
 

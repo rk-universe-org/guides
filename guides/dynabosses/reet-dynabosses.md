@@ -12,7 +12,7 @@ related: [dyna-camps, named-reets]
 ![A reet](images/reet-dynabosses/reet.jpg)
 
 The reet camp is one of the lowest on Rubi-Ka, and a good place to learn how a dynaboss fights. The
-[named reets](/guides/encounters/named-reets) are different birds: they roam alone.
+[named reets](/guides/mobs/named-reets) are different birds: they roam alone.
 
 | Kind | Zone | Where | Boss level | Others |
 | --- | --- | --- | --- | --- |

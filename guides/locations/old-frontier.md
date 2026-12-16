@@ -15,9 +15,9 @@ its dynas are far stronger than everything around them and kill low-level charac
 
 ![Map of Old Frontier](images/old-frontier/map.png)
 
-## Creatures
+## Mobs
 
-| Creature | Level |
+| Mob | Level |
 | --- | --- |
 | Disease-Ridden Rafter | 8-10 |
 | Cascading Spirit | 10 |

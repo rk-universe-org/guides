@@ -42,9 +42,9 @@ two in the north.
 | [Ran-Roth-Or](/guides/encounters/ran-roth-or) | 110 | 480 x 1822, walks to Steppe of Despair too | not known |
 | [Lord of the Void](/guides/encounters/lord-of-the-void) | 250 | 368 x 1855, flies out of reach | not known |
 
-## Creatures
+## Mobs
 
-| Creature | Level | Notes |
+| Mob | Level | Notes |
 | --- | --- | --- |
 | [Nascence Hecklers](/guides/mobs/nascence-hecklers) | 50 | team hunting at Two Mountains for clan (The Core in Nascence Swamps for omni) |
 | Cripplers of Growth | 22-28 | Steppe of Despair, and inside Crippler Cave |

@@ -47,9 +47,9 @@ there.
 - Or run around the crater killing the cyborgs that wander there: by the time you're back, the
   outpost has filled up again.
 
-## Creatures
+## Mobs
 
-| Creature | Level | Where | Notes | Drops |
+| Mob | Level | Where | Notes | Drops |
 | --- | --- | --- | --- | --- |
 | [Mort Cyborg](/guides/mobs/mort-cyborg) | 160-190 | the ruins and the crater rim | fast ranged attack, then melee | {{item:164820}} {{item:164817}} {{item:164801}} {{item:164809}} {{item:164813}} {{item:164810}} |
 | [Cyborg Lieutenant Colonel](/guides/mobs/cyborg-lieutenant-colonel) | | wandering the ruins | one of Uncle Bazzit's targets | {{item:164820}} {{item:164817}} {{item:164801}} {{item:164809}} {{item:164813}} {{item:164810}} |

@@ -37,6 +37,6 @@ players only pass through on foot.
 - **Omni-Tek outposts:** a guard post in the northwest and an outpost on the island in the west.
 - **Caves, a crash site, a camp and falls** are spread across the south.
 
-## Creatures
+## Mobs
 
 Gofles and Stalkers roam the hills, and Rhinomen live at their village in the north.

@@ -50,7 +50,7 @@ Living Cyber Armor mission from the Good Time Party Mixer in
 | --- | --- | --- | --- |
 | Nuts & Bolts | around 700 x 650 | one of the Trash King's robots in the [robot shoulderpads](/guides/questlines/robot-shoulderpads); roams a lot | {{item:158227}} |
 
-## Creatures
+## Mobs
 
 - **Shades:** very low-level shadowmutants, all over the valley.
 - **Scavenger robots:** Buckethead Techno scavengers and Waste Disposers, which drop parts for

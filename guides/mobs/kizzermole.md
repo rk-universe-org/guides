@@ -1,7 +1,7 @@
 ---
 type: mob
 description: The moles of the Crypt of Home's caves, which drop the Kizzermole Gumboil, a cheap extra attack popular in PvP.
-parent: crypt-of-home
+found_in: [crypt-of-home]
 era: [classic]
 items: [245323, 245092]
 ---

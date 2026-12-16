@@ -116,7 +116,7 @@ Each ether also makes a bow special arrow, built the way bow special arrows usua
 | --- | --- | --- |
 | [Neleb the Deranged](/guides/encounters/neleb-the-deranged) | 70 | the mad Meta-Physicist at the end of the dungeon; drops a battlerod, a robe and a ring you can upgrade |
 
-## Creatures
+## Mobs
 
 ![Gleeful Greeter](images/steps-of-madness/gleeful_greeter.jpg)
 ![Childhood Horror](images/steps-of-madness/childhood_horror.jpg)

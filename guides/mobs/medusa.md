@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Tentacled Medusae of level 110 to 150 in the large building at Mort's Sentinels Outpost, which drop Miy's Nano Armor.
-parent: sentinels-outpost
+found_in: [sentinels-outpost, deep-artery-valley, eastern-fouls-plains]
 era: [classic]
 level: 110-150
 items: [268837]

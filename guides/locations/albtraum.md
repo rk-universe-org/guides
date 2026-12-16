@@ -28,7 +28,7 @@ You have to be in a team to get it. Everyone who wants the reward needs the ques
 
 1. The One that Sees Dead People asks you to kill:
 
-   | Creature | Kills | You get |
+   | Mob | Kills | You get |
    | --- | --- | --- |
    | Shadow Eremites | 4 | {{item:260654}} |
    | Soul Stealers | 12 | {{item:260653}} |

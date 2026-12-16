@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Aquaans of level 129 to 143 in the Mask of Tragedy crater in Mort, rare above ground and sought for Miy's Melee and Ranged Armor.
-parent: mask-of-tragedy
+found_in: [mask-of-tragedy]
 era: [classic]
 level: 129-143
 items: [268851, 268863]

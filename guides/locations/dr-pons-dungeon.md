@@ -19,7 +19,7 @@ Doctor Fleishman appear after it dies, and you get the {{item:234893}} from them
 
 ## Inside
 
-| Creatures | Where | Drops |
+| Mobs | Where | Drops |
 | --- | --- | --- |
 | Dusty Golems | entrance | {{item:234892}} |
 | Mortiigs, Predators, Malah Fama, Infernal Vortexoids | | Shadowlands weapons, {{item:259368}}, {{item:259378}}, gems, jewels |

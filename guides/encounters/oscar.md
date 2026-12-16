@@ -1,6 +1,6 @@
 ---
 type: encounter
-group: named-reets
+parent: greater-omni-forest
 description: A named reet in Greater Omni Forest who always drops the Metallic Hoop, a head item for bow users.
 era: [classic]
 items: [152796]
@@ -12,7 +12,7 @@ related: [named-reets]
 ![Oscar](images/oscar/oscar.jpg)
 
 Oscar lives in the Rocky Grasslands of [Greater Omni Forest](/guides/locations/greater-omni-forest), just east of the mountains by the Omni
-barracks. Start around 1100 x 1300. The [named reets](/guides/encounters/named-reets) page tells
+barracks. Start around 1100 x 1300. The [named reets](/guides/mobs/named-reets) page tells
 you how they behave.
 
 ## Drop

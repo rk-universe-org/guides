@@ -35,9 +35,9 @@ Lamb and his people are Omni-aligned: they leave Omni characters alone unless at
 | --- | --- | --- | --- | --- |
 | [Special Agent Lamb](/guides/encounters/special-agent-lamb) | 270-280 | beyond the trees | fire damage, Delayed Assassin, Pocket-Companions | {{item:165284}} {{item:201936}} {{item:165282}} |
 
-## Creatures
+## Mobs
 
-| Creature | Level | Where | Notes | Drops |
+| Mob | Level | Where | Notes | Drops |
 | --- | --- | --- | --- | --- |
 | [Lamb's Apprentice](/guides/mobs/lambs-apprentice) | 255 | beyond the trees | Lamb's placeholder, 15 minute timer | random ICC, Omni-Pol or InternOps armor |
 | [Lamb's Thug](/guides/mobs/lambs-thug) | 210-215 | beyond the trees | flee at low health, cast Entrap Victim | random ICC, Omni-Pol or InternOps armor |

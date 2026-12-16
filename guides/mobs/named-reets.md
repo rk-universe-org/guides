@@ -1,5 +1,6 @@
 ---
-type: encounter
+type: mob
+found_in: [tir-county, greater-tir-county, omni-forest, greater-omni-forest]
 description: Four small bird bosses that wander around Tir and Omni Forest, each with an item that always drops.
 era: [classic]
 level: 1-15
@@ -14,7 +15,7 @@ more health. Most are below level 15. At a very low level, bring a friend.
 
 Each one drops its own item every time, and all four items can be traded.
 
-They behave just like the [named leets](/guides/encounters/named-leets#finding-one): they wander
+They behave just like the [named leets](/guides/mobs/named-leets#finding-one): they wander
 far, come back at once when killed, and are easiest to find by running through their area on
 foot until one attacks you.
 

@@ -15,9 +15,9 @@ Steppe of Despair is the long strip along the west coast of
 
 ![Map of Steppe of Despair](images/steppe-of-despair/map.png)
 
-## Creatures
+## Mobs
 
-| Creature | Level | Notes |
+| Mob | Level | Notes |
 | --- | --- | --- |
 | Cripplers of Growth | 22-28 | |
 | Weavers of Decay | 25-27 | |

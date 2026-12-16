@@ -1,7 +1,7 @@
 ---
 type: mob
 description: A creature of about level 140 to 160 inside the central building of the cyborg ruins at Mort Crater.
-parent: ruined-omni-tek-mining-outpost
+found_in: [ruined-omni-tek-mining-outpost]
 era: [classic]
 level: 140-160
 related: [mort-crater]

@@ -15,7 +15,7 @@ monsters are level 45 to 51, and the items they drop are around QL 49.
 
 ## Inside
 
-| Creatures | Drops |
+| Mobs | Drops |
 | --- | --- |
 | Unredeemed: Craig-Or, Barad-Or, Orad-Or, Celeth-El, Calan-El, Calan-Cur | {{item:223445}}, {{item:214788}}, {{item:214781}}, Shadowlands weapons, armour and nanos, gems, jewels |
 | Bound Dryads, Security Cameras, Guard Turrets, Burning and Icy Shadows, Wandering and Panicked Coral Rafters | gems, monster parts |

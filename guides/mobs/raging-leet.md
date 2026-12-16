@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Leets of about level 230 that Ljotur the Lunatic calls into his fight on Drill Island.
-parent: drill-island
+found_in: [drill-island]
 era: [classic]
 level: 230
 related: [ljotur-the-lunatic]

@@ -21,9 +21,9 @@ The island holds a field of Carbonrich Rock, around 1635 x 2940, mostly QL 150 a
 dangerous rock field on Rubi-Ka: bring a Yalmaha and mine from the air, so the golems, anuns and
 drills can't reach you.
 
-## Creatures
+## Mobs
 
-| Creature | Level | Where | Notes | Drops |
+| Mob | Level | Where | Notes | Drops |
 | --- | --- | --- | --- | --- |
 | [Golem](/guides/mobs/golem) | | all over the island | large and hard-hitting | ordinary loot |
 | [Anun](/guides/mobs/anun) | | all over the island | very aggressive, even when grey | ordinary loot |

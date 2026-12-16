@@ -31,7 +31,7 @@ of the crater, which has a Grid exit anyone can use.
 
 While they respawn, some teams clear the monster building in the middle of the ruins instead.
 
-| Creature | Level | Where | Notes | Drops |
+| Mob | Level | Where | Notes | Drops |
 | --- | --- | --- | --- | --- |
 | [Mort Cyborg](/guides/mobs/mort-cyborg) | 160-190 | the ruins and the crater rim | fast ranged attack, then melee | {{item:164820}} {{item:164817}} {{item:164801}} {{item:164809}} {{item:164813}} {{item:164810}} |
 | [Cyborg Lieutenant Colonel](/guides/mobs/cyborg-lieutenant-colonel) | | wandering the ruins | one of Uncle Bazzit's targets | {{item:164820}} {{item:164817}} {{item:164801}} {{item:164809}} {{item:164813}} {{item:164810}} |
