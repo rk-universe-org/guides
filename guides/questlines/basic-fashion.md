@@ -8,10 +8,10 @@ items: [247164, 247166, 247167, 247157, 247165, 247163, 247169]
 
 # Basic Fashion
 
-Each piece of Basic Fashion, the base you need for social clothing and for alien armour, takes a
-Bio Mesh from Master Divenchy and a part from one of the quests below, all around Newland and
-Newland Desert. It's a long run of errands, so bring a Yalmaha. You can do the quests in any order
-and as often as you like.
+Each piece of Basic Fashion, the base you need for social clothing and for
+[alien armour](/guides/tradeskills/alien-armor), takes a Bio Mesh from Master Divenchy and a part
+from one of the quests below, all around Newland and Newland Desert. It's a long run of errands, so
+bring a Yalmaha. You can do the quests in any order and as often as you like.
 
 ## Who gives what
 
@@ -60,5 +60,5 @@ the kits. The {{item:247169}} is only for social clothing.
 
 ## Alien armour
 
-Alien armour doesn't need a fashion kit: the Basic pieces go straight into its own tradeskill
-process.
+Alien armour doesn't need a fashion kit. [Alien armour](/guides/tradeskills/alien-armor) lists every
+piece you can build from the Basic ones, and how.
