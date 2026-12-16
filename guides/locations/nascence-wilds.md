@@ -35,10 +35,10 @@ two in the north.
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Stunter of Growth](/guides/encounters/stunter-of-growth) | 35 | 700 x 1404 | Exploiter's Armor for Fixers and Bureaucrats ({{link:226959 label="Body"}}, {{link:226961 label="Sleeve"}}, {{link:226963 label="Gloves"}}, {{link:226957 label="Trousers"}}, {{link:226955 label="Boots"}}), Canceroid Cupid patterns ({{link:242801 label="Abhan"}}, {{link:239536 label="Bhotaar"}}, {{link:239537 label="Chi"}}, {{link:239538 label="Dom"}}) |
-| [Ahwere](/guides/encounters/ahwere) | 40 | 673 x 1193 | {{link:229605}}, [Symbiants](/items?q=Symbiant) |
-| [Ehmat](/guides/encounters/ehmat) | 40 | 530 x 1492 | {{link:229605}}, [Symbiants](/items?q=Symbiant) |
-| [Heru-Maat](/guides/encounters/heru-maat) | 40 | 520 x 1458 | {{link:229605}}, [Symbiants](/items?q=Symbiant) |
+| [Stunter of Growth](/guides/encounters/stunter-of-growth) | 35 | 700 x 1404 | {{item:226959}} {{item:226961}} {{item:226963}} {{item:226957}} {{item:226955}} {{item:242801}} {{item:239536}} {{item:239537}} {{item:239538}} |
+| [Ahwere](/guides/encounters/ahwere) | 40 | 673 x 1193 | {{item:229605}} [Symbiants](/items?q=Symbiant) |
+| [Ehmat](/guides/encounters/ehmat) | 40 | 530 x 1492 | {{item:229605}} [Symbiants](/items?q=Symbiant) |
+| [Heru-Maat](/guides/encounters/heru-maat) | 40 | 520 x 1458 | {{item:229605}} [Symbiants](/items?q=Symbiant) |
 | [Ran-Roth-Or](/guides/encounters/ran-roth-or) | 110 | 480 x 1822, walks to Steppe of Despair too | not known |
 | [Lord of the Void](/guides/encounters/lord-of-the-void) | 250 | 368 x 1855, flies out of reach | not known |
 

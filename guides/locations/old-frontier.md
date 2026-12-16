@@ -4,7 +4,7 @@ description: The region of Nascence Frontier with The Lady, The Lord and two sma
 parent: nascence-frontier
 era: [shadowlands]
 level: 8-20
-items: [227030, 227032, 227034, 227028, 227026, 226705, 226703, 226701, 226707, 226709, 214940]
+items: [227030, 227032, 227034, 227028, 227026, 223434, 223436, 223438, 223440, 223442, 226705, 226703, 226701, 226707, 226709, 214940]
 ---
 
 # Old Frontier
@@ -30,9 +30,9 @@ its dynas are far stronger than everything around them and kill low-level charac
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| Soul Dredge | 15 | 870 x 1341 | Killer's Armor for Agents and Nano-Technicians ({{link:227030 label="Body"}}, {{link:227032 label="Sleeve"}}, {{link:227034 label="Gloves"}}, {{link:227028 label="Trousers"}}, {{link:227026 label="Boots"}}), [tattoos](/items?q=Tattoo), [Spirit Baubles](/items?q=Spirit+Bauble) |
-| [The Lady](/guides/encounters/the-lady) | 15 | 819 x 1391 | Ectoplasm Tattoos for Shades and Meta-Physicists ({{link:226705 label="Torso"}}, {{link:226703 label="Arm"}}, {{link:226701 label="Hand"}}, {{link:226707 label="Leg"}}, {{link:226709 label="Foot"}}), {{link:214940}}, [Symbiants](/items?q=Symbiant) |
-| [The Lord](/guides/encounters/the-lord) | 20 | 845 x 1402 | Ectoplasm Tattoos for Shades and Meta-Physicists ({{link:226705 label="Torso"}}, {{link:226703 label="Arm"}}, {{link:226701 label="Hand"}}, {{link:226707 label="Leg"}}, {{link:226709 label="Foot"}}), {{link:214940}}, [Symbiants](/items?q=Symbiant) |
+| Soul Dredge | 15 | 870 x 1341 | {{item:227030}} {{item:227032}} {{item:227034}} {{item:227028}} {{item:227026}} {{item:223434}} {{item:223436}} {{item:223438}} {{item:223440}} {{item:223442}} [tattoos](/items?q=Tattoo) |
+| [The Lady](/guides/encounters/the-lady) | 15 | 819 x 1391 | {{item:226705}} {{item:226703}} {{item:226701}} {{item:226707}} {{item:226709}} {{item:214940}} [Symbiants](/items?q=Symbiant) |
+| [The Lord](/guides/encounters/the-lord) | 20 | 845 x 1402 | {{item:226705}} {{item:226703}} {{item:226701}} {{item:226707}} {{item:226709}} {{item:214940}} [Symbiants](/items?q=Symbiant) |
 
 ## Getting around
 

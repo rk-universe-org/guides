@@ -31,7 +31,7 @@ Each region's page lists its dynas and encounters with their level, position and
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [The Mountain Claw](/guides/encounters/the-mountain-claw) | 35 | 1231 x 1685, on the way in from Frontier Swamp | Ectoplasm Tattoos for Shades and Meta-Physicists ({{link:226705 label="Torso"}}, {{link:226703 label="Arm"}}, {{link:226701 label="Hand"}}, {{link:226707 label="Leg"}}, {{link:226709 label="Foot"}}), [Symbiants](/items?q=Symbiant) |
+| [The Mountain Claw](/guides/encounters/the-mountain-claw) | 35 | 1231 x 1685, on the way in from Frontier Swamp | {{item:226705}} {{item:226703}} {{item:226701}} {{item:226707}} {{item:226709}} [Symbiants](/items?q=Symbiant) |
 
 ## Creatures
 

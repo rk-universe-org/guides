@@ -4,7 +4,7 @@ description: The region of Nascence Frontier where the bridge from Jobe Research
 parent: nascence-frontier
 era: [shadowlands]
 level: 5-15
-items: [226969, 226971, 226973, 226967, 226965, 226329, 214788, 214789]
+items: [214788, 214789, 226969, 226971, 226973, 226967, 226965, 226329]
 ---
 
 # Frontier Bridge
@@ -30,8 +30,8 @@ Barking Chimeras and Swift Silvertails are the main source of the insignias for 
 
 | Creature | Level | Where | Drops |
 | --- | --- | --- | --- |
-| Barking Chimera | 5-8 | everywhere | {{link:214788}}, {{link:214789}} |
-| Swift Silvertail | 5-8 | everywhere | {{link:214788}}, {{link:214789}} |
+| Barking Chimera | 5-8 | everywhere | {{item:214788}} {{item:214789}} |
+| Swift Silvertail | 5-8 | everywhere | {{item:214788}} {{item:214789}} |
 | Crippler of Growth | 10 | | |
 | Dreaming Silvertail | 15 | a little to the north | |
 
@@ -42,7 +42,7 @@ Barking Chimeras and Swift Silvertails are the main source of the insignias for 
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Swift Wind](/guides/encounters/swift-wind) | 10 | 793 x 1271 | Outsider's Armor for Martial Artists and Shades ({{link:226969 label="Body"}}, {{link:226971 label="Sleeve"}}, {{link:226973 label="Gloves"}}, {{link:226967 label="Trousers"}}, {{link:226965 label="Boots"}}), {{link:226329}}, [Symbiants](/items?q=Symbiant) |
+| [Swift Wind](/guides/encounters/swift-wind) | 10 | 793 x 1271 | {{item:226969}} {{item:226971}} {{item:226973}} {{item:226967}} {{item:226965}} {{item:226329}} [Symbiants](/items?q=Symbiant) |
 
 ## Getting around
 

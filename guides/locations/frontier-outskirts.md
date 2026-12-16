@@ -4,7 +4,7 @@ description: The northern region of Nascence Frontier, with the portal from Jobe
 parent: nascence-frontier
 era: [shadowlands]
 level: 15-25
-items: [227030, 227032, 227034, 227028, 227026, 226672, 226674, 226676, 226670, 226590, 226474, 226969, 226971, 226973, 226967, 226965, 242802, 239545, 239546, 239547]
+items: [227030, 227032, 227034, 227028, 227026, 226672, 226674, 226676, 226670, 226590, 226474, 223434, 223436, 223438, 223440, 223442, 226969, 226971, 226973, 226967, 226965, 242802, 239545, 239546, 239547]
 ---
 
 # Frontier Outskirts
@@ -36,9 +36,9 @@ Hiathlins and Predator Strikers spread across the region. A few
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Omathon](/guides/encounters/omathon) | 15 | 803 x 1748 | Killer's Armor for Agents and Nano-Technicians ({{link:227030 label="Body"}}, {{link:227032 label="Sleeve"}}, {{link:227034 label="Gloves"}}, {{link:227028 label="Trousers"}}, {{link:227026 label="Boots"}}), Sombreous Tattoos for Omni-Tek Shades and Meta-Physicists ({{link:226672 label="Torso"}}, {{link:226674 label="Arm"}}, {{link:226676 label="Hands"}}, {{link:226670 label="Leg"}}, {{link:226590 label="Feet"}}), {{link:226474}}, [Spirit Baubles](/items?q=Spirit+Bauble) |
-| [Hesosas](/guides/encounters/hesosas) | 18 | 710 x 1963 | Killer's Armor for Agents and Nano-Technicians ({{link:227030 label="Body"}}, {{link:227032 label="Sleeve"}}, {{link:227034 label="Gloves"}}, {{link:227028 label="Trousers"}}, {{link:227026 label="Boots"}}), Sombreous Tattoos for Omni-Tek Shades and Meta-Physicists ({{link:226672 label="Torso"}}, {{link:226674 label="Arm"}}, {{link:226676 label="Hands"}}, {{link:226670 label="Leg"}}, {{link:226590 label="Feet"}}), {{link:226474}}, [Spirit Baubles](/items?q=Spirit+Bauble) |
-| [Deadly Predator](/guides/encounters/deadly-predator) | 20 | walks between 755 x 1944 and 820 x 1926 | Outsider's Armor for Martial Artists and Shades ({{link:226969 label="Body"}}, {{link:226971 label="Sleeve"}}, {{link:226973 label="Gloves"}}, {{link:226967 label="Trousers"}}, {{link:226965 label="Boots"}}), Sabretooth Slicer patterns ({{link:242802 label="Abhan"}}, {{link:239545 label="Bhotaar"}}, {{link:239546 label="Chi"}}, {{link:239547 label="Dom"}}) |
+| [Omathon](/guides/encounters/omathon) | 15 | 803 x 1748 | {{item:227030}} {{item:227032}} {{item:227034}} {{item:227028}} {{item:227026}} {{item:226672}} {{item:226674}} {{item:226676}} {{item:226670}} {{item:226590}} {{item:226474}} {{item:223434}} {{item:223436}} {{item:223438}} {{item:223440}} {{item:223442}} |
+| [Hesosas](/guides/encounters/hesosas) | 18 | 710 x 1963 | {{item:227030}} {{item:227032}} {{item:227034}} {{item:227028}} {{item:227026}} {{item:226672}} {{item:226674}} {{item:226676}} {{item:226670}} {{item:226590}} {{item:226474}} {{item:223434}} {{item:223436}} {{item:223438}} {{item:223440}} {{item:223442}} |
+| [Deadly Predator](/guides/encounters/deadly-predator) | 20 | walks between 755 x 1944 and 820 x 1926 | {{item:226969}} {{item:226971}} {{item:226973}} {{item:226967}} {{item:226965}} {{item:242802}} {{item:239545}} {{item:239546}} {{item:239547}} |
 | [Hwall](/guides/encounters/hwall) | 110 | 833 x 1832, sometimes wanders | not known |
 
 ## Getting around

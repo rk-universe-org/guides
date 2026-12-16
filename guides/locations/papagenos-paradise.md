@@ -16,16 +16,16 @@ Papageno's Paradise is an Unredeemed region by the river, around 650 x 1275 in
 
 ## Creatures
 
-| Creature | Level | Notes |
-| --- | --- | --- |
-| Disease-Ridden Rafter | 8-10 | |
-| Tempterus | 8-10 | Unredeemed; drops {{link:214788}} and Shadowlands weapons |
+| Creature | Level | Notes | Drops |
+| --- | --- | --- | --- |
+| Disease-Ridden Rafter | 8-10 | | |
+| Tempterus | 8-10 | Unredeemed | {{item:214788}} Shadowlands weapons |
 
 ## Dynas and encounters
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Papageno](/guides/encounters/papageno) | 15 | wanders the area | {{link:214788}}, Shadowlands weapons |
+| [Papageno](/guides/encounters/papageno) | 15 | wanders the area | {{item:214788}} Shadowlands weapons |
 | [Starry Feathers](/guides/encounters/starry-feathers) | 15 | walks between 669 x 1327 and 677 x 1275 | not known |
 
 ## Dungeons
