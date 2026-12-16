@@ -43,10 +43,10 @@ the air.
    ![Veronica Escobar](images/thrak-garden-key/02_veronica.jpg)
    ![Map of Veronica Escobar's spot](images/thrak-garden-key/02_veronica_map.jpg)
 
-2. Go to **Prophet Yutt Thrak** in Nascence Wilds, in the fortress next to the Brawl
-   statue (288 x 1004.8); he is the only one there. Keep talking until you hold two
-   missions, one about the device and one asking for a sign of Thrak's presence. End the
-   chat, start it again, and show the Prophet an
+2. In the garden, use the **Brawl** statue to go to Nascence Wilds. **Prophet Yutt Thrak**
+   is in the fortress next to where you arrive (288 x 1004.8); he is the only one there.
+   Keep talking until you hold two missions, one about the device and one asking for a sign
+   of Thrak's presence. End the chat, start it again, and show the Prophet an
    {{item:214789}}.
 
    ![Prophet Yutt Thrak](images/thrak-garden-key/03_prophet.jpg)
