@@ -25,7 +25,7 @@ at 1528 x 2724, outside the workshop.
 ## Places
 
 - **Uncle Bazzit's Workshop** at 1546 x 2721. Bazzit sells goods for building organization cities,
-  and the fashion kits for [social clothing](/guides/questlines/basic-fashion).
+  and the fashion kits for [social clothing](/guides/tradeskills/social-clothing).
 - **Terminals:** a bank terminal and a basic shop's terminals stand outside the workshop.
 - **The neutral prison** outside the walls, at 1578 x 2817.
 - **A giant door** at 1484 x 2768.
