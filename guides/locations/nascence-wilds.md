@@ -26,7 +26,7 @@ Each region's page lists its dynas and encounters with their level, position and
 | [Mil](/guides/locations/mil) | the Yuttos village and its traders |
 | [Steppe of Despair](/guides/locations/steppe-of-despair) | the Blighter and the Tormentor of Growth, the Hateful and the Vile Weaver, Hecklers |
 | [The Embryo](/guides/locations/the-embryo) | the Yuttos Deep Breath Nine |
-| [Two Mountains](/guides/locations/two-mountains) | Hecklers for clan teams, Takheperu, Mesut-Ra, Remur-Nefer and Nesbaneb, a dungeon |
+| [Two Mountains](/guides/locations/two-mountains) | [Hecklers](/guides/mobs/nascence-hecklers) for clan teams, Takheperu, Mesut-Ra, Remur-Nefer and Nesbaneb, a dungeon |
 
 ## Outside the regions
 
@@ -44,11 +44,11 @@ two in the north.
 
 ## Mobs
 
-| Mob | Level | Notes |
-| --- | --- | --- |
-| [Nascence Hecklers](/guides/mobs/nascence-hecklers) | 50 | team hunting at Two Mountains for clan (The Core in Nascence Swamps for omni) |
-| Cripplers of Growth | 22-28 | Steppe of Despair, and inside Crippler Cave |
-| Croakers of Night | 32-35 | Two Mountains |
+Each region's page lists its own mobs. Outside the regions:
+
+| Mob | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Crippler of Growth](/guides/mobs/crippler-of-growth) | 22-28 | inside Crippler Cave | not known |
 
 ## Getting around
 

@@ -4,6 +4,7 @@ description: The small region of Nascence Frontier where Dr. Rosenblatt and his 
 parent: nascence-frontier
 era: [shadowlands]
 level: 10-12
+items: [214788, 214789, 259949]
 ---
 
 # Frontier Valley
@@ -24,7 +25,7 @@ camp.
 
 ## Mobs
 
-| Mob | Level |
-| --- | --- |
-| Swift Silvertail | 10 |
-| Stalking Predator | 11-12 |
+| Mob | Level | Drops |
+| --- | --- | --- |
+| [Swift Silvertail](/guides/mobs/swift-silvertail) | 10 | {{item:214788}} {{item:214789}} {{item:259949}} |
+| [Stalking Predator](/guides/mobs/stalking-predator) | 11-12 | {{item:259949}} |

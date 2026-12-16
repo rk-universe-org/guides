@@ -4,6 +4,7 @@ description: The Redeemed village of Nascence Swamps, with Seeker Aban Kald-Nuir
 parent: nascence-swamps
 era: [shadowlands]
 level: 30-50
+items: [214789]
 ---
 
 # Silence
@@ -21,21 +22,35 @@ Ecclesiast Aban Fala stands. From the Garden of Thrak, the closest exit is
 
 ## Mobs
 
-The Redeemed fighters Len-Dosa, Cur-Beat, Or-Farat and Or-Jerad, level 35 to 50, patrol the village.
-Or-Mada traders of level 30 sell goods here.
+All of them are Redeemed. The fighters patrol the village; the Or-Madas are traders.
+
+| Mob | Level | Drops |
+| --- | --- | --- |
+| [Or-Mada](/guides/mobs/or-mada) | 30 | not known |
+| [Cur-Beat](/guides/mobs/cur-beat) | 35-50 | {{item:214789}} Shadowlands weapons, armour and nanos |
+| [Len-Dosa](/guides/mobs/len-dosa) | 35-50 | {{item:214789}} Shadowlands weapons, armour and nanos |
+| [Or-Farat](/guides/mobs/or-farat) | 35-50 | {{item:214789}} Shadowlands weapons, armour and nanos |
+| [Or-Jerad](/guides/mobs/or-jerad) | 35-50 | {{item:214789}} Shadowlands weapons, armour and nanos |
+
+## Dynas and encounters
+
+All four are Redeemed, and Avatar Urga-Pi Thrak wants them dead for
+[The Mariner's Father](/guides/questlines/mariners-father-unredeemed).
+
+| Name | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Devoted Aban Path-Duna](/guides/encounters/devoted-aban-path-duna) | not known | 1888.3 x 692.3 | not known |
+| [Diviner Aban Home-Ocra](/guides/encounters/diviner-aban-home-ocra) | not known | 1891.8 x 685.9 | not known |
+| [Sipius Aban Lux-Nuir](/guides/encounters/sipius-aban-lux-nuir) | not known | 1829.2 x 700.0 | not known |
+| [Watcher Aban Wei-Nuir](/guides/encounters/watcher-aban-wei-nuir) | not known | 1835.4 x 699.2 | not known |
 
 ## Quest characters
 
-All of them are Redeemed.
-
 | Name | Where | Notes |
 | --- | --- | --- |
-| [Devoted Aban Path-Duna](/guides/encounters/devoted-aban-path-duna) | 1888.3 x 692.3 | wanted by Avatar Urga-Pi Thrak |
-| [Diviner Aban Home-Ocra](/guides/encounters/diviner-aban-home-ocra) | 1891.8 x 685.9 | wanted by Avatar Urga-Pi Thrak |
+| Seeker Aban Kald-Nuir | 1865 x 695 | [The Mariner's Father](/guides/questlines/mariners-father-redeemed), [gloves](/guides/quests/aban-kald-nuir-gloves) and [datadiscs](/guides/quests/datadiscs-aban-kald-nuir) |
 | Ecclesiast Aban Fala | 1892 x 690 | [Garden of Aban key](/guides/quests/aban-garden-key) |
-| [Sipius Aban Lux-Nuir](/guides/encounters/sipius-aban-lux-nuir) | 1829.2 x 700.0 | wanted by Avatar Urga-Pi Thrak |
 | Sipius Aban Ulma-Kala | 1829 x 694 | |
-| [Watcher Aban Wei-Nuir](/guides/encounters/watcher-aban-wei-nuir) | 1835.4 x 699.2 | wanted by Avatar Urga-Pi Thrak |
 
 ## Getting around
 

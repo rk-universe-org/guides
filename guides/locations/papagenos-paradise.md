@@ -18,8 +18,8 @@ Papageno's Paradise is an Unredeemed region by the river, around 650 x 1275 in
 
 | Mob | Level | Notes | Drops |
 | --- | --- | --- | --- |
-| Disease-Ridden Rafter | 8-10 | | |
-| Tempterus | 8-10 | Unredeemed | {{item:214788}} Shadowlands weapons |
+| [Disease-Ridden Rafter](/guides/mobs/disease-ridden-rafter) | 8-10 | | not known |
+| [Tempterus](/guides/mobs/tempterus) | 8-10 | Unredeemed | {{item:214788}} Shadowlands weapons |
 
 ## Dynas and encounters
 

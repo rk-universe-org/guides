@@ -2,9 +2,10 @@
 type: location
 category: dungeon
 description: The eastern of the two small dungeons at Old Frontier in Nascence Frontier, with monsters of level 18 to 20 and Havaris in the boss room.
-parent: nascence-frontier
+parent: old-frontier
 era: [shadowlands]
 level: 18-20
+items: [42640, 214940, 236660]
 ---
 
 # Old Frontier dungeon (east)
@@ -14,18 +15,22 @@ Old Frontier has two small dungeons close together. This one, the eastern, opens
 [western one](/guides/locations/old-frontier-west-dungeon) is at 834 x 1413. It has two floors
 and a boss room. Its monsters are level 18 to 20, and the items they drop are around QL 22.
 
-## Inside
+## Mobs
 
-| Mobs | Drops |
-| --- | --- |
-| Croakers of Desolation and of Solitude, Wandering and Panicked Coral Rafters, Cripplers of Destiny | gems, monster parts, Novictum-spangled hide |
-| Wailing Spirits | small pieces of metal ore, {{item:214940}} |
+| Mob | Level | Drops |
+| --- | --- | --- |
+| [Crippler of Destiny](/guides/mobs/crippler-of-destiny) | 18-20 | {{item:42640}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), gems |
+| [Croaker of Desolation](/guides/mobs/croaker-of-desolation) | 18-20 | {{item:42640}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), gems |
+| [Croaker of Solitude](/guides/mobs/croaker-of-solitude) | 18-20 | {{item:42640}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), gems |
+| [Panicked Coral Rafter](/guides/mobs/panicked-coral-rafter) | 18-20 | {{item:42640}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), gems |
+| [Wandering Coral Rafter](/guides/mobs/wandering-coral-rafter) | 18-20 | {{item:42640}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), gems |
+| [Wailing Spirit](/guides/mobs/wailing-spirit) | 18-20 | {{item:214940}} [metal ore](/items?q=Small+Piece+of) |
 
-## Named encounters
+## Dynas and encounters
 
-| Encounter | Where | Notes | Drops |
+| Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Havaris](/guides/encounters/havaris) | boss room | level 45 | two Arbiter Gems, {{item:236660}} |
+| [Havaris](/guides/dynabosses/havaris) | 45 | boss room | {{item:236660}} two [Arbiter Gems](/items?q=Arbiter+Gem) |
 
 ## Maps
 

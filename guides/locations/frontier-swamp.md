@@ -4,7 +4,7 @@ description: The region of Nascence Frontier with Malah-Aya, on the way to Nasce
 parent: nascence-frontier
 era: [shadowlands]
 level: 15-20
-items: [226829, 226831, 226833, 226827, 226825, 226835, 242805, 239572, 239573, 239574]
+items: [259949, 259971, 226829, 226831, 226833, 226827, 226825, 226835, 242805, 239572, 239573, 239574]
 ---
 
 # Frontier Swamp
@@ -17,11 +17,11 @@ Frontier Swamp lies around a pool in the north-east of
 
 ## Mobs
 
-| Mob | Level |
-| --- | --- |
-| Weaver of Malice | 15 |
-| Malah-Ana | 15-17 |
-| Spinetooth Hatchling | 20 |
+| Mob | Level | Drops |
+| --- | --- | --- |
+| [Weaver of Malice](/guides/mobs/weaver-of-malice) | 15 | {{item:259949}} |
+| [Malah-Ana](/guides/mobs/malah-ana) | 15-17 | {{item:259971}} |
+| [Spinetooth Hatchling](/guides/mobs/spinetooth-hatchling) | 20 | not known |
 
 ## Dynas and encounters
 

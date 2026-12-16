@@ -4,7 +4,7 @@ description: The region of Nascence Frontier where the bridge from Jobe Research
 parent: nascence-frontier
 era: [shadowlands]
 level: 5-15
-items: [214788, 214789, 226969, 226971, 226973, 226967, 226965, 226329]
+items: [214788, 214789, 259949, 226969, 226971, 226973, 226967, 226965, 226329]
 ---
 
 # Frontier Bridge
@@ -30,10 +30,10 @@ Barking Chimeras and Swift Silvertails are the main source of the insignias for 
 
 | Mob | Level | Where | Drops |
 | --- | --- | --- | --- |
-| Barking Chimera | 5-8 | everywhere | {{item:214788}} {{item:214789}} |
-| Swift Silvertail | 5-8 | everywhere | {{item:214788}} {{item:214789}} |
-| Crippler of Growth | 10 | | |
-| Dreaming Silvertail | 15 | a little to the north | |
+| [Barking Chimera](/guides/mobs/barking-chimera) | 5-8 | everywhere | {{item:214788}} {{item:214789}} {{item:259949}} |
+| [Swift Silvertail](/guides/mobs/swift-silvertail) | 5-8 | everywhere | {{item:214788}} {{item:214789}} {{item:259949}} |
+| [Crippler of Growth](/guides/mobs/crippler-of-growth) | 10 | | not known |
+| [Dreaming Silvertail](/guides/mobs/dreaming-silvertail) | 15 | a little to the north | not known |
 
 ![A Dreaming Silvertail](images/nascence-frontier/05_dreaming_silvertail.jpg)
 ![Map of where Dreaming Silvertails roam north of Frontier Bridge](images/nascence-frontier/05_dreaming_silvertail_map.jpg)

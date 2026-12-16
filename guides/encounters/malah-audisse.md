@@ -1,23 +1,37 @@
 ---
 type: encounter
-description: A named Malah boss in The Wetlands, Nascence Swamps.
-parent: nascence-swamps
+description: A level 33 Malah in The Wetlands, Nascence Swamps.
+parent: the-wetlands
 era: [shadowlands]
 level: 33
-items: [223445]
+items: [226829, 226831, 226833, 226827, 226825, 226835, 226672, 226674, 226676, 226670, 226590, 223445]
 ---
 
 # Malah-Audisse
 
 ![A Malah](images/malahi/malahi.jpg)
 
-Malah-Audisse is a level 33 boss in The Wetlands, at 1721 x 1621 in
-[Nascence Swamps](/guides/locations/nascence-swamps).
+Malah-Audisse is a level 33 Malah in [The Wetlands](/guides/locations/the-wetlands), at
+1721 x 1621.
 
 ## Drops
 
-- Sanguisugent Armor pieces, for enforcers and adventurers.
-- Sombreous Tattoo's pieces, for meta-physicists and shades.
-- {{item:223445}}
-- Symbiants.
-- Shadowlands weapons and nanos.
+The Sanguisugent Armor is for enforcers and adventurers, the Sombreous Tattoo's for meta-physicists
+and shades.
+
+| Icon | Drop |
+| --- | --- |
+| {{icon:226829}} | {{link:226829}} |
+| {{icon:226831}} | {{link:226831}} |
+| {{icon:226833}} | {{link:226833}} |
+| {{icon:226827}} | {{link:226827}} |
+| {{icon:226825}} | {{link:226825}} |
+| {{icon:226835}} | {{link:226835}} |
+| {{icon:226672}} | {{link:226672}} |
+| {{icon:226674}} | {{link:226674}} |
+| {{icon:226676}} | {{link:226676}} |
+| {{icon:226670}} | {{link:226670}} |
+| {{icon:226590}} | {{link:226590}} |
+| {{icon:223445}} | {{link:223445}} |
+| | [Symbiants](/items?q=Symbiant) |
+| | Shadowlands weapons and nanos |

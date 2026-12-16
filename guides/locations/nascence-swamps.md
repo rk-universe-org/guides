@@ -21,10 +21,10 @@ Each region's page lists its dynas and encounters with their level, position and
 
 | Region | What's there |
 | --- | --- |
-| [Misty Dreams](/guides/locations/misty-dreams) | a Redeemed dungeon full of weavers |
+| [Misty Dreams](/guides/locations/misty-dreams) | Scuzzy Weavers, and a Redeemed dungeon full of weavers |
 | [Misty Dreams Border](/guides/locations/misty-dreams-border) | two Yuttos on the way to Ergo |
 | [Silence](/guides/locations/silence) | the Redeemed village, with Seeker Aban Kald-Nuir and the named Aban followers |
-| [The Core](/guides/locations/the-core) | Hecklers for omni teams, the Direful and the Morbid Weaver, Maynatsk, four named Malahs, two dungeons |
+| [The Core](/guides/locations/the-core) | [Hecklers](/guides/mobs/nascence-hecklers) for omni teams, the Direful and the Morbid Weaver, Maynatsk, four named Malahs, two dungeons |
 | [The Wetlands](/guides/locations/the-wetlands) | named Malahs and spinetooths, an Unredeemed dungeon |
 
 ## Outside the regions
@@ -32,12 +32,6 @@ Each region's page lists its dynas and encounters with their level, position and
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [The Mountain Claw](/guides/encounters/the-mountain-claw) | 35 | 1231 x 1685, on the way in from Frontier Swamp | {{item:226705}} {{item:226703}} {{item:226701}} {{item:226707}} {{item:226709}} [Symbiants](/items?q=Symbiant) |
-
-## Mobs
-
-| Mob | Level | Notes |
-| --- | --- | --- |
-| [Nascence Hecklers](/guides/mobs/nascence-hecklers) | 50 | team hunting at The Core for omni (Two Mountains in Nascence Wilds for clan) |
 
 ## Getting around
 

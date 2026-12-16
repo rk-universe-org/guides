@@ -1,0 +1,25 @@
+---
+type: mob
+description: Unredeemed of the Brawl, Two Mountains and Wetlands dungeons in Nascence.
+found_in: [brawl-dungeon, two-mountains-dungeon, wetlands-dungeon]
+era: [shadowlands]
+level: 45-51
+items: [223445, 214788, 214781]
+---
+
+# Calan-El
+
+Calan-Els are Unredeemed of level 45 to 51. They stand beside the
+[Celeth-Els](/guides/mobs/celeth-el) in the [Brawl dungeon](/guides/locations/brawl-dungeon), the
+[Two Mountains dungeon](/guides/locations/two-mountains-dungeon) and the
+[Wetlands dungeon](/guides/locations/wetlands-dungeon).
+
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| {{icon:223445}} | {{link:223445}} |
+| {{icon:214788}} | {{link:214788}} |
+| {{icon:214781}} | {{link:214781}}, at Brawl and Two Mountains |
+| | Shadowlands weapons, armour and nanos |
+| | Gems and jewels |

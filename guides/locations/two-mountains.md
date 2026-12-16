@@ -3,17 +3,23 @@ type: location
 description: The southern region of Nascence Wilds where clan teams hunt Hecklers, with four named croakers and a dungeon.
 parent: nascence-wilds
 era: [shadowlands]
-level: 32-50
-items: [226959, 226961, 226963, 226957, 226955, 226449, 229605, 242819, 239699, 239700, 239701, 242820, 239708, 239709, 239710]
+level: 32-80
+items: [226018, 226020, 226012, 226014, 226016, 42640, 259959, 226959, 226961, 226963, 226957, 226955, 226449, 229605, 242819, 239699, 239700, 239701, 242820, 239708, 239709, 239710]
 ---
 
 # Two Mountains
 
 Two Mountains is the south of [Nascence Wilds](/guides/locations/nascence-wilds). Clan characters come
-here at about level 50 for the [Hecklers](/guides/mobs/nascence-hecklers). Croakers of Night, level 32
-to 35, gather on the way.
+here at about level 50 for the [Hecklers](/guides/mobs/nascence-hecklers).
 
 ![Map of Two Mountains](images/two-mountains/map.png)
+
+## Mobs
+
+| Mob | Level | Notes | Drops |
+| --- | --- | --- | --- |
+| [Croaker of Night](/guides/mobs/croaker-of-night) | 32-35 | on the way to the Hecklers | {{item:259959}} |
+| [Nascence Hecklers](/guides/mobs/nascence-hecklers) | 80 | team hunting for clan | {{item:226018}} {{item:226020}} {{item:226012}} {{item:226014}} {{item:226016}} {{item:42640}} |
 
 ## Dynas and encounters
 

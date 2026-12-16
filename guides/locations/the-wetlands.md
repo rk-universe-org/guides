@@ -3,16 +3,22 @@ type: location
 description: The northern region of Nascence Swamps, with fourteen named Malahs and spinetooths and an Unredeemed dungeon.
 parent: nascence-swamps
 era: [shadowlands]
-level: 20-50
-items: [226457, 226459, 226461, 226453, 226455, 226463, 242806, 239581, 239582, 239583, 226829, 226831, 226833, 226827, 226825, 226835, 226672, 226674, 226676, 226670, 226590, 223445]
+level: 20-80
+items: [226018, 226020, 226012, 226014, 226016, 42640, 226457, 226459, 226461, 226453, 226455, 226463, 242806, 239581, 239582, 239583, 226829, 226831, 226833, 226827, 226825, 226835, 226672, 226674, 226676, 226670, 226590, 223445]
 ---
 
 # The Wetlands
 
-The Wetlands are the northern island of [Nascence Swamps](/guides/locations/nascence-swamps), full of
-Spinetooth Hatchlings of level 20 to 25. [Hecklers](/guides/mobs/nascence-hecklers) stand around its edge.
+The Wetlands are the northern island of [Nascence Swamps](/guides/locations/nascence-swamps).
 
 ![Map of The Wetlands](images/the-wetlands/map.png)
+
+## Mobs
+
+| Mob | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Spinetooth Hatchling](/guides/mobs/spinetooth-hatchling) | 20-25 | all over the region | not known |
+| [Nascence Hecklers](/guides/mobs/nascence-hecklers) | 80 | around the edge | {{item:226018}} {{item:226020}} {{item:226012}} {{item:226014}} {{item:226016}} {{item:42640}} |
 
 ## Dynas and encounters
 

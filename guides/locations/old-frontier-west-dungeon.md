@@ -2,9 +2,10 @@
 type: location
 category: dungeon
 description: The western of the two small dungeons at Old Frontier in Nascence Frontier, with monsters of level 18 to 20, insignia-dropping Weavers and Havaris in the boss room.
-parent: nascence-frontier
+parent: old-frontier
 era: [shadowlands]
 level: 18-20
+items: [214788, 214789, 236660, 42640]
 ---
 
 # Old Frontier dungeon (west)
@@ -14,19 +15,23 @@ Old Frontier has two small dungeons close together. This one, the western, opens
 [eastern one](/guides/locations/old-frontier-east-dungeon) is at 887 x 1404. It has two floors
 and a boss room. Its monsters are level 18 to 20, and the items they drop are around QL 22.
 
-## Inside
+## Mobs
 
-| Mobs | Drops |
-| --- | --- |
-| Croakers of Desolation, Icy and Burning Shadows, Bound Dryads | gems, monster parts, Novictum-spangled hide |
-| Weavers of Malice | {{item:214789}}, {{item:214788}}, {{item:236660}} |
-| Malah Fama, Infernal Vortexoids | Shadowlands weapons and nanos, jewels, gems |
+| Mob | Level | Drops |
+| --- | --- | --- |
+| [Weaver of Malice](/guides/mobs/weaver-of-malice) | 18-20 | {{item:214788}} {{item:214789}} {{item:236660}} |
+| [Bound Dryad](/guides/mobs/bound-dryad) | 18-20 | {{item:42640}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), gems |
+| [Burning Shadow](/guides/mobs/burning-shadow) | 18-20 | {{item:42640}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), gems |
+| [Icy Shadow](/guides/mobs/icy-shadow) | 18-20 | {{item:42640}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), gems |
+| [Croaker of Desolation](/guides/mobs/croaker-of-desolation) | 18-20 | {{item:42640}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide), gems |
+| [Infernal Vortexoid](/guides/mobs/infernal-vortexoid) | 18-20 | Shadowlands weapons and nanos, jewels, gems |
+| [Malah Fama](/guides/mobs/malah-fama) | 18-20 | Shadowlands weapons and nanos, jewels, gems |
 
-## Named encounters
+## Dynas and encounters
 
-| Encounter | Where | Notes | Drops |
+| Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Havaris](/guides/encounters/havaris) | boss room | level 50 | two Arbiter Gems, {{item:236660}} |
+| [Havaris](/guides/dynabosses/havaris) | 50 | boss room | {{item:236660}} two [Arbiter Gems](/items?q=Arbiter+Gem) |
 
 ## Maps
 

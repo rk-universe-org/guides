@@ -20,7 +20,7 @@ The {{item:252157}} is a light source you wear on your back, and it only shines 
 ## Steps
 
 1. Kill **5 Hiathlins**. They spread across Nascence Frontier.
-2. Then kill 1 [Hiathlin Prime](/guides/encounters/hiathlin-prime). A couple of them stay near the zone line to Mil.
+2. Then kill 1 [Hiathlin Prime](/guides/mobs/hiathlin-prime). A couple of them stay near the zone line to Mil.
 3. A {{item:259955}} appears in
    your inventory. Bring it to Dr. Rosenblatt.
 

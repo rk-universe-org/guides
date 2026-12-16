@@ -4,7 +4,7 @@ description: The northern region of Nascence Frontier, with the portal from Jobe
 parent: nascence-frontier
 era: [shadowlands]
 level: 15-25
-items: [227030, 227032, 227034, 227028, 227026, 226672, 226674, 226676, 226670, 226590, 226474, 223434, 223436, 223438, 223440, 223442, 226969, 226971, 226973, 226967, 226965, 242802, 239545, 239546, 239547]
+items: [259955, 259949, 259957, 227030, 227032, 227034, 227028, 227026, 226672, 226674, 226676, 226670, 226590, 226474, 223434, 223436, 223438, 223440, 223442, 226969, 226971, 226973, 226967, 226965, 242802, 239545, 239546, 239547]
 ---
 
 # Frontier Outskirts
@@ -28,9 +28,11 @@ from Jobe Harbor lands here, and both gardens have an exit.
 
 ## Mobs
 
-Hiathlins and Predator Strikers spread across the region. A few
-[Hiathlin Primes](/guides/encounters/hiathlin-prime), level 22 to 25, keep close to the zone line to
-[Mil](/guides/locations/mil).
+| Mob | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Hiathlin](/guides/mobs/hiathlin) | not known | all over the region | not known |
+| [Hiathlin Prime](/guides/mobs/hiathlin-prime) | 22-25 | close to the zone line to [Mil](/guides/locations/mil) | {{item:259955}} |
+| [Predator Striker](/guides/mobs/predator-striker) | 10-15 | all over the region | {{item:259949}} {{item:259957}} |
 
 ## Dynas and encounters
 
@@ -38,7 +40,7 @@ Hiathlins and Predator Strikers spread across the region. A few
 | --- | --- | --- | --- |
 | [Omathon](/guides/encounters/omathon) | 15 | 803 x 1748 | {{item:227030}} {{item:227032}} {{item:227034}} {{item:227028}} {{item:227026}} {{item:226672}} {{item:226674}} {{item:226676}} {{item:226670}} {{item:226590}} {{item:226474}} {{item:223434}} {{item:223436}} {{item:223438}} {{item:223440}} {{item:223442}} |
 | [Hesosas](/guides/encounters/hesosas) | 18 | 710 x 1963 | {{item:227030}} {{item:227032}} {{item:227034}} {{item:227028}} {{item:227026}} {{item:226672}} {{item:226674}} {{item:226676}} {{item:226670}} {{item:226590}} {{item:226474}} {{item:223434}} {{item:223436}} {{item:223438}} {{item:223440}} {{item:223442}} |
-| [Deadly Predator](/guides/encounters/deadly-predator) | 20 | walks between 755 x 1944 and 820 x 1926 | {{item:226969}} {{item:226971}} {{item:226973}} {{item:226967}} {{item:226965}} {{item:242802}} {{item:239545}} {{item:239546}} {{item:239547}} |
+| [Deadly Predator](/guides/dynabosses/deadly-predator) | 20 | walks between 755 x 1944 and 820 x 1926 | {{item:226969}} {{item:226971}} {{item:226973}} {{item:226967}} {{item:226965}} {{item:242802}} {{item:239545}} {{item:239546}} {{item:239547}} |
 | [Hwall](/guides/encounters/hwall) | 110 | 833 x 1832, sometimes wanders | not known |
 
 ## Getting around

@@ -1,18 +1,23 @@
 ---
 type: encounter
 mobs: [146]
-description: A named boss in Nascence Wilds.
+description: A level 40 encounter by the entrance of The Weaver's Dungeon in Nascence Wilds.
 parent: nascence-wilds
 era: [shadowlands]
 level: 40
+items: [229605]
+related: [ehmat, ahwere]
 ---
 
 # Heru-Maat
 
-Heru-Maat is a level 40 boss at 520 x 1458 in
-[Nascence Wilds](/guides/locations/nascence-wilds).
+Heru-Maat is level 40 and stands at 520 x 1458 in
+[Nascence Wilds](/guides/locations/nascence-wilds), outside the regions, right by the entrance of
+[The Weaver's Dungeon](/guides/locations/the-weavers-dungeon).
 
 ## Drops
 
-- Symbiants.
-- Unpolluted Crystals.
+| Icon | Drop |
+| --- | --- |
+| {{icon:229605}} | {{link:229605}} |
+| | [Symbiants](/items?q=Symbiant) |

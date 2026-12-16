@@ -1,20 +1,36 @@
 ---
 type: encounter
-description: A crippler boss in the Steppe of Despair, Nascence Wilds.
-parent: nascence-wilds
+description: A level 28 crippler in Steppe of Despair, Nascence Wilds.
+parent: steppe-of-despair
 era: [shadowlands]
 level: 28
+items: [226959, 226961, 226963, 226957, 226955, 226449, 229605, 242801, 239536, 239537, 239538]
+related: [crippler-of-growth, tormentor-of-growth]
 ---
 
 # Blighter of Growth
 
 ![A Crippler](images/cripplers/crippler.jpg)
 
-The Blighter of Growth is a level 28 crippler boss in the Steppe of Despair, at
-154 x 1589 in [Nascence Wilds](/guides/locations/nascence-wilds).
+The Blighter of Growth is a level 28 crippler in
+[Steppe of Despair](/guides/locations/steppe-of-despair), at 154 x 1589. The
+[Tormentor of Growth](/guides/encounters/tormentor-of-growth), further north, drops the same
+things.
 
 ## Drops
 
-- Exploiter's Armor pieces, for fixers and bureaucrats.
-- Unpolluted Crystals.
-- Pattern pieces for the 'Canceroid Cupid'.
+The Exploiter's Armor is for fixers and bureaucrats.
+
+| Icon | Drop |
+| --- | --- |
+| {{icon:226959}} | {{link:226959}} |
+| {{icon:226961}} | {{link:226961}} |
+| {{icon:226963}} | {{link:226963}} |
+| {{icon:226957}} | {{link:226957}} |
+| {{icon:226955}} | {{link:226955}} |
+| {{icon:226449}} | {{link:226449}} |
+| {{icon:229605}} | {{link:229605}} |
+| {{icon:242801}} | {{link:242801}} |
+| {{icon:239536}} | {{link:239536}} |
+| {{icon:239537}} | {{link:239537}} |
+| {{icon:239538}} | {{link:239538}} |
