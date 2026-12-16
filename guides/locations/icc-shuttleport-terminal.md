@@ -81,3 +81,10 @@ back as a group.
 ![The second Junkbot platform](images/icc-shuttleport-terminal/junkbots2.jpg)
 ![Shuttle Saboteurs and Stowaway Rollerrats](images/icc-shuttleport-terminal/shuttle_saboteurs.jpg)
 ![Giant Snakes and Climbing Salamanders](images/icc-shuttleport-terminal/snakes.jpg)
+
+## The eremite mini raid
+
+Near the Giant Snakes and Climbing Salamanders is a small hill of dirt. Right-click it to
+start a mini raid: three [Eremite Guards](/guides/mobs/eremite-guard), then the
+[Eremite Brood Mother](/guides/raidbosses/eremite-brood-mother), with some nice loot. Bring
+a team of at least three, all close to the island's level limit.

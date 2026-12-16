@@ -72,7 +72,10 @@ more health and harder hits, and a chance at good loot.
 | [Android Leader](/guides/encounters/icc-android-leader) | the Docks | the droid boss, a target in Adri Afeli's second quest |
 | [Junk Bot Leader](/guides/encounters/icc-junk-bot-leader) | the Docks | the junkbot boss, a target in Adri Afeli's second quest |
 
-They all share one loot table:
+A team can also set off a mini raid at the Terminal, against the
+[Eremite Brood Mother](/guides/raidbosses/eremite-brood-mother) and her guards.
+
+The seven bosses above all share one loot table:
 
 - **Worth keeping:** {{item:84148 label="Ring of Power"}}
   rings (+1 to a few damage types for your weapons, not your nanos),
