@@ -26,7 +26,7 @@ Its monsters are level 81 to 91, and the items they drop are around QL 89.
 
 | Encounter | Where | Notes | Drops |
 | --- | --- | --- | --- |
-| [Abominus](/guides/encounters/abominus) | boss room | level 100 | three Arbiter Gems, gems, monster parts |
+| [Abominus](/guides/dynabosses/abominus) | boss room | level 100 | three Arbiter Gems, gems, monster parts |
 
 ## Maps
 

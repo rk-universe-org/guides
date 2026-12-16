@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Residents of the Wetlands dungeon that drop Insignias of Enel and Shere and Spirit Baubles.
-found_in: [wetlands-dungeon]
+description: Residents of the Wetlands dungeon in Nascence and the Cold Rock dungeon in South Elysium that drop Spirit Baubles.
+found_in: [wetlands-dungeon, cold-rock-dungeon]
 era: [shadowlands]
-level: 45-51
+level: 45-108
 items: [214781, 214782, 223434, 223436, 223438, 223440, 223442]
 related: [kolaana]
 ---
@@ -11,7 +11,9 @@ related: [kolaana]
 # Hoathlan
 
 Hoathlans are level 45 to 51 in the [Wetlands dungeon](/guides/locations/wetlands-dungeon), next to
-the [Kolaanas](/guides/mobs/kolaana).
+the [Kolaanas](/guides/mobs/kolaana). On the third floor of the
+[Cold Rock dungeon](/guides/locations/cold-rock-dungeon) they are level 96 to 108 and drop the
+baubles, but no insignias.
 
 ## Drops
 
@@ -25,5 +27,6 @@ the [Kolaanas](/guides/mobs/kolaana).
 | {{icon:223440}} | {{link:223440}} |
 | {{icon:223442}} | {{link:223442}} |
 
-The gems they also drop are in the table of the
-[Wetlands dungeon](/guides/locations/wetlands-dungeon).
+The gems they also drop are in the tables of the
+[Wetlands dungeon](/guides/locations/wetlands-dungeon) and the
+[Cold Rock dungeon](/guides/locations/cold-rock-dungeon).

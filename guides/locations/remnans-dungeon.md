@@ -27,7 +27,7 @@ QL 92.
 
 | Encounter | Where | Notes | Drops |
 | --- | --- | --- | --- |
-| [Abominus](/guides/encounters/abominus) | boss room | level 100 | three Arbiter Gems |
+| [Abominus](/guides/dynabosses/abominus) | boss room | level 100 | three Arbiter Gems |
 
 ## Maps
 

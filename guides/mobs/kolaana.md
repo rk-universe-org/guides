@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Residents of three Nascence dungeons that drop Insignias of Enel and Shere and Spirit Baubles.
-found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon]
+description: Residents of three Nascence dungeons and of South Elysium that drop Insignias of Enel and Shere and Spirit Baubles.
+found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon]
 era: [shadowlands]
-level: 22-61
+level: 22-108
 items: [214781, 214782, 223434, 223436, 223438, 223440, 223442]
 ---
 
@@ -14,9 +14,15 @@ Kolaanas are level 22 to 26 in
 [Wetlands dungeon](/guides/locations/wetlands-dungeon) and 54 to 61 in the
 [Kolaanas dungeon](/guides/locations/kolaanas-dungeon), where they fill all three floors.
 
+In [South Elysium](/guides/locations/south-elysium) they are level 50 to 70 on the south-east and
+the east coast, 71 to 80 in the [Myriad dungeon](/guides/locations/myriad-dungeon), where
+Kolaana-Behn, Kolaana-Dren and Kolaana-Ana join them, and 96 to 108 in the
+[Cold Rock dungeon](/guides/locations/cold-rock-dungeon).
+
 ## Drops
 
-These come from the Wetlands and the Kolaanas dungeons.
+These come from the Wetlands, the Kolaanas and the Myriad dungeons. On the coast of South Elysium
+they drop the insignias, and in the Cold Rock dungeon the baubles.
 
 | Icon | Drop |
 | --- | --- |
@@ -30,5 +36,6 @@ These come from the Wetlands and the Kolaanas dungeons.
 
 The gems, parts and hides they also drop are in each dungeon's table:
 [Papageno's Paradise](/guides/locations/papagenos-paradise-dungeon),
-[Wetlands](/guides/locations/wetlands-dungeon) and
-[Kolaanas](/guides/locations/kolaanas-dungeon).
+[Wetlands](/guides/locations/wetlands-dungeon),
+[Kolaanas](/guides/locations/kolaanas-dungeon), [Myriad](/guides/locations/myriad-dungeon) and
+[Cold Rock](/guides/locations/cold-rock-dungeon).

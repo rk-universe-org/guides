@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Unredeemed of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence.
-found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon]
+description: Unredeemed of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence, and of South Elysium.
+found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal]
 era: [shadowlands]
-level: 36-51
+level: 36-61
 items: [223445, 214788, 214781]
 related: [mariners-father-redeemed-2]
 ---
@@ -17,12 +17,15 @@ Calan-Curs are Unredeemed. They are level 36 and 37 in
 [Brawl](/guides/locations/brawl), and level 45 to 51 in the Unredeemed dungeons.
 [The Mariner's Father, Chapter 2](/guides/quests/mariners-father-redeemed-2) sends you after them.
 
+In South Elysium they are level 58 to 61, in [Silt Lakes](/guides/locations/silt-lakes) and near the
+[portal to Nascence](/guides/locations/nascence-portal).
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
-| {{icon:214788}} | {{link:214788}} |
-| {{icon:214781}} | {{link:214781}}, in the dungeons |
+| {{icon:214788}} | {{link:214788}}, in Nascence |
+| {{icon:214781}} | {{link:214781}}, in the dungeons and in Elysium |
 | {{icon:223445}} | {{link:223445}}, in the dungeons |
 
 The weapons, armour, nano crystals and gems they also drop are in the tables of

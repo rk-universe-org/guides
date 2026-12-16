@@ -26,7 +26,7 @@ boss room. Its monsters are level 77 to 87, and the items they drop are around Q
 
 | Encounter | Where | Notes | Drops |
 | --- | --- | --- | --- |
-| [Abominus](/guides/encounters/abominus) | boss room | level 95 | three Arbiter Gems |
+| [Abominus](/guides/dynabosses/abominus) | boss room | level 95 | three Arbiter Gems |
 
 ## Maps
 

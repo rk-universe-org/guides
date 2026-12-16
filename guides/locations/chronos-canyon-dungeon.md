@@ -25,7 +25,7 @@ level 61 to 68, and the items they drop are around QL 68.
 
 | Encounter | Where | Notes | Drops |
 | --- | --- | --- | --- |
-| [Abominus](/guides/encounters/abominus) | boss room | level 70 | three Arbiter Gems, gems |
+| [Abominus](/guides/dynabosses/abominus) | boss room | level 70 | three Arbiter Gems, gems |
 
 ## Maps
 

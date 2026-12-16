@@ -25,7 +25,7 @@ are around QL 168.
 
 | Encounter | Where | Notes | Drops |
 | --- | --- | --- | --- |
-| [Abominus](/guides/encounters/abominus) | boss room | level 170 | three Arbiter Gems, gems |
+| [Abominus](/guides/dynabosses/abominus) | boss room | level 170 | three Arbiter Gems, gems |
 
 ## Maps
 

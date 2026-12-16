@@ -25,7 +25,7 @@ level 146 to 163, and the items they drop are around QL 162.
 
 | Encounter | Where | Notes | Drops |
 | --- | --- | --- | --- |
-| [Abominus](/guides/encounters/abominus) | boss room | level 170 | three Arbiter Gems, gems |
+| [Abominus](/guides/dynabosses/abominus) | boss room | level 170 | three Arbiter Gems, gems |
 
 ## Maps
 

@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Shadows of fire in six of the static dungeons of Nascence, alongside the Icy Shadows.
-found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon]
+description: Shadows of fire in the static dungeons of Nascence and South Elysium, alongside the Icy Shadows.
+found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon]
 era: [shadowlands]
-level: 18-61
+level: 18-73
 related: [icy-shadow]
 ---
 
@@ -15,6 +15,9 @@ and reach 54 to 61 in the [Kolaanas dungeon](/guides/locations/kolaanas-dungeon)
 [The Weaver's Dungeon](/guides/locations/the-weavers-dungeon) and the
 [Misty Dreams dungeon](/guides/locations/misty-dreams-dungeon) they stay on the first floor.
 
+In the [Silt Lakes dungeon](/guides/locations/silt-lakes-dungeon) in South Elysium they are level 65
+to 73.
+
 ## Drops
 
 They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
@@ -22,5 +25,6 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [The Weaver's Dungeon](/guides/locations/the-weavers-dungeon),
 [Brawl](/guides/locations/brawl-dungeon),
 [Two Mountains](/guides/locations/two-mountains-dungeon),
-[Misty Dreams](/guides/locations/misty-dreams-dungeon) and
-[Kolaanas](/guides/locations/kolaanas-dungeon).
+[Misty Dreams](/guides/locations/misty-dreams-dungeon),
+[Kolaanas](/guides/locations/kolaanas-dungeon) and
+[Silt Lakes](/guides/locations/silt-lakes-dungeon).

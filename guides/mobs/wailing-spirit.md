@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Spirits of six Nascence dungeons that drop Disturbed Sequences of Novictum and metal ore.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon]
+description: Spirits of six Nascence and three South Elysium dungeons that drop Disturbed Sequences of Novictum and metal ore.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon]
 era: [shadowlands]
-level: 18-61
-items: [214940, 236635]
+level: 18-108
+items: [214940, 236635, 214941]
 related: [slinking-spirit]
 ---
 
@@ -17,16 +17,24 @@ Wailing Spirits are level 18 to 20 in the
 [Papagena's Paradise dungeon](/guides/locations/papagenas-paradise-dungeon) they are on the second
 floor.
 
+In South Elysium they are level 65 to 73 on the second floor of the
+[Silt Lakes dungeon](/guides/locations/silt-lakes-dungeon), 71 to 80 on the third floor of the
+[Myriad dungeon](/guides/locations/myriad-dungeon) and 96 to 108 on the first floor of the
+[Cold Rock dungeon](/guides/locations/cold-rock-dungeon).
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:214940}} | {{link:214940}} |
-| {{icon:236635}} | {{link:236635}}, for shades, in the dungeons from level 45 |
+| {{icon:236635}} | {{link:236635}}, for shades, in the dungeons of level 45 to 80 |
+| {{icon:214941}} | {{link:214941}}, in the Cold Rock dungeon |
 
 The spirits and ore they also drop are in each dungeon's table:
 [Old Frontier (east)](/guides/locations/old-frontier-east-dungeon),
 [Papagena's Paradise](/guides/locations/papagenas-paradise-dungeon),
 [Papageno's Paradise](/guides/locations/papagenos-paradise-dungeon),
-[Wetlands](/guides/locations/wetlands-dungeon), [The Core](/guides/locations/the-core-dungeon) and
-[Nascence Wilds](/guides/locations/nascence-wilds-dungeon).
+[Wetlands](/guides/locations/wetlands-dungeon), [The Core](/guides/locations/the-core-dungeon),
+[Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
+[Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon) and
+[Cold Rock](/guides/locations/cold-rock-dungeon).

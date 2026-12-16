@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Turrets that guard four of the static dungeons of Nascence.
-found_in: [papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon]
+description: Turrets that guard four of the static dungeons of Nascence and three of South Elysium.
+found_in: [papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon]
 era: [shadowlands]
-level: 22-61
+level: 22-108
 related: [security-camera]
 ---
 
@@ -15,10 +15,17 @@ Guard Turrets are level 22 to 26 in the dungeons of
 [Brawl dungeon](/guides/locations/brawl-dungeon) and 54 to 61 in the
 [Nascence Wilds dungeon](/guides/locations/nascence-wilds-dungeon).
 
+In South Elysium they are level 65 to 73 in the
+[Silt Lakes dungeon](/guides/locations/silt-lakes-dungeon), 71 to 80 in the
+[Myriad dungeon](/guides/locations/myriad-dungeon) and 96 to 108 in the
+[Cold Rock dungeon](/guides/locations/cold-rock-dungeon).
+
 ## Drops
 
 They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
 [Papagena's Paradise](/guides/locations/papagenas-paradise-dungeon),
 [Papageno's Paradise](/guides/locations/papagenos-paradise-dungeon),
-[Brawl](/guides/locations/brawl-dungeon) and
-[Nascence Wilds](/guides/locations/nascence-wilds-dungeon).
+[Brawl](/guides/locations/brawl-dungeon),
+[Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
+[Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon) and
+[Cold Rock](/guides/locations/cold-rock-dungeon).

@@ -26,7 +26,7 @@ Len-Dasa in the boss room. It has three floors and a boss room. Its monsters are
 
 | Encounter | Where | Notes | Drops |
 | --- | --- | --- | --- |
-| [Abominus](/guides/encounters/abominus) | boss room | level 100 | three Arbiter Gems |
+| [Abominus](/guides/dynabosses/abominus) | boss room | level 100 | three Arbiter Gems |
 
 ## Maps
 
