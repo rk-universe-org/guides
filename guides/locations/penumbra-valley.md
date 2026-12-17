@@ -22,7 +22,7 @@ the {{item:238947}}, which the garden quests need.
 | --- | --- |
 | [Frozen Plateau](/guides/locations/frozen-plateau) | an island of Hecklers with four bosses |
 | [Path to Fire](/guides/locations/path-to-fire) | Ergo and the portal to Inferno |
-| [Penumbra Fortress](/guides/locations/penumbra-fortress) | the Unredeemed village, the bridge to Penumbra Hollows |
+| [Penumbra Fortress](/guides/locations/penumbra-fortress) | the Unredeemed village, the bridge to [Penumbra Hollows](/guides/locations/penumbra-hollows) |
 | [The Ravine](/guides/locations/the-ravine) | the way north from the portal |
 | [White Citadel](/guides/locations/white-citadel) | the Unredeemed stronghold, their temple and a dungeon |
 

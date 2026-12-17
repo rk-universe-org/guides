@@ -10,7 +10,7 @@ items: [238947, 225650, 225640, 225636, 225648, 225638]
 # Penumbra Fortress
 
 Penumbra Fortress is the Unredeemed village on the west side of [Penumbra Valley](/guides/locations/penumbra-valley). A
-bridge leads from here into Penumbra Hollows. The Vanya statue stands at 2284 x 1073.
+bridge leads from here into [Penumbra Hollows](/guides/locations/penumbra-hollows). The Vanya statue stands at 2284 x 1073.
 
 ![Map of Penumbra Fortress](images/penumbra-fortress/map.png)
 

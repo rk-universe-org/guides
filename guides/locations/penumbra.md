@@ -41,7 +41,8 @@ Penumbra is split into three zones. The white lines on the map are their borders
 
 - **[Penumbra Valley](/guides/locations/penumbra-valley)** in the east is where the portal from Adonis comes out. Its page
   and its regions' pages list the mobs, dynas and encounters with their level, position and loot.
-- **Penumbra Hollows** lies underground in the middle.
+- **[Penumbra Hollows](/guides/locations/penumbra-hollows)** lies underground in the middle, between the other two. It is
+  the home of the Hiisi.
 - **Penumbra Forest** is the west.
 
 ## Dungeons
