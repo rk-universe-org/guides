@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: The boss at the bottom of every static dungeon in Elysium, who drops three Arbiter Gems.
-found_in: [silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, black-peaks-west-dungeon, sabres-cradle-dungeon, heckler-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon, domeview-dungeon, remnans-dungeon, monopolis-dungeon, tinker-tower-dungeon]
+found_in: [silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, black-peaks-west-dungeon, sabres-cradle-dungeon, heckler-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon, whispervale-dungeon, domeview-dungeon, remnans-dungeon, monopolis-dungeon, tinker-tower-dungeon]
 era: [shadowlands]
 level: 70-170
 related: [havaris]
@@ -28,6 +28,7 @@ Abominus waits in the boss room of every static dungeon in
 | [Domeview dungeon](/guides/locations/domeview-dungeon) | North Elysium | 100 |
 | [Remnans dungeon](/guides/locations/remnans-dungeon) | North Elysium | 100 |
 | [Monopolis dungeon](/guides/locations/monopolis-dungeon) | North Elysium | 100 |
+| [Whispervale dungeon](/guides/locations/whispervale-dungeon) | East Elysium | 115 |
 | [Cold Rock dungeon](/guides/locations/cold-rock-dungeon) | South Elysium | 116 |
 | [Corona dungeon](/guides/locations/corona-dungeon) | Central Elysium | 170 |
 | [Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon) | North Elysium | 170 |

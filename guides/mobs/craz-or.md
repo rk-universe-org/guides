@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Unredeemed of Central Elysium, of a ruin in East Elysium and of both Black Peaks dungeons.
-found_in: [acme, black-peaks-central, black-peaks-central-dungeon, shattered-heartlands-central, black-peaks-west-dungeon, temple-of-the-abandoned]
+description: Unredeemed of Central Elysium, of a ruin in East Elysium and of three Unredeemed dungeons.
+found_in: [acme, black-peaks-central, black-peaks-central-dungeon, shattered-heartlands-central, black-peaks-west-dungeon, temple-of-the-abandoned, stormshelter-dungeon]
 era: [shadowlands]
-level: 68-87
+level: 68-92
 items: [214781, 223445, 231204]
 related: [craz-cur, craz-el, coloss-or]
 ---
@@ -15,7 +15,8 @@ the north of Central Elysium, at [The Black Peaks](/guides/locations/black-peaks
 [Shattered Heartlands](/guides/locations/shattered-heartlands-central), and at the
 [Temple of the Abandoned](/guides/locations/temple-of-the-abandoned) in East Elysium. In the Black Peaks dungeons
 they are level 68 to 76 in the [western](/guides/locations/black-peaks-west-dungeon) and 77 to 87 in
-the [central](/guides/locations/black-peaks-central-dungeon) one.
+the [central](/guides/locations/black-peaks-central-dungeon) one, and in the
+[Stormshelter dungeon](/guides/locations/stormshelter-dungeon) 82 to 92.
 
 ## Drops
 
@@ -27,4 +28,5 @@ the [central](/guides/locations/black-peaks-central-dungeon) one.
 
 The weapons and gems they also drop are in the tables of the
 [western](/guides/locations/black-peaks-west-dungeon) and the
-[central Black Peaks dungeon](/guides/locations/black-peaks-central-dungeon).
+[central Black Peaks dungeon](/guides/locations/black-peaks-central-dungeon) and the
+[Stormshelter dungeon](/guides/locations/stormshelter-dungeon).

@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Cripplers of three Nascence and two Central Elysium dungeons, from level 18 up to 167.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, kolaanas-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon]
+description: Cripplers of three Nascence and five Elysium dungeons, from level 18 up to 167.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, kolaanas-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon]
 era: [shadowlands]
 level: 18-167
 related: [crippler-of-growth]
@@ -18,11 +18,18 @@ In Central Elysium they are level 77 to 87 in the
 [Wall of the Enthroned dungeon](/guides/locations/wall-of-the-enthroned-dungeon) and 151 to 167 in
 the [Corona dungeon](/guides/locations/corona-dungeon).
 
+In East Elysium they are level 64 to 70 in the
+[Cavity Court dungeon](/guides/locations/cavity-court-dungeon) and 82 to 92 in the
+[Ripwell](/guides/locations/ripwell-dungeon) and the
+[Stormshelter dungeon](/guides/locations/stormshelter-dungeon).
+
 ## Drops
 
 They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
 [Old Frontier (east)](/guides/locations/old-frontier-east-dungeon),
 [Papagena's Paradise](/guides/locations/papagenas-paradise-dungeon),
 [Kolaanas](/guides/locations/kolaanas-dungeon),
-[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon) and
-[Corona](/guides/locations/corona-dungeon).
+[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon),
+[Corona](/guides/locations/corona-dungeon), [Cavity Court](/guides/locations/cavity-court-dungeon),
+[Ripwell](/guides/locations/ripwell-dungeon) and
+[Stormshelter](/guides/locations/stormshelter-dungeon).

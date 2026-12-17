@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Unredeemed of Acme in Central Elysium, of a ruin in East Elysium and of both Black Peaks dungeons.
-found_in: [acme, black-peaks-central-dungeon, black-peaks-west-dungeon, temple-of-the-abandoned]
+description: Unredeemed of Acme in Central Elysium, of a ruin in East Elysium and of three Unredeemed dungeons.
+found_in: [acme, black-peaks-central-dungeon, black-peaks-west-dungeon, temple-of-the-abandoned, stormshelter-dungeon]
 era: [shadowlands]
-level: 68-87
+level: 68-92
 items: [214781, 223445, 231204]
 related: [craz-or, craz-el, dachu-cur]
 ---
@@ -14,7 +14,8 @@ Craz-Curs are Unredeemed. They are level 75 to 82 at [Acme](/guides/locations/ac
 Lake Elysium, and also live at the
 [Temple of the Abandoned](/guides/locations/temple-of-the-abandoned) in East Elysium. In the Black Peaks dungeons they are level 68 to 76 in the
 [western](/guides/locations/black-peaks-west-dungeon) and 77 to 87 in the
-[central](/guides/locations/black-peaks-central-dungeon) one.
+[central](/guides/locations/black-peaks-central-dungeon) one, and in the
+[Stormshelter dungeon](/guides/locations/stormshelter-dungeon) 82 to 92.
 
 ## Drops
 
@@ -26,4 +27,5 @@ Lake Elysium, and also live at the
 
 The weapons and gems they also drop are in the tables of the
 [western](/guides/locations/black-peaks-west-dungeon) and the
-[central Black Peaks dungeon](/guides/locations/black-peaks-central-dungeon).
+[central Black Peaks dungeon](/guides/locations/black-peaks-central-dungeon) and the
+[Stormshelter dungeon](/guides/locations/stormshelter-dungeon).

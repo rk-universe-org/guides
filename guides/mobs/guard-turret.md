@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Turrets that guard four of the static dungeons of Nascence and seven of Elysium.
-found_in: [papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, black-peaks-west-dungeon, sabres-cradle-dungeon]
+description: Turrets that guard four of the static dungeons of Nascence and ten of Elysium.
+found_in: [papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, black-peaks-west-dungeon, sabres-cradle-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon]
 era: [shadowlands]
 level: 22-108
 related: [security-camera]
@@ -28,6 +28,11 @@ In West Elysium they are level 68 to 76 in the
 [Black Peaks dungeon](/guides/locations/black-peaks-west-dungeon) and 68 to 75 in the
 [Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon).
 
+In East Elysium they are level 64 to 70 in the
+[Cavity Court dungeon](/guides/locations/cavity-court-dungeon) and 82 to 92 in the
+[Ripwell](/guides/locations/ripwell-dungeon) and the
+[Stormshelter dungeon](/guides/locations/stormshelter-dungeon).
+
 ## Drops
 
 They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
@@ -39,5 +44,8 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [Cold Rock](/guides/locations/cold-rock-dungeon),
 [Black Peaks (central)](/guides/locations/black-peaks-central-dungeon),
 [Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon),
-[Black Peaks (west)](/guides/locations/black-peaks-west-dungeon) and
-[Sabre's Cradle](/guides/locations/sabres-cradle-dungeon).
+[Black Peaks (west)](/guides/locations/black-peaks-west-dungeon),
+[Sabre's Cradle](/guides/locations/sabres-cradle-dungeon),
+[Cavity Court](/guides/locations/cavity-court-dungeon),
+[Ripwell](/guides/locations/ripwell-dungeon) and
+[Stormshelter](/guides/locations/stormshelter-dungeon).

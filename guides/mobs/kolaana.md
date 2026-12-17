@@ -1,10 +1,10 @@
 ---
 type: mob
 description: Residents of three Nascence dungeons and of Elysium, most of which drop Insignias of Enel and Shere and Spirit Baubles.
-found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon, the-outer-isles, the-jagged-coast]
+found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon, the-outer-isles, the-jagged-coast, stormshelter-dungeon]
 era: [shadowlands]
 level: 22-108
-items: [214781, 214782, 223434, 223436, 223438, 223440, 223442]
+items: [214781, 214782, 214855, 214840, 223434, 223436, 223438, 223440, 223442]
 ---
 
 # Kolaana
@@ -30,17 +30,21 @@ and at [The Black Peaks](/guides/locations/black-peaks-west). Kolaana-Behn is al
 parts and hides.
 
 In East Elysium they are level 57 to 63 on [The Outer Isles](/guides/locations/the-outer-isles).
-Kolaana-Behn is level 69 to 82 at [The Jagged Coast](/guides/locations/the-jagged-coast).
+Kolaana-Behn is level 69 to 82 at [The Jagged Coast](/guides/locations/the-jagged-coast). In the
+[Stormshelter dungeon](/guides/locations/stormshelter-dungeon) they, Kolaana-Behn and Kolaana-Dren are
+level 82 to 92, and drop the insignias of Scheol as well.
 
 ## Drops
 
-These come from the Wetlands, the Kolaanas and the Myriad dungeons. Outdoors in Elysium
+These come from the Wetlands, the Kolaanas, the Myriad and the Stormshelter dungeons. Outdoors in Elysium
 they drop the insignias, and in the Cold Rock dungeon the baubles.
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:214781}} | {{link:214781}} |
 | {{icon:214782}} | {{link:214782}} |
+| {{icon:214855}} | {{link:214855}}, in the Stormshelter dungeon |
+| {{icon:214840}} | {{link:214840}}, in the Stormshelter dungeon |
 | {{icon:223434}} | {{link:223434}} |
 | {{icon:223436}} | {{link:223436}} |
 | {{icon:223438}} | {{link:223438}} |
@@ -52,5 +56,6 @@ The gems, parts and hides they also drop are in each dungeon's table:
 [Wetlands](/guides/locations/wetlands-dungeon),
 [Kolaanas](/guides/locations/kolaanas-dungeon), [Myriad](/guides/locations/myriad-dungeon),
 [Cold Rock](/guides/locations/cold-rock-dungeon),
-[Chronos Canyon](/guides/locations/chronos-canyon-dungeon) and
-[Heckler](/guides/locations/heckler-dungeon).
+[Chronos Canyon](/guides/locations/chronos-canyon-dungeon),
+[Heckler](/guides/locations/heckler-dungeon) and
+[Stormshelter](/guides/locations/stormshelter-dungeon).

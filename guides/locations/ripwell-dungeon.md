@@ -1,32 +1,48 @@
 ---
 type: location
 category: dungeon
-description: A Redeemed dungeon at Ripwell in the east of Elysium, with monsters of level 82 to 92 and Abominus in the boss room.
+description: A Redeemed dungeon at Ripwell in East Elysium, with mobs of level 82 to 92 and a level 100 Abominus in the boss room.
 parent: ripwell
 era: [shadowlands]
 level: 82-92
+items: [223445, 231204, 242652, 242653, 242654, 242655, 214941, 214940, 42640, 211191, 211242, 211230, 211209, 211254, 211221, 211215, 211200, 211212, 211197, 211227, 211224, 211248, 211275, 211233, 211257, 211203, 211260, 211263, 211269, 211206, 211245, 211194, 211236, 211218, 211272, 211266, 211280, 211251, 211239, 232726, 232732, 232738, 232744, 232750, 232756, 232762, 232768, 232774, 232780, 232786, 232792, 232798, 232804, 232810, 232816, 232822, 232828, 232834, 232839]
 ---
 
 # Ripwell dungeon
 
 This Redeemed dungeon opens at 496 x 1738, at [Ripwell](/guides/locations/ripwell) in
-[East Elysium](/guides/locations/east-elysium). It has three floors and a boss room. Its monsters are
-level 82 to 92, and the items they drop are around QL 92.
+[East Elysium](/guides/locations/east-elysium). The map calls it Ripwell Tower. It has three floors and a
+boss room. Its mobs are level 82 to 92, and the items they drop are around QL 92.
 
-## Inside
+## Mobs
 
-| Mobs | Where | Drops |
-| --- | --- | --- |
-| Redeemed: Or-Afat, Or-Karat, Or-Moda, Or-Jerad, Or-Igo, El-Karat, Len-Dasa, Len-Lendar, Cur-Lendar | floors 1 and 3 | {{item:223445}}, {{item:231204}}, Shadowlands weapons, Inamorata weapons, Weary Empath Min-Ji Liu patterns |
-| Diviners Aban Gil-Yeol, Aban Hume-Ocra and Enel Ilad-Hume; Watchers Enel Mara-Cama and Enel Gil-Wei; Conserver Aban Mara-Shan; Acolyte Ocra Duna | floor 1 | {{item:223445}}, Shadowlands weapons, gems, jewels |
-| Wailing Spirits | floor 2 | small pieces of metal ore, {{item:214941}}, {{item:214940}} |
-| Croakers of Solitude and of Desolation, Wandering and Panicked Coral Rafters, Cripplers of Destiny, Guard Turrets | | gems, monster parts |
+The Redeemed come first.
 
-## Named encounters
-
-| Encounter | Where | Notes | Drops |
+| Mob | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Abominus](/guides/dynabosses/abominus) | boss room | level 100 | three Arbiter Gems, gems |
+| [Cur-Lendar](/guides/mobs/cur-lendar) | 82-92 | floors 1 and 3 | {{item:223445}} {{item:231204}} {{item:242652}} {{item:242653}} {{item:242654}} {{item:242655}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Inamorata weapons](/items?q=Inamorata) |
+| [El-Karat](/guides/mobs/el-karat) | 82-92 | floors 1 and 3 | {{item:223445}} {{item:231204}} {{item:242652}} {{item:242653}} {{item:242654}} {{item:242655}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Inamorata weapons](/items?q=Inamorata) |
+| [Len-Dasa](/guides/mobs/len-dasa) | 82-92 | floors 1 and 3 | {{item:223445}} {{item:231204}} {{item:242652}} {{item:242653}} {{item:242654}} {{item:242655}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Inamorata weapons](/items?q=Inamorata) |
+| [Len-Lendar](/guides/mobs/len-lendar) | 82-92 | floors 1 and 3 | {{item:223445}} {{item:231204}} {{item:242652}} {{item:242653}} {{item:242654}} {{item:242655}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Inamorata weapons](/items?q=Inamorata) |
+| [Or-Afat](/guides/mobs/or-afat) | 82-92 | floors 1 and 3 | {{item:223445}} {{item:231204}} {{item:242652}} {{item:242653}} {{item:242654}} {{item:242655}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Inamorata weapons](/items?q=Inamorata) |
+| [Or-Igo](/guides/mobs/or-igo) | 82-92 | floors 1 and 3 | {{item:223445}} {{item:231204}} {{item:242652}} {{item:242653}} {{item:242654}} {{item:242655}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Inamorata weapons](/items?q=Inamorata) |
+| [Or-Jerad](/guides/mobs/or-jerad) | 82-92 | floors 1 and 3 | {{item:223445}} {{item:231204}} {{item:242652}} {{item:242653}} {{item:242654}} {{item:242655}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Inamorata weapons](/items?q=Inamorata) |
+| [Or-Karat](/guides/mobs/or-karat) | 82-92 | floors 1 and 3 | {{item:223445}} {{item:231204}} {{item:242652}} {{item:242653}} {{item:242654}} {{item:242655}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Inamorata weapons](/items?q=Inamorata) |
+| [Or-Moda](/guides/mobs/or-moda) | 82-92 | floors 1 and 3 | {{item:223445}} {{item:231204}} {{item:242652}} {{item:242653}} {{item:242654}} {{item:242655}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Inamorata weapons](/items?q=Inamorata) |
+| [Redeemed followers](/guides/mobs/redeemed-followers) | 82-92 | floor 1 | {{item:223445}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Wailing Spirit](/guides/mobs/wailing-spirit) | 82-92 | floor 2 | {{item:214941}} {{item:214940}} [metal ore](/items?q=Small+Piece+of) |
+| [Crippler of Destiny](/guides/mobs/crippler-of-destiny) | 82-92 | | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Croaker of Desolation](/guides/mobs/croaker-of-desolation) | 82-92 | | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Croaker of Solitude](/guides/mobs/croaker-of-solitude) | 82-92 | | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Guard Turret](/guides/mobs/guard-turret) | 82-92 | | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Panicked Coral Rafter](/guides/mobs/panicked-coral-rafter) | 82-92 | | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Wandering Coral Rafter](/guides/mobs/wandering-coral-rafter) | 82-92 | | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+
+## Dynas and encounters
+
+| Name | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Abominus](/guides/dynabosses/abominus) | 100 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem), {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
 
 ## Maps
 

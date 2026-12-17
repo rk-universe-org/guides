@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Spirits of six Nascence and five Elysium dungeons that drop Disturbed Sequences of Novictum and metal ore.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, wall-of-the-enthroned-dungeon, heckler-dungeon]
+description: Spirits of six Nascence and seven Elysium dungeons that drop Disturbed Sequences of Novictum and metal ore.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, wall-of-the-enthroned-dungeon, heckler-dungeon, cavity-court-dungeon, ripwell-dungeon]
 era: [shadowlands]
 level: 18-108
 items: [214940, 236635, 214941]
@@ -26,13 +26,17 @@ In the [Wall of the Enthroned dungeon](/guides/locations/wall-of-the-enthroned-d
 Elysium they are level 77 to 87, and in the [Heckler dungeon](/guides/locations/heckler-dungeon) in
 West Elysium 74 to 84.
 
+In East Elysium they are level 64 to 70 on the first floor of the
+[Cavity Court dungeon](/guides/locations/cavity-court-dungeon) and 82 to 92 on the second floor of the
+[Ripwell dungeon](/guides/locations/ripwell-dungeon).
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:214940}} | {{link:214940}} |
-| {{icon:236635}} | {{link:236635}}, for shades, in the Wetlands, The Core, Nascence Wilds, Silt Lakes and Myriad dungeons |
-| {{icon:214941}} | {{link:214941}}, in the Cold Rock dungeon |
+| {{icon:236635}} | {{link:236635}}, for shades, in the Wetlands, The Core, Nascence Wilds, Silt Lakes, Myriad and Cavity Court dungeons |
+| {{icon:214941}} | {{link:214941}}, in the Cold Rock and Ripwell dungeons |
 
 The spirits and ore they also drop are in each dungeon's table:
 [Old Frontier (east)](/guides/locations/old-frontier-east-dungeon),
@@ -42,5 +46,6 @@ The spirits and ore they also drop are in each dungeon's table:
 [Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
 [Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon),
 [Cold Rock](/guides/locations/cold-rock-dungeon),
-[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon) and
-[Heckler](/guides/locations/heckler-dungeon).
+[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon),
+[Heckler](/guides/locations/heckler-dungeon), [Cavity Court](/guides/locations/cavity-court-dungeon) and
+[Ripwell](/guides/locations/ripwell-dungeon).

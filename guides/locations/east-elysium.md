@@ -80,4 +80,4 @@ The Redeemed ones are at [Ripwell](/guides/locations/ripwell), and the Unredeeme
 | [Cavity Court dungeon](/guides/locations/cavity-court-dungeon) | 64-70 | 843 x 2864 |
 | [Ripwell dungeon](/guides/locations/ripwell-dungeon), Redeemed | 82-92 | 496 x 1738 |
 | [Stormshelter dungeon](/guides/locations/stormshelter-dungeon), Unredeemed | 82-92 | 442 x 483 |
-| Whispervale dungeon, called Sprinklecove on the map | 90-105 | 355 x 1369 |
+| [Whispervale dungeon](/guides/locations/whispervale-dungeon), called Sprinklecove on the map | 90-105 | 355 x 1369 |

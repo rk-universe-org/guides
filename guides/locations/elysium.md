@@ -67,8 +67,8 @@ the boss room.
   75) and the [Heckler dungeon](/guides/locations/heckler-dungeon) (74 to 84).
 - **[East](/guides/locations/east-elysium):** [Cavity Court](/guides/locations/cavity-court-dungeon) (64 to 70), the Redeemed
   [Ripwell](/guides/locations/ripwell-dungeon) (82 to 92), the Unredeemed
-  [Stormshelter](/guides/locations/stormshelter-dungeon) (82 to 92) and Whispervale (90 to
-  105), which the map calls Sprinklecove.
+  [Stormshelter](/guides/locations/stormshelter-dungeon) (82 to 92) and
+  [Whispervale](/guides/locations/whispervale-dungeon) (90 to 105), which the map calls Sprinklecove.
 - **[North](/guides/locations/north-elysium):** the Unredeemed [Nero Temple](/guides/locations/nero-temple) and its catacombs,
   [Domeview](/guides/locations/domeview-dungeon) (82 to 92), the Unredeemed
   [Remnans](/guides/locations/remnans-dungeon) (82 to 92),

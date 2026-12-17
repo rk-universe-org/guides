@@ -1,9 +1,9 @@
 ---
 type: mob
 description: Silvertails of Central and East Elysium and the Myriad dungeon in South Elysium that drop Insignias of Enel and Shere.
-found_in: [central-elysium, myriad-dungeon, whispervale-east]
+found_in: [central-elysium, myriad-dungeon, whispervale-east, cavity-court-dungeon]
 era: [shadowlands]
-level: 65-80
+level: 64-80
 items: [214781, 214782]
 related: [etheral-silvertail, lucent-silvertail]
 ---
@@ -14,7 +14,8 @@ Majestic Silvertails are level 65 to 75 all over
 [Central Elysium](/guides/locations/central-elysium), together with the
 [Etheral Silvertails](/guides/mobs/etheral-silvertail), and 71 to 80 in the
 [Myriad dungeon](/guides/locations/myriad-dungeon). In
-[Whispervale](/guides/locations/whispervale-east) in East Elysium they are level 70 to 79.
+[Whispervale](/guides/locations/whispervale-east) in East Elysium they are level 70 to 79, and in the
+[Cavity Court dungeon](/guides/locations/cavity-court-dungeon) 64 to 70.
 
 ## Drops
 
@@ -23,5 +24,6 @@ Majestic Silvertails are level 65 to 75 all over
 | {{icon:214781}} | {{link:214781}} |
 | {{icon:214782}} | {{link:214782}} |
 
-The gems and hides they also drop in the dungeon are in the table of the
-[Myriad dungeon](/guides/locations/myriad-dungeon).
+The gems and other things they also drop in the dungeons are in the tables of the
+[Myriad dungeon](/guides/locations/myriad-dungeon) and the
+[Cavity Court dungeon](/guides/locations/cavity-court-dungeon).

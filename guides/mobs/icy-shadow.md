@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Shadows of ice in the static dungeons of Nascence and Elysium, alongside the Burning Shadows.
-found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, heckler-dungeon, the-jagged-coast]
+found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, heckler-dungeon, the-jagged-coast, cavity-court-dungeon]
 era: [shadowlands]
 level: 18-167
 items: [259875]
@@ -23,7 +23,8 @@ In Central Elysium they are level 61 to 68 in the
 [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon), 77 to 87 in the
 [Wall of the Enthroned dungeon](/guides/locations/wall-of-the-enthroned-dungeon) and 151 to 167 in
 the [Corona dungeon](/guides/locations/corona-dungeon). In the
-[Heckler dungeon](/guides/locations/heckler-dungeon) in West Elysium they are level 74 to 84.
+[Heckler dungeon](/guides/locations/heckler-dungeon) in West Elysium they are level 74 to 84, and in the
+[Cavity Court dungeon](/guides/locations/cavity-court-dungeon) in East Elysium 64 to 70.
 
 Outdoors they are only at [The Jagged Coast](/guides/locations/the-jagged-coast) in East Elysium, at
 level 69 to 82. [Frozen artifacts](/guides/quests/vow-of-truth-frozen-artifacts) sends you after them, at
@@ -47,4 +48,5 @@ The gems, parts and hides are in each dungeon's table:
 [Silt Lakes](/guides/locations/silt-lakes-dungeon),
 [Chronos Canyon](/guides/locations/chronos-canyon-dungeon),
 [Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon),
-[Corona](/guides/locations/corona-dungeon) and [Heckler](/guides/locations/heckler-dungeon).
+[Corona](/guides/locations/corona-dungeon), [Heckler](/guides/locations/heckler-dungeon) and
+[Cavity Court](/guides/locations/cavity-court-dungeon).

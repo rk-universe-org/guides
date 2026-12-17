@@ -42,4 +42,4 @@ The Enel statue marked Whispervale is to the south-east, in
 
 | Dungeon | Level | Where |
 | --- | --- | --- |
-| Whispervale dungeon, called Sprinklecove on the map | 90-105 | 355 x 1369 |
+| [Whispervale dungeon](/guides/locations/whispervale-dungeon), called Sprinklecove on the map | 90-105 | 355 x 1369 |

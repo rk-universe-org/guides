@@ -10,7 +10,8 @@ related: [lost-mortiig, lost-imp]
 
 # Lost Hiathlin
 
-The Lost Hiathlin is level 80 and is usually near the entrance of the dungeon in
+The Lost Hiathlin is level 80 and is usually near the entrance of the
+[dungeon](/guides/locations/whispervale-dungeon) in
 [Whispervale](/guides/locations/whispervale-east), at 355 x 1369. Ergo wants its spine for the Caliginous
 Ring, the ring that lets you into Scheol.
 
