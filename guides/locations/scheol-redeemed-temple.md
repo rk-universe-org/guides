@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: The Redeemed temple at The Court in Scheol, with a spirit room and the catacombs below.
-parent: scheol
+parent: the-court
 era: [shadowlands]
 level: 100-170
 ---
 
 # Scheol Redeemed Temple
 
-The Redeemed temple stands at The Court, around 500 x 350 in
-[Scheol](/guides/locations/scheol); its entrance is at 595 x 420. Below it are a spirit room
+The Redeemed temple stands at [The Court](/guides/locations/the-court), around 500 x 350 in
+[Upper Scheol](/guides/locations/upper-scheol); its entrance is at 595 x 420. Below it are a spirit room
 and the catacombs.
 
 The temple's faction creatures drop {{item:214855}}, Min-Ji Liu patterns, {{item:244205}},

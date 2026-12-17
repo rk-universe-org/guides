@@ -19,8 +19,8 @@ counter.
 
 ![Map of Scheol with its bosses, dungeon doors, garden statues and area borders marked](images/scheol/map.png)
 
-Scheol Lower is the northern half of the map and Scheol Upper the southern half. What the
-markers mean:
+Scheol Lower is the northern half of the map and [Scheol Upper](/guides/locations/upper-scheol) the southern
+half. What the markers mean:
 
 - **Red diamond or triangle:** a boss, with its level in brackets and its drops below the
   name. The numbered ones around Necropolis are listed at the top of the map.
@@ -38,14 +38,24 @@ markers mean:
   "landingspot" are where you arrive when you jump off that garden.
 - **White lines:** area borders.
 
+## Zones
+
+Scheol is split into two zones, and each zone into regions, which the garden statues are named after. The page
+of [Upper Scheol](/guides/locations/upper-scheol) lists its regions, its statues, portals and dungeons, and each
+region's page its mobs, dynas and encounters with their level, position and loot.
+
+| Zone | Level | Dynas and encounters |
+| --- | --- | --- |
+| [Upper Scheol](/guides/locations/upper-scheol) | 90-200 | eremites, beits, girders, croakers, spiders, chimeras, Arcorashes |
+
 ## Dungeons
 
 Every dungeon except the two temples ends with [Scorchid](/guides/encounters/scorchid) in the
 boss room.
 
-- **Temples:** the [Redeemed Temple](/guides/locations/scheol-redeemed-temple) at The Court
-  and the [Unredeemed Temple](/guides/locations/scheol-unredeemed-temple) at The Temple Bog,
-  each with a spirit room and catacombs (levels 160 to 170).
+- **Temples:** the [Redeemed Temple](/guides/locations/scheol-redeemed-temple) at
+  [The Court](/guides/locations/the-court) and the
+  [Unredeemed Temple](/guides/locations/scheol-unredeemed-temple) at [Roch's Keep](/guides/locations/rochs-keep), each with a spirit room and catacombs (levels 160 to 170).
 - **Scheol Upper** (levels 100 to 112): the Redeemed
   [Mirador dungeon](/guides/locations/mirador-dungeon), the Unredeemed
   [Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon) and the

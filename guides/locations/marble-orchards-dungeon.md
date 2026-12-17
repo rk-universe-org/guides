@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: An Unredeemed dungeon full of spirits at Marble Orchards in Scheol Upper, with monsters of level 100 to 112 and Scorchid in the boss room.
-parent: scheol
+parent: marble-orchards
 era: [shadowlands]
 level: 100-112
 ---
 
 # Marble Orchards dungeon
 
-This Unredeemed dungeon opens at 1565 x 1270, at Marble Orchards in Scheol Upper in
-[Scheol](/guides/locations/scheol). Spirits fill most of it; its only Unredeemed are one
+This Unredeemed dungeon opens at 1565 x 1270, at [Marble Orchards](/guides/locations/marble-orchards) in
+[Upper Scheol](/guides/locations/upper-scheol). Spirits fill most of it; its only Unredeemed are one
 Eile-Len and one Craig-Or. It has three floors and a boss room. Its monsters are level 100 to
 112, and the items they drop are QL 99 to 121, mostly around QL 110.
 

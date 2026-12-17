@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Unredeemed of the Black Peaks dungeon in West Elysium, of Stormshelter in East Elysium and of three places in North Elysium.
-found_in: [black-peaks-west-dungeon, stormshelter, the-chaos-engine, nero, nero-temple]
+description: Unredeemed of the Black Peaks dungeon in West Elysium, of Stormshelter in East Elysium, of three places in North Elysium and of The Bastion in Upper Scheol.
+found_in: [black-peaks-west-dungeon, stormshelter, the-chaos-engine, nero, nero-temple, the-bastion]
 era: [shadowlands]
-level: 60-100
-items: [214781, 223445, 231204, 243739]
+level: 60-130
+items: [214781, 214840, 223445, 231204, 243739, 243742]
 related: [sun-len, dach-len]
 ---
 
@@ -16,15 +16,19 @@ are level 83 to 95 at [The Chaos Engine](/guides/locations/the-chaos-engine) and
 temple at [Nero](/guides/locations/nero). Inside the [Nero Temple](/guides/locations/nero-temple) they are
 level 60 to 70.
 
+At [The Bastion](/guides/locations/the-bastion) in Upper Scheol they are level 100 to 130.
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
-| {{icon:214781}} | {{link:214781}} |
-| {{icon:223445}} | {{link:223445}}, in the dungeon and the temple |
-| {{icon:231204}} | {{link:231204}}, in the dungeon and the temple |
+| {{icon:214781}} | {{link:214781}}, in Elysium |
+| {{icon:214840}} | {{link:214840}}, at The Bastion |
+| {{icon:223445}} | {{link:223445}}, in the dungeon, the temple and at The Bastion |
+| {{icon:231204}} | {{link:231204}}, in the dungeon, the temple and at The Bastion |
 | {{icon:243739}} | {{link:243739}}, in the temple |
+| {{icon:243742}} | {{link:243742}}, at The Bastion |
 
 The weapons and other things they also drop are in the tables of the
-[Black Peaks dungeon](/guides/locations/black-peaks-west-dungeon) and the
-[Nero Temple](/guides/locations/nero-temple).
+[Black Peaks dungeon](/guides/locations/black-peaks-west-dungeon), the
+[Nero Temple](/guides/locations/nero-temple) and [The Bastion](/guides/locations/the-bastion).

@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Unredeemed of Brawl in Nascence and of South and East Elysium.
-found_in: [brawl, silt-lakes, nascence-portal, stormshelter]
+description: Unredeemed of Brawl in Nascence, of South and East Elysium and of Roch's Keep in Upper Scheol.
+found_in: [brawl, silt-lakes, nascence-portal, stormshelter, rochs-keep]
 era: [shadowlands]
-level: 31-65
-items: [214788, 214781]
+level: 31-125
+items: [214788, 214781, 214840, 223445, 231204, 243742]
 related: [mariners-father-redeemed-3]
 ---
 
@@ -19,11 +19,18 @@ In South Elysium they are level 58 to 61, in [Silt Lakes](/guides/locations/silt
 [portal to Nascence](/guides/locations/nascence-portal). At
 [Stormshelter](/guides/locations/stormshelter) in East Elysium they are level 61 to 65.
 
+Around the temple of [Roch's Keep](/guides/locations/rochs-keep) in Upper Scheol they are level 90 to 125.
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:214788}} | {{link:214788}}, at Brawl |
 | {{icon:214781}} | {{link:214781}}, in Elysium |
+| {{icon:214840}} | {{link:214840}}, at Roch's Keep |
+| {{icon:223445}} | {{link:223445}}, at Roch's Keep |
+| {{icon:231204}} | {{link:231204}}, at Roch's Keep |
+| {{icon:243742}} | {{link:243742}}, at Roch's Keep |
 
-The weapons and armour they also drop are in the table of [Brawl](/guides/locations/brawl).
+The weapons and armour they also drop are in the tables of [Brawl](/guides/locations/brawl) and
+[Roch's Keep](/guides/locations/rochs-keep).

@@ -1,25 +1,29 @@
 ---
 type: mob
-description: Level 68 to 76 Unredeemed of the Black Peaks dungeon in West Elysium.
-found_in: [black-peaks-west-dungeon]
+description: Unredeemed of the Black Peaks dungeon in West Elysium and of Roch's Keep in Upper Scheol.
+found_in: [black-peaks-west-dungeon, rochs-keep]
 era: [shadowlands]
-level: 68-76
-items: [214781, 223445, 231204]
+level: 68-125
+items: [214781, 214840, 223445, 231204, 243742]
 related: [calan-cur, craz-cur]
 ---
 
 # Calun-Cur
 
-Calun-Curs are Unredeemed of level 68 to 76 in the
-[western Black Peaks dungeon](/guides/locations/black-peaks-west-dungeon).
+Calun-Curs are Unredeemed. They are level 68 to 76 in the
+[western Black Peaks dungeon](/guides/locations/black-peaks-west-dungeon) and 90 to 125 around the temple of
+[Roch's Keep](/guides/locations/rochs-keep) in Upper Scheol.
 
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
-| {{icon:214781}} | {{link:214781}} |
+| {{icon:214781}} | {{link:214781}}, in the dungeon |
+| {{icon:214840}} | {{link:214840}}, at Roch's Keep |
 | {{icon:223445}} | {{link:223445}} |
 | {{icon:231204}} | {{link:231204}} |
+| {{icon:243742}} | {{link:243742}}, at Roch's Keep |
 
-The weapons and gems they also drop are in the table of the
-[Black Peaks dungeon](/guides/locations/black-peaks-west-dungeon).
+The weapons and other things they also drop are in the tables of the
+[Black Peaks dungeon](/guides/locations/black-peaks-west-dungeon) and
+[Roch's Keep](/guides/locations/rochs-keep).

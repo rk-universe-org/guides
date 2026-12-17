@@ -1,16 +1,16 @@
 ---
 type: location
 category: dungeon
-description: The Unredeemed temple at The Temple Bog in Scheol, with a spirit room and the catacombs below.
-parent: scheol
+description: The Unredeemed temple at Roch's Keep in Upper Scheol, with a spirit room and the catacombs below.
+parent: rochs-keep
 era: [shadowlands]
 level: 90-170
 ---
 
 # Scheol Unredeemed Temple
 
-The Unredeemed temple stands at The Temple Bog, around 1545 x 380 in
-[Scheol](/guides/locations/scheol); its entrance is at 1710 x 380. Below it are a spirit room
+The Unredeemed temple stands at [Roch's Keep](/guides/locations/rochs-keep), above The Temple Bog, around 1545 x 380 in
+[Upper Scheol](/guides/locations/upper-scheol); its entrance is at 1710 x 380. Below it are a spirit room
 and the catacombs.
 
 The temple's faction creatures drop {{item:214840}}, Min-Ji Liu patterns, {{item:223445}},

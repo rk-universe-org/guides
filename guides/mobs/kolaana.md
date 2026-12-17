@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Residents of three Nascence dungeons and of Elysium, most of which drop Insignias of Enel and Shere and Spirit Baubles.
-found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon, the-outer-isles, the-jagged-coast, stormshelter-dungeon, invertigo, shell-beach, monopolis, northmire, domeview-dungeon, remnans-dungeon, tinker-tower-dungeon]
+description: Residents of three Nascence dungeons, of Elysium and of Upper Scheol, most of which drop Insignias of Enel and Shere and Spirit Baubles.
+found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon, the-outer-isles, the-jagged-coast, stormshelter-dungeon, invertigo, shell-beach, monopolis, northmire, domeview-dungeon, remnans-dungeon, tinker-tower-dungeon, upper-scheol]
 era: [shadowlands]
 level: 22-163
 items: [214781, 214782, 214855, 214840, 224049, 224052, 238947, 223434, 223436, 223438, 223440, 223442]
@@ -43,6 +43,9 @@ In North Elysium Kolaana-Dren is level 88 to 90, at [Invertigo](/guides/location
 parts. In the [Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon) they and Kolaana-Behn are level
 146 to 163, and drop the insignias of Penumbra.
 
+In [Upper Scheol](/guides/locations/upper-scheol) they are level 100 to 110, stand alone here and there and drop
+the insignias of Scheol.
+
 ## Drops
 
 These come from most of the dungeons. Outdoors in Elysium
@@ -52,8 +55,8 @@ they drop the insignias, and in the Cold Rock dungeon the baubles.
 | --- | --- |
 | {{icon:214781}} | {{link:214781}} |
 | {{icon:214782}} | {{link:214782}} |
-| {{icon:214855}} | {{link:214855}}, in the Stormshelter and Remnans dungeons |
-| {{icon:214840}} | {{link:214840}}, in the Stormshelter and Remnans dungeons |
+| {{icon:214855}} | {{link:214855}}, in the Stormshelter and Remnans dungeons and in Scheol |
+| {{icon:214840}} | {{link:214840}}, in the Stormshelter and Remnans dungeons and in Scheol |
 | {{icon:224049}} | {{link:224049}}, in the Tinker Tower dungeon |
 | {{icon:224052}} | {{link:224052}}, in the Tinker Tower dungeon |
 | {{icon:238947}} | {{link:238947}}, in the Tinker Tower dungeon |
