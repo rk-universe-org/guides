@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Redeemed of Barter, The Sink and the Redeemed dungeons of Elysium, of Mirador and the Approach dungeon in Scheol, and of The Outmost Yard in Adonis City.
-found_in: [barter, the-sink, cold-rock-dungeon, chronos-canyon-dungeon, utopolis-temple, mirador, approach-dungeon, the-outmost-yard]
+description: Redeemed of Barter, The Sink and the Redeemed dungeons of Elysium, of Mirador and the Approach dungeon in Scheol, and of The Outmost Yard and the Redeemed temple in Adonis.
+found_in: [barter, the-sink, cold-rock-dungeon, chronos-canyon-dungeon, utopolis-temple, mirador, approach-dungeon, the-outmost-yard, adonis-redeemed-temple]
 era: [shadowlands]
-level: 59-135
+level: 59-140
 items: [214782, 214855, 214881, 223445, 244205, 231204, 243739, 243742]
 related: [cur-beat]
 ---
@@ -17,7 +17,8 @@ Cur-Baats are Redeemed. They are level 59 to 72 at [Barter](/guides/locations/ba
 [The Sink](/guides/locations/the-sink), in the north of West Elysium. At
 [Mirador](/guides/locations/mirador) in Upper Scheol they are level 100 to 125, and in the
 [Approach dungeon](/guides/locations/approach-dungeon) in Lower Scheol 114 to 128. In
-[The Outmost Yard](/guides/locations/the-outmost-yard) of Adonis City they are level 135.
+[The Outmost Yard](/guides/locations/the-outmost-yard) of Adonis City they are level 135, and in the
+[Adonis Redeemed Temple](/guides/locations/adonis-redeemed-temple) 135 to 140.
 
 ## Drops
 

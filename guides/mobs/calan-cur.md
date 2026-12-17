@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Unredeemed of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence, of Elysium and of Upper Scheol.
-found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, the-windblown-gorge, stormshelter, nero-temple, the-bastion, rochs-keep, scheol-unredeemed-temple, the-city-of-adonis, watchers-keep, sacellum-dungeon, vortex-dungeon]
+found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, the-windblown-gorge, stormshelter, nero-temple, the-bastion, rochs-keep, scheol-unredeemed-temple, the-city-of-adonis, watchers-keep, sacellum-dungeon, vortex-dungeon, adonis-unredeemed-temple]
 era: [shadowlands]
 level: 36-142
 items: [223445, 214788, 214781, 214840, 231204, 243739, 243742]
@@ -33,6 +33,8 @@ In Adonis City they are level 137 to 142 in the village of
 [Watcher's Keep](/guides/locations/watchers-keep). What they drop there is not known. They are also in the
 [Sacellum dungeon](/guides/locations/sacellum-dungeon), at level 118 to 133, and in the
 [Vortex dungeon](/guides/locations/vortex-dungeon), at level 127 to 142. Both dungeons' tables list their loot.
+So does the one of the [Adonis Unredeemed Temple](/guides/locations/adonis-unredeemed-temple), where they are level 138
+to 140.
 
 ## Drops
 

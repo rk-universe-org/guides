@@ -1,16 +1,20 @@
 ---
 type: mob
-description: Level 120 to 130 guardians of the catacombs under the two temples of Elysium.
-found_in: [utopolis-temple, nero-temple]
+description: Guardians of the catacombs under the temples of Elysium and Adonis.
+found_in: [utopolis-temple, nero-temple, adonis-redeemed-temple, adonis-unredeemed-temple]
 era: [shadowlands]
-level: 120-130
+level: 120-209
 items: [239468, 239467, 239466, 231389, 231394, 231391, 225997]
 related: [cwn-annwn, execrable-lifeform, spirit-of-acheron]
 ---
 
 # Chthonian Guardian
 
-Chthonian Guardians are level 120 to 130. They hold the second corridor, the central room and the
+In Adonis, Chthonian Guardians are level 200 to 209, in the catacombs under the
+[Redeemed](/guides/locations/adonis-redeemed-temple) and the
+[Unredeemed Temple](/guides/locations/adonis-unredeemed-temple), whose tables list their loot.
+
+In Elysium they are level 120 to 130. They hold the second corridor, the central room and the
 last corridor of the catacombs under the [Utopolis Temple](/guides/locations/utopolis-temple) and the
 [Nero Temple](/guides/locations/nero-temple), together with the
 [Cwn Annwn](/guides/mobs/cwn-annwn), [Execrable Lifeforms](/guides/mobs/execrable-lifeform) and

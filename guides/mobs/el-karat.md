@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Redeemed of South, Central and East Elysium, of The Court and the Approach dungeon in Scheol, and of The Outmost Yard in Adonis City.
-found_in: [barter, cold-rock-dungeon, utopolis, ripwell, ripwell-dungeon, the-court, scheol-redeemed-temple, approach-dungeon, the-outmost-yard]
+description: Redeemed of South, Central and East Elysium, of The Court and the Approach dungeon in Scheol, and of The Outmost Yard and the Redeemed temple in Adonis.
+found_in: [barter, cold-rock-dungeon, utopolis, ripwell, ripwell-dungeon, the-court, scheol-redeemed-temple, approach-dungeon, the-outmost-yard, adonis-redeemed-temple]
 era: [shadowlands]
 level: 59-150
 items: [214782, 214855, 214881, 223445, 244205, 231204, 243742]
@@ -20,7 +20,8 @@ At [The Court](/guides/locations/the-court) in Upper Scheol they are level 100 t
 [Redeemed Temple](/guides/locations/scheol-redeemed-temple), and in the
 [Approach dungeon](/guides/locations/approach-dungeon) in Lower Scheol 114 to 128.
 
-On the hill of [The Outmost Yard](/guides/locations/the-outmost-yard) in Adonis City they are level 144 to 150.
+On the hill of [The Outmost Yard](/guides/locations/the-outmost-yard) in Adonis City they are level 144 to 150,
+and in the [Adonis Redeemed Temple](/guides/locations/adonis-redeemed-temple) 147 to 150.
 
 ## Drops
 

@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Unredeemed of the Black Peaks dungeon in West Elysium, of Stormshelter in East Elysium, of three places in North Elysium, of The Bastion in Upper Scheol and of Adonis City.
-found_in: [black-peaks-west-dungeon, stormshelter, the-chaos-engine, nero, nero-temple, the-bastion, the-city-of-adonis, watchers-keep]
+found_in: [black-peaks-west-dungeon, stormshelter, the-chaos-engine, nero, nero-temple, the-bastion, the-city-of-adonis, watchers-keep, adonis-unredeemed-temple]
 era: [shadowlands]
 level: 60-138
 items: [214781, 214840, 223445, 231204, 243739, 243742]
@@ -19,7 +19,9 @@ level 60 to 70.
 At [The Bastion](/guides/locations/the-bastion) in Upper Scheol they are level 100 to 130.
 
 In Adonis City they are level 138 in the village of [the city of Adonis](/guides/locations/the-city-of-adonis) and 135
-at [Watcher's Keep](/guides/locations/watchers-keep). What they drop there is not known.
+at [Watcher's Keep](/guides/locations/watchers-keep). What they drop there is not known. In the
+[Adonis Unredeemed Temple](/guides/locations/adonis-unredeemed-temple) they are level 134 to 138, and its table lists
+their loot.
 
 ## Drops
 

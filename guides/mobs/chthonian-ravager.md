@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Level 160 to 170 mobs of the catacombs under the two temples of Scheol.
-found_in: [scheol-redeemed-temple, scheol-unredeemed-temple]
+description: Mobs of the catacombs under the temples of Scheol and Adonis.
+found_in: [scheol-redeemed-temple, scheol-unredeemed-temple, adonis-redeemed-temple, adonis-unredeemed-temple]
 era: [shadowlands]
-level: 160-170
+level: 160-209
 items: [239468, 239467, 239466, 231389, 231394, 231391, 225997, 239835]
 related: [ghede-champion, execrable-lifeform, chthonian-guardian]
 ---
@@ -14,6 +14,10 @@ Chthonian Ravagers are level 160 to 170 and live in the catacombs under the
 [Redeemed Temple](/guides/locations/scheol-redeemed-temple) and the
 [Unredeemed Temple](/guides/locations/scheol-unredeemed-temple) of Scheol, together with Archaics,
 [Ghede Champions](/guides/mobs/ghede-champion) and [Execrable Lifeforms](/guides/mobs/execrable-lifeform).
+
+In Adonis they are level 200 to 209, in the catacombs under the
+[Redeemed](/guides/locations/adonis-redeemed-temple) and the
+[Unredeemed Temple](/guides/locations/adonis-unredeemed-temple), whose tables list their loot.
 
 ## Drops
 

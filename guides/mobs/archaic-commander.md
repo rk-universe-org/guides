@@ -1,16 +1,20 @@
 ---
 type: mob
-description: Level 120 to 130 Archaics of the catacombs under the two temples of Elysium.
-found_in: [utopolis-temple, nero-temple]
+description: Archaics of the catacombs under the temples of Elysium and Adonis.
+found_in: [utopolis-temple, nero-temple, adonis-redeemed-temple, adonis-unredeemed-temple]
 era: [shadowlands]
-level: 120-130
+level: 120-209
 items: [239468, 239467, 239466, 231389, 231394, 231391, 225997]
 related: [archaic-stormtrooper, archaic-war-drone, archaic-war-machine]
 ---
 
 # Archaic Commander
 
-Archaic Commanders are level 120 to 130. They hold the first corridor and the north-west part of the
+In Adonis, Archaic Commanders are level 200 to 209, in the catacombs under the
+[Redeemed](/guides/locations/adonis-redeemed-temple) and the
+[Unredeemed Temple](/guides/locations/adonis-unredeemed-temple), whose tables list their loot.
+
+In Elysium they are level 120 to 130. They hold the first corridor and the north-west part of the
 catacombs under the [Utopolis Temple](/guides/locations/utopolis-temple) and the
 [Nero Temple](/guides/locations/nero-temple), together with the
 [Stormtroopers](/guides/mobs/archaic-stormtrooper), [War Drones](/guides/mobs/archaic-war-drone) and

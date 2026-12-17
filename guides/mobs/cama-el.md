@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Unredeemed of Central, West and East Elysium, of the Nero Temple in North Elysium and of Upper Scheol.
-found_in: [whispervale-central, the-windblown-gorge, stormshelter, nero-temple, the-bastion, rochs-keep, scheol-unredeemed-temple, the-city-of-adonis]
+found_in: [whispervale-central, the-windblown-gorge, stormshelter, nero-temple, the-bastion, rochs-keep, scheol-unredeemed-temple, the-city-of-adonis, adonis-unredeemed-temple]
 era: [shadowlands]
 level: 60-148
 items: [214781, 214840, 223445, 231204, 243739, 243742]
@@ -21,7 +21,8 @@ In Upper Scheol they are level 100 to 130 at [The Bastion](/guides/locations/the
 [Unredeemed Temple](/guides/locations/scheol-unredeemed-temple).
 
 In the village of [the city of Adonis](/guides/locations/the-city-of-adonis) they are level 145 to 148. What they
-drop there is not known.
+drop there is not known. They are the same level in the
+[Adonis Unredeemed Temple](/guides/locations/adonis-unredeemed-temple), whose table lists their loot.
 
 ## Drops
 

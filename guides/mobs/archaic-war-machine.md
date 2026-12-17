@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Archaics of the catacombs under the temples of Elysium and Scheol.
-found_in: [utopolis-temple, nero-temple, scheol-redeemed-temple, scheol-unredeemed-temple]
+description: Archaics of the catacombs under the temples of Elysium, Scheol and Adonis.
+found_in: [utopolis-temple, nero-temple, scheol-redeemed-temple, scheol-unredeemed-temple, adonis-redeemed-temple, adonis-unredeemed-temple]
 era: [shadowlands]
-level: 120-170
+level: 120-209
 items: [239468, 239467, 239466, 231389, 231394, 231391, 225997, 239835]
 related: [archaic-commander, archaic-stormtrooper, archaic-war-drone]
 ---
@@ -19,6 +19,10 @@ of the catacombs under the [Utopolis Temple](/guides/locations/utopolis-temple) 
 In Scheol they are level 160 to 170, in the catacombs under the
 [Redeemed](/guides/locations/scheol-redeemed-temple) and the
 [Unredeemed Temple](/guides/locations/scheol-unredeemed-temple).
+
+In Adonis they are level 200 to 209, in the catacombs under the
+[Redeemed](/guides/locations/adonis-redeemed-temple) and the
+[Unredeemed Temple](/guides/locations/adonis-unredeemed-temple), whose tables list their loot.
 
 ## Drops
 

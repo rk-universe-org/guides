@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Spirits of Old Frontier, the Wetlands dungeon, Elysium and the Marble Orchards dungeon in Upper Scheol, a datadisc target.
-found_in: [old-frontier, wetlands-dungeon, south-elysium, silt-lakes-dungeon, corona-dungeon, cavity-court-dungeon, marble-orchards-dungeon, at-the-gates, the-city-of-adonis, the-outmost-yard, west-pivot-unredeemed-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, platforms-dungeon]
+found_in: [old-frontier, wetlands-dungeon, south-elysium, silt-lakes-dungeon, corona-dungeon, cavity-court-dungeon, marble-orchards-dungeon, at-the-gates, the-city-of-adonis, the-outmost-yard, west-pivot-unredeemed-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, platforms-dungeon, adonis-redeemed-temple, adonis-unredeemed-temple]
 era: [shadowlands]
 level: 10-184
 items: [259956, 214940, 236635, 214941, 234907, 40835, 214974, 214942, 238947]
@@ -37,6 +37,9 @@ them too, and those tables list their loot:
 | [East Pivot spirit dungeon](/guides/locations/east-pivot-spirit-dungeon) | 127-143 |
 | [Platforms dungeon](/guides/locations/platforms-dungeon) | 128-143 |
 | [West Pivot Unredeemed dungeon](/guides/locations/west-pivot-unredeemed-dungeon) | 128-143 |
+
+Level 135 ones are in the spirit rooms of the [Adonis Redeemed](/guides/locations/adonis-redeemed-temple) and the
+[Adonis Unredeemed Temple](/guides/locations/adonis-unredeemed-temple).
 
 ## Drops
 

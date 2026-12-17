@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Spirits of two Nascence dungeons, of South, Central, East and North Elysium, and of Upper Scheol's temples and Marble Orchards dungeon.
-found_in: [the-core-dungeon, nascence-wilds-dungeon, south-elysium, silt-lakes-dungeon, myriad-dungeon, utopolis-temple, corona-dungeon, the-outer-isles, cavity-court-dungeon, nero-temple, scheol-redeemed-temple, scheol-unredeemed-temple, marble-orchards-dungeon, the-city-of-adonis, the-hourglass, lament-lagoon, west-pivot-unredeemed-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, platforms-dungeon]
+found_in: [the-core-dungeon, nascence-wilds-dungeon, south-elysium, silt-lakes-dungeon, myriad-dungeon, utopolis-temple, corona-dungeon, the-outer-isles, cavity-court-dungeon, nero-temple, scheol-redeemed-temple, scheol-unredeemed-temple, marble-orchards-dungeon, the-city-of-adonis, the-hourglass, lament-lagoon, west-pivot-unredeemed-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, platforms-dungeon, adonis-redeemed-temple, adonis-unredeemed-temple]
 era: [shadowlands]
 level: 50-184
 items: [214940, 236635, 214941, 234907, 40835, 214974, 214942, 238947]
@@ -41,6 +41,9 @@ they drop there is not known. Four dungeons of Adonis have them too, and those t
 | [East Pivot spirit dungeon](/guides/locations/east-pivot-spirit-dungeon) | 127-143 |
 | [Platforms dungeon](/guides/locations/platforms-dungeon) | 128-143 |
 | [West Pivot Unredeemed dungeon](/guides/locations/west-pivot-unredeemed-dungeon) | 128-143 |
+
+Level 135 ones are in the spirit rooms of the [Adonis Redeemed](/guides/locations/adonis-redeemed-temple) and the
+[Adonis Unredeemed Temple](/guides/locations/adonis-unredeemed-temple).
 
 ## Drops
 
