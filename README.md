@@ -104,9 +104,10 @@ Every enemy page follows these rules, so players find the same structure everywh
 - **Named encounters** use `parent` when they are in one region, and `found_in` when they are in
   several. Never use both.
 - **Raid bosses** are unique and use `parent`, with the one region they are in.
-- An enemy with a name of its own, such as Athlar, is a named encounter. One without, such as the
-  Beefy Spider, is a dynaboss, and so is any name found in more than three places. If a name is in
-  two or three places and it isn't clear which it is, ask before adding the page.
+- An enemy with a proper name, such as Athlar or Eradicus, is always a named encounter, however many
+  places it is in. One without, such as the Beefy Spider, is a dynaboss. When it isn't clear which
+  it is, a name in more than three places is a dynaboss, and for one in two or three places, ask
+  before adding the page.
 - Two enemies that share a name but differ in loot and difficulty are separate named encounters,
   each with its own page.
 - Use the smallest location that holds the spot: the region, not its zone. Use the zone only for

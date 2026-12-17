@@ -11,7 +11,7 @@ items: [214940, 42640, 236660, 236635, 224968, 225200, 225218, 225020, 225000, 2
 # The Core dungeon
 
 A static dungeon opens in The Core, at 1855 x 898 in Nascence Swamps. It goes down through
-three floors to a boss room, where [Havaris](/guides/dynabosses/havaris) waits. Its monsters
+three floors to a boss room, where [Havaris](/guides/encounters/havaris) waits. Its monsters
 are level 54 to 61, and the items they drop are around QL 65. The Core's other dungeon is the
 [Kolaanas dungeon](/guides/locations/kolaanas-dungeon).
 
@@ -43,6 +43,6 @@ On each map, E marks the entrance and a cyan dot the way to the next floor.
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Havaris](/guides/dynabosses/havaris) | 70 | boss room | {{item:236660}} two [Arbiter Gems](/items?q=Arbiter+Gem) |
+| [Havaris](/guides/encounters/havaris) | 70 | boss room | {{item:236660}} two [Arbiter Gems](/items?q=Arbiter+Gem) |
 
 Arbiter Gems are used to make Arul Saba bracelets.

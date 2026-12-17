@@ -1,5 +1,5 @@
 ---
-type: dynaboss
+type: encounter
 description: The boss at the bottom of every static dungeon in Scheol, who drops two Arbiter Gems.
 found_in: [mirador-dungeon, marble-orchards-dungeon, highlands-dungeon, adieu-dungeon, approach-dungeon, brink-of-madness-dungeon]
 era: [shadowlands]

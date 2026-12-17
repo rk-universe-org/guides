@@ -50,4 +50,4 @@ The first six are Unredeemed.
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Abominus](/guides/dynabosses/abominus) | 95 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem) |
+| [Abominus](/guides/encounters/abominus) | 95 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem) |

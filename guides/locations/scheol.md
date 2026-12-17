@@ -51,7 +51,7 @@ their level, position and loot.
 
 ## Dungeons
 
-Every dungeon except the two temples ends with [Scorchid](/guides/dynabosses/scorchid) in the
+Every dungeon except the two temples ends with [Scorchid](/guides/encounters/scorchid) in the
 boss room.
 
 - **Temples:** the [Redeemed Temple](/guides/locations/scheol-redeemed-temple) at

@@ -48,4 +48,4 @@ All but the turrets are Unredeemed.
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Abominus](/guides/dynabosses/abominus) | 85 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem) |
+| [Abominus](/guides/encounters/abominus) | 85 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem) |

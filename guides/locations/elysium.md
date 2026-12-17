@@ -51,7 +51,7 @@ and its statues, portals and dungeons.
 
 ## Dungeons
 
-Every dungeon except the two temples ends with [Abominus](/guides/dynabosses/abominus) in
+Every dungeon except the two temples ends with [Abominus](/guides/encounters/abominus) in
 the boss room.
 
 - **[South](/guides/locations/south-elysium):** [Silt Lakes](/guides/locations/silt-lakes-dungeon) (levels 65 to 73),

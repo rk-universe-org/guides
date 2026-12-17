@@ -49,4 +49,4 @@ The Redeemed come first.
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Scorchid](/guides/dynabosses/scorchid) | 135 | boss room | two [Arbiter Gems](/items?q=Arbiter+Gem), {{item:238947}} {{item:223445}} [Grey Glyph](/items?q=Grey+Glyph) |
+| [Scorchid](/guides/encounters/scorchid) | 135 | boss room | two [Arbiter Gems](/items?q=Arbiter+Gem), {{item:238947}} {{item:223445}} [Grey Glyph](/items?q=Grey+Glyph) |

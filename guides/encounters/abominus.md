@@ -1,5 +1,5 @@
 ---
-type: dynaboss
+type: encounter
 description: The boss at the bottom of every static dungeon in Elysium, who drops three Arbiter Gems.
 found_in: [silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, black-peaks-west-dungeon, sabres-cradle-dungeon, heckler-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon, whispervale-dungeon, domeview-dungeon, remnans-dungeon, monopolis-dungeon, tinker-tower-dungeon]
 era: [shadowlands]

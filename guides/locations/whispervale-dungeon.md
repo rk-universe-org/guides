@@ -22,4 +22,4 @@ Which mobs live in the dungeon is not known yet.
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Abominus](/guides/dynabosses/abominus) | 115 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem) |
+| [Abominus](/guides/encounters/abominus) | 115 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem) |

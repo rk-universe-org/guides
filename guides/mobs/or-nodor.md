@@ -12,7 +12,7 @@ related: [el-nodor]
 
 Or-Nodors are Redeemed. They are level 45 to 51 in the boss room of the
 [Misty Dreams dungeon](/guides/locations/misty-dreams-dungeon), with
-[Havaris](/guides/dynabosses/havaris), and 68 to 75 in the
+[Havaris](/guides/encounters/havaris), and 68 to 75 in the
 [Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon). At
 [Triton Retreat](/guides/locations/triton-retreat) in North Elysium they are level 85 to 90, and in the
 [Mirador dungeon](/guides/locations/mirador-dungeon) in Upper Scheol 100 to 112.

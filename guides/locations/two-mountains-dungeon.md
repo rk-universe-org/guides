@@ -48,4 +48,4 @@ The first four are Unredeemed.
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Havaris](/guides/dynabosses/havaris) | 60 | boss room | two [Arbiter Gems](/items?q=Arbiter+Gem) |
+| [Havaris](/guides/encounters/havaris) | 60 | boss room | two [Arbiter Gems](/items?q=Arbiter+Gem) |

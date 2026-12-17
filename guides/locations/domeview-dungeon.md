@@ -45,4 +45,4 @@ On each map, E marks the entrance and a cyan dot the way to the next floor.
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Abominus](/guides/dynabosses/abominus) | 100 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem) |
+| [Abominus](/guides/encounters/abominus) | 100 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem) |

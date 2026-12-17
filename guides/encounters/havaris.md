@@ -1,5 +1,5 @@
 ---
-type: dynaboss
+type: encounter
 description: The boss at the bottom of every static dungeon in Nascence, who drops Arbiter Gems.
 found_in: [old-frontier-east-dungeon, old-frontier-west-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, the-weavers-dungeon, kolaanas-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon]
 era: [shadowlands]

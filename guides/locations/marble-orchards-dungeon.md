@@ -58,4 +58,4 @@ The first two are Unredeemed. The {{item:40835}} the spirits drop is for
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Scorchid](/guides/dynabosses/scorchid) | 125 | boss room | two [Arbiter Gems](/items?q=Arbiter+Gem), {{item:223445}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Scorchid](/guides/encounters/scorchid) | 125 | boss room | two [Arbiter Gems](/items?q=Arbiter+Gem), {{item:223445}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |

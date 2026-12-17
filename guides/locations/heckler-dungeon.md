@@ -44,4 +44,4 @@ The Hecklers also drop Heckler weapons, but which ones is not known.
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Abominus](/guides/dynabosses/abominus) | 92 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem), {{item:42640}} |
+| [Abominus](/guides/encounters/abominus) | 92 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem), {{item:42640}} |

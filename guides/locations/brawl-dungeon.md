@@ -50,4 +50,4 @@ On each map, E marks the entrance and a cyan dot the way to the next floor.
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Havaris](/guides/dynabosses/havaris) | 60 | boss room | two [Arbiter Gems](/items?q=Arbiter+Gem) |
+| [Havaris](/guides/encounters/havaris) | 60 | boss room | two [Arbiter Gems](/items?q=Arbiter+Gem) |
