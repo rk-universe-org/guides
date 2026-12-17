@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: An Unredeemed dungeon at The Vortex in Adonis, with monsters of level 127 to 142 and Eradicus in the boss room.
-parent: adonis
+parent: the-vortex
 era: [shadowlands]
 level: 127-142
 ---

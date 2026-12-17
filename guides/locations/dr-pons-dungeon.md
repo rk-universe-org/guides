@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: Dr. Pons's dungeon at The Depression in Adonis, with monsters of level 146 to 163, the Lollygagger and a step of Ergo's ring quest from Adonis to Penumbra.
-parent: adonis
+parent: the-depression
 era: [shadowlands]
 level: 146-163
 ---

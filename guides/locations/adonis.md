@@ -36,10 +36,10 @@ What the markers mean:
 
 ## Zones
 
-Adonis is split into two zones: the land, and Adonis Abyss under the water of Lament Lagoon. Each zone is split into
-regions, which the garden statues are named after. The page of [Adonis City](/guides/locations/adonis-city), the
-land, lists its regions, statues, teleporters and dungeons, and each region's page its mobs, dynas and encounters
-with their level, position and loot.
+Adonis is split into two zones: the land, [Adonis City](/guides/locations/adonis-city), and
+[Adonis Abyss](/guides/locations/adonis-abyss) under the water of Lament Lagoon. Each zone is split into regions, which
+the garden statues are named after. The page of each zone lists its regions, and each region's page its mobs, dynas
+and encounters with their level, position and loot.
 
 ## Dungeons
 

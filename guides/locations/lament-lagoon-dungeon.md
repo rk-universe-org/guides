@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: A Redeemed dungeon at Lament Lagoon East in Adonis, with monsters of level 121 to 136.
-parent: adonis
+parent: lament-lagoon-east
 era: [shadowlands]
 level: 121-136
 ---

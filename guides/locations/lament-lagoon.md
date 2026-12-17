@@ -9,7 +9,7 @@ level: 130-140
 # Lament Lagoon
 
 Lament Lagoon is the great water in the middle of [Adonis City](/guides/locations/adonis-city). Below its surface
-lies Adonis Abyss, with the [Unredeemed Temple](/guides/locations/adonis-unredeemed-temple) and several dungeons.
+lies [Adonis Abyss](/guides/locations/adonis-abyss), with the [Unredeemed Temple](/guides/locations/adonis-unredeemed-temple) and several dungeons.
 
 ![Map of Lament Lagoon](images/lament-lagoon/map.png)
 

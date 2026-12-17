@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: An Unredeemed dungeon at Sacellum West Docks in Adonis, with monsters of level 118 to 133, many Infernal Vortexoids and Eradicus in the boss room.
-parent: adonis
+parent: sacellum-west-docks
 era: [shadowlands]
 level: 118-133
 ---

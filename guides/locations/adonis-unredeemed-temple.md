@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: The Unredeemed temple at The Vortex in Adonis, with a spirit room and the catacombs below.
-parent: adonis
+parent: the-vortex
 era: [shadowlands]
 level: 131-210
 ---
