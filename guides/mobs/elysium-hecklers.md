@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Hecklers on the shores of Elysium, hunted by teams, and the weaker ones of the Heckler dungeon.
-found_in: [cape-callous, callous, cold-rock, south-elysium, west-elysium, heckler-dungeon]
+found_in: [cape-callous, callous, cold-rock, south-elysium, west-elysium, heckler-dungeon, east-elysium, eastfang, cavitys-court, excaliburs-end, the-jagged-coast, port-seven, the-outer-isles, anunite-reservoir]
 era: [shadowlands]
 level: 74-180
 items: [226018, 226020, 226012, 226014, 226016, 42640, 223566, 223568, 223570, 223572, 223575]
@@ -11,14 +11,28 @@ related: [nascence-hecklers, voracious-horror]
 # Elysium Hecklers
 
 Hecklers stand in the sea and on the beaches all around Elysium, at level 160 to 180. The red
-crosses on the maps of [South](/guides/locations/south-elysium) and
-[West Elysium](/guides/locations/west-elysium) mark their spots. In the south these are:
+crosses on the maps of [South](/guides/locations/south-elysium),
+[West](/guides/locations/west-elysium) and [East Elysium](/guides/locations/east-elysium) mark their
+spots.
+
+In the south these are:
 
 - The water to the north and the south of [Cape Callous](/guides/locations/cape-callous), where they
   are strongest, at level 170 to 180.
 - The west coast, along [Callous](/guides/locations/callous).
 - The south-east coast, below [Cold Rock](/guides/locations/cold-rock).
 - The edge of the land all around, called The Brink.
+
+The east has the most of them:
+
+- [Eastfang](/guides/locations/eastfang) and [Cavity's Court](/guides/locations/cavitys-court), at level
+  170 to 180.
+- The beach in the south of [The Outer Isles](/guides/locations/the-outer-isles), around 900 x 320, for
+  teams of level 105 to 150.
+- [The Jagged Coast](/guides/locations/the-jagged-coast), with the hill called Kite Hill.
+- The coast of [Port Seven](/guides/locations/port-seven), the
+  [Anunite Reservoir](/guides/locations/anunite-reservoir) and
+  [Excalibur's End](/guides/locations/excaliburs-end).
 
 Much weaker Hecklers of Earth, of Metals and of Stones fill the
 [Heckler dungeon](/guides/locations/heckler-dungeon) in West Elysium, at level 74 to 84.

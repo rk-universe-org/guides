@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Spirit hunters of the Kolaanas dungeon in Nascence and of South Elysium.
-found_in: [kolaanas-dungeon, south-elysium, myriad-dungeon]
+description: Spirit hunters of the Kolaanas dungeon in Nascence and of South and East Elysium.
+found_in: [kolaanas-dungeon, south-elysium, myriad-dungeon, linger-echo]
 era: [shadowlands]
 level: 50-80
 items: [214781, 214782, 223434, 223436, 223438, 223440, 223442]
@@ -16,6 +16,7 @@ Elysian Spirit Hunters are level 54 to 61 and stand on all three floors of the
 
 In Elysium they are level 50 to 70 all over [South Elysium](/guides/locations/south-elysium) and 71
 to 80 in the [Myriad dungeon](/guides/locations/myriad-dungeon), where they drop the same things.
+Level 65 ones live at [Linger Echo](/guides/locations/linger-echo) in East Elysium.
 
 ## Drops
 

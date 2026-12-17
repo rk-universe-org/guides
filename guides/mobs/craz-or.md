@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Unredeemed of Acme, The Black Peaks and Shattered Heartlands in Central Elysium, and of both Black Peaks dungeons.
-found_in: [acme, black-peaks-central, black-peaks-central-dungeon, shattered-heartlands-central, black-peaks-west-dungeon]
+description: Unredeemed of Central Elysium, of a ruin in East Elysium and of both Black Peaks dungeons.
+found_in: [acme, black-peaks-central, black-peaks-central-dungeon, shattered-heartlands-central, black-peaks-west-dungeon, temple-of-the-abandoned]
 era: [shadowlands]
 level: 68-87
 items: [214781, 223445, 231204]
@@ -12,7 +12,8 @@ related: [craz-cur, craz-el, coloss-or]
 
 Craz-Ors are Unredeemed. They are level 75 to 82 at [Acme](/guides/locations/acme), and also live in
 the north of Central Elysium, at [The Black Peaks](/guides/locations/black-peaks-central) and
-[Shattered Heartlands](/guides/locations/shattered-heartlands-central). In the Black Peaks dungeons
+[Shattered Heartlands](/guides/locations/shattered-heartlands-central), and at the
+[Temple of the Abandoned](/guides/locations/temple-of-the-abandoned) in East Elysium. In the Black Peaks dungeons
 they are level 68 to 76 in the [western](/guides/locations/black-peaks-west-dungeon) and 77 to 87 in
 the [central](/guides/locations/black-peaks-central-dungeon) one.
 

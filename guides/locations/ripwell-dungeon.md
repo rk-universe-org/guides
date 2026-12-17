@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: A Redeemed dungeon at Ripwell in the east of Elysium, with monsters of level 82 to 92 and Abominus in the boss room.
-parent: elysium
+parent: ripwell
 era: [shadowlands]
 level: 82-92
 ---
 
 # Ripwell dungeon
 
-This Redeemed dungeon opens at 496 x 1738, at Ripwell in the east of
-[Elysium](/guides/locations/elysium). It has three floors and a boss room. Its monsters are
+This Redeemed dungeon opens at 496 x 1738, at [Ripwell](/guides/locations/ripwell) in
+[East Elysium](/guides/locations/east-elysium). It has three floors and a boss room. Its monsters are
 level 82 to 92, and the items they drop are around QL 92.
 
 ## Inside

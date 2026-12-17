@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Residents of three Nascence dungeons and of Elysium, most of which drop Insignias of Enel and Shere and Spirit Baubles.
-found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon]
+found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon, the-outer-isles, the-jagged-coast]
 era: [shadowlands]
 level: 22-108
 items: [214781, 214782, 223434, 223436, 223438, 223440, 223442]
@@ -28,6 +28,9 @@ and at [The Black Peaks](/guides/locations/black-peaks-west). Kolaana-Behn is al
 [Cauldron Palace](/guides/locations/cauldron-palace), at level 78 to 84. In the
 [Heckler dungeon](/guides/locations/heckler-dungeon) Kolaanas are level 74 to 84 and drop only gems,
 parts and hides.
+
+In East Elysium they are level 57 to 63 on [The Outer Isles](/guides/locations/the-outer-isles).
+Kolaana-Behn is level 69 to 82 at [The Jagged Coast](/guides/locations/the-jagged-coast).
 
 ## Drops
 

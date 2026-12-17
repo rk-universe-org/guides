@@ -10,7 +10,7 @@ items: [214781]
 
 Whispervale is the long valley in the south-east of
 [Central Elysium](/guides/locations/central-elysium), and goes on across the border into
-[East Elysium](/guides/locations/east-elysium). The spiders of
+[East Elysium](/guides/locations/whispervale-east). The spiders of
 [Spiderdust Grove](/guides/locations/spiderdust-grove) are beside it, to the west.
 
 ![Map of Whispervale in Central Elysium](images/whispervale-central/map.png)
@@ -29,4 +29,4 @@ All of them are Unredeemed.
 
 The Shere statue marked Whispervale stands at 1290 x 1106, at the edge of
 [The Silver Teeth](/guides/locations/the-silver-teeth). The Enel statue of Whispervale is in
-[East Elysium](/guides/locations/east-elysium).
+East Elysium, at [Linger Echo](/guides/locations/linger-echo).

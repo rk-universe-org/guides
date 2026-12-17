@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Spirits of two Nascence dungeons and of South and Central Elysium.
-found_in: [the-core-dungeon, nascence-wilds-dungeon, south-elysium, silt-lakes-dungeon, myriad-dungeon, utopolis-temple, corona-dungeon]
+description: Spirits of two Nascence dungeons and of South, Central and East Elysium.
+found_in: [the-core-dungeon, nascence-wilds-dungeon, south-elysium, silt-lakes-dungeon, myriad-dungeon, utopolis-temple, corona-dungeon, the-outer-isles]
 era: [shadowlands]
 level: 50-167
 items: [214940, 236635, 214941, 214974, 214942, 238947]
@@ -21,7 +21,8 @@ In Elysium they are level 50 to 70 all over [South Elysium](/guides/locations/so
 
 In Central Elysium they are level 70 to 80 in the spirit room of the
 [Utopolis Temple](/guides/locations/utopolis-temple) and 151 to 167 on the first two floors of the
-[Corona dungeon](/guides/locations/corona-dungeon).
+[Corona dungeon](/guides/locations/corona-dungeon). In East Elysium they are level 57 to 63, on
+[The Outer Isles](/guides/locations/the-outer-isles).
 
 ## Drops
 

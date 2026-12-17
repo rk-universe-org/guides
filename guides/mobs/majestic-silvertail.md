@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Silvertails of Central Elysium and the Myriad dungeon in South Elysium that drop Insignias of Enel and Shere.
-found_in: [central-elysium, myriad-dungeon]
+description: Silvertails of Central and East Elysium and the Myriad dungeon in South Elysium that drop Insignias of Enel and Shere.
+found_in: [central-elysium, myriad-dungeon, whispervale-east]
 era: [shadowlands]
 level: 65-80
 items: [214781, 214782]
@@ -13,7 +13,8 @@ related: [etheral-silvertail, lucent-silvertail]
 Majestic Silvertails are level 65 to 75 all over
 [Central Elysium](/guides/locations/central-elysium), together with the
 [Etheral Silvertails](/guides/mobs/etheral-silvertail), and 71 to 80 in the
-[Myriad dungeon](/guides/locations/myriad-dungeon).
+[Myriad dungeon](/guides/locations/myriad-dungeon). In
+[Whispervale](/guides/locations/whispervale-east) in East Elysium they are level 70 to 79.
 
 ## Drops
 

@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Level 50 to 70 silvertails all over South Elysium that drop Insignias of Enel and Shere.
-found_in: [south-elysium]
+description: Silvertails of South and East Elysium that drop Insignias of Enel and Shere.
+found_in: [south-elysium, the-outer-isles]
 era: [shadowlands]
 level: 50-70
 items: [214781, 214782]
@@ -11,7 +11,8 @@ related: [majestic-silvertail]
 # Lucent Silvertail
 
 Lucent Silvertails are level 50 to 70 and live all over
-[South Elysium](/guides/locations/south-elysium).
+[South Elysium](/guides/locations/south-elysium). On
+[The Outer Isles](/guides/locations/the-outer-isles) in East Elysium they are level 57 to 63.
 
 ## Drops
 

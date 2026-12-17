@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: A level 85 Hiathlin of West and East Elysium, who drops the Spirit Ring of Self-Education.
-found_in: [cauldron-palace, east-elysium]
+found_in: [cauldron-palace, fission-fissure]
 era: [shadowlands]
 level: 85
 items: [246310, 246209, 227030, 227032, 227034, 227028, 227026, 226672, 226674, 226676, 226670, 226590, 223445, 231477, 231478, 231479, 231480]
@@ -18,7 +18,7 @@ about 20 minutes after they die.
 | Place | Where | Level |
 | --- | --- | --- |
 | [Cauldron Palace](/guides/locations/cauldron-palace), West Elysium | 962 x 777 | 85 |
-| Fission Fissure, [East Elysium](/guides/locations/east-elysium) | 490 x 1460 | 85 |
+| [Fission Fissure](/guides/locations/fission-fissure), East Elysium | 490 x 1460 | 85 |
 
 ## Drops
 

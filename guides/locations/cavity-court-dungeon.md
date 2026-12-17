@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: A dungeon at Cavity Court on top of Eastfang in the east of Elysium, with monsters of level 64 to 70 and Abominus in the boss room.
-parent: elysium
+parent: cavitys-court
 era: [shadowlands]
 level: 64-70
 ---
 
 # Cavity Court dungeon
 
-This dungeon opens at 843 x 2864, at Cavity Court on top of Eastfang in the east of
-[Elysium](/guides/locations/elysium). It is hard to reach: Hecklers crowd the way up. It has
+This dungeon opens at 843 x 2864, at [Cavity's Court](/guides/locations/cavitys-court) on top of Eastfang, in
+[East Elysium](/guides/locations/east-elysium). It is hard to reach: Hecklers crowd the way up. It has
 three floors and a boss room. Its monsters are level 64 to 70, and the items they drop are
 around QL 72.
 

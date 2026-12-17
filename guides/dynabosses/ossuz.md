@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: A level 80 Hiathlin of West and East Elysium, who drops the Spirit Ring of Self-Education.
-found_in: [cauldron-palace, east-elysium]
+found_in: [cauldron-palace, fission-fissure]
 era: [shadowlands]
 level: 80
 items: [246310, 246209, 227030, 227032, 227034, 227028, 227026, 226672, 226674, 226676, 226670, 226590, 223445, 231477, 231478, 231479, 231480]
@@ -18,7 +18,7 @@ Ossuz is a level 80 Hiathlin and has spots in two zones of Elysium.
 | Place | Where | Level |
 | --- | --- | --- |
 | [Cauldron Palace](/guides/locations/cauldron-palace), West Elysium | 1100 x 758 | 80 |
-| Fission Fissure, [East Elysium](/guides/locations/east-elysium) | 502 x 1520 | 80 |
+| [Fission Fissure](/guides/locations/fission-fissure), East Elysium | 502 x 1520 | 80 |
 
 ## Drops
 

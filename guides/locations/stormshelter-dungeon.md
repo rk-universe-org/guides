@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: An Unredeemed dungeon at Stormshelter in the east of Elysium, with monsters of level 82 to 92, four kinds of insignia and Abominus in the boss room.
-parent: elysium
+parent: stormshelter
 era: [shadowlands]
 level: 82-92
 ---
 
 # Stormshelter dungeon
 
-This Unredeemed dungeon opens at 442 x 483, at Stormshelter in the east of
-[Elysium](/guides/locations/elysium). Its Kolaanas drop four kinds of insignia. It has three
+This Unredeemed dungeon opens at 442 x 483, at [Stormshelter](/guides/locations/stormshelter) in
+[East Elysium](/guides/locations/east-elysium). Its Kolaanas drop four kinds of insignia. It has three
 floors and a boss room. Its monsters are level 82 to 92, and the items they drop are around
 QL 92.
 

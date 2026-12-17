@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Redeemed of two dungeons in Central Elysium and of Sabre's Cradle and its dungeon in West Elysium.
-found_in: [utopolis-temple, chronos-canyon-dungeon, sabres-cradle, sabres-cradle-dungeon]
+description: Redeemed of two dungeons in Central Elysium, of Sabre's Cradle and its dungeon in West Elysium and of East Elysium.
+found_in: [utopolis-temple, chronos-canyon-dungeon, sabres-cradle, sabres-cradle-dungeon, whispervale-east]
 era: [shadowlands]
 level: 61-75
 items: [214782, 223445, 231204, 243739]
@@ -14,7 +14,8 @@ Or-Modas are Redeemed. They are level 65 to 70 in the
 [Utopolis Temple](/guides/locations/utopolis-temple) and 61 to 68 in the
 [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon). Level 65 ones live in the north
 of [Sabre's Cradle](/guides/locations/sabres-cradle), just south of Bacilli Basilica,
-and in the [dungeon](/guides/locations/sabres-cradle-dungeon) there they are level 68 to 75.
+and in the [dungeon](/guides/locations/sabres-cradle-dungeon) there they are level 68 to 75. Level
+65 ones also live in [Whispervale](/guides/locations/whispervale-east) in East Elysium.
 
 ## Drops
 

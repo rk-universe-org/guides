@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Unredeemed of Brawl in Nascence and of South Elysium.
-found_in: [brawl, silt-lakes, nascence-portal]
+description: Unredeemed of Brawl in Nascence and of South and East Elysium.
+found_in: [brawl, silt-lakes, nascence-portal, stormshelter]
 era: [shadowlands]
-level: 31-61
+level: 31-65
 items: [214788, 214781]
 related: [mariners-father-redeemed-3]
 ---
@@ -16,7 +16,8 @@ Sun-Lens are Unredeemed of level 31 to 34 and live at [Brawl](/guides/locations/
 [The Mariner's Father, Chapter 3](/guides/quests/mariners-father-redeemed-3) asks for 5 of them.
 
 In South Elysium they are level 58 to 61, in [Silt Lakes](/guides/locations/silt-lakes) and near the
-[portal to Nascence](/guides/locations/nascence-portal).
+[portal to Nascence](/guides/locations/nascence-portal). At
+[Stormshelter](/guides/locations/stormshelter) in East Elysium they are level 61 to 65.
 
 ## Drops
 

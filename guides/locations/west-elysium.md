@@ -56,7 +56,7 @@ Each region's page lists its own mobs. These are along the shores of the whole z
 | Sabre's Cradle, Shere statue | 848 x 1179 |
 | Archbile, Shere sanctuary statue | 296 x 1478 |
 | Archbile, Enel sanctuary statue | 420 x 1000 |
-| Warp to The Outer Isles in [East Elysium](/guides/locations/east-elysium) | 524 x 962 |
+| Warp to [The Outer Isles](/guides/locations/the-outer-isles) in East Elysium | 524 x 962 |
 
 ## Dungeons
 

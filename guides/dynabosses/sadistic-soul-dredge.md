@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: The level 85 soul dredge of Myriad in South Elysium and Linger Echo in East Elysium, who drops the hate Spirit Training Program.
-found_in: [myriad, east-elysium]
+found_in: [myriad, linger-echo]
 era: [shadowlands]
 level: 85
 items: [246211, 227030, 227032, 227034, 227028, 227026, 226672, 226674, 226676, 226670, 226590, 229659, 214940, 229198, 231451, 231452, 231453, 229234, 231487, 231488, 231489]
@@ -17,7 +17,7 @@ The Sadistic Soul Dredge is level 85 and has two spots in Elysium, both next to 
 | Place | Where | Level |
 | --- | --- | --- |
 | [Myriad](/guides/locations/myriad) | walks between 1550 x 951 and 1516 x 1011 | 85 |
-| Linger Echo, [East Elysium](/guides/locations/east-elysium) | 700 x 940 | 85 |
+| [Linger Echo](/guides/locations/linger-echo) | 700 x 940 | 85 |
 
 ## Drops
 

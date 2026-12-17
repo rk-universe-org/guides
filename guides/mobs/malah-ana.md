@@ -1,10 +1,10 @@
 ---
 type: mob
-description: The ordinary Malahs of Frontier Swamp and The Core, which drop datadiscs for Seeker Aban Kald-Nuir.
-found_in: [frontier-swamp, the-core]
+description: The ordinary Malahs of Frontier Swamp and The Core in Nascence, and of the Chapel of Chants in East Elysium.
+found_in: [frontier-swamp, the-core, chapel-of-chants]
 era: [shadowlands]
-level: 15-38
-items: [259971, 226474, 223655, 223657, 223659, 223661, 223663, 223665, 226412, 222694, 223128, 218061, 220332, 210358, 210402, 210377, 223190, 223242]
+level: 15-65
+items: [214781, 214782, 259971, 226474, 223655, 223657, 223659, 223661, 223663, 223665, 226412, 222694, 223128, 218061, 220332, 210358, 210402, 210377, 223190, 223242]
 related: [aban-kald-nuir-gloves, datadiscs-aban-kald-nuir]
 ---
 
@@ -16,10 +16,18 @@ Malah-Anas are level 15 to 17 in [Frontier Swamp](/guides/locations/frontier-swa
 to 38 in [The Core](/guides/locations/the-core), which is full of them.
 [Seeker Aban Kald-Nuir](/guides/quests/aban-kald-nuir-gloves) wants 10 of them dead.
 
+In Elysium they are level 60 to 65 and live at the
+[Chapel of Chants](/guides/locations/chapel-of-chants), where
+[Soul feeding](/guides/quests/vow-of-truth-soul-feeding) asks for 2 of them.
+
 ## Drops
+
+The insignias are from the Chapel of Chants, everything else from Nascence.
 
 | Icon | Drop |
 | --- | --- |
+| {{icon:214781}} | {{link:214781}} |
+| {{icon:214782}} | {{link:214782}} |
 | {{icon:259971}} | {{link:259971}}, for [Seeker Aban Kald-Nuir](/guides/quests/datadiscs-aban-kald-nuir) |
 | {{icon:226474}} | {{link:226474}}, for shades and enforcers |
 | {{icon:223655}} | {{link:223655}} |

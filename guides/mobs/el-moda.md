@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Redeemed of Barter in South Elysium and of Chronos Canyon and Utopolis in Central Elysium.
-found_in: [barter, chronos-canyon, utopolis, chronos-canyon-dungeon, utopolis-temple]
+description: Redeemed of South, Central and East Elysium.
+found_in: [barter, chronos-canyon, utopolis, chronos-canyon-dungeon, utopolis-temple, whispervale-east]
 era: [shadowlands]
 level: 59-75
 items: [214782, 223445, 231204, 243739]
@@ -19,6 +19,7 @@ El-Modas are Redeemed.
 | [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon) | 61-68 |
 | [Utopolis](/guides/locations/utopolis), outside the temple | 69-75 |
 | [Utopolis Temple](/guides/locations/utopolis-temple) | 65-70 |
+| [Whispervale](/guides/locations/whispervale-east), East Elysium | 65 |
 
 ## Drops
 

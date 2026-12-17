@@ -1,10 +1,11 @@
 ---
 type: mob
 description: Shadows of ice in the static dungeons of Nascence and Elysium, alongside the Burning Shadows.
-found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, heckler-dungeon]
+found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, heckler-dungeon, the-jagged-coast]
 era: [shadowlands]
 level: 18-167
-related: [burning-shadow]
+items: [259875]
+related: [burning-shadow, vow-of-truth-frozen-artifacts]
 ---
 
 # Icy Shadow
@@ -24,9 +25,19 @@ In Central Elysium they are level 61 to 68 in the
 the [Corona dungeon](/guides/locations/corona-dungeon). In the
 [Heckler dungeon](/guides/locations/heckler-dungeon) in West Elysium they are level 74 to 84.
 
+Outdoors they are only at [The Jagged Coast](/guides/locations/the-jagged-coast) in East Elysium, at
+level 69 to 82. [Frozen artifacts](/guides/quests/vow-of-truth-frozen-artifacts) sends you after them, at
+the mouth of the river around 790 x 1200.
+
+![An Icy Shadow](../quests/images/vow-of-truth-frozen-artifacts/icy_shadow.jpg)
+
 ## Drops
 
-They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
+| Icon | Drop |
+| --- | --- |
+| {{icon:259875}} | {{link:259875}}, for [Frozen artifacts](/guides/quests/vow-of-truth-frozen-artifacts) |
+
+The gems, parts and hides are in each dungeon's table:
 [Old Frontier (west)](/guides/locations/old-frontier-west-dungeon),
 [The Weaver's Dungeon](/guides/locations/the-weavers-dungeon),
 [Brawl](/guides/locations/brawl-dungeon),

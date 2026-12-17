@@ -42,7 +42,7 @@ They come back about 20 minutes after they die.
 
 | Place | Where |
 | --- | --- |
-| Warp to The Outer Isles in [East Elysium](/guides/locations/east-elysium) | 524 x 962 |
+| Warp to [The Outer Isles](/guides/locations/the-outer-isles) in East Elysium | 524 x 962 |
 
 The Shere statue named after Sabre's Cradle is to the north, in
 [The Windblown Gorge](/guides/locations/the-windblown-gorge).

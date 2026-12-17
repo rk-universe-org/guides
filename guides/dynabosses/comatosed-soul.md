@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: A level 80 soul at the incarnator of South Elysium and at Linger Echo in East Elysium, who drops Problem Devices.
-found_in: [myriad-core, east-elysium]
+found_in: [myriad-core, linger-echo]
 era: [shadowlands]
 level: 80
 items: [226705, 226703, 226701, 226707, 226709, 246277, 246278, 246276, 229659, 214940, 229198, 231451, 231452, 231453, 229234, 231487, 231488, 231489]
@@ -17,7 +17,7 @@ stand close by at both and drop the same things. It comes back about 20 minutes 
 | Place | Where | Level |
 | --- | --- | --- |
 | [Myriad Core](/guides/locations/myriad-core) | 1442 x 960 | 80 |
-| Linger Echo, [East Elysium](/guides/locations/east-elysium) | 703 x 899 | 80 |
+| [Linger Echo](/guides/locations/linger-echo) | 703 x 899 | 80 |
 
 ## Drops
 

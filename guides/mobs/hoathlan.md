@@ -1,14 +1,20 @@
 ---
 type: mob
-description: Residents of a Nascence dungeon and three Elysium dungeons, some of which drop Spirit Baubles.
-found_in: [wetlands-dungeon, cold-rock-dungeon, corona-dungeon, sabres-cradle-dungeon]
+description: Residents of the Chapel of Chants in East Elysium and of dungeons in Nascence and Elysium.
+found_in: [wetlands-dungeon, cold-rock-dungeon, corona-dungeon, sabres-cradle-dungeon, chapel-of-chants]
 era: [shadowlands]
 level: 45-167
 items: [214781, 214782, 223434, 223436, 223438, 223440, 223442]
-related: [kolaana, cagey-hoathlan]
+related: [kolaana, brisk-hoathlan, cagey-hoathlan, vow-of-truth-soul-feeding]
 ---
 
 # Hoathlan
+
+![A Hoathlan](../quests/images/vow-of-truth-soul-feeding/hoathlan.jpg)
+
+Outdoors, Hoathlans are level 60 to 65 and live at the
+[Chapel of Chants](/guides/locations/chapel-of-chants) in East Elysium, where they drop insignias.
+[Soul feeding](/guides/quests/vow-of-truth-soul-feeding) asks for 3 of them.
 
 Hoathlans are level 45 to 51 in the [Wetlands dungeon](/guides/locations/wetlands-dungeon), next to
 the [Kolaanas](/guides/mobs/kolaana). On the third floor of the
