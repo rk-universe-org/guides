@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Residents of the Chapel of Chants in East Elysium and of dungeons in Nascence and Elysium.
-found_in: [wetlands-dungeon, cold-rock-dungeon, corona-dungeon, sabres-cradle-dungeon, chapel-of-chants, monopolis-dungeon, tinker-tower-dungeon]
+description: Residents of the Chapel of Chants in East Elysium and of dungeons in Nascence, Elysium and Upper Scheol.
+found_in: [wetlands-dungeon, cold-rock-dungeon, corona-dungeon, sabres-cradle-dungeon, chapel-of-chants, monopolis-dungeon, tinker-tower-dungeon, highlands-dungeon]
 era: [shadowlands]
 level: 45-167
 items: [214781, 214782, 223445, 223434, 223436, 223438, 223440, 223442]
@@ -27,7 +27,8 @@ hides.
 In North Elysium they fill the [Monopolis dungeon](/guides/locations/monopolis-dungeon), at level 81 to 91,
 together with Cagey and Vivacious Hoathlans. In the
 [Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon) they are level 146 to 163, and again drop only
-gems, parts and hides.
+gems, parts and hides. So do the level 100 to 112 ones of the
+[Highlands dungeon](/guides/locations/highlands-dungeon) in Upper Scheol.
 
 ## Drops
 
@@ -47,5 +48,6 @@ The gems they also drop are in the tables of the
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon), the
 [Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon), the
 [Corona dungeon](/guides/locations/corona-dungeon), the
-[Monopolis dungeon](/guides/locations/monopolis-dungeon) and the
-[Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon).
+[Monopolis dungeon](/guides/locations/monopolis-dungeon), the
+[Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon) and the
+[Highlands dungeon](/guides/locations/highlands-dungeon).

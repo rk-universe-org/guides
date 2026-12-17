@@ -4,7 +4,7 @@ description: Mortiigs of dungeons all over the Shadowlands, from Nascence to Pen
 found_in: [the-weavers-dungeon, two-mountains-dungeon, misty-dreams-dungeon, wetlands-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, sabres-cradle-dungeon, cavity-court-dungeon, stormshelter-dungeon, monopolis-dungeon, domeview-dungeon, marble-orchards-dungeon, mirador-dungeon, adieu-dungeon, approach-dungeon, west-pivot-kolaanas-dungeon, east-pivot-spirit-dungeon, vortex-dungeon, crown-dungeon, platforms-dungeon, dr-pons-dungeon, east-pivot-high-spirit-dungeon, penumbra-valley-north-dungeon, main-vein-north-dungeon, main-vein-south-dungeon]
 era: [shadowlands]
 level: 36-199
-items: [243739, 227654]
+items: [243739, 227654, 223262]
 related: [infernal-vortexoid]
 ---
 
@@ -59,5 +59,6 @@ too, but there only the Vortexoids drop weapons.
 | --- | --- |
 | {{icon:243739}} | {{link:243739}}, in Silt Lakes and Myriad |
 | {{icon:227654}} | {{link:227654}}, in Black Peaks and Wall of the Enthroned |
+| {{icon:223262}} | {{link:223262}}, in Marble Orchards and Mirador |
 
 The weapons, gems and other things they also drop are in the table of each dungeon.

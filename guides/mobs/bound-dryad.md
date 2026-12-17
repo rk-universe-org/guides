@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Dryads found in seven of the static dungeons of Nascence and six of Elysium.
-found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, sabres-cradle-dungeon, tinker-tower-dungeon]
+description: Dryads found in static dungeons of Nascence, Elysium and Scheol.
+found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, sabres-cradle-dungeon, tinker-tower-dungeon, marble-orchards-dungeon, highlands-dungeon, brink-of-madness-dungeon]
 era: [shadowlands]
 level: 18-167
 ---
@@ -23,6 +23,10 @@ the [Corona dungeon](/guides/locations/corona-dungeon). In the
 [Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon) in West Elysium they are level 68 to
 75, and in the [Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon) in North Elysium 146 to 163.
 
+In Scheol they are level 100 to 112 in the [Marble Orchards](/guides/locations/marble-orchards-dungeon) and the
+[Highlands dungeon](/guides/locations/highlands-dungeon), and 114 to 128 in the
+[Brink of Madness dungeon](/guides/locations/brink-of-madness-dungeon).
+
 ## Drops
 
 They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
@@ -35,5 +39,8 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon),
 [Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon),
 [Corona](/guides/locations/corona-dungeon),
-[Sabre's Cradle](/guides/locations/sabres-cradle-dungeon) and
-[Tinker Tower](/guides/locations/tinker-tower-dungeon).
+[Sabre's Cradle](/guides/locations/sabres-cradle-dungeon),
+[Tinker Tower](/guides/locations/tinker-tower-dungeon),
+[Marble Orchards](/guides/locations/marble-orchards-dungeon),
+[Highlands](/guides/locations/highlands-dungeon) and
+[Brink of Madness](/guides/locations/brink-of-madness-dungeon).

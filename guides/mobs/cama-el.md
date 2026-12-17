@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Unredeemed of Central, West and East Elysium, of the Nero Temple in North Elysium and of Upper Scheol.
-found_in: [whispervale-central, the-windblown-gorge, stormshelter, nero-temple, the-bastion, rochs-keep]
+found_in: [whispervale-central, the-windblown-gorge, stormshelter, nero-temple, the-bastion, rochs-keep, scheol-unredeemed-temple]
 era: [shadowlands]
 level: 60-130
 items: [214781, 214840, 223445, 231204, 243739, 243742]
@@ -16,8 +16,9 @@ Cama-Els are Unredeemed. They are level 65 to 68 in
 [Whispervale](/guides/locations/whispervale-central), in the south-east of Central Elysium.
 In the [Nero Temple](/guides/locations/nero-temple) in North Elysium they are level 60 to 70.
 
-In Upper Scheol they are level 100 to 130 at [The Bastion](/guides/locations/the-bastion) and 90 to 125 around the
-temple of [Roch's Keep](/guides/locations/rochs-keep).
+In Upper Scheol they are level 100 to 130 at [The Bastion](/guides/locations/the-bastion) and 90 to 125 at
+[Roch's Keep](/guides/locations/rochs-keep), outside and inside the
+[Unredeemed Temple](/guides/locations/scheol-unredeemed-temple).
 
 ## Drops
 

@@ -1,20 +1,24 @@
 ---
 type: mob
-description: Level 120 to 130 Archaics of the catacombs under the two temples of Elysium.
-found_in: [utopolis-temple, nero-temple]
+description: Archaics of the catacombs under the temples of Elysium and Scheol.
+found_in: [utopolis-temple, nero-temple, scheol-redeemed-temple, scheol-unredeemed-temple]
 era: [shadowlands]
-level: 120-130
-items: [239468, 239467, 239466, 231389, 231394, 231391, 225997]
+level: 120-170
+items: [239468, 239467, 239466, 231389, 231394, 231391, 225997, 239835]
 related: [archaic-commander, archaic-stormtrooper, archaic-war-drone]
 ---
 
 # Archaic War Machine
 
-Archaic War Machines are level 120 to 130. They hold the first corridor and the north-west part of
-the catacombs under the [Utopolis Temple](/guides/locations/utopolis-temple) and the
+In Elysium, Archaic War Machines are level 120 to 130. They hold the first corridor and the north-west part
+of the catacombs under the [Utopolis Temple](/guides/locations/utopolis-temple) and the
 [Nero Temple](/guides/locations/nero-temple), together with the
 [Commanders](/guides/mobs/archaic-commander), [Stormtroopers](/guides/mobs/archaic-stormtrooper) and
 [War Drones](/guides/mobs/archaic-war-drone).
+
+In Scheol they are level 160 to 170, in the catacombs under the
+[Redeemed](/guides/locations/scheol-redeemed-temple) and the
+[Unredeemed Temple](/guides/locations/scheol-unredeemed-temple).
 
 ## Drops
 
@@ -27,6 +31,7 @@ the catacombs under the [Utopolis Temple](/guides/locations/utopolis-temple) and
 | {{icon:231394}} | {{link:231394}} |
 | {{icon:231391}} | {{link:231391}} |
 | {{icon:225997}} | {{link:225997}} |
+| {{icon:239835}} | {{link:239835}}, in Scheol |
 
-The gems they also drop are in the table of the
-[Utopolis Temple](/guides/locations/utopolis-temple).
+The gems they also drop are in the tables of the [Utopolis Temple](/guides/locations/utopolis-temple) and the
+[Scheol Redeemed Temple](/guides/locations/scheol-redeemed-temple).

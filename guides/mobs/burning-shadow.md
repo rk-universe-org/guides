@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Shadows of fire in the static dungeons of Nascence and Elysium, alongside the Icy Shadows.
-found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, heckler-dungeon, cavity-court-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon]
+description: Shadows of fire in the static dungeons of Nascence, Elysium and Scheol, alongside the Icy Shadows.
+found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, heckler-dungeon, cavity-court-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon, highlands-dungeon, adieu-dungeon]
 era: [shadowlands]
 level: 18-167
 related: [icy-shadow]
@@ -30,6 +30,9 @@ In North Elysium they are level 81 to 91 in the
 [Domeview](/guides/locations/domeview-dungeon) and the
 [Remnans dungeon](/guides/locations/remnans-dungeon).
 
+In Scheol they are level 100 to 112 in the [Highlands dungeon](/guides/locations/highlands-dungeon) and 114 to
+128 in the [Adieu dungeon](/guides/locations/adieu-dungeon).
+
 ## Drops
 
 They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
@@ -44,5 +47,6 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon),
 [Corona](/guides/locations/corona-dungeon), [Heckler](/guides/locations/heckler-dungeon),
 [Cavity Court](/guides/locations/cavity-court-dungeon),
-[Domeview](/guides/locations/domeview-dungeon), [Monopolis](/guides/locations/monopolis-dungeon) and
-[Remnans](/guides/locations/remnans-dungeon).
+[Domeview](/guides/locations/domeview-dungeon), [Monopolis](/guides/locations/monopolis-dungeon),
+[Remnans](/guides/locations/remnans-dungeon), [Highlands](/guides/locations/highlands-dungeon) and
+[Adieu](/guides/locations/adieu-dungeon).

@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Malahs of the Nascence dungeons, where they drop Shadowlands weapons and nanos, and of five Elysium dungeons.
-found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, sabres-cradle-dungeon, tinker-tower-dungeon]
+description: Malahs of the Nascence dungeons, where they drop Shadowlands weapons and nanos, and of dungeons in Elysium and Scheol.
+found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, sabres-cradle-dungeon, tinker-tower-dungeon, highlands-dungeon, brink-of-madness-dungeon]
 era: [shadowlands]
 level: 18-163
 items: [227654, 259380, 259368, 259378, 56175]
@@ -23,6 +23,10 @@ Central Elysium they are level 77 to 87, and in the
 [Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon) in West Elysium 68 to 75. In the
 [Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon) in North Elysium they are level 146 to 163.
 
+In Scheol they are level 100 to 112 in the [Highlands dungeon](/guides/locations/highlands-dungeon) and 114 to
+128 in the [Brink of Madness dungeon](/guides/locations/brink-of-madness-dungeon). They drop gems, parts and
+hides there.
+
 ## Drops
 
 | Icon | Drop |
@@ -42,5 +46,6 @@ The weapons, nano crystals and gems are in each dungeon's table:
 [Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
 [Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon),
 [Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon),
-[Sabre's Cradle](/guides/locations/sabres-cradle-dungeon) and
-[Tinker Tower](/guides/locations/tinker-tower-dungeon).
+[Sabre's Cradle](/guides/locations/sabres-cradle-dungeon),
+[Tinker Tower](/guides/locations/tinker-tower-dungeon), [Highlands](/guides/locations/highlands-dungeon) and
+[Brink of Madness](/guides/locations/brink-of-madness-dungeon).

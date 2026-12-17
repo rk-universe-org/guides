@@ -5,17 +5,15 @@ description: The Unredeemed temple at Roch's Keep in Upper Scheol, with a spirit
 parent: rochs-keep
 era: [shadowlands]
 level: 90-170
+items: [214840, 214855, 223445, 231204, 243742, 242652, 242653, 242654, 242655, 224055, 224054, 224053, 223996, 223983, 223985, 223987, 223989, 223991, 234884, 214941, 236635, 224667, 224700, 224714, 224767, 224784, 224803, 224819, 224986, 225003, 225092, 225179, 225202, 224651, 224715, 224752, 224768, 224804, 224820, 224853, 224888, 224922, 224987, 225004, 225022, 225041, 225059, 225110, 225203, 239468, 239467, 239466, 231389, 231394, 231391, 225997, 239835, 238922, 238933, 233245, 238914, 238910, 233183, 238908, 233294, 233279, 233309, 238916, 238918, 233238, 215600, 215602, 215604, 215606, 215608, 215548, 215550, 215552, 215554, 215556, 215535, 215537, 215539, 215541, 215543, 215615, 215617, 215619, 215621, 215623, 215468, 215470, 215472, 215474, 215476, 211191, 211242, 211230, 211209, 211254, 211221, 211215, 211200, 211212, 211197, 211227, 211224, 211248, 211275, 211233, 211257, 211203, 211260, 211263, 211269, 211206, 211245, 211194, 211236, 211218, 211272, 211266, 211280, 211251, 211239, 232726, 232732, 232738, 232744, 232750, 232756, 232762, 232768, 232774, 232780, 232786, 232792, 232798, 232804, 232810, 232816, 232822, 232828, 232834, 232839]
 ---
 
 # Scheol Unredeemed Temple
 
-The Unredeemed temple stands at [Roch's Keep](/guides/locations/rochs-keep), above The Temple Bog, around 1545 x 380 in
-[Upper Scheol](/guides/locations/upper-scheol); its entrance is at 1710 x 380. Below it are a spirit room
-and the catacombs.
-
-The temple's faction creatures drop {{item:214840}}, Min-Ji Liu patterns, {{item:223445}},
-Sacrosanct weapons, Shadowlands armour and weapons, and two no-drop weapons: the
-{{item:231204}} for keepers and enforcers, and the {{item:243739}} for traders.
+The Unredeemed temple stands at [Roch's Keep](/guides/locations/rochs-keep), above The Temple Bog, around
+1545 x 380 in [Upper Scheol](/guides/locations/upper-scheol); its entrance is at 1710 x 380. Below it are a
+spirit room and the catacombs. The way to the spirit room starts at the exit of the temple's second main
+room.
 
 ## Maps
 
@@ -26,51 +24,60 @@ catacombs map marks both entrances from the spirit room, the exit and where each
 
 ![Scheol Unredeemed Temple, catacombs](images/scheol-unredeemed-temple/catacombs.png)
 
-## Inside
+## Quest characters inside
 
-Cama-El, Nen-Or, Calun-Cur, Calan-Cur, Sun-Len and Son-El of level 90 to 125 stand outside
-and inside the temple.
+They are all Unredeemed. The Fortuitous and the Followers also drop Shadowlands armour, sometimes a helmet or
+a chest piece.
 
-| Encounter | Where | Notes | Drops |
+| Name | Level | Where | Notes |
 | --- | --- | --- | --- |
-| Fortuitous Nar-Eckel Roch, Shere-Abad Roch and Gulu-Nar Roch | first and second rooms | level 120 to 129 | Melee Fighter's manuals, Shadowlands armour pieces, sometimes a helmet or chest piece |
-| Visionist Nar-Hes Roch, Hypnagogic Zul-Lum Roch | left room | level 120 to 129 | |
-| Prophet Zul-Lum Roch | left room | level 130 | |
-| Followers Jorr-Ixi Roch and Dom-Thrak Roch | right room | level 120 to 125 | tradeskill augmentation rings, Shadowlands armour pieces, sometimes a helmet or chest piece |
-| Patriarch Prophet Dom Dal | | level 130. Killing him spawns Acolyte Ocra Duna; give the Acolyte six {{item:214855}} and Omega Eric Miller spawns with many minions. | {{item:224055}}, {{item:224054}}, {{item:224053}}, Shadowlands armour pieces |
-| Omega Eric Miller | | level 135; killing him spawns Unredeemed Roch with many minions | Eric Miller's tattoos, {{item:223996}}, Shadowlands faction armour pieces |
-| Unredeemed Roch | | level 140 | |
+| Fortuitous Gulu-Nar Roch, Nar-Eckel Roch and Shere-Abad Roch | 120-129 | first and second rooms | drop Melee Fighter's manuals |
+| Visionist Nar-Hes Roch | 120-129 | left room | |
+| Hypnagogic Zul-Lum Roch | 120-129 | left room | |
+| Prophet Zul-Lum Roch | 130 | left room | |
+| Prophet Eckel Roch | | through the door on the left of the second room, then to the right | part of the [Garden of Roch](/guides/locations/garden-of-roch) quest |
+| Followers Dom-Thrak Roch and Jorr-Ixi Roch | 120-125 | right room | drop rings for tradeskills |
 
-## Spirit room
+## Mobs
 
-Piping and Slinking Spirits of level 100 to 110 drop spirit siphons, small pieces of metal
-ore, {{item:214941}} and spirits. The Undead Engineer (level 150) drops the {{item:234884}}
-for Ergo's ring quest for Adonis. Two passages lead from the spirit room down to the
-catacombs.
+The first six are Unredeemed and also stand outside. The spirit room is below the temple, and two
+passages lead from it down to the catacombs, where the last six live.
 
-## Catacombs
+| Mob | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Calan-Cur](/guides/mobs/calan-cur) | 90-125 | temple | {{item:214840}} {{item:223445}} {{item:231204}} {{item:243742}} {{item:242652}} {{item:242653}} {{item:242654}} {{item:242655}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Sacrosanct weapons](/items?q=Sacrosanct) |
+| [Calun-Cur](/guides/mobs/calun-cur) | 90-125 | temple | {{item:214840}} {{item:223445}} {{item:231204}} {{item:243742}} {{item:242652}} {{item:242653}} {{item:242654}} {{item:242655}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Sacrosanct weapons](/items?q=Sacrosanct) |
+| [Cama-El](/guides/mobs/cama-el) | 90-125 | temple | {{item:214840}} {{item:223445}} {{item:231204}} {{item:243742}} {{item:242652}} {{item:242653}} {{item:242654}} {{item:242655}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Sacrosanct weapons](/items?q=Sacrosanct) |
+| [Nen-Or](/guides/mobs/nen-or) | 90-125 | temple | {{item:214840}} {{item:223445}} {{item:231204}} {{item:243742}} {{item:242652}} {{item:242653}} {{item:242654}} {{item:242655}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Sacrosanct weapons](/items?q=Sacrosanct) |
+| [Son-El](/guides/mobs/son-el) | 90-125 | temple | {{item:214840}} {{item:223445}} {{item:231204}} {{item:243742}} {{item:242652}} {{item:242653}} {{item:242654}} {{item:242655}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Sacrosanct weapons](/items?q=Sacrosanct) |
+| [Sun-Len](/guides/mobs/sun-len) | 90-125 | temple | {{item:214840}} {{item:223445}} {{item:231204}} {{item:243742}} {{item:242652}} {{item:242653}} {{item:242654}} {{item:242655}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Sacrosanct weapons](/items?q=Sacrosanct) |
+| [Piping Spirit](/guides/mobs/piping-spirit) | 100-110 | spirit room | {{item:214941}} {{item:236635}} {{item:224667}} {{item:224700}} {{item:224714}} {{item:224767}} {{item:224784}} {{item:224803}} {{item:224819}} {{item:224986}} {{item:225003}} {{item:225092}} {{item:225179}} {{item:225202}} {{item:224651}} {{item:224715}} {{item:224752}} {{item:224768}} {{item:224804}} {{item:224820}} {{item:224853}} {{item:224888}} {{item:224922}} {{item:224987}} {{item:225004}} {{item:225022}} {{item:225041}} {{item:225059}} {{item:225110}} {{item:225203}} [metal ore](/items?q=Small+Piece+of) |
+| [Slinking Spirit](/guides/mobs/slinking-spirit) | 100-110 | spirit room | {{item:214941}} {{item:236635}} {{item:224667}} {{item:224700}} {{item:224714}} {{item:224767}} {{item:224784}} {{item:224803}} {{item:224819}} {{item:224986}} {{item:225003}} {{item:225092}} {{item:225179}} {{item:225202}} {{item:224651}} {{item:224715}} {{item:224752}} {{item:224768}} {{item:224804}} {{item:224820}} {{item:224853}} {{item:224888}} {{item:224922}} {{item:224987}} {{item:225004}} {{item:225022}} {{item:225041}} {{item:225059}} {{item:225110}} {{item:225203}} [metal ore](/items?q=Small+Piece+of) |
+| [Archaic Stormtrooper](/guides/mobs/archaic-stormtrooper) | 160-170 | catacombs | {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:239835}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Archaic War Drone](/guides/mobs/archaic-war-drone) | 160-170 | catacombs | {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:239835}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Archaic War Machine](/guides/mobs/archaic-war-machine) | 160-170 | catacombs | {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:239835}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Chthonian Ravager](/guides/mobs/chthonian-ravager) | 160-170 | catacombs | {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:239835}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Execrable Lifeform](/guides/mobs/execrable-lifeform) | 160-170 | catacombs | {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:239835}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Ghede Champion](/guides/mobs/ghede-champion) | 160-170 | catacombs | {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:239835}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
 
-The catacombs are level 160 to 170. Archaic Stormtroopers, War Machines and War Drones,
-Chthonian Ravagers, Ghede Champions and Execrable Lifeforms drop {{item:239468}},
-{{item:239467}}, {{item:239466}}, {{item:231389}}, {{item:231394}}, {{item:231391}},
-{{item:239835}}, {{item:225997}}, jewels and gems.
+## Dynas and encounters
 
-The catacomb bosses are Jumeaux, Samedi, Emissary of Guinee, Marissa, Cemetiere, La Croix and
-Blood of Lethe, all level 170. Besides the usual loot, they can drop:
+Once the Patriarch is dead, give six {{item:214855}} to Acolyte Ocra Duna. That brings out Omega Eric
+Miller with many minions, and killing him brings out Unredeemed Roch, again with many minions.
 
-- {{item:238922}}
-- {{item:238933}}
-- {{item:233245}}
-- {{item:238914}}
-- {{item:238910}}
-- {{item:233183}}
-- {{item:238908}}
-- {{item:233294}}
-- {{item:233279}}
-- {{item:233309}}
-- {{item:238916}}
-- {{item:238918}}
-- {{item:233238}}
+| Name | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Patriarch Prophet Dom Dal](/guides/encounters/patriarch-prophet-dom-dal) | 130 | temple | {{item:224055}} {{item:224054}} {{item:224053}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} |
+| [Omega Eric Miller](/guides/encounters/omega-eric-miller) | 135 | temple | {{item:223996}} {{item:223983}} {{item:223985}} {{item:223987}} {{item:223989}} {{item:223991}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} |
+| [Unredeemed Roch](/guides/encounters/unredeemed-roch) | 140 | temple | not known |
+| [Undead Engineer](/guides/dynabosses/undead-engineer) | 150 | spirit room | {{item:234884}} |
+| [Cemetiere](/guides/dynabosses/cemetiere) | 170 | catacombs, the dead end in the south | {{item:238922}} {{item:238933}} {{item:233245}} {{item:238914}} {{item:238910}} {{item:233183}} {{item:238908}} {{item:233294}} {{item:233279}} {{item:233309}} {{item:238916}} {{item:238918}} {{item:233238}} {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:239835}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [La Croix](/guides/dynabosses/la-croix) | 170 | catacombs, the corner south-east of Cemetiere | {{item:238922}} {{item:238933}} {{item:233245}} {{item:238914}} {{item:238910}} {{item:233183}} {{item:238908}} {{item:233294}} {{item:233279}} {{item:233309}} {{item:238916}} {{item:238918}} {{item:233238}} {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:239835}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Jumeaux](/guides/dynabosses/jumeaux) | 170 | catacombs, the dead end south of the central room | {{item:238922}} {{item:238933}} {{item:233245}} {{item:238914}} {{item:238910}} {{item:233183}} {{item:238908}} {{item:233294}} {{item:233279}} {{item:233309}} {{item:238916}} {{item:238918}} {{item:233238}} {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:239835}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Samedi](/guides/dynabosses/samedi) | 170 | catacombs, the middle of the central room | {{item:238922}} {{item:238933}} {{item:233245}} {{item:238914}} {{item:238910}} {{item:233183}} {{item:238908}} {{item:233294}} {{item:233279}} {{item:233309}} {{item:238916}} {{item:238918}} {{item:233238}} {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:239835}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Blood of Lethe](/guides/dynabosses/blood-of-lethe) | 170 | catacombs, the south-east corner of the central room | {{item:238922}} {{item:238933}} {{item:233245}} {{item:238914}} {{item:238910}} {{item:233183}} {{item:238908}} {{item:233294}} {{item:233279}} {{item:233309}} {{item:238916}} {{item:238918}} {{item:233238}} {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:239835}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Emissary of Guinee](/guides/dynabosses/emissary-of-guinee) | 170 | catacombs, the north-west corner of the central room | {{item:238922}} {{item:238933}} {{item:233245}} {{item:238914}} {{item:238910}} {{item:233183}} {{item:238908}} {{item:233294}} {{item:233279}} {{item:233309}} {{item:238916}} {{item:238918}} {{item:233238}} {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:239835}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Marissa](/guides/dynabosses/marissa) | 170 | catacombs, the dead end east of the central room | {{item:238922}} {{item:238933}} {{item:233245}} {{item:238914}} {{item:238910}} {{item:233183}} {{item:238908}} {{item:233294}} {{item:233279}} {{item:233309}} {{item:238916}} {{item:238918}} {{item:233238}} {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:239835}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
 
-The [Scheol Redeemed Temple](/guides/locations/scheol-redeemed-temple) leads to the same
-catacombs layout.
+The [Scheol Redeemed Temple](/guides/locations/scheol-redeemed-temple) has catacombs with the same layout
+and the same bosses.

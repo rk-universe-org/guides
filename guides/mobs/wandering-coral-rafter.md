@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Rafters found in six of the static dungeons of Nascence and four of Elysium.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, misty-dreams-dungeon, the-core-dungeon, chronos-canyon-dungeon, black-peaks-central-dungeon, sabres-cradle-dungeon, ripwell-dungeon]
+description: Rafters found in static dungeons of Nascence, Elysium and Scheol.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, misty-dreams-dungeon, the-core-dungeon, chronos-canyon-dungeon, black-peaks-central-dungeon, sabres-cradle-dungeon, ripwell-dungeon, marble-orchards-dungeon, brink-of-madness-dungeon]
 era: [shadowlands]
-level: 18-92
+level: 18-128
 related: [panicked-coral-rafter]
 ---
 
@@ -20,6 +20,10 @@ In Central Elysium they are level 61 to 68 in the
 [Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon) in West Elysium they are level 68 to
 75, and in the [Ripwell dungeon](/guides/locations/ripwell-dungeon) in East Elysium 82 to 92.
 
+In Scheol they are level 100 to 112 in the
+[Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon) and 114 to 128 in the
+[Brink of Madness dungeon](/guides/locations/brink-of-madness-dungeon).
+
 ## Drops
 
 They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
@@ -31,5 +35,6 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [The Core](/guides/locations/the-core-dungeon),
 [Chronos Canyon](/guides/locations/chronos-canyon-dungeon),
 [Black Peaks (central)](/guides/locations/black-peaks-central-dungeon),
-[Sabre's Cradle](/guides/locations/sabres-cradle-dungeon) and
-[Ripwell](/guides/locations/ripwell-dungeon).
+[Sabre's Cradle](/guides/locations/sabres-cradle-dungeon), [Ripwell](/guides/locations/ripwell-dungeon),
+[Marble Orchards](/guides/locations/marble-orchards-dungeon) and
+[Brink of Madness](/guides/locations/brink-of-madness-dungeon).

@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Spirits of six Nascence and ten Elysium dungeons that drop Disturbed Sequences of Novictum and metal ore.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, wall-of-the-enthroned-dungeon, heckler-dungeon, cavity-court-dungeon, ripwell-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon]
+description: Spirits of dungeons in Nascence, Elysium and Scheol, most of which drop Novictum and metal ore.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, wall-of-the-enthroned-dungeon, heckler-dungeon, cavity-court-dungeon, ripwell-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon, marble-orchards-dungeon, approach-dungeon]
 era: [shadowlands]
-level: 18-108
-items: [214940, 236635, 214941, 234907]
+level: 18-128
+items: [214940, 236635, 214941, 234907, 40835]
 related: [slinking-spirit, pained-spirit, radiant-spirit]
 ---
 
@@ -35,14 +35,19 @@ In North Elysium they are level 82 to 92 on the third floor of the
 [Remnans dungeon](/guides/locations/remnans-dungeon), and 81 to 91 on the third floor and in the boss room of
 the [Monopolis dungeon](/guides/locations/monopolis-dungeon).
 
+In Scheol they are level 100 to 112 in the
+[Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon) and 114 to 128 in the
+[Approach dungeon](/guides/locations/approach-dungeon).
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
-| {{icon:214940}} | {{link:214940}} |
-| {{icon:236635}} | {{link:236635}}, for shades, in the Wetlands, The Core, Nascence Wilds, Silt Lakes, Myriad, Cavity Court, Monopolis and Remnans dungeons |
-| {{icon:214941}} | {{link:214941}}, in the Cold Rock and Ripwell dungeons and in North Elysium |
-| {{icon:234907}} | {{link:234907}}, in the Remnans dungeon |
+| {{icon:214940}} | {{link:214940}}, in Nascence and Elysium |
+| {{icon:236635}} | {{link:236635}}, for shades, in the Wetlands, The Core, Nascence Wilds, Silt Lakes, Myriad, Cavity Court, Monopolis, Remnans and Marble Orchards dungeons |
+| {{icon:214941}} | {{link:214941}}, in the Cold Rock and Ripwell dungeons, in North Elysium and in Scheol |
+| {{icon:234907}} | {{link:234907}}, in the Remnans and Marble Orchards dungeons |
+| {{icon:40835}} | {{link:40835}}, in the Marble Orchards dungeon |
 
 The spirits and ore they also drop are in each dungeon's table:
 [Old Frontier (east)](/guides/locations/old-frontier-east-dungeon),
@@ -55,4 +60,5 @@ The spirits and ore they also drop are in each dungeon's table:
 [Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon),
 [Heckler](/guides/locations/heckler-dungeon), [Cavity Court](/guides/locations/cavity-court-dungeon),
 [Ripwell](/guides/locations/ripwell-dungeon), [Domeview](/guides/locations/domeview-dungeon),
-[Monopolis](/guides/locations/monopolis-dungeon) and [Remnans](/guides/locations/remnans-dungeon).
+[Monopolis](/guides/locations/monopolis-dungeon), [Remnans](/guides/locations/remnans-dungeon) and
+[Marble Orchards](/guides/locations/marble-orchards-dungeon).

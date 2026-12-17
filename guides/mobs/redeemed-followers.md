@@ -1,10 +1,10 @@
 ---
 type: mob
-description: The Redeemed with names and ranks in Papagena's Paradise dungeon in Nascence and four dungeons of Elysium.
-found_in: [papagenas-paradise-dungeon, chronos-canyon-dungeon, sabres-cradle-dungeon, ripwell-dungeon, cold-rock-dungeon]
+description: The Redeemed with names and ranks in Papagena's Paradise dungeon in Nascence and in dungeons of Elysium and Scheol.
+found_in: [papagenas-paradise-dungeon, chronos-canyon-dungeon, sabres-cradle-dungeon, ripwell-dungeon, cold-rock-dungeon, mirador-dungeon, approach-dungeon]
 era: [shadowlands]
-level: 22-108
-items: [223445]
+level: 22-128
+items: [223445, 214855, 244205]
 related: [or-mada]
 ---
 
@@ -51,15 +51,30 @@ More of them are on the second floor of the
 - **Sipius:** Enel Thar-Path.
 - **Watchers:** Aban Wei-Nuir and Enel Hume-Yeol.
 
+In the [Mirador dungeon](/guides/locations/mirador-dungeon) in Upper Scheol they are level 100 to 112:
+
+- **Acolytes:** Dan Wei, Gil Enel and Ocra Duna.
+- **Conservers:** Aban Mara-Shan and Enel Yeol-Nuir.
+- **Diviner:** Aban Gil-Yeol.
+- **Sipii:** Aban Lux-Nuir and Enel Duna-Path.
+- **Watchers:** Aban Wei-Nuir, Enel Hume-Yeol and Enel Mara-Cama.
+
+In the [Approach dungeon](/guides/locations/approach-dungeon) in Lower Scheol there is only Sipius Enel
+Thar-Path, at level 114 to 128.
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
-| {{icon:223445}} | {{link:223445}} |
+| {{icon:223445}} | {{link:223445}}, everywhere but in the Approach dungeon |
+| {{icon:214855}} | {{link:214855}}, in Scheol |
+| {{icon:244205}} | {{link:244205}}, in the Mirador dungeon |
 
 The weapons, nano crystals, gems and patterns they also drop are in the tables of
 [Papagena's Paradise dungeon](/guides/locations/papagenas-paradise-dungeon), the
 [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon), the
 [Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon), the
-[Ripwell dungeon](/guides/locations/ripwell-dungeon) and the
-[Cold Rock dungeon](/guides/locations/cold-rock-dungeon).
+[Ripwell dungeon](/guides/locations/ripwell-dungeon), the
+[Cold Rock dungeon](/guides/locations/cold-rock-dungeon), the
+[Mirador dungeon](/guides/locations/mirador-dungeon) and the
+[Approach dungeon](/guides/locations/approach-dungeon).

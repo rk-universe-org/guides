@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Cripplers of three Nascence and seven Elysium dungeons, from level 18 up to 167.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, kolaanas-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon, domeview-dungeon, tinker-tower-dungeon]
+description: Cripplers of static dungeons in Nascence, Elysium and Scheol, from level 18 up to 167.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, kolaanas-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon, domeview-dungeon, tinker-tower-dungeon, highlands-dungeon, approach-dungeon, brink-of-madness-dungeon]
 era: [shadowlands]
 level: 18-167
 related: [crippler-of-growth]
@@ -26,6 +26,10 @@ In East Elysium they are level 64 to 70 in the
 In North Elysium they are level 82 to 92 in the [Domeview dungeon](/guides/locations/domeview-dungeon) and
 146 to 163 in the [Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon).
 
+In Scheol they are level 100 to 112 in the [Highlands dungeon](/guides/locations/highlands-dungeon), and 114 to
+128 in the [Approach](/guides/locations/approach-dungeon) and the
+[Brink of Madness dungeon](/guides/locations/brink-of-madness-dungeon).
+
 ## Drops
 
 They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
@@ -36,5 +40,7 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [Corona](/guides/locations/corona-dungeon), [Cavity Court](/guides/locations/cavity-court-dungeon),
 [Ripwell](/guides/locations/ripwell-dungeon),
 [Stormshelter](/guides/locations/stormshelter-dungeon),
-[Domeview](/guides/locations/domeview-dungeon) and
-[Tinker Tower](/guides/locations/tinker-tower-dungeon).
+[Domeview](/guides/locations/domeview-dungeon),
+[Tinker Tower](/guides/locations/tinker-tower-dungeon), [Highlands](/guides/locations/highlands-dungeon),
+[Approach](/guides/locations/approach-dungeon) and
+[Brink of Madness](/guides/locations/brink-of-madness-dungeon).

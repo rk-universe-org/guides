@@ -1,17 +1,18 @@
 ---
 type: location
 category: dungeon
-description: An Unredeemed dungeon at The Adieu in Scheol Lower, with monsters of level 114 to 128 and Scorchid in the boss room.
+description: An Unredeemed dungeon at The Adieu in Lower Scheol, with mobs of level 114 to 128 and a level 135 Scorchid in the boss room.
 parent: the-adieu
 era: [shadowlands]
 level: 114-128
+items: [214840, 244205, 214855, 223434, 223436, 223438, 223440, 223442, 42640, 238947, 223445, 215600, 215602, 215604, 215606, 215608, 215548, 215550, 215552, 215554, 215556, 215535, 215537, 215539, 215541, 215543, 215615, 215617, 215619, 215621, 215623, 215468, 215470, 215472, 215474, 215476, 211191, 211242, 211230, 211209, 211254, 211221, 211215, 211200, 211212, 211197, 211227, 211224, 211248, 211275, 211233, 211257, 211203, 211260, 211263, 211269, 211206, 211245, 211194, 211236, 211218, 211272, 211266, 211280, 211251, 211239, 232726, 232732, 232738, 232744, 232750, 232756, 232762, 232768, 232774, 232780, 232786, 232792, 232798, 232804, 232810, 232816, 232822, 232828, 232834, 232839]
 ---
 
 # Adieu dungeon
 
 This Unredeemed dungeon opens at 1588 x 1755, at [The Adieu](/guides/locations/the-adieu) in
-[Lower Scheol](/guides/locations/lower-scheol). It has three floors and a boss room. Its monsters are
-level 114 to 128, and the items they drop are QL 112 to 133, mostly around QL 125.
+[Lower Scheol](/guides/locations/lower-scheol). The map calls it A Mausoleum. It has three floors and a boss
+room. Its mobs are level 114 to 128, and the items they drop are QL 112 to 133, mostly around QL 125.
 
 ## Maps
 
@@ -25,16 +26,24 @@ On each map, E marks the entrance and a cyan dot the way to the next floor.
 
 ![Adieu dungeon, boss room](images/adieu-dungeon/boss_room.jpg)
 
-## Inside
+## Mobs
 
-| Mobs | Where | Drops |
-| --- | --- | --- |
-| Unredeemed: Craig-Or, Celeth-El | floors 2 and 3, boss room | {{item:214840}}, {{item:244205}}, Sacrosanct weapons, Shadowlands faction weapons and armour |
-| Croakers of Desolation and of Solitude, [Mortiig Predators](/guides/mobs/mortiig-predator), Guard Turrets, Icy and Burning Shadows | | monster parts, Novictum-spangled hide, gems |
-| Kolaanas (Tucan among them) | | insignias, Spirit Baubles |
+The first two are Unredeemed.
 
-## Named encounters
-
-| Encounter | Where | Notes | Drops |
+| Mob | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Scorchid](/guides/encounters/scorchid) | boss room | level 135 | two Arbiter Gems, Grey Glyphs, {{item:238947}}, {{item:223445}} |
+| [Celeth-El](/guides/mobs/celeth-el) | 114-128 | floors 2 and 3, boss room | {{item:214840}} {{item:244205}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Sacrosanct weapons](/items?q=Sacrosanct) |
+| [Craig-Or](/guides/mobs/craig-or) | 114-128 | floors 2 and 3, boss room | {{item:214840}} {{item:244205}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [Sacrosanct weapons](/items?q=Sacrosanct) |
+| [Kolaana](/guides/mobs/kolaana) and Kolaana-Tucan | 114-128 | | {{item:214855}} {{item:214840}} {{item:223434}} {{item:223436}} {{item:223438}} {{item:223440}} {{item:223442}} |
+| [Burning Shadow](/guides/mobs/burning-shadow) | 114-128 | | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Croaker of Desolation](/guides/mobs/croaker-of-desolation) | 114-128 | | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Croaker of Solitude](/guides/mobs/croaker-of-solitude) | 114-128 | | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Guard Turret](/guides/mobs/guard-turret) | 114-128 | | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Icy Shadow](/guides/mobs/icy-shadow) | 114-128 | | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Mortiig Predator](/guides/mobs/mortiig-predator) | 114-128 | | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+
+## Dynas and encounters
+
+| Name | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Scorchid](/guides/dynabosses/scorchid) | 135 | boss room | two [Arbiter Gems](/items?q=Arbiter+Gem), {{item:238947}} {{item:223445}} [Grey Glyph](/items?q=Grey+Glyph) |

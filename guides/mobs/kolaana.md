@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Residents of three Nascence dungeons, of Elysium and of Upper Scheol, most of which drop Insignias of Enel and Shere and Spirit Baubles.
-found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon, the-outer-isles, the-jagged-coast, stormshelter-dungeon, invertigo, shell-beach, monopolis, northmire, domeview-dungeon, remnans-dungeon, tinker-tower-dungeon, upper-scheol]
+description: Residents of three Nascence dungeons, of Elysium and of Scheol, most of which drop insignias and Spirit Baubles.
+found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon, the-outer-isles, the-jagged-coast, stormshelter-dungeon, invertigo, shell-beach, monopolis, northmire, domeview-dungeon, remnans-dungeon, tinker-tower-dungeon, upper-scheol, mirador-dungeon, highlands-dungeon, adieu-dungeon, approach-dungeon, brink-of-madness-dungeon]
 era: [shadowlands]
 level: 22-163
 items: [214781, 214782, 214855, 214840, 224049, 224052, 238947, 223434, 223436, 223438, 223440, 223442]
@@ -44,7 +44,14 @@ parts. In the [Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon) the
 146 to 163, and drop the insignias of Penumbra.
 
 In [Upper Scheol](/guides/locations/upper-scheol) they are level 100 to 110, stand alone here and there and drop
-the insignias of Scheol.
+the insignias of Scheol. With Kolaana-Behn, Kolaana-Geiros and Kolaana-Tucan they fill the
+[Highlands dungeon](/guides/locations/highlands-dungeon), and all four are in the
+[Mirador dungeon](/guides/locations/mirador-dungeon) too, at level 100 to 112 in both.
+
+In Lower Scheol they are level 114 to 128, in the [Adieu](/guides/locations/adieu-dungeon), the
+[Approach](/guides/locations/approach-dungeon) and the
+[Brink of Madness dungeon](/guides/locations/brink-of-madness-dungeon). Kolaana-Tucan joins them in the Adieu
+dungeon.
 
 ## Drops
 
@@ -74,5 +81,6 @@ The gems, parts and hides they also drop are in each dungeon's table:
 [Chronos Canyon](/guides/locations/chronos-canyon-dungeon),
 [Heckler](/guides/locations/heckler-dungeon),
 [Stormshelter](/guides/locations/stormshelter-dungeon),
-[Domeview](/guides/locations/domeview-dungeon), [Remnans](/guides/locations/remnans-dungeon) and
-[Tinker Tower](/guides/locations/tinker-tower-dungeon).
+[Domeview](/guides/locations/domeview-dungeon), [Remnans](/guides/locations/remnans-dungeon),
+[Tinker Tower](/guides/locations/tinker-tower-dungeon), [Mirador](/guides/locations/mirador-dungeon) and
+[Highlands](/guides/locations/highlands-dungeon).

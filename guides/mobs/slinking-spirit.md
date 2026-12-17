@@ -1,11 +1,11 @@
 ---
 type: mob
-description: Spirits of two Nascence dungeons and of South, Central, East and North Elysium.
-found_in: [the-core-dungeon, nascence-wilds-dungeon, south-elysium, silt-lakes-dungeon, myriad-dungeon, utopolis-temple, corona-dungeon, the-outer-isles, cavity-court-dungeon, nero-temple]
+description: Spirits of two Nascence dungeons, of South, Central, East and North Elysium, and of Upper Scheol's temples and Marble Orchards dungeon.
+found_in: [the-core-dungeon, nascence-wilds-dungeon, south-elysium, silt-lakes-dungeon, myriad-dungeon, utopolis-temple, corona-dungeon, the-outer-isles, cavity-court-dungeon, nero-temple, scheol-redeemed-temple, scheol-unredeemed-temple, marble-orchards-dungeon]
 era: [shadowlands]
 level: 50-167
-items: [214940, 236635, 214941, 214974, 214942, 238947]
-related: [wailing-spirit]
+items: [214940, 236635, 214941, 234907, 40835, 214974, 214942, 238947]
+related: [wailing-spirit, piping-spirit]
 ---
 
 # Slinking Spirit
@@ -26,13 +26,20 @@ In Central Elysium they are level 70 to 80 in the spirit room of the
 [Cavity Court dungeon](/guides/locations/cavity-court-dungeon). In North Elysium they are level 70 to 80, in
 the spirit room of the [Nero Temple](/guides/locations/nero-temple).
 
+In Upper Scheol they are level 100 to 110 in the spirit rooms of the
+[Redeemed](/guides/locations/scheol-redeemed-temple) and the
+[Unredeemed Temple](/guides/locations/scheol-unredeemed-temple), and 100 to 112 in the
+[Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon).
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:214940}} | {{link:214940}}, in Nascence, South and East Elysium |
 | {{icon:236635}} | {{link:236635}}, for shades |
-| {{icon:214941}} | {{link:214941}}, in the two temples |
+| {{icon:214941}} | {{link:214941}}, in the temples and in the Marble Orchards dungeon |
+| {{icon:234907}} | {{link:234907}}, in the Marble Orchards dungeon |
+| {{icon:40835}} | {{link:40835}}, in the Marble Orchards dungeon |
 | {{icon:214974}} | {{link:214974}}, in the Corona dungeon |
 | {{icon:214942}} | {{link:214942}}, in the Corona dungeon |
 | {{icon:238947}} | {{link:238947}}, in the Corona dungeon |
@@ -42,5 +49,7 @@ The spirits and ore they also drop are in each dungeon's table:
 [Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
 [Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon),
 [Utopolis Temple](/guides/locations/utopolis-temple), [Corona](/guides/locations/corona-dungeon),
-[Cavity Court](/guides/locations/cavity-court-dungeon) and
-[Nero Temple](/guides/locations/nero-temple).
+[Cavity Court](/guides/locations/cavity-court-dungeon), [Nero Temple](/guides/locations/nero-temple),
+[Scheol Redeemed Temple](/guides/locations/scheol-redeemed-temple),
+[Scheol Unredeemed Temple](/guides/locations/scheol-unredeemed-temple) and
+[Marble Orchards](/guides/locations/marble-orchards-dungeon).

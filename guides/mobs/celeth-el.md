@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Unredeemed of three Nascence dungeons, the Black Peaks dungeon in West Elysium and the Remnans dungeon in North Elysium.
-found_in: [brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, black-peaks-west-dungeon, remnans-dungeon]
+description: Unredeemed of three Nascence dungeons, of two dungeons in West and North Elysium and of the Adieu dungeon in Lower Scheol.
+found_in: [brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, black-peaks-west-dungeon, remnans-dungeon, adieu-dungeon]
 era: [shadowlands]
-level: 45-92
-items: [223445, 214788, 214781, 231204]
+level: 45-128
+items: [223445, 214788, 214781, 214840, 244205, 231204]
 ---
 
 # Celeth-El
@@ -16,18 +16,24 @@ Celeth-Els are Unredeemed. They are level 45 to 51 in the Unredeemed dungeons of
 [western Black Peaks dungeon](/guides/locations/black-peaks-west-dungeon) in Elysium they are level 68
 to 76, and on the first floor of the [Remnans dungeon](/guides/locations/remnans-dungeon) 82 to 92.
 
+In the [Adieu dungeon](/guides/locations/adieu-dungeon) in Lower Scheol they are level 114 to 128, on floors 2
+and 3 and in the boss room.
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
-| {{icon:223445}} | {{link:223445}} |
+| {{icon:223445}} | {{link:223445}}, in Nascence and Elysium |
 | {{icon:214788}} | {{link:214788}}, in Nascence |
 | {{icon:214781}} | {{link:214781}}, at Brawl, Two Mountains, The Black Peaks and Remnans |
+| {{icon:214840}} | {{link:214840}}, in the Adieu dungeon |
+| {{icon:244205}} | {{link:244205}}, in the Adieu dungeon |
 | {{icon:231204}} | {{link:231204}}, at The Black Peaks and Remnans |
 
 The weapons, armour, nano crystals and gems they also drop are in the tables of the
 [Brawl dungeon](/guides/locations/brawl-dungeon), the
 [Two Mountains dungeon](/guides/locations/two-mountains-dungeon), the
 [Wetlands dungeon](/guides/locations/wetlands-dungeon), the
-[Black Peaks dungeon](/guides/locations/black-peaks-west-dungeon) and the
-[Remnans dungeon](/guides/locations/remnans-dungeon).
+[Black Peaks dungeon](/guides/locations/black-peaks-west-dungeon), the
+[Remnans dungeon](/guides/locations/remnans-dungeon) and the
+[Adieu dungeon](/guides/locations/adieu-dungeon).

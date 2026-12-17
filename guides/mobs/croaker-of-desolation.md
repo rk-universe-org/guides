@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Croakers of three Nascence dungeons and seven Elysium dungeons.
-found_in: [old-frontier-east-dungeon, old-frontier-west-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, black-peaks-central-dungeon, cavity-court-dungeon, ripwell-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon]
+description: Croakers of static dungeons in Nascence, Elysium and Lower Scheol.
+found_in: [old-frontier-east-dungeon, old-frontier-west-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, black-peaks-central-dungeon, cavity-court-dungeon, ripwell-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon, adieu-dungeon, brink-of-madness-dungeon]
 era: [shadowlands]
-level: 18-92
+level: 18-128
 related: [croaker-of-solitude]
 ---
 
@@ -25,6 +25,9 @@ In North Elysium they are level 81 to 91 in the
 [Domeview](/guides/locations/domeview-dungeon) and the
 [Remnans dungeon](/guides/locations/remnans-dungeon).
 
+In Lower Scheol they are level 114 to 128, in the [Adieu](/guides/locations/adieu-dungeon) and the
+[Brink of Madness dungeon](/guides/locations/brink-of-madness-dungeon).
+
 ## Drops
 
 They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
@@ -35,4 +38,6 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [Black Peaks (central)](/guides/locations/black-peaks-central-dungeon),
 [Cavity Court](/guides/locations/cavity-court-dungeon),
 [Ripwell](/guides/locations/ripwell-dungeon), [Domeview](/guides/locations/domeview-dungeon),
-[Monopolis](/guides/locations/monopolis-dungeon) and [Remnans](/guides/locations/remnans-dungeon).
+[Monopolis](/guides/locations/monopolis-dungeon), [Remnans](/guides/locations/remnans-dungeon),
+[Adieu](/guides/locations/adieu-dungeon) and
+[Brink of Madness](/guides/locations/brink-of-madness-dungeon).

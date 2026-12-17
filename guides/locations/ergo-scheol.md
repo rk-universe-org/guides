@@ -22,12 +22,13 @@ the [Tree of Memories](/guides/locations/tree-of-memories) makes from four parts
 - {{item:234886}}, from the Arcorashes on the pyramid of
   [Through Earth and Stone](/guides/locations/through-earth-and-stone).
 - {{item:234887}}, from the shadows and demons of [Beneath the Beast](/guides/locations/beneath-the-beast).
-- {{item:234884}}, from the Undead Engineer in the spirit room of the
+- {{item:234884}}, from the [Undead Engineer](/guides/dynabosses/undead-engineer) in the spirit room of the
   [Redeemed](/guides/locations/scheol-redeemed-temple) or the
   [Unredeemed Temple](/guides/locations/scheol-unredeemed-temple).
 
 After that comes his trial. Bring six {{item:40835}}, which the spirits and Soul Dredges of
-[Necropolis](/guides/locations/necropolis) drop. Don't attack the Soul Hungry Demon inside: speak to it and give it
+[Necropolis](/guides/locations/necropolis) and the spirits of the
+[Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon) drop. Don't attack the Soul Hungry Demon inside: speak to it and give it
 the globes. A second demon appears, with three Demonic Spikes on it, so up to three people can finish the trial
 together. Ergo wants one spike, the Mark of the Lost Souls he gave you and the ring you got from him in
 [North Elysium](/guides/locations/cave-of-trials).

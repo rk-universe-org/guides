@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Redeemed of Silence and Papagena's Paradise dungeon in Nascence, and of Barter, Ripwell and two dungeons in Elysium.
-found_in: [silence, papagenas-paradise-dungeon, barter, cold-rock-dungeon, chronos-canyon-dungeon, ripwell]
+description: Redeemed of Silence and Papagena's Paradise dungeon in Nascence, of Barter, Ripwell and two dungeons in Elysium, and of the Mirador dungeon in Upper Scheol.
+found_in: [silence, papagenas-paradise-dungeon, barter, cold-rock-dungeon, chronos-canyon-dungeon, ripwell, mirador-dungeon]
 era: [shadowlands]
-level: 22-108
-items: [223445, 214782, 214855, 231204, 243742]
+level: 22-112
+items: [223445, 214782, 214855, 244205, 231204, 243742]
 ---
 
 # Or-Mada
@@ -19,17 +19,21 @@ In Elysium they are level 59 to 72 at [Barter](/guides/locations/barter), 61 to 
 [Ripwell](/guides/locations/ripwell) and 96 to 108 in the
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon).
 
+In the [Mirador dungeon](/guides/locations/mirador-dungeon) in Upper Scheol they are level 100 to 112.
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:223445}} | {{link:223445}}, in the dungeons |
 | {{icon:214782}} | {{link:214782}}, at Barter, Ripwell and in the Chronos Canyon dungeon |
-| {{icon:214855}} | {{link:214855}}, in the Cold Rock dungeon |
+| {{icon:214855}} | {{link:214855}}, in the Cold Rock and Mirador dungeons |
+| {{icon:244205}} | {{link:244205}}, in the Mirador dungeon |
 | {{icon:231204}} | {{link:231204}}, in the dungeons of Elysium |
 | {{icon:243742}} | {{link:243742}}, in the Cold Rock dungeon |
 
 The weapons, nano crystals and gems they also drop are in the tables of
 [Papagena's Paradise dungeon](/guides/locations/papagenas-paradise-dungeon), the
-[Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon) and the
-[Cold Rock dungeon](/guides/locations/cold-rock-dungeon).
+[Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon), the
+[Cold Rock dungeon](/guides/locations/cold-rock-dungeon) and the
+[Mirador dungeon](/guides/locations/mirador-dungeon).

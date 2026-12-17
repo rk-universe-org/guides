@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Spirits of Old Frontier, the Wetlands dungeon and Elysium, a datadisc target.
-found_in: [old-frontier, wetlands-dungeon, south-elysium, silt-lakes-dungeon, corona-dungeon, cavity-court-dungeon]
+description: Spirits of Old Frontier, the Wetlands dungeon, Elysium and the Marble Orchards dungeon in Upper Scheol, a datadisc target.
+found_in: [old-frontier, wetlands-dungeon, south-elysium, silt-lakes-dungeon, corona-dungeon, cavity-court-dungeon, marble-orchards-dungeon]
 era: [shadowlands]
 level: 10-167
-items: [259956, 214940, 236635, 214974, 214942, 238947]
+items: [259956, 214940, 236635, 214941, 234907, 40835, 214974, 214942, 238947]
 related: [datadiscs-dr-rosenblatt]
 ---
 
@@ -23,6 +23,9 @@ On the first two floors of the [Corona dungeon](/guides/locations/corona-dungeon
 they are level 151 to 167, and on the first floor of the
 [Cavity Court dungeon](/guides/locations/cavity-court-dungeon) in East Elysium 64 to 70.
 
+In the [Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon) in Upper Scheol they are level 100
+to 112.
+
 ## Drops
 
 | Icon | Drop |
@@ -30,6 +33,9 @@ they are level 151 to 167, and on the first floor of the
 | {{icon:259956}} | {{link:259956}}, while you have Dr. Rosenblatt's mission |
 | {{icon:214940}} | {{link:214940}}, in the Wetlands, Silt Lakes and Cavity Court dungeons |
 | {{icon:236635}} | {{link:236635}}, for shades, in the dungeons |
+| {{icon:214941}} | {{link:214941}}, in the Marble Orchards dungeon |
+| {{icon:234907}} | {{link:234907}}, in the Marble Orchards dungeon |
+| {{icon:40835}} | {{link:40835}}, in the Marble Orchards dungeon |
 | {{icon:214974}} | {{link:214974}}, in the Corona dungeon |
 | {{icon:214942}} | {{link:214942}}, in the Corona dungeon |
 | {{icon:238947}} | {{link:238947}}, in the Corona dungeon |
@@ -37,5 +43,6 @@ they are level 151 to 167, and on the first floor of the
 The spirits and ore they also drop are in the tables of the
 [Wetlands dungeon](/guides/locations/wetlands-dungeon), the
 [Silt Lakes dungeon](/guides/locations/silt-lakes-dungeon), the
-[Corona dungeon](/guides/locations/corona-dungeon) and the
-[Cavity Court dungeon](/guides/locations/cavity-court-dungeon).
+[Corona dungeon](/guides/locations/corona-dungeon), the
+[Cavity Court dungeon](/guides/locations/cavity-court-dungeon) and the
+[Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon).

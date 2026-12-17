@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Turrets that guard four of the static dungeons of Nascence and twelve of Elysium.
-found_in: [papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, black-peaks-west-dungeon, sabres-cradle-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon, remnans-dungeon, tinker-tower-dungeon]
+description: Turrets that guard static dungeons of Nascence, Elysium and Scheol.
+found_in: [papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, black-peaks-west-dungeon, sabres-cradle-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon, remnans-dungeon, tinker-tower-dungeon, mirador-dungeon, marble-orchards-dungeon, adieu-dungeon, approach-dungeon]
 era: [shadowlands]
 level: 22-163
 related: [security-camera]
@@ -36,6 +36,10 @@ In East Elysium they are level 64 to 70 in the
 In North Elysium they are level 82 to 92 in the [Remnans dungeon](/guides/locations/remnans-dungeon) and
 146 to 163 in the [Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon).
 
+In Scheol they are level 100 to 112 in the [Mirador](/guides/locations/mirador-dungeon) and the
+[Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon), and 114 to 128 in the
+[Adieu](/guides/locations/adieu-dungeon) and the [Approach dungeon](/guides/locations/approach-dungeon).
+
 ## Drops
 
 They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
@@ -51,5 +55,7 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [Sabre's Cradle](/guides/locations/sabres-cradle-dungeon),
 [Cavity Court](/guides/locations/cavity-court-dungeon),
 [Ripwell](/guides/locations/ripwell-dungeon),
-[Stormshelter](/guides/locations/stormshelter-dungeon), [Remnans](/guides/locations/remnans-dungeon) and
-[Tinker Tower](/guides/locations/tinker-tower-dungeon).
+[Stormshelter](/guides/locations/stormshelter-dungeon), [Remnans](/guides/locations/remnans-dungeon),
+[Tinker Tower](/guides/locations/tinker-tower-dungeon), [Mirador](/guides/locations/mirador-dungeon),
+[Marble Orchards](/guides/locations/marble-orchards-dungeon), [Adieu](/guides/locations/adieu-dungeon) and
+[Approach](/guides/locations/approach-dungeon).
