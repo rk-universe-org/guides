@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Level 160 to 180 Hecklers on the shores of Elysium, hunted by teams.
-found_in: [cape-callous, callous, cold-rock, south-elysium, west-elysium]
+description: Hecklers on the shores of Elysium, hunted by teams, and the weaker ones of the Heckler dungeon.
+found_in: [cape-callous, callous, cold-rock, south-elysium, west-elysium, heckler-dungeon]
 era: [shadowlands]
-level: 160-180
-items: [226018, 226020, 226012, 226014, 226016, 42640]
+level: 74-180
+items: [226018, 226020, 226012, 226014, 226016, 42640, 223566, 223568, 223570, 223572, 223575]
 related: [nascence-hecklers, voracious-horror]
 ---
 
@@ -20,13 +20,21 @@ crosses on the maps of [South](/guides/locations/south-elysium) and
 - The south-east coast, below [Cold Rock](/guides/locations/cold-rock).
 - The edge of the land all around, called The Brink.
 
+Much weaker Hecklers of Earth, of Metals and of Stones fill the
+[Heckler dungeon](/guides/locations/heckler-dungeon) in West Elysium, at level 74 to 84.
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:226018}} | {{link:226018}} |
 | {{icon:226020}} | {{link:226020}} |
-| {{icon:226012}} | {{link:226012}} |
-| {{icon:226014}} | {{link:226014}} |
-| {{icon:226016}} | {{link:226016}} |
+| {{icon:226012}} | {{link:226012}}, on the shores |
+| {{icon:226014}} | {{link:226014}}, on the shores |
+| {{icon:226016}} | {{link:226016}}, on the shores |
 | {{icon:42640}} | {{link:42640}} |
+| {{icon:223566}} | {{link:223566}}, in the dungeon |
+| {{icon:223568}} | {{link:223568}}, in the dungeon |
+| {{icon:223570}} | {{link:223570}}, in the dungeon |
+| {{icon:223572}} | {{link:223572}}, in the dungeon |
+| {{icon:223575}} | {{link:223575}}, in the dungeon |

@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Residents of three Nascence dungeons and of Elysium, most of which drop Insignias of Enel and Shere and Spirit Baubles.
-found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace]
+found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon]
 era: [shadowlands]
 level: 22-108
 items: [214781, 214782, 223434, 223436, 223438, 223440, 223442]
@@ -25,7 +25,9 @@ level 61 to 68 and drop only gems and hides.
 In West Elysium they and Kolaana-Behn are level 70 to 82 in the north, at
 [Archbile](/guides/locations/archbile), in [The Fallen Forest](/guides/locations/the-fallen-forest)
 and at [The Black Peaks](/guides/locations/black-peaks-west). Kolaana-Behn is also at
-[Cauldron Palace](/guides/locations/cauldron-palace), at level 78 to 84.
+[Cauldron Palace](/guides/locations/cauldron-palace), at level 78 to 84. In the
+[Heckler dungeon](/guides/locations/heckler-dungeon) Kolaanas are level 74 to 84 and drop only gems,
+parts and hides.
 
 ## Drops
 
@@ -46,5 +48,6 @@ The gems, parts and hides they also drop are in each dungeon's table:
 [Papageno's Paradise](/guides/locations/papagenos-paradise-dungeon),
 [Wetlands](/guides/locations/wetlands-dungeon),
 [Kolaanas](/guides/locations/kolaanas-dungeon), [Myriad](/guides/locations/myriad-dungeon),
-[Cold Rock](/guides/locations/cold-rock-dungeon) and
-[Chronos Canyon](/guides/locations/chronos-canyon-dungeon).
+[Cold Rock](/guides/locations/cold-rock-dungeon),
+[Chronos Canyon](/guides/locations/chronos-canyon-dungeon) and
+[Heckler](/guides/locations/heckler-dungeon).

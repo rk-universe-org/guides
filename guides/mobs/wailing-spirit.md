@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Spirits of six Nascence and four Elysium dungeons that drop Disturbed Sequences of Novictum and metal ore.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, wall-of-the-enthroned-dungeon]
+description: Spirits of six Nascence and five Elysium dungeons that drop Disturbed Sequences of Novictum and metal ore.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, wall-of-the-enthroned-dungeon, heckler-dungeon]
 era: [shadowlands]
 level: 18-108
 items: [214940, 236635, 214941]
@@ -23,14 +23,15 @@ In South Elysium they are level 65 to 73 on the second floor of the
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon).
 
 In the [Wall of the Enthroned dungeon](/guides/locations/wall-of-the-enthroned-dungeon) in Central
-Elysium they are level 77 to 87.
+Elysium they are level 77 to 87, and in the [Heckler dungeon](/guides/locations/heckler-dungeon) in
+West Elysium 74 to 84.
 
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:214940}} | {{link:214940}} |
-| {{icon:236635}} | {{link:236635}}, for shades, in the dungeons of level 45 to 80 |
+| {{icon:236635}} | {{link:236635}}, for shades, in the Wetlands, The Core, Nascence Wilds, Silt Lakes and Myriad dungeons |
 | {{icon:214941}} | {{link:214941}}, in the Cold Rock dungeon |
 
 The spirits and ore they also drop are in each dungeon's table:
@@ -40,5 +41,6 @@ The spirits and ore they also drop are in each dungeon's table:
 [Wetlands](/guides/locations/wetlands-dungeon), [The Core](/guides/locations/the-core-dungeon),
 [Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
 [Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon),
-[Cold Rock](/guides/locations/cold-rock-dungeon) and
-[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon).
+[Cold Rock](/guides/locations/cold-rock-dungeon),
+[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon) and
+[Heckler](/guides/locations/heckler-dungeon).

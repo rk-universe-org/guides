@@ -1,7 +1,7 @@
 ---
 type: mob
-description: The Redeemed with names and ranks in Papagena's Paradise dungeon in Nascence and two dungeons of Elysium.
-found_in: [papagenas-paradise-dungeon, chronos-canyon-dungeon, cold-rock-dungeon]
+description: The Redeemed with names and ranks in Papagena's Paradise dungeon in Nascence and three dungeons of Elysium.
+found_in: [papagenas-paradise-dungeon, chronos-canyon-dungeon, sabres-cradle-dungeon, cold-rock-dungeon]
 era: [shadowlands]
 level: 22-108
 items: [223445]
@@ -28,6 +28,13 @@ In the [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon) they a
 - **Sipii:** Aban Lux-Nuir and Aban Ulma-Kald.
 - **Watchers:** Aban Wei-Nuir and Enel Gil-Wei.
 
+In the [Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon) they are level 68 to 75:
+
+- **Acolytes:** Aban Nuir and Dan Wei.
+- **Conservers:** Enel Gil-Cama and Enel Yeol-Nuir.
+- **Sipii:** Aban Lux-Nuir, Aban Ulma-Kald, Enel Duna-Path, Enel Lux-Mara and Enel Thar-Path.
+- **Watchers:** Enel Fala-Path and Enel Gil-Wei.
+
 More of them are on the second floor of the
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon), at level 96 to 108:
 
@@ -45,5 +52,6 @@ More of them are on the second floor of the
 
 The weapons, nano crystals, gems and patterns they also drop are in the tables of
 [Papagena's Paradise dungeon](/guides/locations/papagenas-paradise-dungeon), the
-[Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon) and the
+[Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon), the
+[Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon) and the
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon).

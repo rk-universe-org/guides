@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Dryads found in seven of the static dungeons of Nascence and four of Elysium.
-found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon]
+description: Dryads found in seven of the static dungeons of Nascence and five of Elysium.
+found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, sabres-cradle-dungeon]
 era: [shadowlands]
 level: 18-167
 ---
@@ -19,7 +19,9 @@ In South Elysium they are level 65 to 73 in the
 
 In Central Elysium they are level 77 to 87 in the
 [Wall of the Enthroned dungeon](/guides/locations/wall-of-the-enthroned-dungeon) and 151 to 167 in
-the [Corona dungeon](/guides/locations/corona-dungeon).
+the [Corona dungeon](/guides/locations/corona-dungeon). In the
+[Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon) in West Elysium they are level 68 to
+75.
 
 ## Drops
 
@@ -31,5 +33,6 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [Kolaanas](/guides/locations/kolaanas-dungeon), [The Core](/guides/locations/the-core-dungeon),
 [Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
 [Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon),
-[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon) and
-[Corona](/guides/locations/corona-dungeon).
+[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon),
+[Corona](/guides/locations/corona-dungeon) and
+[Sabre's Cradle](/guides/locations/sabres-cradle-dungeon).

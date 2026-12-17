@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Turrets that guard four of the static dungeons of Nascence and five of Elysium.
-found_in: [papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon]
+description: Turrets that guard four of the static dungeons of Nascence and seven of Elysium.
+found_in: [papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, black-peaks-west-dungeon, sabres-cradle-dungeon]
 era: [shadowlands]
 level: 22-108
 related: [security-camera]
@@ -24,6 +24,10 @@ In Central Elysium they are level 77 to 87 in the
 [Black Peaks](/guides/locations/black-peaks-central-dungeon) and the
 [Wall of the Enthroned dungeon](/guides/locations/wall-of-the-enthroned-dungeon).
 
+In West Elysium they are level 68 to 76 in the
+[Black Peaks dungeon](/guides/locations/black-peaks-west-dungeon) and 68 to 75 in the
+[Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon).
+
 ## Drops
 
 They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
@@ -33,5 +37,7 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
 [Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon),
 [Cold Rock](/guides/locations/cold-rock-dungeon),
-[Black Peaks (central)](/guides/locations/black-peaks-central-dungeon) and
-[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon).
+[Black Peaks (central)](/guides/locations/black-peaks-central-dungeon),
+[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon),
+[Black Peaks (west)](/guides/locations/black-peaks-west-dungeon) and
+[Sabre's Cradle](/guides/locations/sabres-cradle-dungeon).

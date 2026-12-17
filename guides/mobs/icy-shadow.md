@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Shadows of ice in the static dungeons of Nascence and Elysium, alongside the Burning Shadows.
-found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon]
+found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, heckler-dungeon]
 era: [shadowlands]
 level: 18-167
 related: [burning-shadow]
@@ -21,7 +21,8 @@ to 73.
 In Central Elysium they are level 61 to 68 in the
 [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon), 77 to 87 in the
 [Wall of the Enthroned dungeon](/guides/locations/wall-of-the-enthroned-dungeon) and 151 to 167 in
-the [Corona dungeon](/guides/locations/corona-dungeon).
+the [Corona dungeon](/guides/locations/corona-dungeon). In the
+[Heckler dungeon](/guides/locations/heckler-dungeon) in West Elysium they are level 74 to 84.
 
 ## Drops
 
@@ -34,5 +35,5 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [Kolaanas](/guides/locations/kolaanas-dungeon),
 [Silt Lakes](/guides/locations/silt-lakes-dungeon),
 [Chronos Canyon](/guides/locations/chronos-canyon-dungeon),
-[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon) and
-[Corona](/guides/locations/corona-dungeon).
+[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon),
+[Corona](/guides/locations/corona-dungeon) and [Heckler](/guides/locations/heckler-dungeon).

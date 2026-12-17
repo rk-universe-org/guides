@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Rafters found in eight of the static dungeons of Nascence and two of Central Elysium.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, the-weavers-dungeon, brawl-dungeon, misty-dreams-dungeon, kolaanas-dungeon, the-core-dungeon, chronos-canyon-dungeon, black-peaks-central-dungeon]
+description: Rafters found in eight of the static dungeons of Nascence and three of Elysium.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, the-weavers-dungeon, brawl-dungeon, misty-dreams-dungeon, kolaanas-dungeon, the-core-dungeon, chronos-canyon-dungeon, black-peaks-central-dungeon, sabres-cradle-dungeon]
 era: [shadowlands]
 level: 18-87
 related: [wandering-coral-rafter]
@@ -18,7 +18,9 @@ Panicked Coral Rafters often share a dungeon with
 
 In Central Elysium they are level 61 to 68 in the
 [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon) and 77 to 87 in the
-[Black Peaks dungeon](/guides/locations/black-peaks-central-dungeon).
+[Black Peaks dungeon](/guides/locations/black-peaks-central-dungeon). In the
+[Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon) in West Elysium they are level 68 to
+75.
 
 ## Drops
 
@@ -30,5 +32,6 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [Brawl](/guides/locations/brawl-dungeon),
 [Misty Dreams](/guides/locations/misty-dreams-dungeon),
 [Kolaanas](/guides/locations/kolaanas-dungeon), [The Core](/guides/locations/the-core-dungeon),
-[Chronos Canyon](/guides/locations/chronos-canyon-dungeon) and
-[Black Peaks (central)](/guides/locations/black-peaks-central-dungeon).
+[Chronos Canyon](/guides/locations/chronos-canyon-dungeon),
+[Black Peaks (central)](/guides/locations/black-peaks-central-dungeon) and
+[Sabre's Cradle](/guides/locations/sabres-cradle-dungeon).
