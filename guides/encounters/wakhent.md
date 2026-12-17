@@ -11,7 +11,7 @@ items: [226959, 226961, 226963, 226957, 226955, 242819, 239699, 239700, 239701, 
 
 Wakhent is level 45 and stands in the clearing at the east end of
 [Papagena's Paradise](/guides/locations/papagenas-paradise), at 1170 x 1197. It is the strongest of
-the four there, next to [Malah-Annos](/guides/dynabosses/malah-annos).
+the four there, next to [Malah-Annos](/guides/encounters/malah-annos).
 
 ## Drops
 

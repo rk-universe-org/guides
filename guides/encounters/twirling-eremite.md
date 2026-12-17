@@ -1,7 +1,7 @@
 ---
-type: dynaboss
+type: encounter
 description: A level 130 Eremite with two spots on the Western Brink of Upper Scheol, who drops Smuggler's Armor and Suzerain patterns.
-found_in: [western-brink]
+parent: western-brink
 era: [shadowlands]
 level: 130
 items: [227020, 227022, 227024, 227018, 227016, 229605, 232816, 232828, 232839, 232834, 231522, 231523, 231524, 231525, 231666, 231667, 231668, 231669, 231765, 231766, 231767, 231768, 231738, 231739, 231740, 231741]

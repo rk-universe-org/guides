@@ -13,8 +13,8 @@ related: [athlar, ossuz, tdecin, zias, vow-of-truth-soul-feeding]
 
 Fissure Hiathlins are level 66 to 79 at [Fission Fissure](/guides/locations/fission-fissure) in East
 Elysium, and 78 to 84 at [Cauldron Palace](/guides/locations/cauldron-palace) in West Elysium. In both
-places [Athlar](/guides/dynabosses/athlar), [Ossuz](/guides/dynabosses/ossuz),
-[Tdecin](/guides/dynabosses/tdecin) and [Zias](/guides/dynabosses/zias) stand among them.
+places [Athlar](/guides/encounters/athlar), [Ossuz](/guides/encounters/ossuz),
+[Tdecin](/guides/encounters/tdecin) and [Zias](/guides/encounters/zias) stand among them.
 
 [Soul feeding](/guides/quests/vow-of-truth-soul-feeding) asks for 10 of the ones at Fission Fissure,
 around 500 x 1500.

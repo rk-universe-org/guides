@@ -20,7 +20,7 @@ Ardent Pi-Shere stands here, one of the characters of the
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Ardent Pi-Shere](/guides/dynabosses/ardent-pi-shere) | 70 | 930 x 1480 | {{item:225775}} {{item:225777}} {{item:225779}} |
+| [Ardent Pi-Shere](/guides/encounters/ardent-pi-shere) | 70 | 930 x 1480 | {{item:225775}} {{item:225777}} {{item:225779}} |
 
 He comes back about 20 minutes after he dies.
 

@@ -16,7 +16,7 @@ if you still need to talk to him.
 
 In the temple there are two ways to go on:
 
-- **Kill him**, and [Ardent Pi-Shere](/guides/dynabosses/ardent-pi-shere) appears.
+- **Kill him**, and [Ardent Pi-Shere](/guides/encounters/ardent-pi-shere) appears.
 - **Give him six** {{item:214781}}, and [Empath Aurea](/guides/encounters/empath-aurea) appears with
   many adds.
 

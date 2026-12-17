@@ -29,7 +29,7 @@ Cold Rock statue and clan from [The Scoop](/guides/locations/the-scoop).
 
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Arachno Frigida](/guides/dynabosses/arachno-frigida) | 115 | 1926 x 743, just east of Whitepass | {{item:243742}} {{item:230417}} {{item:136622}} {{item:231783}} {{item:231784}} {{item:231785}} {{item:231786}} |
+| [Arachno Frigida](/guides/encounters/arachno-frigida) | 115 | 1926 x 743, just east of Whitepass | {{item:243742}} {{item:230417}} {{item:136622}} {{item:231783}} {{item:231784}} {{item:231785}} {{item:231786}} |
 | [Arachno Gelida](/guides/encounters/arachno-gelida) | 115 | 1868 x 720, just west of Whitepass | {{item:243742}} {{item:230417}} {{item:136622}} {{item:231783}} {{item:231784}} {{item:231785}} {{item:231786}} |
 
 ## Quest characters

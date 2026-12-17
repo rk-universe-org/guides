@@ -20,7 +20,7 @@ spiders.
 | --- | --- | --- | --- |
 | [Chill Spider](/guides/mobs/chill-spider) | 100-110 | around 1900 x 770 | not known |
 
-[Arachno Frigida](/guides/dynabosses/arachno-frigida) stands just east of the pass and
+[Arachno Frigida](/guides/encounters/arachno-frigida) stands just east of the pass and
 [Arachno Gelida](/guides/encounters/arachno-gelida) just west of it, both in Cold Rock.
 
 ## Getting around

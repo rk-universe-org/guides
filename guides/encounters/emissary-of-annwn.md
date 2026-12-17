@@ -1,17 +1,17 @@
 ---
-type: dynaboss
+type: encounter
 description: A level 130 boss of the catacombs under the two temples of Elysium.
 found_in: [utopolis-temple, nero-temple]
 era: [shadowlands]
 level: 130
 items: [238922, 238933, 233245, 238914, 238910, 233183, 239835, 233294, 233279, 233309, 238916, 238918, 233238]
-related: [arawn, blood-of-acheron, emissary-of-annwn, herne, mare, slaugh]
+related: [arawn, bean-sidhe, blood-of-acheron, herne, mare, slaugh, cwn-annwn]
 ---
 
-# Bean Sidhe
+# Emissary of Annwn
 
-Bean Sidhe is level 130 and stands beside the corridor south of the central room of the catacombs.
-The catacombs under the [Utopolis Temple](/guides/locations/utopolis-temple) and the
+The Emissary of Annwn is level 130 and stands in the north-west corner of the central room of the
+catacombs. The catacombs under the [Utopolis Temple](/guides/locations/utopolis-temple) and the
 [Nero Temple](/guides/locations/nero-temple) have the same layout and the same seven bosses.
 
 ## Drops

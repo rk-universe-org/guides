@@ -18,7 +18,7 @@ spiders attack anyone who comes close.
 - **Clan:** take the Garden of Enel's exit to The Scoop, at 1787 x 848.
 
 More of them, level 100 to 108, live in the east of [The Brink](/guides/locations/the-brink-north) in North
-Elysium, around the second spot of [Arachno Frigida](/guides/dynabosses/arachno-frigida).
+Elysium, around the second spot of [Arachno Frigida](/guides/encounters/arachno-frigida).
 
 ## Drops
 

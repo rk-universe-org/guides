@@ -1,5 +1,5 @@
 ---
-type: dynaboss
+type: encounter
 description: A level 85 Hiathlin of West and East Elysium, who drops the Spirit Ring of Self-Education.
 found_in: [cauldron-palace, fission-fissure]
 era: [shadowlands]
@@ -11,8 +11,8 @@ related: [athlar, ossuz, tdecin, fissure-hiathlin]
 # Zias
 
 Zias is a level 85 Hiathlin and has spots in two zones of Elysium.
-[Athlar](/guides/dynabosses/athlar), [Ossuz](/guides/dynabosses/ossuz) and
-[Tdecin](/guides/dynabosses/tdecin) are close by in both and drop the same things. They come back
+[Athlar](/guides/encounters/athlar), [Ossuz](/guides/encounters/ossuz) and
+[Tdecin](/guides/encounters/tdecin) are close by in both and drop the same things. They come back
 about 20 minutes after they die.
 
 | Place | Where | Level |

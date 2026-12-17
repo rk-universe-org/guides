@@ -1,5 +1,5 @@
 ---
-type: dynaboss
+type: encounter
 description: A level 70 Unredeemed of West Elysium, who also appears in the Utopolis Temple when Ecclesiast Enel Gil dies.
 found_in: [grimwood-glade, utopolis-temple]
 era: [shadowlands]

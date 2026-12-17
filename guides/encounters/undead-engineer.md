@@ -1,5 +1,5 @@
 ---
-type: dynaboss
+type: encounter
 description: The level 150 spirit under both temples of Scheol that drops the Widget to Gadget for Ergo's ring quest.
 found_in: [scheol-redeemed-temple, scheol-unredeemed-temple]
 era: [shadowlands]

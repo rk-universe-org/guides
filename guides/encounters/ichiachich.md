@@ -1,23 +1,22 @@
 ---
-type: dynaboss
-description: A named Mortiig of Cape Callous in South Elysium and Eastfang in East Elysium, who drops Spirit Tech Apparatuses.
+type: encounter
+description: A level 115 Mortiig of Cape Callous in South Elysium and Eastfang in East Elysium, who drops Spirit Tech Apparatuses.
 found_in: [cape-callous, eastfang]
 era: [shadowlands]
-level: 110-115
+level: 115
 items: [226979, 226977, 226975, 226981, 226983, 226838, 246389, 246387, 246404]
-related: [callous-mortiig, aniuchach, ichiachich, inicha, suininnik, tuaninnik]
+related: [callous-mortiig, aniuchach, chiit, inicha, suininnik, tuaninnik]
 ---
 
-# Chiit
+# Ichiachich
 
-Chiit is a named Mortiig with three spots in Elysium. He shares his loot with the other named
-Mortiigs, and comes back about 20 minutes after he dies.
+Ichiachich is a level 115 Mortiig with two spots in Elysium. He shares them, and his loot, with the
+other named Mortiigs, and comes back about 20 minutes after he dies.
 
 | Place | Where | Level |
 | --- | --- | --- |
-| [Cape Callous](/guides/locations/cape-callous) | 576 x 615 | 115 |
-| [Eastfang](/guides/locations/eastfang) | 753 x 2376 | 110 |
-| [Eastfang](/guides/locations/eastfang) | 860 x 2427, walks around the pyramids | 110 |
+| [Cape Callous](/guides/locations/cape-callous) | 535 x 655 | 115 |
+| [Eastfang](/guides/locations/eastfang) | 850 x 2429 | 115 |
 
 ## Drops
 

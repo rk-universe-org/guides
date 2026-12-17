@@ -12,7 +12,7 @@ related: [arachno-frigida, chill-spider]
 
 Arachno Gelida is a level 115 spider in [Cold Rock](/guides/locations/cold-rock), at 1868 x 720,
 just west of [Whitepass](/guides/locations/whitepass).
-[Arachno Frigida](/guides/dynabosses/arachno-frigida), on the other side of the pass, drops the
+[Arachno Frigida](/guides/encounters/arachno-frigida), on the other side of the pass, drops the
 same things.
 
 ## Drops

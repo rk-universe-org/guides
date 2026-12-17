@@ -1,5 +1,5 @@
 ---
-type: dynaboss
+type: encounter
 description: A level 80 Hiathlin of West and East Elysium, who drops the Spirit Ring of Self-Education.
 found_in: [cauldron-palace, fission-fissure]
 era: [shadowlands]
@@ -11,8 +11,8 @@ related: [ossuz, tdecin, zias, fissure-hiathlin]
 # Athlar
 
 Athlar is a level 80 Hiathlin and has spots in two zones of Elysium.
-[Ossuz](/guides/dynabosses/ossuz), [Tdecin](/guides/dynabosses/tdecin) and
-[Zias](/guides/dynabosses/zias) are close by in both and drop the same things. They come back about
+[Ossuz](/guides/encounters/ossuz), [Tdecin](/guides/encounters/tdecin) and
+[Zias](/guides/encounters/zias) are close by in both and drop the same things. They come back about
 20 minutes after they die.
 
 | Place | Where | Level |

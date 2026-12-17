@@ -1,5 +1,5 @@
 ---
-type: dynaboss
+type: encounter
 description: The level 115 spider of Cold Rock in South Elysium and The Brink in North Elysium, who drops the Bane of the Challenger nano.
 found_in: [cold-rock, the-brink-north]
 era: [shadowlands]

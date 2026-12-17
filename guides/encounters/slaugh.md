@@ -1,17 +1,17 @@
 ---
-type: dynaboss
+type: encounter
 description: A level 130 boss of the catacombs under the two temples of Elysium.
 found_in: [utopolis-temple, nero-temple]
 era: [shadowlands]
 level: 130
 items: [238922, 238933, 233245, 238914, 238910, 233183, 239835, 233294, 233279, 233309, 238916, 238918, 233238]
-related: [bean-sidhe, blood-of-acheron, emissary-of-annwn, herne, mare, slaugh]
+related: [arawn, bean-sidhe, blood-of-acheron, emissary-of-annwn, herne, mare]
 ---
 
-# Arawn
+# Slaugh
 
-Arawn is level 130 and stands in the dead end east of the central room of the catacombs. The
-catacombs under the [Utopolis Temple](/guides/locations/utopolis-temple) and the
+Slaugh is level 130 and stands in the dead end in the west of the catacombs. The catacombs under the
+[Utopolis Temple](/guides/locations/utopolis-temple) and the
 [Nero Temple](/guides/locations/nero-temple) have the same layout and the same seven bosses.
 
 ## Drops

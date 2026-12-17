@@ -1,5 +1,5 @@
 ---
-type: dynaboss
+type: encounter
 description: A level 115 Mortiig of Cape Callous in South Elysium and Eastfang in East Elysium, who drops Spirit Tech Apparatuses.
 found_in: [cape-callous, eastfang]
 era: [shadowlands]

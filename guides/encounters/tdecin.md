@@ -1,5 +1,5 @@
 ---
-type: dynaboss
+type: encounter
 description: A level 85 Hiathlin of West and East Elysium, who drops the Spirit Ring of Self-Education.
 found_in: [cauldron-palace, fission-fissure]
 era: [shadowlands]
@@ -11,8 +11,8 @@ related: [athlar, ossuz, zias, fissure-hiathlin]
 # Tdecin
 
 Tdecin is a level 85 Hiathlin and has spots in two zones of Elysium.
-[Athlar](/guides/dynabosses/athlar), [Ossuz](/guides/dynabosses/ossuz) and
-[Zias](/guides/dynabosses/zias) are close by in both and drop the same things. They come back about
+[Athlar](/guides/encounters/athlar), [Ossuz](/guides/encounters/ossuz) and
+[Zias](/guides/encounters/zias) are close by in both and drop the same things. They come back about
 20 minutes after they die.
 
 | Place | Where | Level |

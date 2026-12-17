@@ -1,5 +1,5 @@
 ---
-type: dynaboss
+type: encounter
 description: A level 170 boss of the catacombs under the two temples of Scheol.
 found_in: [scheol-redeemed-temple, scheol-unredeemed-temple]
 era: [shadowlands]

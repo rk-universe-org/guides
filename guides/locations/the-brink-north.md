@@ -32,7 +32,7 @@ mountains between [The Divide](/guides/locations/the-divide) and
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Coiling Eremite](/guides/dynabosses/coiling-eremite) | 85 | 302 x 1259 | {{item:227020}} {{item:227022}} {{item:227024}} {{item:227018}} {{item:227016}} {{item:246279}} {{item:246281}} {{item:246280}} {{item:229605}} {{item:231459}} {{item:231460}} {{item:231461}} {{item:231462}} {{item:231468}} {{item:231469}} {{item:231470}} {{item:231471}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
-| [Arachno Frigida](/guides/dynabosses/arachno-frigida) | 115 | 1750 x 935 | {{item:243742}} {{item:230417}} {{item:136622}} {{item:231783}} {{item:231784}} {{item:231785}} {{item:231786}} |
+| [Arachno Frigida](/guides/encounters/arachno-frigida) | 115 | 1750 x 935 | {{item:243742}} {{item:230417}} {{item:136622}} {{item:231783}} {{item:231784}} {{item:231785}} {{item:231786}} |
 
 The Coiling Eremite comes back about 20 minutes after it dies.
 

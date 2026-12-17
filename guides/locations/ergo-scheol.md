@@ -22,7 +22,7 @@ the [Tree of Memories](/guides/locations/tree-of-memories) makes from four parts
 - {{item:234886}}, from the Arcorashes on the pyramid of
   [Through Earth and Stone](/guides/locations/through-earth-and-stone).
 - {{item:234887}}, from the shadows and demons of [Beneath the Beast](/guides/locations/beneath-the-beast).
-- {{item:234884}}, from the [Undead Engineer](/guides/dynabosses/undead-engineer) in the spirit room of the
+- {{item:234884}}, from the [Undead Engineer](/guides/encounters/undead-engineer) in the spirit room of the
   [Redeemed](/guides/locations/scheol-redeemed-temple) or the
   [Unredeemed Temple](/guides/locations/scheol-unredeemed-temple).
 

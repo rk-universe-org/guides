@@ -1,5 +1,5 @@
 ---
-type: dynaboss
+type: encounter
 description: A level 130 boss in the middle of the catacombs under the two temples of Elysium.
 found_in: [utopolis-temple, nero-temple]
 era: [shadowlands]

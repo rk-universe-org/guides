@@ -1,5 +1,5 @@
 ---
-type: dynaboss
+type: encounter
 description: The level 40 Malah of The Core in Nascence Swamps and Papagena's Paradise in Nascence Frontier.
 found_in: [the-core, papagenas-paradise]
 era: [shadowlands]

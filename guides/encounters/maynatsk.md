@@ -1,5 +1,5 @@
 ---
-type: dynaboss
+type: encounter
 mobs: [128]
 description: The level 38 spinetooth of The Core in Nascence Swamps and Papagena's Paradise in Nascence Frontier.
 found_in: [the-core, papagenas-paradise]

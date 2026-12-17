@@ -65,8 +65,8 @@ era: [shadowlands]
 | `prk_unsupported` | all | `true` shows a "Not available on Project Rubi-Ka yet" notice. |
 | `era` | all | List of tags: `classic`, `notum-wars`, `shadowlands`, `alien-invasion`, `lost-eden`, `legacy-of-xan`. |
 | `professions` | all | List of profession slugs the guide is for. |
-| `parent` | locations, encounters, raid bosses, quests, quest lines | Slug of the location containing it. Locations form a tree this way; files stay flat in `guides/locations/`, so moving a location never changes its URL. For enemies, see "Where enemies belong" below. |
-| `found_in` | mobs, dynabosses, locations | List of location slugs. A mob or dynaboss lists every region it is in; see "Where enemies belong" below. A location lists the places it is reached from, such as a dungeon with an entrance in several cities: the sidebar lists it under each of them, and not at the top. |
+| `parent` | locations, encounters, raid bosses, quests, quest lines | Slug of the location containing it. Locations form a tree this way; files stay flat in `guides/locations/`, so moving a location never changes its URL. An encounter uses it when it is in one region only. For enemies, see "Where enemies belong" below. |
+| `found_in` | mobs, dynabosses, encounters, locations | List of location slugs. A mob or dynaboss lists every region it is in, and so does an encounter in several; see "Where enemies belong" below. A location lists the places it is reached from, such as a dungeon with an entrance in several cities: the sidebar lists it under each of them, and not at the top. |
 | `category` | locations | `outdoor`, `garden` (sanctuaries too), `dungeon`, `raid` (an open area a raid takes place in), `city`, `building` (inside a city) or `shop`. It picks the menu's submenu. Without it a location takes its parent's, so every location at the top of the tree needs one. |
 | `category` | gameplay | `professions` (guides for one profession) or `gear` (getting or choosing equipment). It picks the menu's submenu. Without it the guide stays at the top of Gameplay. |
 | `group` | all but locations | Slug of the guide this one sits under in the menu. Both have the same type, and a group can't be inside another. |
@@ -91,7 +91,7 @@ Enemies have four types, each a submenu of Enemies:
 | Type | Folder | One page covers |
 | --- | --- | --- |
 | `mob` | `guides/mobs/` | A kind of ordinary enemy. |
-| `dynaboss` | `guides/dynabosses/` | A mob family's dynabosses: outdoor bosses that come back in the same place, or a named one with camps in several regions. List every camp in a table. Loot that any dynaboss can drop has its own gameplay pages in the Gear category. |
+| `dynaboss` | `guides/dynabosses/` | A mob family's dynabosses: bosses without a name of their own that come back in the same place, or one such boss found in several places. List every camp in a table. Loot that any dynaboss can drop has its own gameplay pages in the Gear category. |
 | `encounter` | `guides/encounters/` | One named enemy, dungeon bosses included. |
 | `raidboss` | `guides/raidbosses/` | One boss that you gather a raid for: a full team or several. |
 
@@ -101,8 +101,14 @@ Every enemy page follows these rules, so players find the same structure everywh
 
 - **Mobs and dynabosses** use `found_in`, even for one place, and list every region they are in.
   The menu shows them inside each of those regions.
-- **Named encounters and raid bosses** are unique. They use `parent`, with the one region they
-  are in. A named enemy with camps in several regions isn't unique: it is a `dynaboss`.
+- **Named encounters** use `parent` when they are in one region, and `found_in` when they are in
+  several. Never use both.
+- **Raid bosses** are unique and use `parent`, with the one region they are in.
+- An enemy with a name of its own, such as Athlar, is a named encounter. One without, such as the
+  Beefy Spider, is a dynaboss, and so is any name found in more than three places. If a name is in
+  two or three places and it isn't clear which it is, ask before adding the page.
+- Two enemies that share a name but differ in loot and difficulty are separate named encounters,
+  each with its own page.
 - Use the smallest location that holds the spot: the region, not its zone. Use the zone only for
   an enemy that stands outside every region.
 - Every mob, dynaboss and encounter named in a location's table has its own page, and the table

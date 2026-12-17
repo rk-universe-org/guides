@@ -1,17 +1,17 @@
 ---
-type: dynaboss
+type: encounter
 description: A level 130 boss of the catacombs under the two temples of Elysium.
 found_in: [utopolis-temple, nero-temple]
 era: [shadowlands]
 level: 130
 items: [238922, 238933, 233245, 238914, 238910, 233183, 239835, 233294, 233279, 233309, 238916, 238918, 233238]
-related: [arawn, bean-sidhe, emissary-of-annwn, herne, mare, slaugh, spirit-of-acheron]
+related: [arawn, bean-sidhe, blood-of-acheron, emissary-of-annwn, herne, slaugh]
 ---
 
-# Blood of Acheron
+# Mare
 
-The Blood of Acheron is level 130 and stands in the south-east corner of the central room of the
-catacombs. The catacombs under the [Utopolis Temple](/guides/locations/utopolis-temple) and the
+Mare is level 130 and stands in the dead end in the north-east of the catacombs. The catacombs under
+the [Utopolis Temple](/guides/locations/utopolis-temple) and the
 [Nero Temple](/guides/locations/nero-temple) have the same layout and the same seven bosses.
 
 ## Drops
