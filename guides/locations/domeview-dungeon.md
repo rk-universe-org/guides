@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: A dungeon at Domeview in the north of Elysium, with monsters of level 82 to 92 and Abominus in the boss room.
-parent: elysium
+parent: domeview
 era: [shadowlands]
 level: 82-92
 ---
 
 # Domeview dungeon
 
-This dungeon opens at 787 x 847, at Domeview in the north of
-[Elysium](/guides/locations/elysium). It counts as Redeemed, but its only Redeemed is one
+This dungeon opens at 787 x 847, at [Domeview](/guides/locations/domeview) in
+[North Elysium](/guides/locations/north-elysium). It counts as Redeemed, but its only Redeemed is one
 Len-Dasa in the boss room. It has three floors and a boss room. Its monsters are level 82 to
 92, and the items they drop are around QL 92.
 

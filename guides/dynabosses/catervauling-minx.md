@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: A level 115 minx of West and North Elysium, who drops the Bane of the Challenger nano and the Shuffling Finger.
-found_in: [bacilli-basilica, north-elysium]
+found_in: [bacilli-basilica, invertigo]
 era: [shadowlands]
 level: 115
 items: [230417, 246289, 226829, 226831, 226833, 226827, 226825, 226835, 223665, 223659, 223661, 223663, 223657, 223655, 223445, 231774, 231775, 231776, 231777, 239689, 239690, 239691, 239692]
@@ -17,7 +17,7 @@ come back about 20 minutes after they die.
 | Place | Where | Level |
 | --- | --- | --- |
 | [Bacilli Basilica](/guides/locations/bacilli-basilica), West Elysium | 576 x 1394 | 115 |
-| Invertigo, [North Elysium](/guides/locations/north-elysium) | 1106 x 1427 | 115 |
+| [Invertigo](/guides/locations/invertigo), North Elysium | 1106 x 1427 | 115 |
 
 ## Drops
 

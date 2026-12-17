@@ -47,7 +47,7 @@ and its statues, portals and dungeons.
 | [Central Elysium](/guides/locations/central-elysium) | 62-105 | predators, Splintered Girders, dryads, Waning Soul |
 | [West Elysium](/guides/locations/west-elysium) | 65-115 | predators, Hiathlins, imps and minxes |
 | [East Elysium](/guides/locations/east-elysium) | 57-115 | lost souls, Hiathlins, Mortiigs |
-| [North Elysium](/guides/locations/north-elysium) | 75-115 | eremites, Arachno Frigida, imps and minxes |
+| [North Elysium](/guides/locations/north-elysium) | 61-115 | eremites, Arachno Frigida, imps and minxes |
 
 ## Dungeons
 

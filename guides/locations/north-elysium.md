@@ -1,76 +1,61 @@
 ---
 type: location
 category: outdoor
-description: The north of Elysium, from Nero up to Ergo and the portal to Scheol, with every named boss, where it stands and what it drops.
+description: The north of Elysium, from Nero up to Ergo and the portal to Scheol, with the zone's regions, statues, portals and dungeons.
 parent: elysium
 era: [shadowlands]
-level: 75-115
-items: [246309, 246207, 226476, 227030, 227032, 227034, 227028, 227026, 246289, 226829, 226831, 226833, 226827, 226825, 226835, 223665, 223659, 223661, 223663, 223657, 223655, 230417, 223445, 227020, 227022, 227024, 227018, 227016, 246279, 246280, 246281, 229605, 243742, 136622, 231774, 231775, 231776, 231777, 239689, 239690, 239691, 239692, 231459, 231460, 231461, 231462, 231468, 231469, 231470, 231471, 231783, 231784, 231785, 231786]
+level: 61-180
+items: [226018, 226020, 226012, 226014, 226016, 42640]
 ---
 
 # North Elysium
 
 North Elysium runs from Nero to Ergo, whose portal leads on to
-[Scheol](/guides/locations/scheol). Most of its creatures are level 75 to 90, with level 100
+[Scheol](/guides/locations/scheol). Most of its mobs are level 75 to 90, with level 100
 to 110 ones at The Divide, The Brink, Invertigo and Northmire. The guards at The Divide are
-level 200.
+level 200, and Hecklers up to level 180 stand in the sea on both sides.
 
-![Map of North Elysium with its bosses, statues and dungeon doors](images/north-elysium/map.png)
+![Map of North Elysium with its dynas and encounters, Heckler spots, statues and dungeon doors](images/north-elysium/map.png)
 
 ## Regions
 
-The zone is large, so players go by the names of its regions: Beach Heart, Cave of Trials,
-Domeview, Eastwing, Invertigo, Monopolis, Monopolis Core, Nero, Northmire, Port Five, Remnans,
-Shattered Heartlands, Shell Beach, The Black Peaks, The Brink, The Chaos Engine, The Divide,
-The Searing Spirit, Tinker Tower, Triton Retreat and Westwing.
+Each region's page lists its mobs, dynas and encounters with their level, position and loot.
 
-## Bosses
+| Region | What's there |
+| --- | --- |
+| [Beach Heart](/guides/locations/beach-heart) | a Redeemed village, an exit from the Garden of Enel |
+| [Cave of Trials](/guides/locations/cave-of-trials) | Ergo and the portal to Scheol |
+| [Domeview](/guides/locations/domeview) | an Enel sanctuary statue, a dungeon |
+| [Invertigo](/guides/locations/invertigo) | the named imps and minxes on the path up to Ergo |
+| [Monopolis](/guides/locations/monopolis) | Unredeemed ruins, with the incarnator, a Shere sanctuary statue and a dungeon |
+| [Nero](/guides/locations/nero) | the Unredeemed temple, with quest characters and an exit from the Garden of Shere |
+| [Northmire](/guides/locations/northmire) | Bone Dragons, Devourers of Life, an exit from the Garden of Enel |
+| [Port Five](/guides/locations/port-five) | the portal to the Jobe Plaza |
+| [Remnans](/guides/locations/remnans) | the Unredeemed village, with quest characters, an exit from the Garden of Shere and a dungeon |
+| [Shattered Heartlands](/guides/locations/shattered-heartlands-north) | silvertails |
+| [Shell Beach](/guides/locations/shell-beach) | Eremites, with two of the three named ones and the Lost Eremite |
+| [The Brink](/guides/locations/the-brink-north) | the Coiling Eremite, Arachno Frigida, Chill Spiders, Hecklers, an exit from the Garden of Shere |
+| [The Chaos Engine](/guides/locations/the-chaos-engine) | a few Unredeemed, Flagging Arcorashes |
+| [The Divide](/guides/locations/the-divide) | Cripplers of Growth, Devourers of Life, level 200 guards |
+| [Tinker Tower](/guides/locations/tinker-tower) | Yuttos, a statue of both sanctuaries, a high-level dungeon |
+| [Triton Retreat](/guides/locations/triton-retreat) | a Redeemed village |
 
-| Boss | Level | Where | Drops |
+Eastwing, Westwing, The Searing Spirit and The Black Peaks have nothing special in them, apart from an Enel
+statue in Eastwing. Monopolis Core is the middle of Monopolis.
+
+## Mobs
+
+Each region's page lists its own mobs. These are along the shores of the whole zone:
+
+| Mob | Level | Where | Drops |
 | --- | --- | --- | --- |
-| Bending Eremite | 85 | Shell Beach, 466 x 702 | Smuggler's Armor, {{link:246279}}, {{link:246281}}, {{link:246280}}, {{link:229605}}, Dune Suzerain and Talus Suzerain patterns |
-| Coiling Eremite | 85 | Shell Beach, 302 x 1259 | Smuggler's Armor, {{link:246279}}, {{link:246281}}, {{link:246280}}, {{link:229605}}, Dune Suzerain and Talus Suzerain patterns |
-| Swirling Eremite | 85 | Shell Beach, 734 x 1490 | Smuggler's Armor, {{link:246279}}, {{link:246281}}, {{link:246280}}, {{link:229605}}, Dune Suzerain and Talus Suzerain patterns |
-| Arachno Frigida | 115 | The Divide, 1750 x 935 | {{link:243742}}, {{link:230417}}, {{link:136622}}, White patterns |
-| Asperous Imp | 115 | Invertigo, 1148 x 1537 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-| Cacophonous Imp | 115 | Invertigo, 1165 x 1566, 1169 x 1565 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-| Disturbing Imp | 115 | Invertigo, 1110 x 1533, 1132 x 1535 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-| Screeching Imp | 115 | Invertigo, 1112 x 1452, 1106 x 1483 | {{link:246309}}, Killer's Armor, {{link:246207}}, {{link:226476}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-| Catervauling Minx | 115 | Invertigo, 1106 x 1427 | Sanguisugent armour, Thar's armour, {{link:246289}}, {{link:230417}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-| Howling Minx | 115 | Invertigo, 1144 x 1549 | Sanguisugent armour, Thar's armour, {{link:246289}}, {{link:230417}}, {{link:223445}}, a Grey Glyph, Archbile Queen and Achbile Guardian patterns |
-
-They move around a little, so look near the spot. The imps and minxes line the path up to
-Ergo.
-
-## Armour sets
-
-| Set | For | Pieces |
-| --- | --- | --- |
-| Smuggler's Armor | Enforcer, Trader | {{link:227020}}, {{link:227022}}, {{link:227024}}, {{link:227018}}, {{link:227016}} |
-| Killer's Armor | Agent, Nano-Technician | {{link:227030}}, {{link:227032}}, {{link:227034}}, {{link:227028}}, {{link:227026}} |
-| Sanguisugent armour | Enforcer, Adventurer | {{link:226829}}, {{link:226831}}, {{link:226833}}, {{link:226827}}, {{link:226825}}, {{link:226835}} |
-| Thar's armour | every profession | {{link:223665}}, {{link:223659}}, {{link:223661}}, {{link:223663}}, {{link:223657}}, {{link:223655}} |
-
-## Pocket boss patterns
-
-| Pocket boss | Level | Pieces |
-| --- | --- | --- |
-| The Dune Suzerain | 90 | {{link:231459}}, {{link:231460}}, {{link:231461}}, {{link:231462}} |
-| The Talus Suzerain | 90 | {{link:231468}}, {{link:231469}}, {{link:231470}}, {{link:231471}} |
-| The Archbile Queen | 120 | {{link:231774}}, {{link:231775}}, {{link:231776}}, {{link:231777}} |
-| The Achbile Guardian | 120 | {{link:239689}}, {{link:239690}}, {{link:239691}}, {{link:239692}} |
-| White | 120 | {{link:231783}}, {{link:231784}}, {{link:231785}}, {{link:231786}} |
+| [Elysium Hecklers](/guides/mobs/elysium-hecklers) | 160-180 | in the sea, west and east | {{item:226018}} {{item:226020}} {{item:226012}} {{item:226014}} {{item:226016}} {{item:42640}} |
+| [Voracious Horror](/guides/mobs/voracious-horror) | 160-180 | in the sea, west and east | not known |
 
 ## Garden and sanctuary quest characters
 
-They stand together by a fire at Remnans. The ones at Nero are on the
-[Nero Temple](/guides/locations/nero-temple) page.
-
-| Name | Side | Where | Notes |
-| --- | --- | --- | --- |
-| Follower Chi-Nar Shere | Unredeemed | 1595 x 720 | Enel's Sanctuary quest; drops rings for tradeskills |
-| Fortuitous Jorr-Fes Shere | Unredeemed | 1595 x 720 | Enel's Sanctuary and Shere garden quests; drops Melee Fighter's manuals |
-| Hypnagogic Wox-Xum Shere | Unredeemed | 1595 x 720 | Enel's Sanctuary quest; drops Harmonic Circlets |
+They are all Unredeemed. Three stand by a fire at [Remnans](/guides/locations/remnans), and the others at
+the [Nero Temple](/guides/locations/nero-temple).
 
 ## Getting around
 
@@ -78,7 +63,7 @@ They stand together by a fire at Remnans. The ones at Nero are on the
 | --- | --- |
 | Portal to [Scheol](/guides/locations/scheol) | 1120 x 1723 |
 | Ergo | 1120 x 1589 |
-| Portal to the Jobe Plaza in [Jobe](/guides/locations/jobe) | 1516 x 1123 |
+| Portal to the Jobe Plaza in [Jobe](/guides/locations/jobe), at Port Five | 1516 x 1123 |
 | Remnans, Enel statue | 1386 x 710 |
 | Shell Beach, Enel statue | 795 x 1290 |
 | The Divide, Enel statue | 1284 x 1218 |

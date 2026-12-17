@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: A high-level dungeon at Tinker Tower in the north of Elysium, with monsters of level 146 to 163 and Abominus in the boss room.
-parent: elysium
+parent: tinker-tower
 era: [shadowlands]
 level: 146-163
 ---
 
 # Tinker Tower dungeon
 
-This dungeon opens at 282 x 1000, at Tinker Tower in the north of
-[Elysium](/guides/locations/elysium). It has four floors and a boss room. Its monsters are
+This dungeon opens at 282 x 1000, at [Tinker Tower](/guides/locations/tinker-tower) in
+[North Elysium](/guides/locations/north-elysium). It has four floors and a boss room. Its monsters are
 level 146 to 163, and the items they drop are around QL 162.
 
 ## Inside

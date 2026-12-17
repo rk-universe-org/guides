@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Residents of three Nascence dungeons and of Elysium, most of which drop Insignias of Enel and Shere and Spirit Baubles.
-found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon, the-outer-isles, the-jagged-coast, stormshelter-dungeon]
+found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon, the-outer-isles, the-jagged-coast, stormshelter-dungeon, invertigo, shell-beach, monopolis, northmire]
 era: [shadowlands]
 level: 22-108
 items: [214781, 214782, 214855, 214840, 223434, 223436, 223438, 223440, 223442]
@@ -33,6 +33,10 @@ In East Elysium they are level 57 to 63 on [The Outer Isles](/guides/locations/t
 Kolaana-Behn is level 69 to 82 at [The Jagged Coast](/guides/locations/the-jagged-coast). In the
 [Stormshelter dungeon](/guides/locations/stormshelter-dungeon) they, Kolaana-Behn and Kolaana-Dren are
 level 82 to 92, and drop the insignias of Scheol as well.
+
+In North Elysium Kolaana-Dren is level 88 to 90, at [Invertigo](/guides/locations/invertigo),
+[Shell Beach](/guides/locations/shell-beach), [Monopolis](/guides/locations/monopolis) and
+[Northmire](/guides/locations/northmire).
 
 ## Drops
 

@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: An Unredeemed dungeon full of spirits at Remnans in the north of Elysium, with monsters of level 82 to 92 and Abominus in the boss room.
-parent: elysium
+parent: remnans
 era: [shadowlands]
 level: 82-92
 ---
 
 # Remnans dungeon
 
-This Unredeemed dungeon opens at 1544 x 766, at Remnans in the north of
-[Elysium](/guides/locations/elysium). Beyond its first floor it is mostly spirits. It has three
+This Unredeemed dungeon opens at 1544 x 766, at [Remnans](/guides/locations/remnans) in
+[North Elysium](/guides/locations/north-elysium). Beyond its first floor it is mostly spirits. It has three
 floors and a boss room. Its monsters are level 82 to 92, and the items they drop are around
 QL 92.
 

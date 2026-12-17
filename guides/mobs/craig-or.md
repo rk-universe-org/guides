@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Unredeemed fighters and traders of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence, and of South, West and East Elysium.
-found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, black-peaks-west-dungeon, stormshelter]
+description: Unredeemed fighters and traders of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence, and of South, West, East and North Elysium.
+found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, black-peaks-west-dungeon, stormshelter, remnans]
 era: [shadowlands]
 level: 30-76
 items: [223445, 214788, 214781, 231204]
@@ -18,7 +18,7 @@ Unredeemed dungeons of Nascence they are level 45 to 51. In South Elysium they a
 [Silt Lakes](/guides/locations/silt-lakes) and near the
 [portal to Nascence](/guides/locations/nascence-portal). In the
 [western Black Peaks dungeon](/guides/locations/black-peaks-west-dungeon) they are level 68 to 76, and at
-[Stormshelter](/guides/locations/stormshelter) in East Elysium 61 to 65.
+[Stormshelter](/guides/locations/stormshelter) in East Elysium 61 to 65. At [Remnans](/guides/locations/remnans) in North Elysium they are level 61.
 
 [The Mariner's Father, Chapter 1](/guides/quests/mariners-father-redeemed-1) asks for 5 of them.
 

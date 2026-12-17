@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: A level 85 Eremite of Silt Lakes in South Elysium and Shell Beach in North Elysium, who drops Eremite Sensors.
-found_in: [silt-lakes, north-elysium]
+found_in: [silt-lakes, shell-beach]
 era: [shadowlands]
 level: 85
 items: [227020, 227022, 227024, 227018, 227016, 246279, 246281, 246280, 229605, 231459, 231460, 231461, 231462, 231468, 231469, 231470, 231471]
@@ -18,7 +18,7 @@ The Swirling Eremite is level 85 and has two spots in Elysium. The
 | Place | Where | Level |
 | --- | --- | --- |
 | [Silt Lakes](/guides/locations/silt-lakes) | 1932 x 1058 | 85 |
-| Shell Beach, [North Elysium](/guides/locations/north-elysium) | 734 x 1490 | 85 |
+| [Shell Beach](/guides/locations/shell-beach), North Elysium | 734 x 1490 | 85 |
 
 ## Drops
 

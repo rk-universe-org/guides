@@ -4,6 +4,7 @@ description: The water and the beaches around Acme's pyramid in Central Elysium,
 parent: central-elysium
 era: [shadowlands]
 level: 72-80
+items: [214781, 214782]
 ---
 
 # Lake Elysium
@@ -19,7 +20,7 @@ of [Acme](/guides/locations/acme) stands in the middle of it.
 | --- | --- | --- |
 | [Cagey Hoathlan](/guides/mobs/cagey-hoathlan) | 72-80 | not known |
 | [Malah-Behn](/guides/mobs/malah-behn) | 72-80 | not known |
-| [Sparkling Eremite](/guides/mobs/sparkling-eremite) | 72-80 | not known |
+| [Sparkling Eremite](/guides/mobs/sparkling-eremite) | 72-80 | {{item:214781}} {{item:214782}} |
 
 ## Getting around
 

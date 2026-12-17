@@ -10,7 +10,7 @@ items: [214781, 246312, 246314, 246316, 246317, 246318, 246319, 226969, 226971, 
 # Shattered Heartlands (central)
 
 Shattered Heartlands is the north of [Central Elysium](/guides/locations/central-elysium), and goes
-on across the border into [North Elysium](/guides/locations/north-elysium). The four named
+on across the border into [North Elysium](/guides/locations/shattered-heartlands-north). The four named
 predators here drop the [Predator Armor](/guides/gameplay/predator-armor), so you may have to share
 them. The exit from Shere's Sanctuary is right beside them.
 

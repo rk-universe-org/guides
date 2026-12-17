@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Hecklers on the shores of Elysium, hunted by teams, and the weaker ones of the Heckler dungeon.
-found_in: [cape-callous, callous, cold-rock, south-elysium, west-elysium, heckler-dungeon, east-elysium, eastfang, cavitys-court, excaliburs-end, the-jagged-coast, port-seven, the-outer-isles, anunite-reservoir]
+found_in: [cape-callous, callous, cold-rock, south-elysium, west-elysium, heckler-dungeon, east-elysium, eastfang, cavitys-court, excaliburs-end, the-jagged-coast, port-seven, the-outer-isles, anunite-reservoir, north-elysium, the-brink-north]
 era: [shadowlands]
 level: 74-180
 items: [226018, 226020, 226012, 226014, 226016, 42640, 223566, 223568, 223570, 223572, 223575]
@@ -12,8 +12,8 @@ related: [nascence-hecklers, voracious-horror]
 
 Hecklers stand in the sea and on the beaches all around Elysium, at level 160 to 180. The red
 crosses on the maps of [South](/guides/locations/south-elysium),
-[West](/guides/locations/west-elysium) and [East Elysium](/guides/locations/east-elysium) mark their
-spots.
+[West](/guides/locations/west-elysium), [East](/guides/locations/east-elysium) and
+[North Elysium](/guides/locations/north-elysium) mark their spots.
 
 In the south these are:
 
@@ -33,6 +33,9 @@ The east has the most of them:
 - The coast of [Port Seven](/guides/locations/port-seven), the
   [Anunite Reservoir](/guides/locations/anunite-reservoir) and
   [Excalibur's End](/guides/locations/excaliburs-end).
+
+In the north they stand in the sea on both sides, in [The Brink](/guides/locations/the-brink-north): along
+Shell Beach in the west and beyond The Divide in the east.
 
 Much weaker Hecklers of Earth, of Metals and of Stones fill the
 [Heckler dungeon](/guides/locations/heckler-dungeon) in West Elysium, at level 74 to 84.

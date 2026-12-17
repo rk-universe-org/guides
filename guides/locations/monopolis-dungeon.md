@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: A dungeon of Hoathlans at Monopolis in the north of Elysium, with monsters of level 81 to 91 and Abominus in the boss room.
-parent: elysium
+parent: monopolis
 era: [shadowlands]
 level: 81-91
 ---
 
 # Monopolis dungeon
 
-This dungeon opens at 1080 x 1225, at Monopolis in the north of
-[Elysium](/guides/locations/elysium). Hoathlans fill it. It has three floors and a boss room.
+This dungeon opens at 1080 x 1225, at [Monopolis](/guides/locations/monopolis) in
+[North Elysium](/guides/locations/north-elysium). Hoathlans fill it. It has three floors and a boss room.
 Its monsters are level 81 to 91, and the items they drop are around QL 89.
 
 ## Inside

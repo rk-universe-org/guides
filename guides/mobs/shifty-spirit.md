@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Spirits of three dungeons in South and East Elysium and of the Utopolis Temple in Central Elysium.
-found_in: [silt-lakes-dungeon, myriad-dungeon, utopolis-temple, cavity-court-dungeon]
+description: Spirits of three dungeons in South and East Elysium, of the Utopolis Temple in Central Elysium and of Northmire in North Elysium.
+found_in: [silt-lakes-dungeon, myriad-dungeon, utopolis-temple, cavity-court-dungeon, northmire]
 era: [shadowlands]
 level: 64-80
 items: [214940, 236635, 214941]
@@ -16,6 +16,9 @@ Shifty Spirits are level 65 to 73 on the second floor of the
 
 In the spirit room of the [Utopolis Temple](/guides/locations/utopolis-temple) they are level 70 to
 80, and on the first floor of the [Cavity Court dungeon](/guides/locations/cavity-court-dungeon) 64 to 70.
+
+They also live in the open in [Northmire](/guides/locations/northmire) in North Elysium. Their level and
+drops there are not known.
 
 ## Drops
 

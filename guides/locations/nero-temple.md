@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: The Unredeemed temple at Nero in the north of Elysium, with garden-quest Unredeemed, a spirit room and the catacombs below.
-parent: elysium
+parent: nero
 era: [shadowlands]
 level: 60-130
 ---
 
 # Nero Temple
 
-The Unredeemed temple opens at 924 x 394, at Nero in the north of
-[Elysium](/guides/locations/elysium). Several Unredeemed you need for the
+The Unredeemed temple opens at 924 x 394, at [Nero](/guides/locations/nero) in
+[North Elysium](/guides/locations/north-elysium). Several Unredeemed you need for the
 [Garden of Enel](/guides/locations/garden-of-enel) and
 [Garden of Shere](/guides/locations/garden-of-shere) quests stand around and inside it. Below
 it are a spirit room and the catacombs.
@@ -21,8 +21,7 @@ and the {{item:243739}} for traders.
 
 ## Outside
 
-Lodoth-Len, Culuth-Len, Coloss-Or, Dachu-Cur, Son-Len and Terz-El of level 82 to 100 guard
-the outside.
+The mobs out here are on the page of [Nero](/guides/locations/nero).
 
 | Encounter | Where | Notes | Drops |
 | --- | --- | --- | --- |

@@ -1,7 +1,7 @@
 ---
 type: dynaboss
-description: The level 115 spider of Cold Rock in South Elysium and The Divide in North Elysium, who drops the Bane of the Challenger nano.
-found_in: [cold-rock, north-elysium]
+description: The level 115 spider of Cold Rock in South Elysium and The Brink in North Elysium, who drops the Bane of the Challenger nano.
+found_in: [cold-rock, the-brink-north]
 era: [shadowlands]
 level: 115
 items: [243742, 230417, 136622, 231783, 231784, 231785, 231786]
@@ -17,7 +17,7 @@ Arachno Frigida is level 115 and has two spots in Elysium. At Cold Rock it stand
 | Place | Where | Level |
 | --- | --- | --- |
 | [Cold Rock](/guides/locations/cold-rock) | 1926 x 743 | 115 |
-| The Divide, [North Elysium](/guides/locations/north-elysium) | 1750 x 935 | 115 |
+| [The Brink](/guides/locations/the-brink-north), in the east of North Elysium | 1750 x 935 | 115 |
 
 ## Drops
 

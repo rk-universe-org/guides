@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: A level 115 imp of West and North Elysium, who drops the Elysian Protector's Cuirass and the Focus-Funneling Spirit.
-found_in: [bacilli-basilica, north-elysium]
+found_in: [bacilli-basilica, invertigo]
 era: [shadowlands]
 level: 115
 items: [246309, 246207, 226476, 227030, 227032, 227034, 227028, 227026, 223445, 231774, 231775, 231776, 231777, 239689, 239690, 239691, 239692]
@@ -18,7 +18,7 @@ things. They come back about 20 minutes after they die.
 | Place | Where | Level |
 | --- | --- | --- |
 | [Bacilli Basilica](/guides/locations/bacilli-basilica), West Elysium | 629 x 1373 | 115 |
-| Invertigo, [North Elysium](/guides/locations/north-elysium) | 1110 x 1533 and 1132 x 1535 | 115 |
+| [Invertigo](/guides/locations/invertigo), North Elysium | 1110 x 1533 and 1132 x 1535 | 115 |
 
 ## Drops
 

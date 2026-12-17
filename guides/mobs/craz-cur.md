@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Unredeemed of Acme in Central Elysium, of a ruin in East Elysium and of three Unredeemed dungeons.
-found_in: [acme, black-peaks-central-dungeon, black-peaks-west-dungeon, temple-of-the-abandoned, stormshelter-dungeon]
+description: Unredeemed of Acme in Central Elysium, of a ruin in East Elysium, of The Chaos Engine in North Elysium and of three Unredeemed dungeons.
+found_in: [acme, black-peaks-central-dungeon, black-peaks-west-dungeon, temple-of-the-abandoned, stormshelter-dungeon, the-chaos-engine]
 era: [shadowlands]
-level: 68-92
+level: 68-95
 items: [214781, 223445, 231204]
 related: [craz-or, craz-el, dachu-cur]
 ---
@@ -15,7 +15,8 @@ Lake Elysium, and also live at the
 [Temple of the Abandoned](/guides/locations/temple-of-the-abandoned) in East Elysium. In the Black Peaks dungeons they are level 68 to 76 in the
 [western](/guides/locations/black-peaks-west-dungeon) and 77 to 87 in the
 [central](/guides/locations/black-peaks-central-dungeon) one, and in the
-[Stormshelter dungeon](/guides/locations/stormshelter-dungeon) 82 to 92.
+[Stormshelter dungeon](/guides/locations/stormshelter-dungeon) 82 to 92. At
+[The Chaos Engine](/guides/locations/the-chaos-engine) in North Elysium they are level 83 to 95.
 
 ## Drops
 
