@@ -29,7 +29,7 @@ so only a nano recharger and a health laboratory work for you.
 | [Flux Rafter](/guides/mobs/flux-rafter) | 70-82 | | {{item:259869}} |
 | [Mire Rafter](/guides/mobs/mire-rafter) | 70-82 | | {{item:259866}} |
 | [Fecund Eremite](/guides/mobs/fecund-eremite) | 70-82 | | {{item:214781}} {{item:214782}} |
-| [Rippled Eremite](/guides/mobs/rippled-eremite) | 70-82 | | not known |
+| [Rippled Eremite](/guides/mobs/rippled-eremite) | 70-82 | | {{item:214781}} {{item:214782}} |
 | [Kolaana](/guides/mobs/kolaana) | 70-82 | | {{item:214781}} {{item:214782}} |
 | [Yuttos Elysium Geosurvey Dog](/guides/mobs/yuttos-elysium-geosurvey-dog) | 70-82 | | {{item:227473}} |
 

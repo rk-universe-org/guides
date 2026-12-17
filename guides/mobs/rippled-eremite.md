@@ -1,9 +1,10 @@
 ---
 type: mob
-description: Eremites of Central, West and East Elysium.
+description: Eremites of Central, West and East Elysium that drop Insignias of Enel and Shere.
 found_in: [chronos-canyon, the-shunpike, archbile, the-fallen-forest, black-peaks-west, whispervale-east]
 era: [shadowlands]
 level: 65-82
+items: [214781, 214782]
 related: [fecund-eremite, sparkling-eremite]
 ---
 
@@ -20,4 +21,7 @@ at [Archbile](/guides/locations/archbile), in
 
 ## Drops
 
-Not known.
+| Icon | Drop |
+| --- | --- |
+| {{icon:214781}} | {{link:214781}} |
+| {{icon:214782}} | {{link:214782}} |

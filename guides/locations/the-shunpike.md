@@ -23,7 +23,7 @@ north-east, in [Glade of Gold](/guides/locations/glade-of-gold).
 | [Shunpike Dryad](/guides/mobs/shunpike-dryad) | 65-75 | not known |
 | [Somphos Brunee](/guides/mobs/somphos-brunee) | 65-75 | not known |
 | [Fecund Eremite](/guides/mobs/fecund-eremite) | 65-75 | {{item:214781}} {{item:214782}} |
-| [Rippled Eremite](/guides/mobs/rippled-eremite) | 65-75 | not known |
+| [Rippled Eremite](/guides/mobs/rippled-eremite) | 65-75 | {{item:214781}} {{item:214782}} |
 
 ## Dynas and encounters
 

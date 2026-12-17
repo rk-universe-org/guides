@@ -24,7 +24,7 @@ level.
 | [Shunpike Dryad](/guides/mobs/shunpike-dryad) | 65-75 | | not known |
 | [Somphos Brunee](/guides/mobs/somphos-brunee) | 65-75 | around 704 x 932 and 776 x 1154 | not known |
 | [Fecund Eremite](/guides/mobs/fecund-eremite) | 65-75 | | {{item:214781}} {{item:214782}} |
-| [Rippled Eremite](/guides/mobs/rippled-eremite) | 65-75 | | not known |
+| [Rippled Eremite](/guides/mobs/rippled-eremite) | 65-75 | | {{item:214781}} {{item:214782}} |
 | [El-Moda](/guides/mobs/el-moda), Redeemed | 65-70 | | {{item:214782}} |
 | [Len-Dasa](/guides/mobs/len-dasa), Redeemed | 65-70 | | {{item:214782}} |
 

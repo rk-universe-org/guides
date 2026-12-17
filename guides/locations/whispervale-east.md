@@ -22,7 +22,7 @@ it.
 | [Etheral Silvertail](/guides/mobs/etheral-silvertail) | 70-79 | {{item:214781}} {{item:214782}} |
 | [Majestic Silvertail](/guides/mobs/majestic-silvertail) | 70-79 | {{item:214781}} {{item:214782}} |
 | [Crystal Rafter](/guides/mobs/crystal-rafter) | 70-79 | {{item:259868}} |
-| [Rippled Eremite](/guides/mobs/rippled-eremite) | 70-79 | not known |
+| [Rippled Eremite](/guides/mobs/rippled-eremite) | 70-79 | {{item:214781}} {{item:214782}} |
 | [El-Moda](/guides/mobs/el-moda), Redeemed | 65 | {{item:214782}} |
 | [Or-Moda](/guides/mobs/or-moda), Redeemed | 65 | {{item:214782}} |
 
