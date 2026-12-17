@@ -32,6 +32,18 @@ The [map of Adonis](/guides/locations/adonis) shows the enemies below the water 
 | [The Worlmhole](/guides/locations/the-worlmhole) | Eremites for the Ergo's ring |
 | [Withering Tunnels](/guides/locations/withering-tunnels) | Eremites for the Ergo's ring |
 
+## Dungeons
+
+| Dungeon | Level | Door |
+| --- | --- | --- |
+| [Adonis Heckler dungeon](/guides/locations/adonis-heckler-dungeon) | 150-163 | 1243 x 1723 |
+| [Adonis Unredeemed Temple](/guides/locations/adonis-unredeemed-temple) | 131-210 | 1913 x 1263 |
+| [Dr. Pons dungeon](/guides/locations/dr-pons-dungeon) | 146-163 | 2462 x 1740 |
+| [Lament Lagoon dungeon](/guides/locations/lament-lagoon-dungeon), Redeemed | 121-136 | 2342 x 1774 |
+| [Sacellum dungeon](/guides/locations/sacellum-dungeon), Unredeemed | 118-133 | 1750 x 2540 |
+| [Vortex dungeon](/guides/locations/vortex-dungeon), Unredeemed | 127-142 | 1912 x 1438 |
+| A Redeemed dungeon in the north | not known | 2011 x 2852 |
+
 ## Mobs
 
 These live in the northern regions, unless the table says otherwise. The other regions have their own tables.

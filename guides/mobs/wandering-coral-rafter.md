@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Rafters found in static dungeons of Nascence, Elysium and Scheol.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, misty-dreams-dungeon, the-core-dungeon, chronos-canyon-dungeon, black-peaks-central-dungeon, sabres-cradle-dungeon, ripwell-dungeon, marble-orchards-dungeon, brink-of-madness-dungeon]
+description: Rafters found in static dungeons of Nascence, Elysium, Scheol and Adonis.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, misty-dreams-dungeon, the-core-dungeon, chronos-canyon-dungeon, black-peaks-central-dungeon, sabres-cradle-dungeon, ripwell-dungeon, marble-orchards-dungeon, brink-of-madness-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, vortex-dungeon, sacellum-dungeon]
 era: [shadowlands]
-level: 18-128
+level: 18-184
 related: [panicked-coral-rafter]
 ---
 
@@ -23,6 +23,11 @@ In Central Elysium they are level 61 to 68 in the
 In Scheol they are level 100 to 112 in the
 [Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon) and 114 to 128 in the
 [Brink of Madness dungeon](/guides/locations/brink-of-madness-dungeon).
+
+In Adonis they are level 118 to 133 in the [Sacellum dungeon](/guides/locations/sacellum-dungeon), 127 to 142 in the
+[Vortex dungeon](/guides/locations/vortex-dungeon), 127 to 143 in the
+[East Pivot spirit dungeon](/guides/locations/east-pivot-spirit-dungeon) and 164 to 184 in the
+[high-level one](/guides/locations/east-pivot-high-spirit-dungeon). Those tables list their loot.
 
 ## Drops
 

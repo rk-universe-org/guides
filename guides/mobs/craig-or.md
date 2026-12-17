@@ -1,9 +1,9 @@
 ---
 type: mob
 description: Unredeemed fighters and traders of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence, of Elysium and of The Bastion and two dungeons in Scheol.
-found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, black-peaks-west-dungeon, stormshelter, remnans, nero-temple, remnans-dungeon, the-bastion, marble-orchards-dungeon, adieu-dungeon, at-the-gates, the-city-of-adonis, watchers-keep]
+found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, black-peaks-west-dungeon, stormshelter, remnans, nero-temple, remnans-dungeon, the-bastion, marble-orchards-dungeon, adieu-dungeon, at-the-gates, the-city-of-adonis, watchers-keep, west-pivot-unredeemed-dungeon, sacellum-dungeon]
 era: [shadowlands]
-level: 30-135
+level: 30-143
 items: [223445, 214788, 214781, 214840, 214881, 244205, 231204, 243739, 243742]
 related: [mariners-father-redeemed-1]
 ---
@@ -31,6 +31,8 @@ and in the boss room.
 In Adonis City they are level 130 to 132 [At the Gates](/guides/locations/at-the-gates), 130 to 133 in the village of
 [the city of Adonis](/guides/locations/the-city-of-adonis) and 130 at
 [Watcher's Keep](/guides/locations/watchers-keep). The level 135 ones in both villages are vendors.
+They are also level 118 to 133 in the [Sacellum dungeon](/guides/locations/sacellum-dungeon) and 128 to 143 in the
+[West Pivot Unredeemed dungeon](/guides/locations/west-pivot-unredeemed-dungeon), whose tables list their loot.
 
 [The Mariner's Father, Chapter 1](/guides/quests/mariners-father-redeemed-1) asks for 5 of them.
 

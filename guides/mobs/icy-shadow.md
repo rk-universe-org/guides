@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Shadows of ice in the static dungeons of Nascence, Elysium and Scheol, alongside the Burning Shadows.
-found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, heckler-dungeon, the-jagged-coast, cavity-court-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon, highlands-dungeon, adieu-dungeon]
+description: Shadows of ice in the static dungeons of Nascence, Elysium, Scheol and Adonis, alongside the Burning Shadows.
+found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, heckler-dungeon, the-jagged-coast, cavity-court-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon, highlands-dungeon, adieu-dungeon, west-pivot-kolaanas-dungeon, east-pivot-spirit-dungeon, crown-dungeon, platforms-dungeon, vortex-dungeon, lament-lagoon-dungeon]
 era: [shadowlands]
 level: 18-167
 items: [259875]
@@ -33,6 +33,17 @@ In North Elysium they are level 81 to 91 in the
 
 In Scheol they are level 100 to 112 in the [Highlands dungeon](/guides/locations/highlands-dungeon) and 114 to
 128 in the [Adieu dungeon](/guides/locations/adieu-dungeon).
+
+In Adonis they are in six dungeons, whose tables list their loot:
+
+| Dungeon | Level |
+| --- | --- |
+| [Crown dungeon](/guides/locations/crown-dungeon) | 128-143 |
+| [East Pivot spirit dungeon](/guides/locations/east-pivot-spirit-dungeon) | 127-143 |
+| [Lament Lagoon dungeon](/guides/locations/lament-lagoon-dungeon) | 121-136 |
+| [Platforms dungeon](/guides/locations/platforms-dungeon) | 128-143 |
+| [Vortex dungeon](/guides/locations/vortex-dungeon) | 127-142 |
+| [West Pivot Kolaanas dungeon](/guides/locations/west-pivot-kolaanas-dungeon) | 118-133 |
 
 Outdoors they are only at [The Jagged Coast](/guides/locations/the-jagged-coast) in East Elysium, at
 level 69 to 82. [Frozen artifacts](/guides/quests/vow-of-truth-frozen-artifacts) sends you after them, at

@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Vortexoids of the Nascence, Elysium and Scheol dungeons, most of which drop Shadowlands weapons.
-found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, sabres-cradle-dungeon, tinker-tower-dungeon, highlands-dungeon, brink-of-madness-dungeon]
+description: Vortexoids of the Nascence, Elysium, Scheol and Adonis dungeons, most of which drop Shadowlands weapons.
+found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, sabres-cradle-dungeon, tinker-tower-dungeon, highlands-dungeon, brink-of-madness-dungeon, west-pivot-unredeemed-dungeon, vortex-dungeon, sacellum-dungeon, dr-pons-dungeon]
 era: [shadowlands]
 level: 18-167
 items: [243739, 227654, 259380, 259368, 259378, 56175, 223262]
@@ -29,6 +29,16 @@ the [Corona dungeon](/guides/locations/corona-dungeon). In the
 
 In Scheol they are level 100 to 112 in the [Highlands dungeon](/guides/locations/highlands-dungeon) and 114 to
 128 in the [Brink of Madness dungeon](/guides/locations/brink-of-madness-dungeon).
+
+In Adonis they are in four dungeons, whose tables list their loot. Traders hunt the many in the Sacellum dungeon for
+the {{item:243739}}:
+
+| Dungeon | Level |
+| --- | --- |
+| [Dr. Pons dungeon](/guides/locations/dr-pons-dungeon) | 146-163 |
+| [Sacellum dungeon](/guides/locations/sacellum-dungeon) | 118-133 |
+| [Vortex dungeon](/guides/locations/vortex-dungeon) | 127-142 |
+| [West Pivot Unredeemed dungeon](/guides/locations/west-pivot-unredeemed-dungeon) | 128-143 |
 
 ## Drops
 

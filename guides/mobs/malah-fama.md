@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Malahs of the Nascence dungeons, where they drop Shadowlands weapons and nanos, and of dungeons in Elysium and Scheol.
-found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, sabres-cradle-dungeon, tinker-tower-dungeon, highlands-dungeon, brink-of-madness-dungeon]
+description: Malahs of the Nascence dungeons, where they drop Shadowlands weapons and nanos, and of dungeons in Elysium, Scheol and Adonis.
+found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, sabres-cradle-dungeon, tinker-tower-dungeon, highlands-dungeon, brink-of-madness-dungeon, west-pivot-unredeemed-dungeon, platforms-dungeon, vortex-dungeon, sacellum-dungeon, lament-lagoon-dungeon, dr-pons-dungeon]
 era: [shadowlands]
 level: 18-163
 items: [227654, 259380, 259368, 259378, 56175]
@@ -26,6 +26,17 @@ Central Elysium they are level 77 to 87, and in the
 In Scheol they are level 100 to 112 in the [Highlands dungeon](/guides/locations/highlands-dungeon) and 114 to
 128 in the [Brink of Madness dungeon](/guides/locations/brink-of-madness-dungeon). They drop gems, parts and
 hides there.
+
+In Adonis they are in six dungeons, whose tables list their loot:
+
+| Dungeon | Level |
+| --- | --- |
+| [Dr. Pons dungeon](/guides/locations/dr-pons-dungeon) | 146-163 |
+| [Lament Lagoon dungeon](/guides/locations/lament-lagoon-dungeon) | 121-136 |
+| [Platforms dungeon](/guides/locations/platforms-dungeon) | 128-143 |
+| [Sacellum dungeon](/guides/locations/sacellum-dungeon) | 118-133 |
+| [Vortex dungeon](/guides/locations/vortex-dungeon) | 127-142 |
+| [West Pivot Unredeemed dungeon](/guides/locations/west-pivot-unredeemed-dungeon) | 128-143 |
 
 ## Drops
 

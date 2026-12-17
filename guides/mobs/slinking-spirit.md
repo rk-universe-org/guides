@@ -1,9 +1,9 @@
 ---
 type: mob
 description: Spirits of two Nascence dungeons, of South, Central, East and North Elysium, and of Upper Scheol's temples and Marble Orchards dungeon.
-found_in: [the-core-dungeon, nascence-wilds-dungeon, south-elysium, silt-lakes-dungeon, myriad-dungeon, utopolis-temple, corona-dungeon, the-outer-isles, cavity-court-dungeon, nero-temple, scheol-redeemed-temple, scheol-unredeemed-temple, marble-orchards-dungeon, the-city-of-adonis, the-hourglass, lament-lagoon]
+found_in: [the-core-dungeon, nascence-wilds-dungeon, south-elysium, silt-lakes-dungeon, myriad-dungeon, utopolis-temple, corona-dungeon, the-outer-isles, cavity-court-dungeon, nero-temple, scheol-redeemed-temple, scheol-unredeemed-temple, marble-orchards-dungeon, the-city-of-adonis, the-hourglass, lament-lagoon, west-pivot-unredeemed-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, platforms-dungeon]
 era: [shadowlands]
-level: 50-167
+level: 50-184
 items: [214940, 236635, 214941, 234907, 40835, 214974, 214942, 238947]
 related: [wailing-spirit, piping-spirit]
 ---
@@ -33,7 +33,14 @@ In Upper Scheol they are level 100 to 110 in the spirit rooms of the
 
 In Adonis City they are level 130 to 140 in [the city of Adonis](/guides/locations/the-city-of-adonis) and around
 [Lament Lagoon](/guides/locations/lament-lagoon), and 135 at [The Hourglass](/guides/locations/the-hourglass). What
-they drop there is not known.
+they drop there is not known. Four dungeons of Adonis have them too, and those tables list their loot:
+
+| Dungeon | Level |
+| --- | --- |
+| [East Pivot high-level spirit dungeon](/guides/locations/east-pivot-high-spirit-dungeon) | 164-184 |
+| [East Pivot spirit dungeon](/guides/locations/east-pivot-spirit-dungeon) | 127-143 |
+| [Platforms dungeon](/guides/locations/platforms-dungeon) | 128-143 |
+| [West Pivot Unredeemed dungeon](/guides/locations/west-pivot-unredeemed-dungeon) | 128-143 |
 
 ## Drops
 

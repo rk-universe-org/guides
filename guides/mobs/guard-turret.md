@@ -1,9 +1,9 @@
 ---
 type: mob
 description: Turrets that guard static dungeons of Nascence, Elysium and Scheol.
-found_in: [papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, black-peaks-west-dungeon, sabres-cradle-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon, remnans-dungeon, tinker-tower-dungeon, mirador-dungeon, marble-orchards-dungeon, adieu-dungeon, approach-dungeon]
+found_in: [papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, black-peaks-west-dungeon, sabres-cradle-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon, remnans-dungeon, tinker-tower-dungeon, mirador-dungeon, marble-orchards-dungeon, adieu-dungeon, approach-dungeon, west-pivot-kolaanas-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, crown-dungeon, platforms-dungeon, vortex-dungeon, sacellum-dungeon, lament-lagoon-dungeon, dr-pons-dungeon]
 era: [shadowlands]
-level: 22-163
+level: 22-184
 related: [security-camera]
 ---
 
@@ -39,6 +39,20 @@ In North Elysium they are level 82 to 92 in the [Remnans dungeon](/guides/locati
 In Scheol they are level 100 to 112 in the [Mirador](/guides/locations/mirador-dungeon) and the
 [Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon), and 114 to 128 in the
 [Adieu](/guides/locations/adieu-dungeon) and the [Approach dungeon](/guides/locations/approach-dungeon).
+
+In Adonis they are in these dungeons, whose tables list their loot:
+
+| Dungeon | Level |
+| --- | --- |
+| [Crown dungeon](/guides/locations/crown-dungeon) | 128-143 |
+| [Dr. Pons dungeon](/guides/locations/dr-pons-dungeon) | 146-163 |
+| [East Pivot high-level spirit dungeon](/guides/locations/east-pivot-high-spirit-dungeon) | 164-184 |
+| [East Pivot spirit dungeon](/guides/locations/east-pivot-spirit-dungeon) | 127-143 |
+| [Lament Lagoon dungeon](/guides/locations/lament-lagoon-dungeon) | 121-136 |
+| [Platforms dungeon](/guides/locations/platforms-dungeon) | 128-143 |
+| [Sacellum dungeon](/guides/locations/sacellum-dungeon) | 118-133 |
+| [Vortex dungeon](/guides/locations/vortex-dungeon) | 127-142 |
+| [West Pivot Kolaanas dungeon](/guides/locations/west-pivot-kolaanas-dungeon) | 118-133 |
 
 ## Drops
 

@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Redeemed of Silence and Papagena's Paradise dungeon in Nascence, of Barter, Ripwell and two dungeons in Elysium, of the Mirador dungeon in Upper Scheol, and of At the Gates in Adonis City.
-found_in: [silence, papagenas-paradise-dungeon, barter, cold-rock-dungeon, chronos-canyon-dungeon, ripwell, mirador-dungeon, at-the-gates]
+description: Redeemed of Silence and Papagena's Paradise dungeon in Nascence, of Barter, Ripwell and two dungeons in Elysium, of the Mirador dungeon in Upper Scheol, and of At the Gates and two dungeons in Adonis.
+found_in: [silence, papagenas-paradise-dungeon, barter, cold-rock-dungeon, chronos-canyon-dungeon, ripwell, mirador-dungeon, at-the-gates, lament-lagoon-dungeon, crown-dungeon]
 era: [shadowlands]
-level: 22-135
+level: 22-143
 items: [223445, 214782, 214855, 214880, 244205, 231204, 243742]
 ---
 
@@ -21,7 +21,9 @@ In Elysium they are level 59 to 72 at [Barter](/guides/locations/barter), 61 to 
 
 In the [Mirador dungeon](/guides/locations/mirador-dungeon) in Upper Scheol they are level 100 to 112.
 In Adonis City they are level 130 [At the Gates](/guides/locations/at-the-gates), and the level 135 ones of the
-Redeemed village in [The Outmost Yard](/guides/locations/the-outmost-yard) are vendors.
+Redeemed village in [The Outmost Yard](/guides/locations/the-outmost-yard) are vendors. They are also level 121 to 136 in the
+[Lament Lagoon dungeon](/guides/locations/lament-lagoon-dungeon) and 128 to 143 in the
+[Crown dungeon](/guides/locations/crown-dungeon), whose tables list their loot.
 
 ## Drops
 

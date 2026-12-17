@@ -60,5 +60,6 @@ Most dungeons end with [Eradicus](/guides/encounters/eradicus) in the boss room.
   to 133), the Redeemed [Lament Lagoon dungeon](/guides/locations/lament-lagoon-dungeon) (121
   to 136), the Unredeemed [Vortex dungeon](/guides/locations/vortex-dungeon) (127 to 142), the
   Redeemed [Crown dungeon](/guides/locations/crown-dungeon) (128 to 143), the
-  [Platforms dungeon](/guides/locations/platforms-dungeon) (128 to 143) and the
-  [Dr. Pons dungeon](/guides/locations/dr-pons-dungeon) (146 to 163).
+  [Platforms dungeon](/guides/locations/platforms-dungeon) (128 to 143), the
+  [Dr. Pons dungeon](/guides/locations/dr-pons-dungeon) (146 to 163) and the
+  [Adonis Heckler dungeon](/guides/locations/adonis-heckler-dungeon) (150 to 163).

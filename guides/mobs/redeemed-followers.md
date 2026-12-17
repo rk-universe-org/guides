@@ -1,11 +1,11 @@
 ---
 type: mob
-description: The Redeemed with names and ranks in Papagena's Paradise dungeon in Nascence and in dungeons of Elysium and Scheol.
-found_in: [papagenas-paradise-dungeon, chronos-canyon-dungeon, sabres-cradle-dungeon, ripwell-dungeon, cold-rock-dungeon, mirador-dungeon, approach-dungeon]
+description: The Redeemed with names and ranks in Papagena's Paradise dungeon in Nascence and in dungeons of Elysium, Scheol and Adonis.
+found_in: [papagenas-paradise-dungeon, chronos-canyon-dungeon, sabres-cradle-dungeon, ripwell-dungeon, cold-rock-dungeon, mirador-dungeon, approach-dungeon, lament-lagoon-dungeon, crown-dungeon]
 era: [shadowlands]
-level: 22-128
+level: 22-143
 items: [223445, 214855, 244205]
-related: [or-mada]
+related: [or-mada, unredeemed-followers]
 ---
 
 # Redeemed followers
@@ -61,6 +61,24 @@ In the [Mirador dungeon](/guides/locations/mirador-dungeon) in Upper Scheol they
 
 In the [Approach dungeon](/guides/locations/approach-dungeon) in Lower Scheol there is only Sipius Enel
 Thar-Path, at level 114 to 128.
+
+In Adonis they are level 121 to 136 in the [Lament Lagoon dungeon](/guides/locations/lament-lagoon-dungeon), on
+floors 3 and 4 and in the boss room:
+
+- **Conservers:** Aban Mara-Shan and Enel Yeol-Nuir.
+- **Diviner:** Enel Ilad-Hume.
+- **Sipii:** Aban Lux-Nuir, Enel Lux-Mara and Enel Thar-Path.
+- **Watchers:** Enel Fala-Path, Enel Gil-Wei, Enel Hume-Yeol and Enel Mara-Cama.
+
+On floors 1 and 2 of the [Crown dungeon](/guides/locations/crown-dungeon) they are level 128 to 143:
+
+- **Acolytes:** Aban Nuir, Dan Wei and Gil Enel.
+- **Conservers:** Aban Mara-Shan, Enel Gil-Cama and Enel Yeol-Nuir.
+- **Diviners:** Aban Gil-Yeol and Aban Hume-Ocra.
+- **Sipii:** Aban Lux-Nuir, Aban Ulma-Kald, Enel Gil-Gil and Enel Lux-Mara.
+- **Watcher:** Aban Kald-Wei.
+
+Both Adonis dungeons' tables list their loot.
 
 ## Drops
 

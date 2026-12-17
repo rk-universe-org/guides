@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Hiathlins of the Monopolis dungeon in North Elysium, of the Halls of Scheol and of the Highlands dungeon, a good source of canisters and Spirit Baubles.
-found_in: [monopolis-dungeon, halls-of-scheol, highlands-dungeon]
+description: Hiathlins of the Monopolis dungeon in North Elysium, of the Halls of Scheol, of the Highlands dungeon and of a West Pivot dungeon in Adonis, a good source of canisters and Spirit Baubles.
+found_in: [monopolis-dungeon, halls-of-scheol, highlands-dungeon, west-pivot-kolaanas-dungeon]
 era: [shadowlands]
-level: 81-112
+level: 81-133
 items: [214781, 214782, 223445, 223434, 223436, 223438, 223440, 223442]
 related: [hoathlan, cagey-hoathlan, vivacious-hoathlan]
 ---
@@ -20,6 +20,9 @@ behind two arches near the stairs in the east. It is one of the two best places 
 
 In the [Highlands dungeon](/guides/locations/highlands-dungeon) in Upper Scheol they are level 100 to 112, and drop
 only gems, parts and hides.
+
+In the [West Pivot Kolaanas dungeon](/guides/locations/west-pivot-kolaanas-dungeon) in Adonis they are level 118 to
+133, and drop the baubles and gems.
 
 ## Drops
 

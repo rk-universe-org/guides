@@ -1,9 +1,9 @@
 ---
 type: mob
 description: Spirits of Old Frontier, the Wetlands dungeon, Elysium and the Marble Orchards dungeon in Upper Scheol, a datadisc target.
-found_in: [old-frontier, wetlands-dungeon, south-elysium, silt-lakes-dungeon, corona-dungeon, cavity-court-dungeon, marble-orchards-dungeon, at-the-gates, the-city-of-adonis, the-outmost-yard]
+found_in: [old-frontier, wetlands-dungeon, south-elysium, silt-lakes-dungeon, corona-dungeon, cavity-court-dungeon, marble-orchards-dungeon, at-the-gates, the-city-of-adonis, the-outmost-yard, west-pivot-unredeemed-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, platforms-dungeon]
 era: [shadowlands]
-level: 10-167
+level: 10-184
 items: [259956, 214940, 236635, 214941, 234907, 40835, 214974, 214942, 238947]
 related: [datadiscs-dr-rosenblatt]
 ---
@@ -28,7 +28,15 @@ to 112.
 
 In Adonis City they are level 135, in the passage of [At the Gates](/guides/locations/at-the-gates), in
 [the city of Adonis](/guides/locations/the-city-of-adonis) and in
-[The Outmost Yard](/guides/locations/the-outmost-yard). What they drop there is not known.
+[The Outmost Yard](/guides/locations/the-outmost-yard). What they drop there is not known. Four dungeons of Adonis have
+them too, and those tables list their loot:
+
+| Dungeon | Level |
+| --- | --- |
+| [East Pivot high-level spirit dungeon](/guides/locations/east-pivot-high-spirit-dungeon) | 164-184 |
+| [East Pivot spirit dungeon](/guides/locations/east-pivot-spirit-dungeon) | 127-143 |
+| [Platforms dungeon](/guides/locations/platforms-dungeon) | 128-143 |
+| [West Pivot Unredeemed dungeon](/guides/locations/west-pivot-unredeemed-dungeon) | 128-143 |
 
 ## Drops
 

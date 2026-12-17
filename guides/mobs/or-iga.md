@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Redeemed of the Chronos Canyon dungeon in Central Elysium and the Mirador dungeon in Upper Scheol.
-found_in: [chronos-canyon-dungeon, mirador-dungeon]
+description: Redeemed of the Chronos Canyon dungeon in Central Elysium, the Mirador dungeon in Upper Scheol and the Crown dungeon in Adonis.
+found_in: [chronos-canyon-dungeon, mirador-dungeon, crown-dungeon]
 era: [shadowlands]
-level: 61-112
+level: 61-143
 items: [214782, 214855, 223445, 244205, 231204]
 related: [or-igo]
 ---
@@ -12,7 +12,8 @@ related: [or-igo]
 
 Or-Igas are Redeemed. They are level 61 to 68 in the
 [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon) and 100 to 112 in the
-[Mirador dungeon](/guides/locations/mirador-dungeon) in Upper Scheol.
+[Mirador dungeon](/guides/locations/mirador-dungeon) in Upper Scheol. On floors 1 and 2 of the
+[Crown dungeon](/guides/locations/crown-dungeon) in Adonis they are level 128 to 143, and its table lists their loot.
 
 ## Drops
 

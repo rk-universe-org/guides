@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Spirits of dungeons in Nascence, Elysium and Scheol, most of which drop Novictum and metal ore.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, wall-of-the-enthroned-dungeon, heckler-dungeon, cavity-court-dungeon, ripwell-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon, marble-orchards-dungeon, approach-dungeon]
+description: Spirits of dungeons in Nascence, Elysium, Scheol and Adonis, most of which drop Novictum and metal ore.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, wall-of-the-enthroned-dungeon, heckler-dungeon, cavity-court-dungeon, ripwell-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon, marble-orchards-dungeon, approach-dungeon, east-pivot-high-spirit-dungeon, lament-lagoon-dungeon, dr-pons-dungeon]
 era: [shadowlands]
-level: 18-128
+level: 18-184
 items: [214940, 236635, 214941, 234907, 40835]
 related: [slinking-spirit, pained-spirit, radiant-spirit]
 ---
@@ -38,6 +38,10 @@ the [Monopolis dungeon](/guides/locations/monopolis-dungeon).
 In Scheol they are level 100 to 112 in the
 [Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon) and 114 to 128 in the
 [Approach dungeon](/guides/locations/approach-dungeon).
+
+In Adonis they are level 121 to 136 in the [Lament Lagoon dungeon](/guides/locations/lament-lagoon-dungeon), 146 to
+163 in the [Dr. Pons dungeon](/guides/locations/dr-pons-dungeon) and 164 to 184 in the
+[East Pivot high-level spirit dungeon](/guides/locations/east-pivot-high-spirit-dungeon), whose tables list their loot.
 
 ## Drops
 

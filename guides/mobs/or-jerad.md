@@ -1,9 +1,9 @@
 ---
 type: mob
 description: Redeemed of Silence, wanted for The Mariner's Father, Chapter 4, of two dungeons in Elysium and of the Mirador dungeon in Upper Scheol.
-found_in: [silence, chronos-canyon-dungeon, ripwell-dungeon, mirador-dungeon]
+found_in: [silence, chronos-canyon-dungeon, ripwell-dungeon, mirador-dungeon, crown-dungeon]
 era: [shadowlands]
-level: 35-112
+level: 35-143
 items: [214789, 214782, 214855, 223445, 244205, 231204]
 related: [mariners-father-unredeemed-4]
 ---
@@ -20,6 +20,9 @@ In Elysium they are level 61 to 68 in the
 [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon) and 82 to 92 in the
 [Ripwell dungeon](/guides/locations/ripwell-dungeon). In the
 [Mirador dungeon](/guides/locations/mirador-dungeon) in Upper Scheol they are level 100 to 112.
+
+On floors 1 and 2 of the [Crown dungeon](/guides/locations/crown-dungeon) in Adonis they are level 128 to 143, and
+its table lists their loot.
 
 ## Drops
 

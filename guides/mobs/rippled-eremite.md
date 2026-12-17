@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Eremites of Central, West and East Elysium, where they drop Insignias of Enel and Shere, and of The Hourglass in Adonis City.
-found_in: [chronos-canyon, the-shunpike, archbile, the-fallen-forest, black-peaks-west, whispervale-east, the-hourglass]
+description: Eremites of Central, West and East Elysium, where they drop Insignias of Enel and Shere, and of The Hourglass and the Dr. Pons dungeon in Adonis.
+found_in: [chronos-canyon, the-shunpike, archbile, the-fallen-forest, black-peaks-west, whispervale-east, the-hourglass, dr-pons-dungeon]
 era: [shadowlands]
-level: 65-82
-items: [214781, 214782]
+level: 65-163
+items: [214781, 214782, 238947, 224049, 224052]
 related: [fecund-eremite, sparkling-eremite]
 ---
 
@@ -19,13 +19,15 @@ at [Archbile](/guides/locations/archbile), in
 [The Black Peaks](/guides/locations/black-peaks-west). In
 [Whispervale](/guides/locations/whispervale-east) in East Elysium they are level 70 to 79.
 
-They also live at [The Hourglass](/guides/locations/the-hourglass) in Adonis City. Their level there is not known.
+They also live at [The Hourglass](/guides/locations/the-hourglass) in Adonis City, where their level and loot are not
+known. In the [Dr. Pons dungeon](/guides/locations/dr-pons-dungeon) in Adonis Abyss they are level 146 to 163.
 
 ## Drops
 
-These are from Elysium; what they drop in Adonis is not known.
-
 | Icon | Drop |
 | --- | --- |
-| {{icon:214781}} | {{link:214781}} |
-| {{icon:214782}} | {{link:214782}} |
+| {{icon:214781}} | {{link:214781}}, in Elysium |
+| {{icon:214782}} | {{link:214782}}, in Elysium |
+| {{icon:238947}} | {{link:238947}}, in the Dr. Pons dungeon |
+| {{icon:224049}} | {{link:224049}}, in the Dr. Pons dungeon |
+| {{icon:224052}} | {{link:224052}}, in the Dr. Pons dungeon |

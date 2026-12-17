@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Redeemed of Central, West and East Elysium, mostly in dungeons, of The Court and two dungeons in Scheol, and of The Outmost Yard in Adonis City.
-found_in: [utopolis-temple, chronos-canyon-dungeon, sabres-cradle, sabres-cradle-dungeon, whispervale-east, ripwell-dungeon, the-court, scheol-redeemed-temple, mirador-dungeon, approach-dungeon, the-outmost-yard]
+description: Redeemed of Central, West and East Elysium, mostly in dungeons, of The Court and two dungeons in Scheol, and of The Outmost Yard and two dungeons in Adonis.
+found_in: [utopolis-temple, chronos-canyon-dungeon, sabres-cradle, sabres-cradle-dungeon, whispervale-east, ripwell-dungeon, the-court, scheol-redeemed-temple, mirador-dungeon, approach-dungeon, the-outmost-yard, lament-lagoon-dungeon, crown-dungeon]
 era: [shadowlands]
-level: 61-132
+level: 61-143
 items: [214782, 214855, 214881, 223445, 244205, 231204, 243739, 243742]
 related: [el-moda, or-mada, or-moda-taka]
 ---
@@ -24,7 +24,9 @@ At [The Court](/guides/locations/the-court) in Upper Scheol they are level 100 t
 the boss room of the [Approach dungeon](/guides/locations/approach-dungeon).
 
 On the hill of [The Outmost Yard](/guides/locations/the-outmost-yard) in Adonis City they are level 130 to 132. The
-table there lists what they drop, {{item:214881}} included.
+table there lists what they drop, {{item:214881}} included. They are also level 121 to 136 in the
+[Lament Lagoon dungeon](/guides/locations/lament-lagoon-dungeon) and 128 to 143 in the
+[Crown dungeon](/guides/locations/crown-dungeon), whose tables list their loot.
 
 ## Drops
 

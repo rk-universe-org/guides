@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Cameras that watch three of the static dungeons of Nascence and six of Elysium.
-found_in: [papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, cold-rock-dungeon, heckler-dungeon, stormshelter-dungeon, remnans-dungeon, tinker-tower-dungeon]
+description: Cameras that watch static dungeons of Nascence, Elysium and Adonis.
+found_in: [papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, cold-rock-dungeon, heckler-dungeon, stormshelter-dungeon, remnans-dungeon, tinker-tower-dungeon, east-pivot-spirit-dungeon, crown-dungeon, platforms-dungeon, sacellum-dungeon]
 era: [shadowlands]
 level: 22-163
 related: [guard-turret]
@@ -23,6 +23,11 @@ In South Elysium they are level 65 to 73 in the
 
 In North Elysium they are level 82 to 92 in the [Remnans dungeon](/guides/locations/remnans-dungeon) and
 146 to 163 in the [Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon).
+
+In Adonis they are level 118 to 133 in the [Sacellum dungeon](/guides/locations/sacellum-dungeon), 127 to 143 in the
+[East Pivot spirit dungeon](/guides/locations/east-pivot-spirit-dungeon), and 128 to 143 in the
+[Crown](/guides/locations/crown-dungeon) and the [Platforms dungeon](/guides/locations/platforms-dungeon). Those
+tables list their loot.
 
 ## Drops
 

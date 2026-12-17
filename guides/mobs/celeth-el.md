@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Unredeemed of three Nascence dungeons, of two dungeons in West and North Elysium and of the Adieu dungeon in Lower Scheol.
-found_in: [brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, black-peaks-west-dungeon, remnans-dungeon, adieu-dungeon]
+description: Unredeemed of three Nascence dungeons, of two dungeons in West and North Elysium, of the Adieu dungeon in Lower Scheol and of two dungeons in Adonis.
+found_in: [brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, black-peaks-west-dungeon, remnans-dungeon, adieu-dungeon, west-pivot-unredeemed-dungeon, sacellum-dungeon]
 era: [shadowlands]
-level: 45-128
+level: 45-143
 items: [223445, 214788, 214781, 214840, 244205, 231204]
 ---
 
@@ -18,6 +18,10 @@ to 76, and on the first floor of the [Remnans dungeon](/guides/locations/remnans
 
 In the [Adieu dungeon](/guides/locations/adieu-dungeon) in Lower Scheol they are level 114 to 128, on floors 2
 and 3 and in the boss room.
+
+In Adonis they are level 118 to 133 in the [Sacellum dungeon](/guides/locations/sacellum-dungeon) and 128 to 143 in
+the [West Pivot Unredeemed dungeon](/guides/locations/west-pivot-unredeemed-dungeon). Both dungeons' tables list their
+loot.
 
 ## Drops
 

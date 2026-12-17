@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Unredeemed of the Black Peaks dungeon in West Elysium and of Roch's Keep in Upper Scheol.
-found_in: [black-peaks-west-dungeon, rochs-keep, scheol-unredeemed-temple, the-city-of-adonis]
+found_in: [black-peaks-west-dungeon, rochs-keep, scheol-unredeemed-temple, the-city-of-adonis, vortex-dungeon]
 era: [shadowlands]
 level: 68-142
 items: [214781, 214840, 223445, 231204, 243742]
@@ -16,7 +16,8 @@ Calun-Curs are Unredeemed. They are level 68 to 76 in the
 [Unredeemed Temple](/guides/locations/scheol-unredeemed-temple).
 
 In the village of [the city of Adonis](/guides/locations/the-city-of-adonis) they are level 137 to 142. What they
-drop there is not known.
+drop there is not known. In the [Vortex dungeon](/guides/locations/vortex-dungeon) they are level 127 to 142, and its
+table lists their loot.
 
 ## Drops
 
