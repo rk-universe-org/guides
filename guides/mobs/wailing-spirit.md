@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Spirits of six Nascence and three South Elysium dungeons that drop Disturbed Sequences of Novictum and metal ore.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon]
+description: Spirits of six Nascence and four Elysium dungeons that drop Disturbed Sequences of Novictum and metal ore.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, wall-of-the-enthroned-dungeon]
 era: [shadowlands]
 level: 18-108
 items: [214940, 236635, 214941]
@@ -22,6 +22,9 @@ In South Elysium they are level 65 to 73 on the second floor of the
 [Myriad dungeon](/guides/locations/myriad-dungeon) and 96 to 108 on the first floor of the
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon).
 
+In the [Wall of the Enthroned dungeon](/guides/locations/wall-of-the-enthroned-dungeon) in Central
+Elysium they are level 77 to 87.
+
 ## Drops
 
 | Icon | Drop |
@@ -36,5 +39,6 @@ The spirits and ore they also drop are in each dungeon's table:
 [Papageno's Paradise](/guides/locations/papagenos-paradise-dungeon),
 [Wetlands](/guides/locations/wetlands-dungeon), [The Core](/guides/locations/the-core-dungeon),
 [Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
-[Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon) and
-[Cold Rock](/guides/locations/cold-rock-dungeon).
+[Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon),
+[Cold Rock](/guides/locations/cold-rock-dungeon) and
+[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon).

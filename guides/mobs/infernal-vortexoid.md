@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Vortexoids of the Nascence and South Elysium dungeons that drop Shadowlands weapons.
-found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon]
+description: Vortexoids of the Nascence and Elysium dungeons, most of which drop Shadowlands weapons.
+found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon]
 era: [shadowlands]
-level: 18-80
-items: [243739]
+level: 18-167
+items: [243739, 227654, 259380, 259368, 259378, 56175]
 related: [malah-fama, mortiig-predator]
 ---
 
@@ -20,11 +20,20 @@ In South Elysium they are level 65 to 73 in the
 [Myriad dungeon](/guides/locations/myriad-dungeon), next to the
 [Mortiig Predators](/guides/mobs/mortiig-predator).
 
+In Central Elysium they are level 77 to 87 in the
+[Wall of the Enthroned dungeon](/guides/locations/wall-of-the-enthroned-dungeon) and 151 to 167 in
+the [Corona dungeon](/guides/locations/corona-dungeon).
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:243739}} | {{link:243739}}, in South Elysium |
+| {{icon:227654}} | {{link:227654}}, in Wall of the Enthroned |
+| {{icon:259380}} | {{link:259380}}, in Corona |
+| {{icon:259368}} | {{link:259368}}, in Corona |
+| {{icon:259378}} | {{link:259378}}, in Corona |
+| {{icon:56175}} | {{link:56175}}, in Corona |
 
 The weapons, nano crystals and gems are in each dungeon's table:
 [Old Frontier (west)](/guides/locations/old-frontier-west-dungeon),
@@ -33,5 +42,6 @@ The weapons, nano crystals and gems are in each dungeon's table:
 [Two Mountains](/guides/locations/two-mountains-dungeon),
 [Kolaanas](/guides/locations/kolaanas-dungeon), [The Core](/guides/locations/the-core-dungeon),
 [Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
-[Silt Lakes](/guides/locations/silt-lakes-dungeon) and
-[Myriad](/guides/locations/myriad-dungeon).
+[Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon),
+[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon) and
+[Corona](/guides/locations/corona-dungeon).

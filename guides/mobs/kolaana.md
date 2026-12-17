@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Residents of three Nascence dungeons and of South Elysium that drop Insignias of Enel and Shere and Spirit Baubles.
-found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon]
+description: Residents of three Nascence dungeons and of Elysium, most of which drop Insignias of Enel and Shere and Spirit Baubles.
+found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon]
 era: [shadowlands]
 level: 22-108
 items: [214781, 214782, 223434, 223436, 223438, 223440, 223442]
@@ -18,6 +18,9 @@ In [South Elysium](/guides/locations/south-elysium) they are level 50 to 70 on t
 the east coast, 71 to 80 in the [Myriad dungeon](/guides/locations/myriad-dungeon), where
 Kolaana-Behn, Kolaana-Dren and Kolaana-Ana join them, and 96 to 108 in the
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon).
+
+In the [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon) in Central Elysium they are
+level 61 to 68 and drop only gems and hides.
 
 ## Drops
 
@@ -37,5 +40,6 @@ they drop the insignias, and in the Cold Rock dungeon the baubles.
 The gems, parts and hides they also drop are in each dungeon's table:
 [Papageno's Paradise](/guides/locations/papagenos-paradise-dungeon),
 [Wetlands](/guides/locations/wetlands-dungeon),
-[Kolaanas](/guides/locations/kolaanas-dungeon), [Myriad](/guides/locations/myriad-dungeon) and
-[Cold Rock](/guides/locations/cold-rock-dungeon).
+[Kolaanas](/guides/locations/kolaanas-dungeon), [Myriad](/guides/locations/myriad-dungeon),
+[Cold Rock](/guides/locations/cold-rock-dungeon) and
+[Chronos Canyon](/guides/locations/chronos-canyon-dungeon).

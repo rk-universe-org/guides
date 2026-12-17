@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Spirits of two Nascence dungeons and of South Elysium.
-found_in: [the-core-dungeon, nascence-wilds-dungeon, south-elysium, silt-lakes-dungeon, myriad-dungeon]
+description: Spirits of two Nascence dungeons and of South and Central Elysium.
+found_in: [the-core-dungeon, nascence-wilds-dungeon, south-elysium, silt-lakes-dungeon, myriad-dungeon, utopolis-temple, corona-dungeon]
 era: [shadowlands]
-level: 50-80
-items: [214940, 236635]
+level: 50-167
+items: [214940, 236635, 214941, 214974, 214942, 238947]
 related: [wailing-spirit]
 ---
 
@@ -19,15 +19,24 @@ In Elysium they are level 50 to 70 all over [South Elysium](/guides/locations/so
 73 on the second floor of the [Silt Lakes dungeon](/guides/locations/silt-lakes-dungeon) and 71 to
 80 on the third floor of the [Myriad dungeon](/guides/locations/myriad-dungeon).
 
+In Central Elysium they are level 70 to 80 in the spirit room of the
+[Utopolis Temple](/guides/locations/utopolis-temple) and 151 to 167 on the first two floors of the
+[Corona dungeon](/guides/locations/corona-dungeon).
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
-| {{icon:214940}} | {{link:214940}} |
+| {{icon:214940}} | {{link:214940}}, in Nascence and South Elysium |
 | {{icon:236635}} | {{link:236635}}, for shades |
+| {{icon:214941}} | {{link:214941}}, in the Utopolis Temple |
+| {{icon:214974}} | {{link:214974}}, in the Corona dungeon |
+| {{icon:214942}} | {{link:214942}}, in the Corona dungeon |
+| {{icon:238947}} | {{link:238947}}, in the Corona dungeon |
 
 The spirits and ore they also drop are in each dungeon's table:
 [The Core](/guides/locations/the-core-dungeon),
 [Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
-[Silt Lakes](/guides/locations/silt-lakes-dungeon) and
-[Myriad](/guides/locations/myriad-dungeon).
+[Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon),
+[Utopolis Temple](/guides/locations/utopolis-temple) and
+[Corona](/guides/locations/corona-dungeon).

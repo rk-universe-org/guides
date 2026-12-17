@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Redeemed fighters of Silence, wanted for The Mariner's Father, Chapter 4.
-found_in: [silence]
+description: Redeemed of Silence, wanted for The Mariner's Father, Chapter 4, and of the Chronos Canyon dungeon in Central Elysium.
+found_in: [silence, chronos-canyon-dungeon]
 era: [shadowlands]
-level: 35-50
-items: [214789]
+level: 35-68
+items: [214789, 214782, 223445, 231204]
 related: [mariners-father-unredeemed-4]
 ---
 
@@ -16,11 +16,18 @@ Or-Jerads are Redeemed fighters of level 35 to 50 at [Silence](/guides/locations
 [The Mariner's Father, Chapter 4](/guides/quests/mariners-father-unredeemed-4) sends you after
 them.
 
+In the [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon) in Central Elysium they are
+level 61 to 68.
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
-| {{icon:214789}} | {{link:214789}} |
+| {{icon:214789}} | {{link:214789}}, at Silence |
+| {{icon:214782}} | {{link:214782}}, in the dungeon |
+| {{icon:223445}} | {{link:223445}}, in the dungeon |
+| {{icon:231204}} | {{link:231204}}, in the dungeon |
 
-The weapons, armour and nano crystals they also drop are in the table of
-[Silence](/guides/locations/silence).
+The weapons, armour and nano crystals they also drop are in the tables of
+[Silence](/guides/locations/silence) and the
+[Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon).

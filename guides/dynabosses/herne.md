@@ -1,0 +1,36 @@
+---
+type: dynaboss
+description: A level 130 boss in the middle of the catacombs under the two temples of Elysium.
+found_in: [utopolis-temple, nero-temple]
+era: [shadowlands]
+level: 130
+items: [238922, 238933, 233245, 238914, 238910, 233183, 239835, 233294, 233279, 233309, 238916, 238918, 233238]
+related: [arawn, bean-sidhe, blood-of-acheron, emissary-of-annwn, mare, slaugh]
+---
+
+# Herne
+
+Herne is level 130 and stands in the middle of the central room of the catacombs. The catacombs under
+the [Utopolis Temple](/guides/locations/utopolis-temple) and the
+[Nero Temple](/guides/locations/nero-temple) have the same layout and the same seven bosses.
+
+## Drops
+
+| Icon | Drop |
+| --- | --- |
+| {{icon:238922}} | {{link:238922}} |
+| {{icon:238933}} | {{link:238933}} |
+| {{icon:233245}} | {{link:233245}} |
+| {{icon:238914}} | {{link:238914}} |
+| {{icon:238910}} | {{link:238910}} |
+| {{icon:233183}} | {{link:233183}} |
+| {{icon:239835}} | {{link:239835}} |
+| {{icon:233294}} | {{link:233294}} |
+| {{icon:233279}} | {{link:233279}} |
+| {{icon:233309}} | {{link:233309}} |
+| {{icon:238916}} | {{link:238916}} |
+| {{icon:238918}} | {{link:238918}} |
+| {{icon:233238}} | {{link:233238}} |
+
+What every mob of the catacombs drops is in the table of the
+[Utopolis Temple](/guides/locations/utopolis-temple).

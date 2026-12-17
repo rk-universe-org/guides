@@ -1,11 +1,11 @@
 ---
 type: mob
-description: Residents of the Wetlands dungeon in Nascence and the Cold Rock dungeon in South Elysium that drop Spirit Baubles.
-found_in: [wetlands-dungeon, cold-rock-dungeon]
+description: Residents of a Nascence dungeon and two Elysium dungeons, most of which drop Spirit Baubles.
+found_in: [wetlands-dungeon, cold-rock-dungeon, corona-dungeon]
 era: [shadowlands]
-level: 45-108
+level: 45-167
 items: [214781, 214782, 223434, 223436, 223438, 223440, 223442]
-related: [kolaana]
+related: [kolaana, cagey-hoathlan]
 ---
 
 # Hoathlan
@@ -13,7 +13,8 @@ related: [kolaana]
 Hoathlans are level 45 to 51 in the [Wetlands dungeon](/guides/locations/wetlands-dungeon), next to
 the [Kolaanas](/guides/mobs/kolaana). On the third floor of the
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon) they are level 96 to 108 and drop the
-baubles, but no insignias.
+baubles, but no insignias. In the [Corona dungeon](/guides/locations/corona-dungeon) they are level
+151 to 167 and drop only gems, parts and hides.
 
 ## Drops
 
@@ -28,5 +29,6 @@ baubles, but no insignias.
 | {{icon:223442}} | {{link:223442}} |
 
 The gems they also drop are in the tables of the
-[Wetlands dungeon](/guides/locations/wetlands-dungeon) and the
-[Cold Rock dungeon](/guides/locations/cold-rock-dungeon).
+[Wetlands dungeon](/guides/locations/wetlands-dungeon), the
+[Cold Rock dungeon](/guides/locations/cold-rock-dungeon) and the
+[Corona dungeon](/guides/locations/corona-dungeon).

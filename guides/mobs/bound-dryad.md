@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Dryads found in seven of the static dungeons of Nascence and two of South Elysium.
-found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon]
+description: Dryads found in seven of the static dungeons of Nascence and four of Elysium.
+found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon]
 era: [shadowlands]
-level: 18-80
+level: 18-167
 ---
 
 # Bound Dryad
@@ -17,6 +17,10 @@ In South Elysium they are level 65 to 73 in the
 [Silt Lakes dungeon](/guides/locations/silt-lakes-dungeon) and 71 to 80 in the
 [Myriad dungeon](/guides/locations/myriad-dungeon).
 
+In Central Elysium they are level 77 to 87 in the
+[Wall of the Enthroned dungeon](/guides/locations/wall-of-the-enthroned-dungeon) and 151 to 167 in
+the [Corona dungeon](/guides/locations/corona-dungeon).
+
 ## Drops
 
 They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
@@ -26,5 +30,6 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [Two Mountains](/guides/locations/two-mountains-dungeon),
 [Kolaanas](/guides/locations/kolaanas-dungeon), [The Core](/guides/locations/the-core-dungeon),
 [Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
-[Silt Lakes](/guides/locations/silt-lakes-dungeon) and
-[Myriad](/guides/locations/myriad-dungeon).
+[Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon),
+[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon) and
+[Corona](/guides/locations/corona-dungeon).

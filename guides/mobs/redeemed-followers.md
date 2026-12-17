@@ -1,7 +1,7 @@
 ---
 type: mob
-description: The Redeemed with names and ranks in Papagena's Paradise dungeon in Nascence and the Cold Rock dungeon in South Elysium.
-found_in: [papagenas-paradise-dungeon, cold-rock-dungeon]
+description: The Redeemed with names and ranks in Papagena's Paradise dungeon in Nascence and two dungeons of Elysium.
+found_in: [papagenas-paradise-dungeon, chronos-canyon-dungeon, cold-rock-dungeon]
 era: [shadowlands]
 level: 22-108
 items: [223445]
@@ -20,6 +20,14 @@ They are level 22 to 26 and drop the same things:
 - **Sipii:** Aban Lux-Nuir and Enel Gil-Gil.
 - **Watchers:** Aban Kald-Wei, Enel Gil-Wei and Enel Mara-Cama.
 
+In the [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon) they are level 61 to 68:
+
+- **Acolytes:** Aban Nuir, Dan Wei and Gil Enel.
+- **Conservers:** Aban Mara-Shan, Enel Gil-Cama and Enel Yeol-Nuir.
+- **Diviners:** Aban Gil-Yeol and Enel Ilad-Hume.
+- **Sipii:** Aban Lux-Nuir and Aban Ulma-Kald.
+- **Watchers:** Aban Wei-Nuir and Enel Gil-Wei.
+
 More of them are on the second floor of the
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon), at level 96 to 108:
 
@@ -36,5 +44,6 @@ More of them are on the second floor of the
 | {{icon:223445}} | {{link:223445}} |
 
 The weapons, nano crystals, gems and patterns they also drop are in the tables of
-[Papagena's Paradise dungeon](/guides/locations/papagenas-paradise-dungeon) and the
+[Papagena's Paradise dungeon](/guides/locations/papagenas-paradise-dungeon), the
+[Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon) and the
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon).

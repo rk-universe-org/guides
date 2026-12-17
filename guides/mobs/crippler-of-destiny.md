@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Cripplers of three Nascence dungeons, from level 18 up to 61.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, kolaanas-dungeon]
+description: Cripplers of three Nascence and two Central Elysium dungeons, from level 18 up to 167.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, kolaanas-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon]
 era: [shadowlands]
-level: 18-61
+level: 18-167
 related: [crippler-of-growth]
 ---
 
@@ -14,9 +14,15 @@ Cripplers of Destiny are level 18 to 20 in the
 [Papagena's Paradise dungeon](/guides/locations/papagenas-paradise-dungeon) and 54 to 61 in the
 [Kolaanas dungeon](/guides/locations/kolaanas-dungeon).
 
+In Central Elysium they are level 77 to 87 in the
+[Wall of the Enthroned dungeon](/guides/locations/wall-of-the-enthroned-dungeon) and 151 to 167 in
+the [Corona dungeon](/guides/locations/corona-dungeon).
+
 ## Drops
 
 They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
 [Old Frontier (east)](/guides/locations/old-frontier-east-dungeon),
-[Papagena's Paradise](/guides/locations/papagenas-paradise-dungeon) and
-[Kolaanas](/guides/locations/kolaanas-dungeon).
+[Papagena's Paradise](/guides/locations/papagenas-paradise-dungeon),
+[Kolaanas](/guides/locations/kolaanas-dungeon),
+[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon) and
+[Corona](/guides/locations/corona-dungeon).

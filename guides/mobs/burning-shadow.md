@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Shadows of fire in the static dungeons of Nascence and South Elysium, alongside the Icy Shadows.
-found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon]
+description: Shadows of fire in the static dungeons of Nascence and Elysium, alongside the Icy Shadows.
+found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon]
 era: [shadowlands]
-level: 18-73
+level: 18-167
 related: [icy-shadow]
 ---
 
@@ -18,6 +18,11 @@ and reach 54 to 61 in the [Kolaanas dungeon](/guides/locations/kolaanas-dungeon)
 In the [Silt Lakes dungeon](/guides/locations/silt-lakes-dungeon) in South Elysium they are level 65
 to 73.
 
+In Central Elysium they are level 61 to 68 in the
+[Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon), 77 to 87 in the
+[Wall of the Enthroned dungeon](/guides/locations/wall-of-the-enthroned-dungeon) and 151 to 167 in
+the [Corona dungeon](/guides/locations/corona-dungeon).
+
 ## Drops
 
 They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
@@ -26,5 +31,8 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [Brawl](/guides/locations/brawl-dungeon),
 [Two Mountains](/guides/locations/two-mountains-dungeon),
 [Misty Dreams](/guides/locations/misty-dreams-dungeon),
-[Kolaanas](/guides/locations/kolaanas-dungeon) and
-[Silt Lakes](/guides/locations/silt-lakes-dungeon).
+[Kolaanas](/guides/locations/kolaanas-dungeon),
+[Silt Lakes](/guides/locations/silt-lakes-dungeon),
+[Chronos Canyon](/guides/locations/chronos-canyon-dungeon),
+[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon) and
+[Corona](/guides/locations/corona-dungeon).

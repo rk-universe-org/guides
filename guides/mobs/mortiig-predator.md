@@ -1,17 +1,18 @@
 ---
 type: mob
-description: Mortiigs of five Nascence and two South Elysium dungeons that drop Shadowlands weapons, and the Mudurlugu in Elysium.
-found_in: [the-weavers-dungeon, two-mountains-dungeon, misty-dreams-dungeon, wetlands-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon]
+description: Mortiigs of five Nascence dungeons and of South and Central Elysium, some of which drop Shadowlands weapons.
+found_in: [the-weavers-dungeon, two-mountains-dungeon, misty-dreams-dungeon, wetlands-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon]
 era: [shadowlands]
-level: 36-80
-items: [243739]
+level: 36-167
+items: [243739, 227654]
 related: [infernal-vortexoid]
 ---
 
 # Mortiig Predator
 
-Mortiig Predators live in the dungeons of [Nascence](/guides/locations/nascence) and
-[South Elysium](/guides/locations/south-elysium):
+Mortiig Predators live in the dungeons of [Nascence](/guides/locations/nascence),
+[South Elysium](/guides/locations/south-elysium) and
+[Central Elysium](/guides/locations/central-elysium):
 
 | Dungeon | Level |
 | --- | --- |
@@ -22,14 +23,19 @@ Mortiig Predators live in the dungeons of [Nascence](/guides/locations/nascence)
 | [Nascence Wilds](/guides/locations/nascence-wilds-dungeon) | 54-61 |
 | [Silt Lakes](/guides/locations/silt-lakes-dungeon) | 65-73 |
 | [Myriad](/guides/locations/myriad-dungeon) | 71-80 |
+| [Black Peaks (central)](/guides/locations/black-peaks-central-dungeon) | 77-87 |
+| [Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon) | 77-87 |
+| [Corona](/guides/locations/corona-dungeon) | 151-167 |
 
-In Two Mountains, Nascence Wilds, Silt Lakes and Myriad they are joined by
-[Infernal Vortexoids](/guides/mobs/infernal-vortexoid), which drop the same things.
+In Two Mountains, Nascence Wilds, Silt Lakes, Myriad and Wall of the Enthroned they are joined by
+[Infernal Vortexoids](/guides/mobs/infernal-vortexoid), which drop the same things. Corona has both
+too, but there only the Vortexoids drop weapons.
 
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:243739}} | {{link:243739}}, in Silt Lakes and Myriad |
+| {{icon:227654}} | {{link:227654}}, in Black Peaks and Wall of the Enthroned |
 
 The weapons, gems and other things they also drop are in the table of each dungeon.

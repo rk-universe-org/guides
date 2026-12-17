@@ -1,32 +1,39 @@
 ---
 type: location
 category: dungeon
-description: A dungeon at the Wall of the Enthroned in central Elysium, with monsters of level 77 to 87 and Abominus in the boss room.
+description: A dungeon at the Wall of the Enthroned in Central Elysium, with mobs of level 77 to 87 and a level 95 Abominus in the boss room.
 parent: wall-of-the-enthroned
 era: [shadowlands]
 level: 77-87
+items: [42640, 227654, 214940, 232726, 232732, 232738, 232744, 232750, 232756, 232762, 232768, 232774, 232780, 232786, 232792, 232798, 232804, 232810, 232816, 232822, 232828, 232834, 232839]
 ---
 
 # Wall of the Enthroned dungeon
 
 This dungeon opens at 981 x 881, at the
 [Wall of the Enthroned](/guides/locations/wall-of-the-enthroned) in
-[Central Elysium](/guides/locations/central-elysium). It has three floors and a boss room. Its monsters are
-level 77 to 87, and the items they drop are QL 79 to 88.
+[Central Elysium](/guides/locations/central-elysium). The map calls it Deep Earth Artery. It has
+three floors and a boss room. Its mobs are level 77 to 87, and the items they drop are QL 79 to 88.
 
-## Inside
+## Mobs
 
-| Mobs | Where | Drops |
+| Mob | Level | Drops |
 | --- | --- | --- |
-| Bound Dryads, Cripplers of Destiny, Icy and Burning Shadows, Guard Turrets | | gems, monster parts, Novictum-spangled hide, jewels |
-| Mortiigs, Predators, Malah Fama, Infernal Vortexoids | | Novictum-spangled hide, gems, jewels, {{item:227654}} |
-| Wailing Spirits | | small pieces of metal ore, {{item:214940}} |
+| [Infernal Vortexoid](/guides/mobs/infernal-vortexoid) | 77-87 | {{item:227654}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Malah Fama](/guides/mobs/malah-fama) | 77-87 | {{item:227654}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Mortiig Predator](/guides/mobs/mortiig-predator) | 77-87 | {{item:227654}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Bound Dryad](/guides/mobs/bound-dryad) | 77-87 | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Burning Shadow](/guides/mobs/burning-shadow) | 77-87 | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Icy Shadow](/guides/mobs/icy-shadow) | 77-87 | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Crippler of Destiny](/guides/mobs/crippler-of-destiny) | 77-87 | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Guard Turret](/guides/mobs/guard-turret) | 77-87 | {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Novictum Spangled Hide](/items?q=Novictum+Spangled+Hide) |
+| [Wailing Spirit](/guides/mobs/wailing-spirit) | 77-87 | {{item:214940}} [metal ore](/items?q=Small+Piece+of) |
 
-## Named encounters
+## Dynas and encounters
 
-| Encounter | Where | Notes | Drops |
+| Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| [Abominus](/guides/dynabosses/abominus) | boss room | level 95 | three Arbiter Gems, gems |
+| [Abominus](/guides/dynabosses/abominus) | 95 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem), {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
 
 ## Maps
 

@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Spirits of Old Frontier, the Wetlands dungeon and South Elysium, a datadisc target.
-found_in: [old-frontier, wetlands-dungeon, south-elysium, silt-lakes-dungeon]
+description: Spirits of Old Frontier, the Wetlands dungeon and Elysium, a datadisc target.
+found_in: [old-frontier, wetlands-dungeon, south-elysium, silt-lakes-dungeon, corona-dungeon]
 era: [shadowlands]
-level: 10-73
-items: [259956, 214940, 236635]
+level: 10-167
+items: [259956, 214940, 236635, 214974, 214942, 238947]
 related: [datadiscs-dr-rosenblatt]
 ---
 
@@ -19,14 +19,21 @@ Cascading Spirits are level 10 in [Old Frontier](/guides/locations/old-frontier)
 In Elysium they are level 50 to 70 all over [South Elysium](/guides/locations/south-elysium) and 65
 to 73 on the second floor of the [Silt Lakes dungeon](/guides/locations/silt-lakes-dungeon).
 
+On the first two floors of the [Corona dungeon](/guides/locations/corona-dungeon) in Central Elysium
+they are level 151 to 167.
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:259956}} | {{link:259956}}, while you have Dr. Rosenblatt's mission |
-| {{icon:214940}} | {{link:214940}}, in the dungeons |
+| {{icon:214940}} | {{link:214940}}, in the Wetlands and Silt Lakes dungeons |
 | {{icon:236635}} | {{link:236635}}, for shades, in the dungeons |
+| {{icon:214974}} | {{link:214974}}, in the Corona dungeon |
+| {{icon:214942}} | {{link:214942}}, in the Corona dungeon |
+| {{icon:238947}} | {{link:238947}}, in the Corona dungeon |
 
 The spirits and ore they also drop are in the tables of the
-[Wetlands dungeon](/guides/locations/wetlands-dungeon) and the
-[Silt Lakes dungeon](/guides/locations/silt-lakes-dungeon).
+[Wetlands dungeon](/guides/locations/wetlands-dungeon), the
+[Silt Lakes dungeon](/guides/locations/silt-lakes-dungeon) and the
+[Corona dungeon](/guides/locations/corona-dungeon).
