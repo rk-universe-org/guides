@@ -15,6 +15,18 @@ three floors to a boss room, where [Havaris](/guides/dynabosses/havaris) waits. 
 are level 54 to 61, and the items they drop are around QL 65. The Core's other dungeon is the
 [Kolaanas dungeon](/guides/locations/kolaanas-dungeon).
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![The Core dungeon, floor 1](images/the-core-dungeon/floor_1.jpg)
+
+![The Core dungeon, floor 2](images/the-core-dungeon/floor_2.jpg)
+
+![The Core dungeon, floor 3](images/the-core-dungeon/floor_3.jpg)
+
+![The Core dungeon, boss room](images/the-core-dungeon/boss_room.jpg)
+
 ## Mobs
 
 | Mob | Level | Drops |
@@ -34,15 +46,3 @@ are level 54 to 61, and the items they drop are around QL 65. The Core's other d
 | [Havaris](/guides/dynabosses/havaris) | 70 | boss room | {{item:236660}} two [Arbiter Gems](/items?q=Arbiter+Gem) |
 
 Arbiter Gems are used to make Arul Saba bracelets.
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![The Core dungeon, floor 1](images/the-core-dungeon/floor_1.jpg)
-
-![The Core dungeon, floor 2](images/the-core-dungeon/floor_2.jpg)
-
-![The Core dungeon, floor 3](images/the-core-dungeon/floor_3.jpg)
-
-![The Core dungeon, boss room](images/the-core-dungeon/boss_room.jpg)

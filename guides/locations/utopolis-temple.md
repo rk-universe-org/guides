@@ -16,6 +16,16 @@ The Redeemed temple opens at 785 x 915, at [Utopolis](/guides/locations/utopolis
 [Garden of Shere](/guides/locations/garden-of-shere) quests stand around and inside it. Below
 it are a spirit room and the catacombs.
 
+## Maps
+
+The spirit room map marks the entrance from the temple (E) and the passages to the
+catacombs. The catacombs map marks both entrances from the spirit room, the exit and where
+each boss stands.
+
+![Utopolis Temple, spirit room](images/utopolis-temple/spirit_room.jpg)
+
+![Utopolis Temple, catacombs](images/utopolis-temple/catacombs.png)
+
 ## Quest characters outside
 
 They are all Redeemed. The mobs out here are on the page of [Utopolis](/guides/locations/utopolis).
@@ -81,13 +91,3 @@ brings out Empath Aurea with many adds.
 
 The [Nero Temple](/guides/locations/nero-temple) has catacombs with the same layout and the same
 bosses.
-
-## Maps
-
-The spirit room map marks the entrance from the temple (E) and the passages to the
-catacombs. The catacombs map marks both entrances from the spirit room, the exit and where
-each boss stands.
-
-![Utopolis Temple, spirit room](images/utopolis-temple/spirit_room.jpg)
-
-![Utopolis Temple, catacombs](images/utopolis-temple/catacombs.png)

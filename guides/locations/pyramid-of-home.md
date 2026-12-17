@@ -15,6 +15,12 @@ The Pyramid of Home, also called the Dark Pyramid Below, lies under the crater a
 [Home](/guides/locations/home). It is made for a strong team of 6 players of level 201 or
 higher.
 
+## Map
+
+![Map of the levels of the Pyramid of Home with the entrance, the bosses and the Mysterious Portal](images/pyramid-of-home/map.png)
+
+The map shows every level separately. Portals join them, as explained below.
+
 ## Getting in
 
 The door is behind Number Nine in the Temple of Home. There are two ways to Number Nine's room:
@@ -28,12 +34,6 @@ Everyone in the team needs at least one of these:
 - a profession Nanodeck, worn;
 - the Guarding the Source quest line, finished;
 - the Legacy of the Xan quest line, finished.
-
-## Map
-
-![Map of the levels of the Pyramid of Home with the entrance, the bosses and the Mysterious Portal](images/pyramid-of-home/map.png)
-
-The map shows every level separately. Portals join them, as explained below.
 
 ## From level to level
 

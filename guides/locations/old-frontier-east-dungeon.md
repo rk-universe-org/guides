@@ -15,6 +15,16 @@ Old Frontier has two small dungeons close together. This one, the eastern, opens
 [western one](/guides/locations/old-frontier-west-dungeon) is at 834 x 1413. It has two floors
 and a boss room. Its monsters are level 18 to 20, and the items they drop are around QL 22.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Old Frontier dungeon (east), floor 1](images/old-frontier-east-dungeon/floor_1.jpg)
+
+![Old Frontier dungeon (east), floor 2](images/old-frontier-east-dungeon/floor_2.jpg)
+
+![Old Frontier dungeon (east), boss room](images/old-frontier-east-dungeon/boss_room.jpg)
+
 ## Mobs
 
 | Mob | Level | Drops |
@@ -31,13 +41,3 @@ and a boss room. Its monsters are level 18 to 20, and the items they drop are ar
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Havaris](/guides/dynabosses/havaris) | 45 | boss room | {{item:236660}} two [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Old Frontier dungeon (east), floor 1](images/old-frontier-east-dungeon/floor_1.jpg)
-
-![Old Frontier dungeon (east), floor 2](images/old-frontier-east-dungeon/floor_2.jpg)
-
-![Old Frontier dungeon (east), boss room](images/old-frontier-east-dungeon/boss_room.jpg)

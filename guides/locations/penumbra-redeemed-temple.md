@@ -13,6 +13,13 @@ The Redeemed temple stands at 922 x 2054, beside the Purity statue in
 [Penumbra](/guides/locations/penumbra). Kuir-Mare, El-Karat and Cur-Baat of level 160 to 170
 fill it. Below it are a spirit room and the catacombs.
 
+## Maps
+
+The catacombs map marks both entrances from the spirit room, the exit and where each boss
+stands.
+
+![Penumbra Redeemed Temple, catacombs](images/penumbra-redeemed-temple/catacombs.png)
+
 ## Inside
 
 | Encounter | Where | Notes |
@@ -43,10 +50,3 @@ Eridan and Edimmu, level 210 to 230. They can also drop the {{item:238914}}.
 
 The [Penumbra Unredeemed Temple](/guides/locations/penumbra-unredeemed-temple) leads to the
 same catacombs layout.
-
-## Maps
-
-The catacombs map marks both entrances from the spirit room, the exit and where each boss
-stands.
-
-![Penumbra Redeemed Temple, catacombs](images/penumbra-redeemed-temple/catacombs.png)

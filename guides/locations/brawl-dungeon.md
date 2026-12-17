@@ -14,6 +14,18 @@ This Unredeemed dungeon opens at 158 x 856, by Brawl in
 [Nascence Wilds](/guides/locations/nascence-wilds). It has three floors and a boss room. Its
 monsters are level 45 to 51, and the items they drop are around QL 49.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Brawl dungeon, floor 1](images/brawl-dungeon/floor_1.jpg)
+
+![Brawl dungeon, floor 2](images/brawl-dungeon/floor_2.jpg)
+
+![Brawl dungeon, floor 3](images/brawl-dungeon/floor_3.jpg)
+
+![Brawl dungeon, boss room](images/brawl-dungeon/boss_room.jpg)
+
 ## Mobs
 
 | Mob | Level | Notes | Drops |
@@ -39,15 +51,3 @@ monsters are level 45 to 51, and the items they drop are around QL 49.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Havaris](/guides/dynabosses/havaris) | 60 | boss room | two [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Brawl dungeon, floor 1](images/brawl-dungeon/floor_1.jpg)
-
-![Brawl dungeon, floor 2](images/brawl-dungeon/floor_2.jpg)
-
-![Brawl dungeon, floor 3](images/brawl-dungeon/floor_3.jpg)
-
-![Brawl dungeon, boss room](images/brawl-dungeon/boss_room.jpg)

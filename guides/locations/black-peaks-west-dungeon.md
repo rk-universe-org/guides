@@ -15,6 +15,18 @@ items: [214781, 223445, 231204, 42640, 211191, 211242, 211230, 211209, 211254, 2
 the [other](/guides/locations/black-peaks-central-dungeon) is in Central Elysium. It has three floors
 and a boss room. Its mobs are level 68 to 76, and the items they drop are around QL 75.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Black Peaks dungeon (west), floor 1](images/black-peaks-west-dungeon/floor_1.jpg)
+
+![Black Peaks dungeon (west), floor 2](images/black-peaks-west-dungeon/floor_2.jpg)
+
+![Black Peaks dungeon (west), floor 3](images/black-peaks-west-dungeon/floor_3.jpg)
+
+![Black Peaks dungeon (west), boss room](images/black-peaks-west-dungeon/boss_room.jpg)
+
 ## Mobs
 
 All but the turrets are Unredeemed.
@@ -37,15 +49,3 @@ All but the turrets are Unredeemed.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Abominus](/guides/dynabosses/abominus) | 85 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Black Peaks dungeon (west), floor 1](images/black-peaks-west-dungeon/floor_1.jpg)
-
-![Black Peaks dungeon (west), floor 2](images/black-peaks-west-dungeon/floor_2.jpg)
-
-![Black Peaks dungeon (west), floor 3](images/black-peaks-west-dungeon/floor_3.jpg)
-
-![Black Peaks dungeon (west), boss room](images/black-peaks-west-dungeon/boss_room.jpg)

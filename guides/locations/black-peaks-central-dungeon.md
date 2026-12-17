@@ -15,6 +15,18 @@ at 480 x 1722 in [Central Elysium](/guides/locations/central-elysium), and the m
 Shadowpit; the [other](/guides/locations/black-peaks-west-dungeon) is in the west. It has three
 floors and a boss room. Its mobs are level 77 to 87, and the items they drop are around QL 79.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Black Peaks dungeon (central), floor 1](images/black-peaks-central-dungeon/floor_1.jpg)
+
+![Black Peaks dungeon (central), floor 2](images/black-peaks-central-dungeon/floor_2.jpg)
+
+![Black Peaks dungeon (central), floor 3](images/black-peaks-central-dungeon/floor_3.jpg)
+
+![Black Peaks dungeon (central), boss room](images/black-peaks-central-dungeon/boss_room.jpg)
+
 ## Mobs
 
 The first six are Unredeemed.
@@ -39,15 +51,3 @@ The first six are Unredeemed.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Abominus](/guides/dynabosses/abominus) | 95 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Black Peaks dungeon (central), floor 1](images/black-peaks-central-dungeon/floor_1.jpg)
-
-![Black Peaks dungeon (central), floor 2](images/black-peaks-central-dungeon/floor_2.jpg)
-
-![Black Peaks dungeon (central), floor 3](images/black-peaks-central-dungeon/floor_3.jpg)
-
-![Black Peaks dungeon (central), boss room](images/black-peaks-central-dungeon/boss_room.jpg)

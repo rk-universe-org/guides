@@ -15,6 +15,18 @@ This Unredeemed dungeon opens at 1544 x 766, at [Remnans](/guides/locations/remn
 it is mostly spirits, and its Kolaanas drop the insignias of Scheol as well as those of Elysium. It has three
 floors and a boss room. Its mobs are level 82 to 92, and the items they drop are around QL 92.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Remnans dungeon, floor 1](images/remnans-dungeon/floor_1.jpg)
+
+![Remnans dungeon, floor 2](images/remnans-dungeon/floor_2.jpg)
+
+![Remnans dungeon, floor 3](images/remnans-dungeon/floor_3.jpg)
+
+![Remnans dungeon, boss room](images/remnans-dungeon/boss_room.jpg)
+
 ## Mobs
 
 The first two are Unredeemed.
@@ -45,15 +57,3 @@ The first two are Unredeemed.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Abominus](/guides/dynabosses/abominus) | 100 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Remnans dungeon, floor 1](images/remnans-dungeon/floor_1.jpg)
-
-![Remnans dungeon, floor 2](images/remnans-dungeon/floor_2.jpg)
-
-![Remnans dungeon, floor 3](images/remnans-dungeon/floor_3.jpg)
-
-![Remnans dungeon, boss room](images/remnans-dungeon/boss_room.jpg)

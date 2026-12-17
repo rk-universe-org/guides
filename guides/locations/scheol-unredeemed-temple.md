@@ -17,6 +17,15 @@ The temple's faction creatures drop {{item:214840}}, Min-Ji Liu patterns, {{item
 Sacrosanct weapons, Shadowlands armour and weapons, and two no-drop weapons: the
 {{item:231204}} for keepers and enforcers, and the {{item:243739}} for traders.
 
+## Maps
+
+The spirit room map marks the entrance from the temple and the passages to the catacombs. The
+catacombs map marks both entrances from the spirit room, the exit and where each boss stands.
+
+![Scheol Unredeemed Temple, spirit room](images/scheol-unredeemed-temple/spirit_room.jpg)
+
+![Scheol Unredeemed Temple, catacombs](images/scheol-unredeemed-temple/catacombs.png)
+
 ## Inside
 
 Cama-El, Nen-Or, Calun-Cur, Calan-Cur, Sun-Len and Son-El of level 90 to 125 stand outside
@@ -65,12 +74,3 @@ Blood of Lethe, all level 170. Besides the usual loot, they can drop:
 
 The [Scheol Redeemed Temple](/guides/locations/scheol-redeemed-temple) leads to the same
 catacombs layout.
-
-## Maps
-
-The spirit room map marks the entrance from the temple and the passages to the catacombs. The
-catacombs map marks both entrances from the spirit room, the exit and where each boss stands.
-
-![Scheol Unredeemed Temple, spirit room](images/scheol-unredeemed-temple/spirit_room.jpg)
-
-![Scheol Unredeemed Temple, catacombs](images/scheol-unredeemed-temple/catacombs.png)

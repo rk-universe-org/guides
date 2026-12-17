@@ -15,20 +15,6 @@ Main Vein has two dungeons. This one, the northern, opens at 820 x 1196 in
 are on every floor. It has four floors and a boss room. Its monsters are level 178 to 199, and
 its chests hold coils and spindles of QL 175 to 214.
 
-## Inside
-
-| Mobs | Where | Drops |
-| --- | --- | --- |
-| Wailing Spirits | every floor | {{item:214942}}, {{item:214974}}, {{item:214975}}, {{item:238947}}, small pieces of metal ore |
-| [Mortiig Predators](/guides/mobs/mortiig-predator), Infernal Vortexoids, Malah Fama | | Shadowlands weapons and nanos, Novictum-spangled hide, gems, jewels |
-| Croakers of Solitude and of Desolation, Bound Dryads, Panicked and Wandering Coral Rafters, Icy and Burning Shadows, Security Cameras, Cripplers of Destiny, Guard Turrets | | gems, monster parts, Novictum-spangled hide, {{item:238947}} |
-
-## Named encounters
-
-| Encounter | Where | Notes | Drops |
-| --- | --- | --- | --- |
-| [Rancid](/guides/encounters/rancid) | boss room | level 195 | three Emperor Gems |
-
 ## Maps
 
 On each map, E marks the entrance and a cyan dot the way to the next floor.
@@ -42,3 +28,17 @@ On each map, E marks the entrance and a cyan dot the way to the next floor.
 ![Main Vein dungeon (north), floor 4](images/main-vein-north-dungeon/floor_4.jpg)
 
 ![Main Vein dungeon (north), boss room](images/main-vein-north-dungeon/boss_room.jpg)
+
+## Inside
+
+| Mobs | Where | Drops |
+| --- | --- | --- |
+| Wailing Spirits | every floor | {{item:214942}}, {{item:214974}}, {{item:214975}}, {{item:238947}}, small pieces of metal ore |
+| [Mortiig Predators](/guides/mobs/mortiig-predator), Infernal Vortexoids, Malah Fama | | Shadowlands weapons and nanos, Novictum-spangled hide, gems, jewels |
+| Croakers of Solitude and of Desolation, Bound Dryads, Panicked and Wandering Coral Rafters, Icy and Burning Shadows, Security Cameras, Cripplers of Destiny, Guard Turrets | | gems, monster parts, Novictum-spangled hide, {{item:238947}} |
+
+## Named encounters
+
+| Encounter | Where | Notes | Drops |
+| --- | --- | --- | --- |
+| [Rancid](/guides/encounters/rancid) | boss room | level 195 | three Emperor Gems |

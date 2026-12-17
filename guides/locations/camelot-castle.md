@@ -24,6 +24,10 @@ Nanobot Infusion Device. It turns a {{item:246016}}, from
 {{item:246018}}, the Keepers' sword, and it upgrades four of Tarasque's own drops: see
 [Tarasque upgrades](/guides/tradeskills/tarasque-upgrades).
 
+## Map
+
+![Map of the basement](images/camelot-castle/camelot_castle_map.jpg)
+
 ## Getting in
 
 Camelot Castle stands in [Camelot](/guides/locations/camelot), in the north of
@@ -66,7 +70,6 @@ The creatures are around level 100, apart from the bosses.
 
 ![The stairs down into the basement](images/camelot-castle/camelot_castle11.jpg)
 ![Tarasque's lair](images/camelot-castle/camelot_castle20.jpg)
-![Map of the basement](images/camelot-castle/camelot_castle_map.jpg)
 
 ## Mobs
 

@@ -12,6 +12,12 @@ level: 215-260
 The Redeemed temple stands at 2320 x 3240, in the north of
 [Inferno](/guides/locations/inferno). The catacombs lie below it.
 
+## Maps
+
+The catacombs map marks both entrances, the exit and where each boss stands.
+
+![Inferno Redeemed Temple, catacombs](images/inferno-redeemed-temple/catacombs.png)
+
 ## Summoning Lord Galahad
 
 Bring six {{item:224051}}. The Redeemed of Inferno drop them.
@@ -45,9 +51,3 @@ Trade one embryo and three Fruitions at the Independent Professionals Society in
 
 The [Inferno Unredeemed Temple](/guides/locations/inferno-unredeemed-temple) leads to the same
 catacombs layout.
-
-## Maps
-
-The catacombs map marks both entrances, the exit and where each boss stands.
-
-![Inferno Redeemed Temple, catacombs](images/inferno-redeemed-temple/catacombs.png)

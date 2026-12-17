@@ -15,6 +15,18 @@ This Unredeemed dungeon opens at 442 x 483, at [Stormshelter](/guides/locations/
 four kinds of insignia: the two of Elysium and the two of Scheol. It has three floors and a boss room. Its
 mobs are level 82 to 92, and the items they drop are around QL 92.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Stormshelter dungeon, floor 1](images/stormshelter-dungeon/floor_1.jpg)
+
+![Stormshelter dungeon, floor 2](images/stormshelter-dungeon/floor_2.jpg)
+
+![Stormshelter dungeon, floor 3](images/stormshelter-dungeon/floor_3.jpg)
+
+![Stormshelter dungeon, boss room](images/stormshelter-dungeon/boss_room.jpg)
+
 ## Mobs
 
 The first seven are Unredeemed.
@@ -39,15 +51,3 @@ The first seven are Unredeemed.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Abominus](/guides/dynabosses/abominus) | 100 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Stormshelter dungeon, floor 1](images/stormshelter-dungeon/floor_1.jpg)
-
-![Stormshelter dungeon, floor 2](images/stormshelter-dungeon/floor_2.jpg)
-
-![Stormshelter dungeon, floor 3](images/stormshelter-dungeon/floor_3.jpg)
-
-![Stormshelter dungeon, boss room](images/stormshelter-dungeon/boss_room.jpg)

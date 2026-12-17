@@ -14,6 +14,18 @@ This dungeon opens at 2241 x 1225, in [Silt Lakes](/guides/locations/silt-lakes)
 The Black Tower. It has three floors and a boss room. Its mobs are level 65 to 73, and the items
 they drop are around QL 72.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Silt Lakes dungeon, floor 1](images/silt-lakes-dungeon/floor_1.jpg)
+
+![Silt Lakes dungeon, floor 2](images/silt-lakes-dungeon/floor_2.jpg)
+
+![Silt Lakes dungeon, floor 3](images/silt-lakes-dungeon/floor_3.jpg)
+
+![Silt Lakes dungeon, boss room](images/silt-lakes-dungeon/boss_room.jpg)
+
 ## Mobs
 
 | Mob | Level | Where | Drops |
@@ -38,15 +50,3 @@ they drop are around QL 72.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Abominus](/guides/dynabosses/abominus) | 84 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem), {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Silt Lakes dungeon, floor 1](images/silt-lakes-dungeon/floor_1.jpg)
-
-![Silt Lakes dungeon, floor 2](images/silt-lakes-dungeon/floor_2.jpg)
-
-![Silt Lakes dungeon, floor 3](images/silt-lakes-dungeon/floor_3.jpg)
-
-![Silt Lakes dungeon, boss room](images/silt-lakes-dungeon/boss_room.jpg)

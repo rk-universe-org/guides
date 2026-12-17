@@ -13,6 +13,20 @@ This Unredeemed dungeon opens at 3124 x 2017, at the White Citadel in
 [Penumbra](/guides/locations/penumbra). It has four floors and a boss room. Its monsters are
 level 186 to 197, and its chests hold coils and spindles of QL 175 to 214.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![White Citadel dungeon, floor 1](images/white-citadel-dungeon/floor_1.jpg)
+
+![White Citadel dungeon, floor 2](images/white-citadel-dungeon/floor_2.jpg)
+
+![White Citadel dungeon, floor 3](images/white-citadel-dungeon/floor_3.jpg)
+
+![White Citadel dungeon, floor 4](images/white-citadel-dungeon/floor_4.jpg)
+
+![White Citadel dungeon, boss room](images/white-citadel-dungeon/boss_room.jpg)
+
 ## Inside
 
 | Mobs | Where | Drops |
@@ -27,17 +41,3 @@ level 186 to 197, and its chests hold coils and spindles of QL 175 to 214.
 | Encounter | Where | Notes | Drops |
 | --- | --- | --- | --- |
 | [Rancid](/guides/encounters/rancid) | boss room | level 195 | three Emperor Gems |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![White Citadel dungeon, floor 1](images/white-citadel-dungeon/floor_1.jpg)
-
-![White Citadel dungeon, floor 2](images/white-citadel-dungeon/floor_2.jpg)
-
-![White Citadel dungeon, floor 3](images/white-citadel-dungeon/floor_3.jpg)
-
-![White Citadel dungeon, floor 4](images/white-citadel-dungeon/floor_4.jpg)
-
-![White Citadel dungeon, boss room](images/white-citadel-dungeon/boss_room.jpg)

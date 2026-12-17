@@ -17,6 +17,15 @@ The temple's faction creatures drop {{item:214880}}, Unredeemed Dalja patterns,
 no-drop weapons: the {{item:231204}} for keepers and enforcers, and the {{item:243739}} for
 traders.
 
+## Maps
+
+The spirit room map marks the entrance from the temple and the passages to the catacombs. The
+catacombs map marks both entrances, the stairs, the exit and where each boss stands.
+
+![Adonis Unredeemed Temple, spirit room](images/adonis-unredeemed-temple/spirit_room.jpg)
+
+![Adonis Unredeemed Temple, catacombs](images/adonis-unredeemed-temple/catacombs.png)
+
 ## Inside
 
 Craig-Or of level 131 to 133, Son-Len of level 134 to 138, Calan-Cur of level 138 to 140 and
@@ -48,12 +57,3 @@ parts, and the bosses can also drop the {{item:238914}}.
 
 The [Adonis Redeemed Temple](/guides/locations/adonis-redeemed-temple) leads to the same
 catacombs layout.
-
-## Maps
-
-The spirit room map marks the entrance from the temple and the passages to the catacombs. The
-catacombs map marks both entrances, the stairs, the exit and where each boss stands.
-
-![Adonis Unredeemed Temple, spirit room](images/adonis-unredeemed-temple/spirit_room.jpg)
-
-![Adonis Unredeemed Temple, catacombs](images/adonis-unredeemed-temple/catacombs.png)

@@ -14,6 +14,16 @@ The entrance is at 654 x 1323 in Papageno's Paradise, in
 [Nascence Frontier](/guides/locations/nascence-frontier). The dungeon has two floors and a boss
 room. Its monsters are level 22 to 26, and the items they drop are around QL 27.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Papageno's Paradise dungeon, floor 1](images/papagenos-paradise-dungeon/floor_1.jpg)
+
+![Papageno's Paradise dungeon, floor 2](images/papagenos-paradise-dungeon/floor_2.jpg)
+
+![Papageno's Paradise dungeon, boss room](images/papagenos-paradise-dungeon/boss_room.jpg)
+
 ## Mobs
 
 | Mob | Level | Drops |
@@ -33,13 +43,3 @@ room. Its monsters are level 22 to 26, and the items they drop are around QL 27.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Havaris](/guides/dynabosses/havaris) | 50 | boss room | two [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Papageno's Paradise dungeon, floor 1](images/papagenos-paradise-dungeon/floor_1.jpg)
-
-![Papageno's Paradise dungeon, floor 2](images/papagenos-paradise-dungeon/floor_2.jpg)
-
-![Papageno's Paradise dungeon, boss room](images/papagenos-paradise-dungeon/boss_room.jpg)

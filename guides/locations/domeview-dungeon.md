@@ -15,6 +15,18 @@ This dungeon opens at 787 x 847, at [Domeview](/guides/locations/domeview) in
 but its only Redeemed is one Len-Dasa in the boss room. It has three floors and a boss room. Its mobs are
 level 82 to 92, and the items they drop are around QL 92.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Domeview dungeon, floor 1](images/domeview-dungeon/floor_1.jpg)
+
+![Domeview dungeon, floor 2](images/domeview-dungeon/floor_2.jpg)
+
+![Domeview dungeon, floor 3](images/domeview-dungeon/floor_3.jpg)
+
+![Domeview dungeon, boss room](images/domeview-dungeon/boss_room.jpg)
+
 ## Mobs
 
 | Mob | Level | Where | Drops |
@@ -34,15 +46,3 @@ level 82 to 92, and the items they drop are around QL 92.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Abominus](/guides/dynabosses/abominus) | 100 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Domeview dungeon, floor 1](images/domeview-dungeon/floor_1.jpg)
-
-![Domeview dungeon, floor 2](images/domeview-dungeon/floor_2.jpg)
-
-![Domeview dungeon, floor 3](images/domeview-dungeon/floor_3.jpg)
-
-![Domeview dungeon, boss room](images/domeview-dungeon/boss_room.jpg)

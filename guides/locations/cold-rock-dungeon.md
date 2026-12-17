@@ -14,6 +14,18 @@ This Redeemed dungeon opens at 2178 x 905, in [Cold Rock](/guides/locations/cold
 three floors and a boss room. Its mobs are level 96 to 108, and the items they drop are around
 QL 106.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Cold Rock dungeon, floor 1](images/cold-rock-dungeon/floor_1.jpg)
+
+![Cold Rock dungeon, floor 2](images/cold-rock-dungeon/floor_2.jpg)
+
+![Cold Rock dungeon, floor 3](images/cold-rock-dungeon/floor_3.jpg)
+
+![Cold Rock dungeon, boss room](images/cold-rock-dungeon/boss_room.jpg)
+
 ## Mobs
 
 | Mob | Level | Where | Drops |
@@ -38,15 +50,3 @@ QL 106.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Abominus](/guides/dynabosses/abominus) | 116 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem), {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Cold Rock dungeon, floor 1](images/cold-rock-dungeon/floor_1.jpg)
-
-![Cold Rock dungeon, floor 2](images/cold-rock-dungeon/floor_2.jpg)
-
-![Cold Rock dungeon, floor 3](images/cold-rock-dungeon/floor_3.jpg)
-
-![Cold Rock dungeon, boss room](images/cold-rock-dungeon/boss_room.jpg)

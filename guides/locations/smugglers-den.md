@@ -22,6 +22,10 @@ Smugglers dug in here to run their trade out of sight, until mutated mantises mo
 caves around them. Now the mantises hold the front half of the dungeon and the deepest part,
 and the smugglers what's left.
 
+## Map
+
+![Map of the dungeon](images/smugglers-den/smugglers_den_map.jpg)
+
 ## Getting in
 
 The entrance is in the south of Southern Fouls Hills, at 1740 x 880. Mantises often stand
@@ -52,7 +56,6 @@ It's a long way back if you die, so an Engineer who can warp the team is worth h
    that does 3 damage a second while you swim across. The
    [Mantis Queen](/guides/encounters/den-mantis-queen) lives in the cave behind it.
 
-![Map of the dungeon](images/smugglers-den/smugglers_den_map.jpg)
 ![One of the mantis tunnels](images/smugglers-den/smugglers_den2.jpg)
 ![The bridge above the large cavern](images/smugglers-den/smugglers_den8.jpg)
 ![The smugglers' first room](images/smugglers-den/smugglers_den11.jpg)

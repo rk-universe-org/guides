@@ -19,6 +19,10 @@ loot their own.
 The dungeon is one long, winding cave of bad dreams, and
 [Neleb the Deranged](/guides/encounters/neleb-the-deranged) sits at the end of it.
 
+## Map
+
+![Where the main creatures are](images/steps-of-madness/steps_of_madness_map.png)
+
 ## Getting in
 
 The entrance is in Omni Forest at 800 x 2800. From the east gate of [Omni-1 Entertainment](/guides/locations/omni-1-entertainment), go
@@ -53,7 +57,6 @@ alone.
 6. **Neleb's lair**: [Neleb the Deranged](/guides/encounters/neleb-the-deranged) and his
    guards.
 
-![Where the main creatures are](images/steps-of-madness/steps_of_madness_map.png)
 ![Harmless fire in the caves](images/steps-of-madness/steps_of_madness3.jpg)
 ![The bridge across the lava to Pulsing Hatred's island](images/steps-of-madness/steps_of_madness4.jpg)
 ![One of the caves, littered with bones](images/steps-of-madness/steps_of_madness5.jpg)

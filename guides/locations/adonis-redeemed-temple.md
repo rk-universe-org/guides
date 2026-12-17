@@ -13,6 +13,15 @@ The Redeemed temple opens at 3018 x 1800, at Acropolis in
 [Adonis](/guides/locations/adonis). Two of the Redeemed inside are part of the Adonis garden
 quest. Below it are a spirit room and the catacombs.
 
+## Maps
+
+The spirit room map marks the entrance from the temple and the passages to the catacombs. The
+catacombs map marks both entrances, the stairs, the exit and where each boss stands.
+
+![Adonis Redeemed Temple, spirit room](images/adonis-redeemed-temple/spirit_room.jpg)
+
+![Adonis Redeemed Temple, catacombs](images/adonis-redeemed-temple/catacombs.png)
+
 ## Inside
 
 Or-Moda of level 131 to 133, Cur-Baat of level 135 to 140 and El-Karat of level 147 to 150
@@ -45,12 +54,3 @@ bosses can also drop the {{item:238914}}.
 
 The [Adonis Unredeemed Temple](/guides/locations/adonis-unredeemed-temple) leads to the same
 catacombs layout.
-
-## Maps
-
-The spirit room map marks the entrance from the temple and the passages to the catacombs. The
-catacombs map marks both entrances, the stairs, the exit and where each boss stands.
-
-![Adonis Redeemed Temple, spirit room](images/adonis-redeemed-temple/spirit_room.jpg)
-
-![Adonis Redeemed Temple, catacombs](images/adonis-redeemed-temple/catacombs.png)

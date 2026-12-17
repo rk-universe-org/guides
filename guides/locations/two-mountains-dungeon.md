@@ -15,6 +15,18 @@ This Unredeemed dungeon opens at 137 x 635, at Two Mountains in
 often than most. It has three floors and a boss room. Its monsters are level 45 to 51, and the
 items they drop are around QL 55.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Two Mountains dungeon, floor 1](images/two-mountains-dungeon/floor_1.jpg)
+
+![Two Mountains dungeon, floor 2](images/two-mountains-dungeon/floor_2.jpg)
+
+![Two Mountains dungeon, floor 3](images/two-mountains-dungeon/floor_3.jpg)
+
+![Two Mountains dungeon, boss room](images/two-mountains-dungeon/boss_room.jpg)
+
 ## Mobs
 
 The first four are Unredeemed.
@@ -37,15 +49,3 @@ The first four are Unredeemed.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Havaris](/guides/dynabosses/havaris) | 60 | boss room | two [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Two Mountains dungeon, floor 1](images/two-mountains-dungeon/floor_1.jpg)
-
-![Two Mountains dungeon, floor 2](images/two-mountains-dungeon/floor_2.jpg)
-
-![Two Mountains dungeon, floor 3](images/two-mountains-dungeon/floor_3.jpg)
-
-![Two Mountains dungeon, boss room](images/two-mountains-dungeon/boss_room.jpg)

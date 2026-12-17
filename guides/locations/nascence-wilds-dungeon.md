@@ -15,6 +15,18 @@ dungeon has three floors and a boss room. Its monsters are level 54 to 61, and t
 drop are around QL 65. [The Weaver's Dungeon](/guides/locations/the-weavers-dungeon), for lower
 levels, is nearby.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Nascence Wilds dungeon, floor 1](images/nascence-wilds-dungeon/floor_1.jpg)
+
+![Nascence Wilds dungeon, floor 2](images/nascence-wilds-dungeon/floor_2.jpg)
+
+![Nascence Wilds dungeon, floor 3](images/nascence-wilds-dungeon/floor_3.jpg)
+
+![Nascence Wilds dungeon, boss room](images/nascence-wilds-dungeon/boss_room.jpg)
+
 ## Mobs
 
 | Mob | Level | Where | Drops |
@@ -35,15 +47,3 @@ levels, is nearby.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Havaris](/guides/dynabosses/havaris) | 75 | boss room | {{item:236660}} two [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Nascence Wilds dungeon, floor 1](images/nascence-wilds-dungeon/floor_1.jpg)
-
-![Nascence Wilds dungeon, floor 2](images/nascence-wilds-dungeon/floor_2.jpg)
-
-![Nascence Wilds dungeon, floor 3](images/nascence-wilds-dungeon/floor_3.jpg)
-
-![Nascence Wilds dungeon, boss room](images/nascence-wilds-dungeon/boss_room.jpg)

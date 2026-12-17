@@ -15,6 +15,18 @@ The Core has two dungeons. This one opens at 1505 x 994 in
 [The Core dungeon](/guides/locations/the-core-dungeon). It has three floors and a boss room.
 Its monsters are level 54 to 61, and the items they drop are around QL 65.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Kolaanas dungeon, floor 1](images/kolaanas-dungeon/floor_1.jpg)
+
+![Kolaanas dungeon, floor 2](images/kolaanas-dungeon/floor_2.jpg)
+
+![Kolaanas dungeon, floor 3](images/kolaanas-dungeon/floor_3.jpg)
+
+![Kolaanas dungeon, boss room](images/kolaanas-dungeon/boss_room.jpg)
+
 ## Mobs
 
 | Mob | Level | Where | Drops |
@@ -34,15 +46,3 @@ Its monsters are level 54 to 61, and the items they drop are around QL 65.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Havaris](/guides/dynabosses/havaris) | 50 | boss room | {{item:236660}} two [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Kolaanas dungeon, floor 1](images/kolaanas-dungeon/floor_1.jpg)
-
-![Kolaanas dungeon, floor 2](images/kolaanas-dungeon/floor_2.jpg)
-
-![Kolaanas dungeon, floor 3](images/kolaanas-dungeon/floor_3.jpg)
-
-![Kolaanas dungeon, boss room](images/kolaanas-dungeon/boss_room.jpg)

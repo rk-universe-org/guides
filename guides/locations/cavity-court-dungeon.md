@@ -15,6 +15,18 @@ Eastfang, in [East Elysium](/guides/locations/east-elysium). The map calls it Fa
 reach: Hecklers crowd the way up. It has three floors and a boss room. Its mobs are level 64 to 70, and the
 items they drop are around QL 72.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Cavity Court dungeon, floor 1](images/cavity-court-dungeon/floor_1.jpg)
+
+![Cavity Court dungeon, floor 2](images/cavity-court-dungeon/floor_2.jpg)
+
+![Cavity Court dungeon, floor 3](images/cavity-court-dungeon/floor_3.jpg)
+
+![Cavity Court dungeon, boss room](images/cavity-court-dungeon/boss_room.jpg)
+
 ## Mobs
 
 | Mob | Level | Where | Drops |
@@ -37,15 +49,3 @@ items they drop are around QL 72.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Abominus](/guides/dynabosses/abominus) | 80 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Cavity Court dungeon, floor 1](images/cavity-court-dungeon/floor_1.jpg)
-
-![Cavity Court dungeon, floor 2](images/cavity-court-dungeon/floor_2.jpg)
-
-![Cavity Court dungeon, floor 3](images/cavity-court-dungeon/floor_3.jpg)
-
-![Cavity Court dungeon, boss room](images/cavity-court-dungeon/boss_room.jpg)

@@ -13,6 +13,18 @@ This Redeemed dungeon opens at 897 x 1532, at Mirador in Scheol Upper in
 [Scheol](/guides/locations/scheol). It has three floors and a boss room. Its monsters are
 level 100 to 112, and the items they drop are QL 99 to 121, mostly around QL 110.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Mirador dungeon, floor 1](images/mirador-dungeon/floor_1.jpg)
+
+![Mirador dungeon, floor 2](images/mirador-dungeon/floor_2.jpg)
+
+![Mirador dungeon, floor 3](images/mirador-dungeon/floor_3.jpg)
+
+![Mirador dungeon, boss room](images/mirador-dungeon/boss_room.jpg)
+
 ## Inside
 
 | Mobs | Where | Drops |
@@ -26,15 +38,3 @@ level 100 to 112, and the items they drop are QL 99 to 121, mostly around QL 110
 | Encounter | Where | Notes | Drops |
 | --- | --- | --- | --- |
 | [Scorchid](/guides/encounters/scorchid) | boss room | level 125 | two Arbiter Gems, gems, {{item:223445}} |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Mirador dungeon, floor 1](images/mirador-dungeon/floor_1.jpg)
-
-![Mirador dungeon, floor 2](images/mirador-dungeon/floor_2.jpg)
-
-![Mirador dungeon, floor 3](images/mirador-dungeon/floor_3.jpg)
-
-![Mirador dungeon, boss room](images/mirador-dungeon/boss_room.jpg)

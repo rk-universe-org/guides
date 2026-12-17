@@ -15,20 +15,6 @@ incarnator in [Penumbra](/guides/locations/penumbra); the
 floors and a boss room. Its monsters are level 160 to 178, and its chests hold coils and
 spindles of QL 157 to 192.
 
-## Inside
-
-| Mobs | Where | Drops |
-| --- | --- | --- |
-| Cripplers of Destiny, Icy and Burning Shadows, Hoathlans, Bound Dryads | | gems, monster parts, Novictum-spangled hide, {{item:238947}} |
-| [Mortiig Predators](/guides/mobs/mortiig-predator), Infernal Vortexoids, Malah Fama | | Shadowlands weapons and nanos, Novictum-spangled hide, gems, jewels |
-| Wailing Spirits | | {{item:214942}}, {{item:214974}}, {{item:214975}}, {{item:238947}}, small pieces of metal ore |
-
-## Named encounters
-
-| Encounter | Where | Notes | Drops |
-| --- | --- | --- | --- |
-| [Rancid](/guides/encounters/rancid) | boss room | level 175 | three Emperor Gems |
-
 ## Maps
 
 On each map, E marks the entrance and a cyan dot the way to the next floor.
@@ -42,3 +28,17 @@ On each map, E marks the entrance and a cyan dot the way to the next floor.
 ![Penumbra Valley dungeon (north), floor 4](images/penumbra-valley-north-dungeon/floor_4.jpg)
 
 ![Penumbra Valley dungeon (north), boss room](images/penumbra-valley-north-dungeon/boss_room.jpg)
+
+## Inside
+
+| Mobs | Where | Drops |
+| --- | --- | --- |
+| Cripplers of Destiny, Icy and Burning Shadows, Hoathlans, Bound Dryads | | gems, monster parts, Novictum-spangled hide, {{item:238947}} |
+| [Mortiig Predators](/guides/mobs/mortiig-predator), Infernal Vortexoids, Malah Fama | | Shadowlands weapons and nanos, Novictum-spangled hide, gems, jewels |
+| Wailing Spirits | | {{item:214942}}, {{item:214974}}, {{item:214975}}, {{item:238947}}, small pieces of metal ore |
+
+## Named encounters
+
+| Encounter | Where | Notes | Drops |
+| --- | --- | --- | --- |
+| [Rancid](/guides/encounters/rancid) | boss room | level 175 | three Emperor Gems |

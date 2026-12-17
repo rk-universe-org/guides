@@ -15,6 +15,12 @@ The Condemned Subway is the dungeon most characters grow up in after leaving
 cyborg experiments and four bosses, for levels 5 to 25. Past level 25 you can no longer
 enter. If you reach 26 inside you can stay, but once you leave you're shut out.
 
+## Maps
+
+![Encounter locations](images/condemned-subway/condemned_subway_map.jpg)
+
+![Mob locations](images/condemned-subway/subway_map.png)
+
 ## Getting in
 
 Subway entrances in [Borealis](/guides/locations/borealis),
@@ -33,10 +39,6 @@ team is sure to land in the same one.
   Strikers and their Foreman.
 - [The sewers](/guides/locations/condemned-subway-sewers): down the spiral staircase, dark
   halls full of failed cyborgs, and the last three bosses.
-
-![Encounter locations](images/condemned-subway/condemned_subway_map.jpg)
-
-![Mob locations](images/condemned-subway/subway_map.png)
 
 ## Worth knowing
 

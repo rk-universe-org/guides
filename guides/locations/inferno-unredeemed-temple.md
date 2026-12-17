@@ -13,6 +13,12 @@ The Unredeemed temple stands at 3723 x 3414, in the north-east of
 [Inferno](/guides/locations/inferno). The bridges at Dark Hill lead to it. The catacombs lie
 below it.
 
+## Maps
+
+The catacombs map marks both entrances, the exit and where each boss stands.
+
+![Inferno Unredeemed Temple, catacombs](images/inferno-unredeemed-temple/catacombs.png)
+
 ## Summoning Lord Mordeth
 
 Bring six {{item:224050}}. The Unredeemed of Inferno drop them.
@@ -51,9 +57,3 @@ Trade one embryo and three Fruitions at the Independent Professionals Society in
 
 The [Inferno Redeemed Temple](/guides/locations/inferno-redeemed-temple) leads to the same
 catacombs layout.
-
-## Maps
-
-The catacombs map marks both entrances, the exit and where each boss stands.
-
-![Inferno Unredeemed Temple, catacombs](images/inferno-unredeemed-temple/catacombs.png)

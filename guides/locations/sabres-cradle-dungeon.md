@@ -14,6 +14,18 @@ This Redeemed dungeon opens at 583 x 591, at [Sabre's Cradle](/guides/locations/
 [West Elysium](/guides/locations/west-elysium). The map calls it Beach Tower. It has three floors and a
 boss room. Its mobs are level 68 to 75, and the items they drop are around QL 75.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Sabre's Cradle dungeon, floor 1](images/sabres-cradle-dungeon/floor_1.jpg)
+
+![Sabre's Cradle dungeon, floor 2](images/sabres-cradle-dungeon/floor_2.jpg)
+
+![Sabre's Cradle dungeon, floor 3](images/sabres-cradle-dungeon/floor_3.jpg)
+
+![Sabre's Cradle dungeon, boss room](images/sabres-cradle-dungeon/boss_room.jpg)
+
 ## Mobs
 
 The first six are Redeemed.
@@ -40,15 +52,3 @@ The first six are Redeemed.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Abominus](/guides/dynabosses/abominus) | 85 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Sabre's Cradle dungeon, floor 1](images/sabres-cradle-dungeon/floor_1.jpg)
-
-![Sabre's Cradle dungeon, floor 2](images/sabres-cradle-dungeon/floor_2.jpg)
-
-![Sabre's Cradle dungeon, floor 3](images/sabres-cradle-dungeon/floor_3.jpg)
-
-![Sabre's Cradle dungeon, boss room](images/sabres-cradle-dungeon/boss_room.jpg)

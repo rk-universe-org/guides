@@ -15,6 +15,18 @@ This dungeon opens at 318 x 1348, at [Archbile](/guides/locations/archbile) in
 of it, at a much lower level than the ones outside. It has three floors and a boss room. Its mobs are
 level 74 to 84, and the items they drop are around QL 82.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Heckler dungeon, floor 1](images/heckler-dungeon/floor_1.jpg)
+
+![Heckler dungeon, floor 2](images/heckler-dungeon/floor_2.jpg)
+
+![Heckler dungeon, floor 3](images/heckler-dungeon/floor_3.jpg)
+
+![Heckler dungeon, boss room](images/heckler-dungeon/boss_room.jpg)
+
 ## Mobs
 
 | Mob | Level | Drops |
@@ -33,15 +45,3 @@ The Hecklers also drop Heckler weapons, but which ones is not known.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Abominus](/guides/dynabosses/abominus) | 92 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem), {{item:42640}} |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Heckler dungeon, floor 1](images/heckler-dungeon/floor_1.jpg)
-
-![Heckler dungeon, floor 2](images/heckler-dungeon/floor_2.jpg)
-
-![Heckler dungeon, floor 3](images/heckler-dungeon/floor_3.jpg)
-
-![Heckler dungeon, boss room](images/heckler-dungeon/boss_room.jpg)

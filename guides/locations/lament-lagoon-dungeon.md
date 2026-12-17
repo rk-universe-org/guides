@@ -14,6 +14,20 @@ This Redeemed dungeon opens at 2342 x 1774, at Lament Lagoon East in
 boss room. It has four floors and a boss room. Its monsters are level 121 to 136, and its
 chests hold coils and spindles of QL 119 to 146.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Lament Lagoon dungeon, floor 1](images/lament-lagoon-dungeon/floor_1.jpg)
+
+![Lament Lagoon dungeon, floor 2](images/lament-lagoon-dungeon/floor_2.jpg)
+
+![Lament Lagoon dungeon, floor 3](images/lament-lagoon-dungeon/floor_3.jpg)
+
+![Lament Lagoon dungeon, floor 4](images/lament-lagoon-dungeon/floor_4.jpg)
+
+![Lament Lagoon dungeon, boss room](images/lament-lagoon-dungeon/boss_room.jpg)
+
 ## Inside
 
 | Mobs | Where | Drops |
@@ -28,17 +42,3 @@ chests hold coils and spindles of QL 119 to 146.
 | Encounter | Where | Notes | Drops |
 | --- | --- | --- | --- |
 | The boss | boss room | about level 155 | three Monarch Gems, {{item:227905}} |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Lament Lagoon dungeon, floor 1](images/lament-lagoon-dungeon/floor_1.jpg)
-
-![Lament Lagoon dungeon, floor 2](images/lament-lagoon-dungeon/floor_2.jpg)
-
-![Lament Lagoon dungeon, floor 3](images/lament-lagoon-dungeon/floor_3.jpg)
-
-![Lament Lagoon dungeon, floor 4](images/lament-lagoon-dungeon/floor_4.jpg)
-
-![Lament Lagoon dungeon, boss room](images/lament-lagoon-dungeon/boss_room.jpg)

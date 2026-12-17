@@ -15,6 +15,18 @@ This Redeemed dungeon opens at 1439 x 576 at Misty Dreams Border, in
 floors and a boss room. Its monsters are level 45 to 51, and the items they drop are around
 QL 55.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Misty Dreams dungeon, floor 1](images/misty-dreams-dungeon/floor_1.jpg)
+
+![Misty Dreams dungeon, floor 2](images/misty-dreams-dungeon/floor_2.jpg)
+
+![Misty Dreams dungeon, floor 3](images/misty-dreams-dungeon/floor_3.jpg)
+
+![Misty Dreams dungeon, boss room](images/misty-dreams-dungeon/boss_room.jpg)
+
 ## Mobs
 
 | Mob | Level | Where | Drops |
@@ -32,15 +44,3 @@ QL 55.
 | --- | --- | --- | --- |
 | [Morbid Weaver](/guides/dynabosses/morbid-weaver) | 45-51 | floor 3 | {{item:227010}} {{item:227008}} {{item:227006}} {{item:227012}} {{item:227014}} {{item:226693}} {{item:226695}} {{item:226697}} {{item:226691}} {{item:226689}} {{item:242803}} {{item:239554}} {{item:239555}} {{item:239556}} {{item:242804}} {{item:239563}} {{item:239564}} {{item:239565}} {{item:243739}} {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} [Half Digested Human parts](/items?q=Half+Digested+Human) |
 | [Havaris](/guides/dynabosses/havaris) | 60 | boss room | {{item:236660}} two [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Misty Dreams dungeon, floor 1](images/misty-dreams-dungeon/floor_1.jpg)
-
-![Misty Dreams dungeon, floor 2](images/misty-dreams-dungeon/floor_2.jpg)
-
-![Misty Dreams dungeon, floor 3](images/misty-dreams-dungeon/floor_3.jpg)
-
-![Misty Dreams dungeon, boss room](images/misty-dreams-dungeon/boss_room.jpg)

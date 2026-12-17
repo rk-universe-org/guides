@@ -14,6 +14,18 @@ This Redeemed dungeon opens at 496 x 1738, at [Ripwell](/guides/locations/ripwel
 [East Elysium](/guides/locations/east-elysium). The map calls it Ripwell Tower. It has three floors and a
 boss room. Its mobs are level 82 to 92, and the items they drop are around QL 92.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Ripwell dungeon, floor 1](images/ripwell-dungeon/floor_1.jpg)
+
+![Ripwell dungeon, floor 2](images/ripwell-dungeon/floor_2.jpg)
+
+![Ripwell dungeon, floor 3](images/ripwell-dungeon/floor_3.jpg)
+
+![Ripwell dungeon, boss room](images/ripwell-dungeon/boss_room.jpg)
+
 ## Mobs
 
 The Redeemed come first.
@@ -43,15 +55,3 @@ The Redeemed come first.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Abominus](/guides/dynabosses/abominus) | 100 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem), {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Ripwell dungeon, floor 1](images/ripwell-dungeon/floor_1.jpg)
-
-![Ripwell dungeon, floor 2](images/ripwell-dungeon/floor_2.jpg)
-
-![Ripwell dungeon, floor 3](images/ripwell-dungeon/floor_3.jpg)
-
-![Ripwell dungeon, boss room](images/ripwell-dungeon/boss_room.jpg)

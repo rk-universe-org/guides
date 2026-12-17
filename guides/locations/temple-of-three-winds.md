@@ -14,6 +14,12 @@ Past level 60 you can no longer enter. Almost everything the cultists drop is No
 you can't trade it: loot what you need yourself. The bosses need a team, and so does most
 of the temple below level 40.
 
+## Maps
+
+![The temple's map, with where each boss and cultist stands](images/temple-of-three-winds/temple_map.png)
+
+![Where each named cultist stands, numbered as in the map's lists](images/temple-of-three-winds/named_cultists_map.png)
+
 ## Getting in
 
 The temple stands in the north of Greater Tir County, north of the city of Tir, at
@@ -54,7 +60,6 @@ by the door to the left path, with the
 
 Pulled creatures only follow you so far before going back to where they stand.
 
-![The temple's map, with where each boss and cultist stands](images/temple-of-three-winds/temple_map.png)
 ![A cultist](images/temple-of-three-winds/cultist.jpg)
 ![Toward the Defender of the Three](images/temple-of-three-winds/totw4.jpg)
 
@@ -117,9 +122,8 @@ The cultists' robes go on the back. Each rank wears a better one, and each needs
 The cult's named [Faithfuls](/guides/mobs/faithful), [Acolytes](/guides/mobs/acolyte),
 [Reverends](/guides/mobs/reverend), [Windcallers](/guides/mobs/windcaller) and
 [Exarchs](/guides/mobs/exarch) lead the ordinary [Cultists](/guides/mobs/cultist), and
-can drop the items in the table below. The map shows where each of them stands, by number:
-
-![Where each named cultist stands, numbered as in the map's lists](images/temple-of-three-winds/named_cultists_map.png)
+can drop the items in the table below. The second of the [maps](#maps) shows where each of them
+stands, by number.
 
 | Cultist | Drops |
 | --- | --- |

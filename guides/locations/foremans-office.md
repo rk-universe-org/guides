@@ -24,6 +24,10 @@ Talk to your faction's contact before you go in. The
 the whole dungeon, and the [security card](/guides/quests/biomare-security-card) you pick up
 on the way stops most guards from attacking you.
 
+## Map
+
+![Map of the facility](images/foremans-office/foremans_map.png)
+
 ## Getting in
 
 The door is at 1930 x 775 in The Longest Road, in a mining camp ringed by hills. The only way
@@ -79,8 +83,6 @@ Most creatures return after about 10 minutes, so keep moving.
    after it. From there you reach the two round towers, the
    [Lab Director](/guides/encounters/lab-director) in the office between them, and
    [T.I.M.](/guides/encounters/tim) in his hall.
-
-![Map of the facility](images/foremans-office/foremans_map.png)
 
 ## Drops
 

@@ -108,6 +108,11 @@ Every enemy page follows these rules, so players find the same structure everywh
 - Every mob, dynaboss and encounter named in a location's table has its own page, and the table
   links to it.
 
+### Maps on dungeon pages
+
+A dungeon's maps go at the top of its page: right after the introduction, as a `## Maps` section
+(`## Map` for a single one) before every other section.
+
 ### Enemies in location tables
 
 Use the same names as the menu: the heading is `## Mobs` and the column `Mob`, never

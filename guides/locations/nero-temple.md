@@ -16,6 +16,16 @@ The Unredeemed temple opens at 924 x 394, at [Nero](/guides/locations/nero) in
 [Garden of Shere](/guides/locations/garden-of-shere) quests stand around and inside it. Below
 it are a spirit room and the catacombs.
 
+## Maps
+
+The spirit room map marks the entrance from the temple (E) and the passages to the
+catacombs. The catacombs map marks both entrances from the spirit room, the exit and where
+each boss stands.
+
+![Nero Temple, spirit room](images/nero-temple/spirit_room.jpg)
+
+![Nero Temple, catacombs](images/nero-temple/catacombs.png)
+
 ## Quest characters outside
 
 They are all Unredeemed. The mobs out here are on the page of [Nero](/guides/locations/nero).
@@ -82,13 +92,3 @@ with many level 90 Unredeemed, and killing him brings out Unredeemed Shere.
 
 The [Utopolis Temple](/guides/locations/utopolis-temple) has catacombs with the same layout and the same
 bosses.
-
-## Maps
-
-The spirit room map marks the entrance from the temple (E) and the passages to the
-catacombs. The catacombs map marks both entrances from the spirit room, the exit and where
-each boss stands.
-
-![Nero Temple, spirit room](images/nero-temple/spirit_room.jpg)
-
-![Nero Temple, catacombs](images/nero-temple/catacombs.png)

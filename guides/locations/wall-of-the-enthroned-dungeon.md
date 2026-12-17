@@ -15,6 +15,18 @@ This dungeon opens at 981 x 881, at the
 [Central Elysium](/guides/locations/central-elysium). The map calls it Deep Earth Artery. It has
 three floors and a boss room. Its mobs are level 77 to 87, and the items they drop are QL 79 to 88.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Wall of the Enthroned dungeon, floor 1](images/wall-of-the-enthroned-dungeon/floor_1.jpg)
+
+![Wall of the Enthroned dungeon, floor 2](images/wall-of-the-enthroned-dungeon/floor_2.jpg)
+
+![Wall of the Enthroned dungeon, floor 3](images/wall-of-the-enthroned-dungeon/floor_3.jpg)
+
+![Wall of the Enthroned dungeon, boss room](images/wall-of-the-enthroned-dungeon/boss_room.jpg)
+
 ## Mobs
 
 | Mob | Level | Drops |
@@ -34,15 +46,3 @@ three floors and a boss room. Its mobs are level 77 to 87, and the items they dr
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Abominus](/guides/dynabosses/abominus) | 95 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem), {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Wall of the Enthroned dungeon, floor 1](images/wall-of-the-enthroned-dungeon/floor_1.jpg)
-
-![Wall of the Enthroned dungeon, floor 2](images/wall-of-the-enthroned-dungeon/floor_2.jpg)
-
-![Wall of the Enthroned dungeon, floor 3](images/wall-of-the-enthroned-dungeon/floor_3.jpg)
-
-![Wall of the Enthroned dungeon, boss room](images/wall-of-the-enthroned-dungeon/boss_room.jpg)

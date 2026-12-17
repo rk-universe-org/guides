@@ -14,6 +14,18 @@ This Redeemed dungeon opens at 667 x 1211, in [Chronos Canyon](/guides/locations
 [Central Elysium](/guides/locations/central-elysium). The map calls it Underwood. It has three
 floors and a boss room. Its mobs are level 61 to 68, and the items they drop are around QL 68.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Chronos Canyon dungeon, floor 1](images/chronos-canyon-dungeon/floor_1.jpg)
+
+![Chronos Canyon dungeon, floor 2](images/chronos-canyon-dungeon/floor_2.jpg)
+
+![Chronos Canyon dungeon, floor 3](images/chronos-canyon-dungeon/floor_3.jpg)
+
+![Chronos Canyon dungeon, boss room](images/chronos-canyon-dungeon/boss_room.jpg)
+
 ## Mobs
 
 All but the last five are Redeemed.
@@ -42,15 +54,3 @@ All but the last five are Redeemed.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Abominus](/guides/dynabosses/abominus) | 70 | boss room | three [Arbiter Gems](/items?q=Arbiter+Gem), {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Chronos Canyon dungeon, floor 1](images/chronos-canyon-dungeon/floor_1.jpg)
-
-![Chronos Canyon dungeon, floor 2](images/chronos-canyon-dungeon/floor_2.jpg)
-
-![Chronos Canyon dungeon, floor 3](images/chronos-canyon-dungeon/floor_3.jpg)
-
-![Chronos Canyon dungeon, boss room](images/chronos-canyon-dungeon/boss_room.jpg)

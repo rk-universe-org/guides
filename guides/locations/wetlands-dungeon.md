@@ -14,6 +14,18 @@ This Unredeemed dungeon opens at 1746 x 1637 in The Wetlands, in the north of
 [Nascence Swamps](/guides/locations/nascence-swamps). It has three floors and a boss room. Its
 monsters are level 45 to 51, and the items they drop are around QL 60.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Wetlands dungeon, floor 1](images/wetlands-dungeon/floor_1.jpg)
+
+![Wetlands dungeon, floor 2](images/wetlands-dungeon/floor_2.jpg)
+
+![Wetlands dungeon, floor 3](images/wetlands-dungeon/floor_3.jpg)
+
+![Wetlands dungeon, boss room](images/wetlands-dungeon/boss_room.jpg)
+
 ## Mobs
 
 | Mob | Level | Notes | Drops |
@@ -35,15 +47,3 @@ monsters are level 45 to 51, and the items they drop are around QL 60.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Havaris](/guides/dynabosses/havaris) | 60 | boss room | {{item:236660}} two [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Wetlands dungeon, floor 1](images/wetlands-dungeon/floor_1.jpg)
-
-![Wetlands dungeon, floor 2](images/wetlands-dungeon/floor_2.jpg)
-
-![Wetlands dungeon, floor 3](images/wetlands-dungeon/floor_3.jpg)
-
-![Wetlands dungeon, boss room](images/wetlands-dungeon/boss_room.jpg)

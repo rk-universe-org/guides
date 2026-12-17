@@ -16,6 +16,13 @@ Its faction creatures (Cama-El Marked by Vanya, Calan-Cur, Baran-Kuir Leaders an
 Blessed by Cama) drop insignias, Shadowlands faction armour and weapons, {{item:223445}}, and
 the no-drop {{item:231204}} for keepers and enforcers.
 
+## Maps
+
+The catacombs map marks both entrances from the spirit room, the exit and where each boss
+stands.
+
+![Penumbra Unredeemed Temple, catacombs](images/penumbra-unredeemed-temple/catacombs.png)
+
 ## Inside
 
 | Encounter | Where | Notes | Drops |
@@ -48,10 +55,3 @@ Eridan and Edimmu, level 210 to 230. They can also drop the {{item:238914}}.
 
 The [Penumbra Redeemed Temple](/guides/locations/penumbra-redeemed-temple) leads to the same
 catacombs layout.
-
-## Maps
-
-The catacombs map marks both entrances from the spirit room, the exit and where each boss
-stands.
-
-![Penumbra Unredeemed Temple, catacombs](images/penumbra-unredeemed-temple/catacombs.png)

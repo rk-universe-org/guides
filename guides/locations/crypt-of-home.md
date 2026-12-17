@@ -21,6 +21,13 @@ he has woken and set his followers to defend it.
 Farno Kilharha, who walks around the west of [Newland City](/guides/locations/newland-city), can
 tell you about the crypt and gives you a mission to go there.
 
+## Map
+
+Some sections overlap, so keep track of which level you're on. The map labels places by name;
+each step of [the way through](#the-way-through) says which labels it covers.
+
+![Map of the Crypt of Home](images/crypt-of-home/crypt_of_home_map.jpg)
+
 ## Getting in
 
 The crypt is a ruined temple in [Broken Shores](/guides/locations/broken-shores), at 355 x 2215,
@@ -35,13 +42,6 @@ at the same time and the door opens for a few seconds, so have someone waiting b
 run through. A lever just inside opens it again for the rest of the team.
 
 ![A lever room](images/crypt-of-home/crypt_of_home3.jpg)
-
-## Map
-
-Some sections overlap, so keep track of which level you're on. The map labels places by name;
-each step below says which labels it covers.
-
-![Map of the Crypt of Home](images/crypt-of-home/crypt_of_home_map.jpg)
 
 ## The way through
 

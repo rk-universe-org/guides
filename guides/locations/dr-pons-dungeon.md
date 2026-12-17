@@ -17,6 +17,20 @@ It is a step of Ergo's ring quest from Adonis to Penumbra. Collect three {{item:
 the Dusty Golems at the entrance, then kill the Lollygagger in the boss room. Doctor Pons and
 Doctor Fleishman appear after it dies, and you get the {{item:234893}} from them.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Dr. Pons dungeon, floor 1](images/dr-pons-dungeon/floor_1.jpg)
+
+![Dr. Pons dungeon, floor 2](images/dr-pons-dungeon/floor_2.jpg)
+
+![Dr. Pons dungeon, floor 3](images/dr-pons-dungeon/floor_3.jpg)
+
+![Dr. Pons dungeon, floor 4](images/dr-pons-dungeon/floor_4.jpg)
+
+![Dr. Pons dungeon, boss room](images/dr-pons-dungeon/boss_room.jpg)
+
 ## Inside
 
 | Mobs | Where | Drops |
@@ -34,17 +48,3 @@ Doctor Fleishman appear after it dies, and you get the {{item:234893}} from them
 | --- | --- | --- | --- |
 | Lollygagger | boss room | level 170 | |
 | Doctor Pons, Doctor Fleishman | boss room | appear after the Lollygagger dies | {{item:234893}} |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Dr. Pons dungeon, floor 1](images/dr-pons-dungeon/floor_1.jpg)
-
-![Dr. Pons dungeon, floor 2](images/dr-pons-dungeon/floor_2.jpg)
-
-![Dr. Pons dungeon, floor 3](images/dr-pons-dungeon/floor_3.jpg)
-
-![Dr. Pons dungeon, floor 4](images/dr-pons-dungeon/floor_4.jpg)
-
-![Dr. Pons dungeon, boss room](images/dr-pons-dungeon/boss_room.jpg)

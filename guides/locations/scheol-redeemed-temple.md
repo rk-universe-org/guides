@@ -17,6 +17,15 @@ The temple's faction creatures drop {{item:214855}}, Min-Ji Liu patterns, {{item
 Inamorata weapons, {{item:223445}}, Shadowlands faction armour and weapons, and two no-drop
 weapons: the {{item:231204}} for keepers and enforcers, and the {{item:243739}} for traders.
 
+## Maps
+
+The spirit room map marks the entrance from the temple and the passages to the catacombs. The
+catacombs map marks both entrances from the spirit room, the exit and where each boss stands.
+
+![Scheol Redeemed Temple, spirit room](images/scheol-redeemed-temple/spirit_room.jpg)
+
+![Scheol Redeemed Temple, catacombs](images/scheol-redeemed-temple/catacombs.png)
+
 ## Inside
 
 El-Karat, Or-Moda and Cur-Beat of level 100 to 125 stand outside and inside the temple, and
@@ -63,12 +72,3 @@ Blood of Lethe, all level 170. Besides the usual loot, they can drop:
 
 The [Scheol Unredeemed Temple](/guides/locations/scheol-unredeemed-temple) leads to the same
 catacombs layout.
-
-## Maps
-
-The spirit room map marks the entrance from the temple and the passages to the catacombs. The
-catacombs map marks both entrances from the spirit room, the exit and where each boss stands.
-
-![Scheol Redeemed Temple, spirit room](images/scheol-redeemed-temple/spirit_room.jpg)
-
-![Scheol Redeemed Temple, catacombs](images/scheol-redeemed-temple/catacombs.png)

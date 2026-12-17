@@ -14,6 +14,16 @@ This Redeemed dungeon opens at 940 x 1181, in Papagena's Paradise in
 [Nascence Frontier](/guides/locations/nascence-frontier). It has two floors and a boss room.
 Its monsters are level 22 to 26, and the items they drop are around QL 33.
 
+## Maps
+
+On each map, E marks the entrance and a cyan dot the way to the next floor.
+
+![Papagena's Paradise dungeon, floor 1](images/papagenas-paradise-dungeon/floor_1.jpg)
+
+![Papagena's Paradise dungeon, floor 2](images/papagenas-paradise-dungeon/floor_2.jpg)
+
+![Papagena's Paradise dungeon, boss room](images/papagenas-paradise-dungeon/boss_room.jpg)
+
 ## Mobs
 
 | Mob | Level | Where | Drops |
@@ -31,13 +41,3 @@ Its monsters are level 22 to 26, and the items they drop are around QL 33.
 | Name | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Havaris](/guides/dynabosses/havaris) | 45 | boss room | two [Arbiter Gems](/items?q=Arbiter+Gem) |
-
-## Maps
-
-On each map, E marks the entrance and a cyan dot the way to the next floor.
-
-![Papagena's Paradise dungeon, floor 1](images/papagenas-paradise-dungeon/floor_1.jpg)
-
-![Papagena's Paradise dungeon, floor 2](images/papagenas-paradise-dungeon/floor_2.jpg)
-
-![Papagena's Paradise dungeon, boss room](images/papagenas-paradise-dungeon/boss_room.jpg)
