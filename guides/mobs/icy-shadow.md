@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Shadows of ice in the static dungeons of Nascence and Elysium, alongside the Burning Shadows.
-found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, heckler-dungeon, the-jagged-coast, cavity-court-dungeon]
+found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, heckler-dungeon, the-jagged-coast, cavity-court-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon]
 era: [shadowlands]
 level: 18-167
 items: [259875]
@@ -26,6 +26,11 @@ the [Corona dungeon](/guides/locations/corona-dungeon). In the
 [Heckler dungeon](/guides/locations/heckler-dungeon) in West Elysium they are level 74 to 84, and in the
 [Cavity Court dungeon](/guides/locations/cavity-court-dungeon) in East Elysium 64 to 70.
 
+In North Elysium they are level 81 to 91 in the
+[Monopolis dungeon](/guides/locations/monopolis-dungeon) and 82 to 92 in the
+[Domeview](/guides/locations/domeview-dungeon) and the
+[Remnans dungeon](/guides/locations/remnans-dungeon).
+
 Outdoors they are only at [The Jagged Coast](/guides/locations/the-jagged-coast) in East Elysium, at
 level 69 to 82. [Frozen artifacts](/guides/quests/vow-of-truth-frozen-artifacts) sends you after them, at
 the mouth of the river around 790 x 1200.
@@ -48,5 +53,7 @@ The gems, parts and hides are in each dungeon's table:
 [Silt Lakes](/guides/locations/silt-lakes-dungeon),
 [Chronos Canyon](/guides/locations/chronos-canyon-dungeon),
 [Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon),
-[Corona](/guides/locations/corona-dungeon), [Heckler](/guides/locations/heckler-dungeon) and
-[Cavity Court](/guides/locations/cavity-court-dungeon).
+[Corona](/guides/locations/corona-dungeon), [Heckler](/guides/locations/heckler-dungeon),
+[Cavity Court](/guides/locations/cavity-court-dungeon),
+[Domeview](/guides/locations/domeview-dungeon), [Monopolis](/guides/locations/monopolis-dungeon) and
+[Remnans](/guides/locations/remnans-dungeon).

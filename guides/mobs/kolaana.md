@@ -1,10 +1,10 @@
 ---
 type: mob
 description: Residents of three Nascence dungeons and of Elysium, most of which drop Insignias of Enel and Shere and Spirit Baubles.
-found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon, the-outer-isles, the-jagged-coast, stormshelter-dungeon, invertigo, shell-beach, monopolis, northmire]
+found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon, the-outer-isles, the-jagged-coast, stormshelter-dungeon, invertigo, shell-beach, monopolis, northmire, domeview-dungeon, remnans-dungeon, tinker-tower-dungeon]
 era: [shadowlands]
-level: 22-108
-items: [214781, 214782, 214855, 214840, 223434, 223436, 223438, 223440, 223442]
+level: 22-163
+items: [214781, 214782, 214855, 214840, 224049, 224052, 238947, 223434, 223436, 223438, 223440, 223442]
 ---
 
 # Kolaana
@@ -36,19 +36,27 @@ level 82 to 92, and drop the insignias of Scheol as well.
 
 In North Elysium Kolaana-Dren is level 88 to 90, at [Invertigo](/guides/locations/invertigo),
 [Shell Beach](/guides/locations/shell-beach), [Monopolis](/guides/locations/monopolis) and
-[Northmire](/guides/locations/northmire).
+[Northmire](/guides/locations/northmire). In the
+[Remnans dungeon](/guides/locations/remnans-dungeon) it, Kolaana-Behn and the plain Kolaanas are level 82 to
+92 and drop four kinds of insignia. On the second floor of the
+[Domeview dungeon](/guides/locations/domeview-dungeon) Kolaanas are level 82 to 92 and drop only gems and
+parts. In the [Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon) they and Kolaana-Behn are level
+146 to 163, and drop the insignias of Penumbra.
 
 ## Drops
 
-These come from the Wetlands, the Kolaanas, the Myriad and the Stormshelter dungeons. Outdoors in Elysium
+These come from most of the dungeons. Outdoors in Elysium
 they drop the insignias, and in the Cold Rock dungeon the baubles.
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:214781}} | {{link:214781}} |
 | {{icon:214782}} | {{link:214782}} |
-| {{icon:214855}} | {{link:214855}}, in the Stormshelter dungeon |
-| {{icon:214840}} | {{link:214840}}, in the Stormshelter dungeon |
+| {{icon:214855}} | {{link:214855}}, in the Stormshelter and Remnans dungeons |
+| {{icon:214840}} | {{link:214840}}, in the Stormshelter and Remnans dungeons |
+| {{icon:224049}} | {{link:224049}}, in the Tinker Tower dungeon |
+| {{icon:224052}} | {{link:224052}}, in the Tinker Tower dungeon |
+| {{icon:238947}} | {{link:238947}}, in the Tinker Tower dungeon |
 | {{icon:223434}} | {{link:223434}} |
 | {{icon:223436}} | {{link:223436}} |
 | {{icon:223438}} | {{link:223438}} |
@@ -61,5 +69,7 @@ The gems, parts and hides they also drop are in each dungeon's table:
 [Kolaanas](/guides/locations/kolaanas-dungeon), [Myriad](/guides/locations/myriad-dungeon),
 [Cold Rock](/guides/locations/cold-rock-dungeon),
 [Chronos Canyon](/guides/locations/chronos-canyon-dungeon),
-[Heckler](/guides/locations/heckler-dungeon) and
-[Stormshelter](/guides/locations/stormshelter-dungeon).
+[Heckler](/guides/locations/heckler-dungeon),
+[Stormshelter](/guides/locations/stormshelter-dungeon),
+[Domeview](/guides/locations/domeview-dungeon), [Remnans](/guides/locations/remnans-dungeon) and
+[Tinker Tower](/guides/locations/tinker-tower-dungeon).

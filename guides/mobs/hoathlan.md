@@ -1,11 +1,11 @@
 ---
 type: mob
 description: Residents of the Chapel of Chants in East Elysium and of dungeons in Nascence and Elysium.
-found_in: [wetlands-dungeon, cold-rock-dungeon, corona-dungeon, sabres-cradle-dungeon, chapel-of-chants]
+found_in: [wetlands-dungeon, cold-rock-dungeon, corona-dungeon, sabres-cradle-dungeon, chapel-of-chants, monopolis-dungeon, tinker-tower-dungeon]
 era: [shadowlands]
 level: 45-167
-items: [214781, 214782, 223434, 223436, 223438, 223440, 223442]
-related: [kolaana, brisk-hoathlan, cagey-hoathlan, vow-of-truth-soul-feeding]
+items: [214781, 214782, 223445, 223434, 223436, 223438, 223440, 223442]
+related: [kolaana, brisk-hoathlan, cagey-hoathlan, vivacious-hoathlan, vow-of-truth-soul-feeding]
 ---
 
 # Hoathlan
@@ -24,10 +24,16 @@ baubles, but no insignias. In the
 [Corona dungeon](/guides/locations/corona-dungeon), at level 151 to 167, they drop only gems, parts and
 hides.
 
+In North Elysium they fill the [Monopolis dungeon](/guides/locations/monopolis-dungeon), at level 81 to 91,
+together with Cagey and Vivacious Hoathlans. In the
+[Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon) they are level 146 to 163, and again drop only
+gems, parts and hides.
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
+| {{icon:223445}} | {{link:223445}}, in the Monopolis dungeon |
 | {{icon:214781}} | {{link:214781}} |
 | {{icon:214782}} | {{link:214782}} |
 | {{icon:223434}} | {{link:223434}} |
@@ -39,5 +45,7 @@ hides.
 The gems they also drop are in the tables of the
 [Wetlands dungeon](/guides/locations/wetlands-dungeon), the
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon), the
-[Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon) and the
-[Corona dungeon](/guides/locations/corona-dungeon).
+[Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon), the
+[Corona dungeon](/guides/locations/corona-dungeon), the
+[Monopolis dungeon](/guides/locations/monopolis-dungeon) and the
+[Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon).

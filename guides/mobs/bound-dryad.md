@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Dryads found in seven of the static dungeons of Nascence and five of Elysium.
-found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, sabres-cradle-dungeon]
+description: Dryads found in seven of the static dungeons of Nascence and six of Elysium.
+found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, sabres-cradle-dungeon, tinker-tower-dungeon]
 era: [shadowlands]
 level: 18-167
 ---
@@ -21,7 +21,7 @@ In Central Elysium they are level 77 to 87 in the
 [Wall of the Enthroned dungeon](/guides/locations/wall-of-the-enthroned-dungeon) and 151 to 167 in
 the [Corona dungeon](/guides/locations/corona-dungeon). In the
 [Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon) in West Elysium they are level 68 to
-75.
+75, and in the [Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon) in North Elysium 146 to 163.
 
 ## Drops
 
@@ -34,5 +34,6 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
 [Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon),
 [Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon),
-[Corona](/guides/locations/corona-dungeon) and
-[Sabre's Cradle](/guides/locations/sabres-cradle-dungeon).
+[Corona](/guides/locations/corona-dungeon),
+[Sabre's Cradle](/guides/locations/sabres-cradle-dungeon) and
+[Tinker Tower](/guides/locations/tinker-tower-dungeon).

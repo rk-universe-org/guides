@@ -1,10 +1,11 @@
 ---
 type: location
 category: dungeon
-description: The Unredeemed temple at Nero in the north of Elysium, with garden-quest Unredeemed, a spirit room and the catacombs below.
+description: The Unredeemed temple at Nero in North Elysium, with garden-quest Unredeemed, a spirit room and the catacombs below.
 parent: nero
 era: [shadowlands]
 level: 60-130
+items: [214781, 223445, 231204, 243739, 214782, 222956, 225635, 225647, 225639, 225649, 223723, 223724, 223725, 223718, 223715, 223717, 214941, 236635, 239468, 239467, 239466, 231389, 231394, 231391, 225997, 238922, 238933, 233245, 238914, 238910, 233183, 239835, 233294, 233279, 233309, 238916, 238918, 233238, 215600, 215602, 215604, 215606, 215608, 215548, 215550, 215552, 215554, 215556, 215535, 215537, 215539, 215541, 215543, 215615, 215617, 215619, 215621, 215623, 215468, 215470, 215472, 215474, 215476, 224749, 224765, 224868, 224887, 224905, 224933, 224985, 225040, 225090, 225108, 225176, 224650, 224665, 224682, 224698, 224713, 224733, 224750, 224766, 224802, 224818, 224851, 224869, 224940, 225001, 225021, 225058, 225091, 225109, 225143, 225159, 225177, 225219, 225252, 211191, 211242, 211230, 211209, 211254, 211221, 211215, 211200, 211212, 211197, 211227, 211224, 211248, 211275, 211233, 211257, 211203, 211260, 211263, 211269, 211206, 211245, 211194, 211236, 211218, 211272, 211266, 211280, 211251, 211239, 232726, 232732, 232738, 232744, 232750, 232756, 232762, 232768, 232774, 232780, 232786, 232792, 232798, 232804, 232810, 232816, 232822, 232828, 232834, 232839]
 ---
 
 # Nero Temple
@@ -15,70 +16,72 @@ The Unredeemed temple opens at 924 x 394, at [Nero](/guides/locations/nero) in
 [Garden of Shere](/guides/locations/garden-of-shere) quests stand around and inside it. Below
 it are a spirit room and the catacombs.
 
-The temple's faction creatures drop {{item:214781}}, {{item:223445}}, Shadowlands faction
-armour and weapons, and two no-drop weapons: the {{item:231204}} for keepers and enforcers,
-and the {{item:243739}} for traders.
+## Quest characters outside
 
-## Outside
+They are all Unredeemed. The mobs out here are on the page of [Nero](/guides/locations/nero).
 
-The mobs out here are on the page of [Nero](/guides/locations/nero).
-
-| Encounter | Where | Notes | Drops |
+| Name | Level | Where | Notes |
 | --- | --- | --- | --- |
-| Fortuitous Pi-Zul Shere | 908 x 400 | level 70; Enel garden quest | Melee Fighter's manuals |
-| Fortuitous Nar-Bhotaar Shere | 922 x 414 | level 70 | Melee Fighter's manuals |
-| Fortuitous Hes-Roch Shere | 930 x 400 | level 30 | Melee Fighter's manuals |
-| Follower Man-Vox Shere | 924 x 393 | Enel and Shere garden quests | rings for tradeskills, {{item:222956}} for the Enel's Sanctuary quest |
-| Follower Bhotaar-Wox Shere | 924 x 395 | level 70; Enel garden quest | rings for tradeskills, {{item:222956}} for the Enel's Sanctuary quest |
-| Hypnagogic Xum-Ixi Shere | 920 x 390 | level 70 | Harmonic Circlets |
-| Visionist Jorr-Dom Shere | 899 x 420 | level 70; Shere garden quest | {{item:225635}}, {{item:225647}}, {{item:225639}}, {{item:225649}} |
-| Prophet Nar-Shere | 924 x 394 | level 85; Shere garden quest | |
+| Fortuitous Pi-Zul Shere | 70 | 908 x 400 | Enel garden quest; drops Melee Fighter's manuals |
+| Fortuitous Nar-Bhotaar Shere | 70 | 922 x 414 | drops Melee Fighter's manuals |
+| Fortuitous Hes-Roch Shere | 30 | 930 x 400 | drops Melee Fighter's manuals |
+| Follower Man-Vox Shere | | 924 x 393 | Enel and Shere garden quests; drops rings for tradeskills and {{item:222956}} for the Enel's Sanctuary quest |
+| Follower Bhotaar-Wox Shere | 70 | 924 x 395 | Enel garden quest; drops rings for tradeskills and {{item:222956}} for the Enel's Sanctuary quest |
+| Hypnagogic Xum-Ixi Shere | 70 | 920 x 390 | drops Harmonic Circlets |
+| Visionist Jorr-Dom Shere | 70 | 899 x 420 | Shere garden quest; drops {{item:225635}} {{item:225647}} {{item:225639}} {{item:225649}} |
+| Prophet Nar-Shere | 85 | 924 x 394 | Shere garden quest |
 
-## Inside
+## Quest characters inside
 
-Calan-Cur, Cama-El, Craig-Or and Son-Len of level 60 to 70 fill the temple.
-
-| Encounter | Where | Notes | Drops |
+| Name | Level | Where | Notes |
 | --- | --- | --- | --- |
-| Fortuitous Hes-Man Shere, Nar-Bhotaar Shere and Pi-Zul Shere | | level 70 | Melee Fighter's manuals |
-| Visionist Dom-Xum Shere, Hypnagogic Ixi-Bhotaar Shere | left room | level 70 | |
-| Prophet Nar-Shere | left room | level 85 | |
-| Follower Man-Vox Shere, Follower Bhotaar-Wox Shere | right room | level 70; Man-Vox is part of the Enel and Shere garden quests | rings for tradeskills, {{item:222956}} |
-| Patriarch Prophet Dom Roch | | level 85. Once he is dead, giving six {{item:214782}} to Acolyte Enel-Wei spawns Omega Yuan Chi with many level 90 Lodoth-Len, Coloss-Or, Calan-Cur and Terz-El. | {{item:223723}}, {{item:223724}}, {{item:223725}} |
-| Omega Yuan Chi | | level 95; killing him spawns Unredeemed Shere | {{item:223718}}, {{item:223715}}, {{item:223717}} |
-| Unredeemed Shere | | level 100 | |
+| Fortuitous Hes-Man Shere, Nar-Bhotaar Shere and Pi-Zul Shere | 70 | | drop Melee Fighter's manuals |
+| Visionist Dom-Xum Shere, Hypnagogic Ixi-Bhotaar Shere | 70 | left room | |
+| Prophet Nar-Shere | 85 | left room | |
+| Follower Man-Vox Shere, Follower Bhotaar-Wox Shere | 70 | right room | Man-Vox is part of the Enel and Shere garden quests; drop rings for tradeskills and {{item:222956}} |
 
-## Spirit room
+## Mobs
 
-Shifty and Slinking Spirits of level 70 to 80 drop spirit siphons, small pieces of metal ore,
-{{item:214941}} and spirits. Two passages lead from the spirit room down to the catacombs.
+The first four are Unredeemed. The spirit room is below the temple, and two passages lead from it
+down to the catacombs, where the last eight live.
 
-## Catacombs
+| Mob | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Calan-Cur](/guides/mobs/calan-cur) | 60-70 | temple | {{item:214781}} {{item:223445}} {{item:231204}} {{item:243739}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} |
+| [Cama-El](/guides/mobs/cama-el) | 60-70 | temple | {{item:214781}} {{item:223445}} {{item:231204}} {{item:243739}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} |
+| [Craig-Or](/guides/mobs/craig-or) | 60-70 | temple | {{item:214781}} {{item:223445}} {{item:231204}} {{item:243739}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} |
+| [Son-Len](/guides/mobs/son-len) | 60-70 | temple | {{item:214781}} {{item:223445}} {{item:231204}} {{item:243739}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} |
+| [Shifty Spirit](/guides/mobs/shifty-spirit) | 70-80 | spirit room | {{item:214941}} {{item:236635}} {{item:224749}} {{item:224765}} {{item:224868}} {{item:224887}} {{item:224905}} {{item:224933}} {{item:224985}} {{item:225040}} {{item:225090}} {{item:225108}} {{item:225176}} {{item:224650}} {{item:224665}} {{item:224682}} {{item:224698}} {{item:224713}} {{item:224733}} {{item:224750}} {{item:224766}} {{item:224802}} {{item:224818}} {{item:224851}} {{item:224869}} {{item:224940}} {{item:225001}} {{item:225021}} {{item:225058}} {{item:225091}} {{item:225109}} {{item:225143}} {{item:225159}} {{item:225177}} {{item:225219}} {{item:225252}} [metal ore](/items?q=Small+Piece+of) |
+| [Slinking Spirit](/guides/mobs/slinking-spirit) | 70-80 | spirit room | {{item:214941}} {{item:236635}} {{item:224749}} {{item:224765}} {{item:224868}} {{item:224887}} {{item:224905}} {{item:224933}} {{item:224985}} {{item:225040}} {{item:225090}} {{item:225108}} {{item:225176}} {{item:224650}} {{item:224665}} {{item:224682}} {{item:224698}} {{item:224713}} {{item:224733}} {{item:224750}} {{item:224766}} {{item:224802}} {{item:224818}} {{item:224851}} {{item:224869}} {{item:224940}} {{item:225001}} {{item:225021}} {{item:225058}} {{item:225091}} {{item:225109}} {{item:225143}} {{item:225159}} {{item:225177}} {{item:225219}} {{item:225252}} [metal ore](/items?q=Small+Piece+of) |
+| [Archaic Commander](/guides/mobs/archaic-commander) | 120-130 | catacombs, first corridor and north-west | {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Archaic Stormtrooper](/guides/mobs/archaic-stormtrooper) | 120-130 | catacombs, first corridor and north-west | {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Archaic War Drone](/guides/mobs/archaic-war-drone) | 120-130 | catacombs, first corridor and north-west | {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Archaic War Machine](/guides/mobs/archaic-war-machine) | 120-130 | catacombs, first corridor and north-west | {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Chthonian Guardian](/guides/mobs/chthonian-guardian) | 120-130 | catacombs, second corridor, central room and last corridor | {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Cwn Annwn](/guides/mobs/cwn-annwn) | 120-130 | catacombs, second corridor, central room and last corridor | {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Execrable Lifeform](/guides/mobs/execrable-lifeform) | 120-130 | catacombs, second corridor, central room and last corridor | {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Spirit of Acheron](/guides/mobs/spirit-of-acheron) | 120-130 | catacombs, second corridor, central room and last corridor | {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
 
-The catacombs are level 120 to 130. Archaic Stormtroopers, War Machines, War Drones and
-Commanders hold the first corridor and the north-west part. Execrable Lifeforms, Cwn Annwn,
-Chthonian Guardians and Spirits of Acheron hold the second corridor, the central room and the
-last corridor. They drop {{item:239468}}, {{item:239467}}, {{item:239466}}, {{item:231389}},
-{{item:231394}}, {{item:231391}}, {{item:225997}}, jewels and gems.
+## Dynas and encounters
 
-The catacomb bosses are Slaugh, Bean Sidhe, Herne, Blood of Acheron, Emissary of Annwn, Mare
-and Arawn. Besides the usual loot, they can drop:
+Once the Patriarch is dead, give six {{item:214782}} to Acolyte Enel-Wei. That brings out Omega Yuan Chi
+with many level 90 Unredeemed, and killing him brings out Unredeemed Shere.
 
-- {{item:238922}}
-- {{item:238933}}
-- {{item:233245}}
-- {{item:238914}}
-- {{item:238910}}
-- {{item:233183}}
-- {{item:239835}}
-- {{item:233294}}
-- {{item:233279}}
-- {{item:233309}}
-- {{item:238916}}
-- {{item:238918}}
-- {{item:233238}}
+| Name | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Patriarch Prophet Dom Roch](/guides/encounters/patriarch-prophet-dom-roch) | 85 | temple | {{item:223723}} {{item:223724}} {{item:223725}} |
+| [Omega Yuan Chi](/guides/encounters/omega-yuan-chi) | 95 | temple | {{item:223718}} {{item:223715}} {{item:223717}} |
+| [Unredeemed Shere](/guides/encounters/unredeemed-shere) | 100 | temple | not known |
+| [Slaugh](/guides/dynabosses/slaugh) | 130 | catacombs, the dead end in the west | {{item:238922}} {{item:238933}} {{item:233245}} {{item:238914}} {{item:238910}} {{item:233183}} {{item:239835}} {{item:233294}} {{item:233279}} {{item:233309}} {{item:238916}} {{item:238918}} {{item:233238}} {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Bean Sidhe](/guides/dynabosses/bean-sidhe) | 130 | catacombs, beside the corridor south of the central room | {{item:238922}} {{item:238933}} {{item:233245}} {{item:238914}} {{item:238910}} {{item:233183}} {{item:239835}} {{item:233294}} {{item:233279}} {{item:233309}} {{item:238916}} {{item:238918}} {{item:233238}} {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Herne](/guides/dynabosses/herne) | 130 | catacombs, the middle of the central room | {{item:238922}} {{item:238933}} {{item:233245}} {{item:238914}} {{item:238910}} {{item:233183}} {{item:239835}} {{item:233294}} {{item:233279}} {{item:233309}} {{item:238916}} {{item:238918}} {{item:233238}} {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Blood of Acheron](/guides/dynabosses/blood-of-acheron) | 130 | catacombs, the south-east corner of the central room | {{item:238922}} {{item:238933}} {{item:233245}} {{item:238914}} {{item:238910}} {{item:233183}} {{item:239835}} {{item:233294}} {{item:233279}} {{item:233309}} {{item:238916}} {{item:238918}} {{item:233238}} {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Emissary of Annwn](/guides/dynabosses/emissary-of-annwn) | 130 | catacombs, the north-west corner of the central room | {{item:238922}} {{item:238933}} {{item:233245}} {{item:238914}} {{item:238910}} {{item:233183}} {{item:239835}} {{item:233294}} {{item:233279}} {{item:233309}} {{item:238916}} {{item:238918}} {{item:233238}} {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Arawn](/guides/dynabosses/arawn) | 130 | catacombs, the dead end east of the central room | {{item:238922}} {{item:238933}} {{item:233245}} {{item:238914}} {{item:238910}} {{item:233183}} {{item:239835}} {{item:233294}} {{item:233279}} {{item:233309}} {{item:238916}} {{item:238918}} {{item:233238}} {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Mare](/guides/dynabosses/mare) | 130 | catacombs, the dead end in the north-east | {{item:238922}} {{item:238933}} {{item:233245}} {{item:238914}} {{item:238910}} {{item:233183}} {{item:239835}} {{item:233294}} {{item:233279}} {{item:233309}} {{item:238916}} {{item:238918}} {{item:233238}} {{item:239468}} {{item:239467}} {{item:239466}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
 
-The [Utopolis Temple](/guides/locations/utopolis-temple) has catacombs with the same layout.
+The [Utopolis Temple](/guides/locations/utopolis-temple) has catacombs with the same layout and the same
+bosses.
 
 ## Maps
 

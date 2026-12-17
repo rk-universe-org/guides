@@ -1,10 +1,10 @@
 ---
 type: mob
 description: Unredeemed fighters and traders of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence, and of South, West, East and North Elysium.
-found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, black-peaks-west-dungeon, stormshelter, remnans]
+found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, black-peaks-west-dungeon, stormshelter, remnans, nero-temple, remnans-dungeon]
 era: [shadowlands]
-level: 30-76
-items: [223445, 214788, 214781, 231204]
+level: 30-92
+items: [223445, 214788, 214781, 231204, 243739]
 related: [mariners-father-redeemed-1]
 ---
 
@@ -18,7 +18,9 @@ Unredeemed dungeons of Nascence they are level 45 to 51. In South Elysium they a
 [Silt Lakes](/guides/locations/silt-lakes) and near the
 [portal to Nascence](/guides/locations/nascence-portal). In the
 [western Black Peaks dungeon](/guides/locations/black-peaks-west-dungeon) they are level 68 to 76, and at
-[Stormshelter](/guides/locations/stormshelter) in East Elysium 61 to 65. At [Remnans](/guides/locations/remnans) in North Elysium they are level 61.
+[Stormshelter](/guides/locations/stormshelter) in East Elysium 61 to 65. At [Remnans](/guides/locations/remnans) in North Elysium they are level 61,
+on the first floor of the [Remnans dungeon](/guides/locations/remnans-dungeon) 82 to 92 and in the
+[Nero Temple](/guides/locations/nero-temple) 60 to 70.
 
 [The Mariner's Father, Chapter 1](/guides/quests/mariners-father-redeemed-1) asks for 5 of them.
 
@@ -29,11 +31,14 @@ Unredeemed dungeons of Nascence they are level 45 to 51. In South Elysium they a
 | {{icon:214788}} | {{link:214788}}, in Nascence |
 | {{icon:214781}} | {{link:214781}}, in the dungeons and in Elysium |
 | {{icon:223445}} | {{link:223445}}, in the dungeons |
-| {{icon:231204}} | {{link:231204}}, in the Black Peaks dungeon |
+| {{icon:231204}} | {{link:231204}}, in the dungeons of Elysium |
+| {{icon:243739}} | {{link:243739}}, in the Nero Temple |
 
 The weapons, armour, nano crystals and gems they also drop are in the tables of
 [Brawl](/guides/locations/brawl), [Steppe of Despair](/guides/locations/steppe-of-despair), the
 [Brawl dungeon](/guides/locations/brawl-dungeon), the
 [Two Mountains dungeon](/guides/locations/two-mountains-dungeon), the
-[Wetlands dungeon](/guides/locations/wetlands-dungeon) and the
-[Black Peaks dungeon](/guides/locations/black-peaks-west-dungeon).
+[Wetlands dungeon](/guides/locations/wetlands-dungeon), the
+[Black Peaks dungeon](/guides/locations/black-peaks-west-dungeon), the
+[Remnans dungeon](/guides/locations/remnans-dungeon) and the
+[Nero Temple](/guides/locations/nero-temple).

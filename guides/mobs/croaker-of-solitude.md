@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Croakers of two Nascence dungeons and four Elysium dungeons.
-found_in: [old-frontier-east-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, black-peaks-central-dungeon, cavity-court-dungeon, ripwell-dungeon]
+description: Croakers of two Nascence dungeons and seven Elysium dungeons.
+found_in: [old-frontier-east-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, black-peaks-central-dungeon, cavity-court-dungeon, ripwell-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon]
 era: [shadowlands]
 level: 18-92
 related: [croaker-of-desolation]
@@ -16,7 +16,13 @@ Croakers of Solitude are level 18 to 20 in the
 and in the [Black Peaks dungeon](/guides/locations/black-peaks-central-dungeon) in Central Elysium
 77 to 87. In East Elysium they are level 64 to 70 in the
 [Cavity Court dungeon](/guides/locations/cavity-court-dungeon) and 82 to 92 in the
-[Ripwell dungeon](/guides/locations/ripwell-dungeon). All of these dungeons also have [Croakers of Desolation](/guides/mobs/croaker-of-desolation).
+[Ripwell dungeon](/guides/locations/ripwell-dungeon).
+
+In North Elysium they are level 81 to 91 in the
+[Monopolis dungeon](/guides/locations/monopolis-dungeon) and 82 to 92 in the
+[Domeview](/guides/locations/domeview-dungeon) and the
+[Remnans dungeon](/guides/locations/remnans-dungeon). All of these dungeons also have
+[Croakers of Desolation](/guides/mobs/croaker-of-desolation).
 
 ## Drops
 
@@ -25,5 +31,6 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
 [Silt Lakes](/guides/locations/silt-lakes-dungeon),
 [Black Peaks (central)](/guides/locations/black-peaks-central-dungeon),
-[Cavity Court](/guides/locations/cavity-court-dungeon) and
-[Ripwell](/guides/locations/ripwell-dungeon).
+[Cavity Court](/guides/locations/cavity-court-dungeon),
+[Ripwell](/guides/locations/ripwell-dungeon), [Domeview](/guides/locations/domeview-dungeon),
+[Monopolis](/guides/locations/monopolis-dungeon) and [Remnans](/guides/locations/remnans-dungeon).

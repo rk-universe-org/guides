@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Cameras that watch three of the static dungeons of Nascence and four of Elysium.
-found_in: [papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, cold-rock-dungeon, heckler-dungeon, stormshelter-dungeon]
+description: Cameras that watch three of the static dungeons of Nascence and six of Elysium.
+found_in: [papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, cold-rock-dungeon, heckler-dungeon, stormshelter-dungeon, remnans-dungeon, tinker-tower-dungeon]
 era: [shadowlands]
-level: 22-108
+level: 22-163
 related: [guard-turret]
 ---
 
@@ -21,6 +21,9 @@ In South Elysium they are level 65 to 73 in the
 [Heckler dungeon](/guides/locations/heckler-dungeon) in West Elysium they are level 74 to 84, and in the
 [Stormshelter dungeon](/guides/locations/stormshelter-dungeon) in East Elysium 82 to 92.
 
+In North Elysium they are level 82 to 92 in the [Remnans dungeon](/guides/locations/remnans-dungeon) and
+146 to 163 in the [Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon).
+
 ## Drops
 
 They drop nothing of their own. The gems, parts and hides are in each dungeon's table:
@@ -28,5 +31,6 @@ They drop nothing of their own. The gems, parts and hides are in each dungeon's 
 [Brawl](/guides/locations/brawl-dungeon),
 [Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
 [Silt Lakes](/guides/locations/silt-lakes-dungeon),
-[Cold Rock](/guides/locations/cold-rock-dungeon), [Heckler](/guides/locations/heckler-dungeon) and
-[Stormshelter](/guides/locations/stormshelter-dungeon).
+[Cold Rock](/guides/locations/cold-rock-dungeon), [Heckler](/guides/locations/heckler-dungeon),
+[Stormshelter](/guides/locations/stormshelter-dungeon), [Remnans](/guides/locations/remnans-dungeon) and
+[Tinker Tower](/guides/locations/tinker-tower-dungeon).

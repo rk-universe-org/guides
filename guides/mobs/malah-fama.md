@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Malahs of the Nascence dungeons, where they drop Shadowlands weapons and nanos, and of four Elysium dungeons.
-found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, sabres-cradle-dungeon]
+description: Malahs of the Nascence dungeons, where they drop Shadowlands weapons and nanos, and of five Elysium dungeons.
+found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, sabres-cradle-dungeon, tinker-tower-dungeon]
 era: [shadowlands]
-level: 18-87
-items: [227654]
+level: 18-163
+items: [227654, 259380, 259368, 259378, 56175]
 related: [infernal-vortexoid]
 ---
 
@@ -20,13 +20,18 @@ In South Elysium they are level 65 to 73 in the
 [Myriad dungeon](/guides/locations/myriad-dungeon), where they drop gems, parts and hides instead of
 weapons. In the [Wall of the Enthroned dungeon](/guides/locations/wall-of-the-enthroned-dungeon) in
 Central Elysium they are level 77 to 87, and in the
-[Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon) in West Elysium 68 to 75.
+[Sabre's Cradle dungeon](/guides/locations/sabres-cradle-dungeon) in West Elysium 68 to 75. In the
+[Tinker Tower dungeon](/guides/locations/tinker-tower-dungeon) in North Elysium they are level 146 to 163.
 
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:227654}} | {{link:227654}}, in Wall of the Enthroned |
+| {{icon:259380}} | {{link:259380}}, in Tinker Tower |
+| {{icon:259368}} | {{link:259368}}, in Tinker Tower |
+| {{icon:259378}} | {{link:259378}}, in Tinker Tower |
+| {{icon:56175}} | {{link:56175}}, in Tinker Tower |
 
 The weapons, nano crystals and gems are in each dungeon's table:
 [Old Frontier (west)](/guides/locations/old-frontier-west-dungeon),
@@ -36,5 +41,6 @@ The weapons, nano crystals and gems are in each dungeon's table:
 [Kolaanas](/guides/locations/kolaanas-dungeon), [The Core](/guides/locations/the-core-dungeon),
 [Nascence Wilds](/guides/locations/nascence-wilds-dungeon),
 [Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon),
-[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon) and
-[Sabre's Cradle](/guides/locations/sabres-cradle-dungeon).
+[Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon),
+[Sabre's Cradle](/guides/locations/sabres-cradle-dungeon) and
+[Tinker Tower](/guides/locations/tinker-tower-dungeon).

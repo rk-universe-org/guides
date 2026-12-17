@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Unredeemed of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence, and of South, West and East Elysium.
-found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, the-windblown-gorge, stormshelter]
+description: Unredeemed of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence, and of South, West, East and North Elysium.
+found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, the-windblown-gorge, stormshelter, nero-temple]
 era: [shadowlands]
-level: 36-68
-items: [223445, 214788, 214781]
+level: 36-90
+items: [223445, 214788, 214781, 231204, 243739]
 related: [mariners-father-redeemed-2]
 ---
 
@@ -20,7 +20,9 @@ Calan-Curs are Unredeemed. They are level 36 and 37 in
 In South Elysium they are level 58 to 61, in [Silt Lakes](/guides/locations/silt-lakes) and near the
 [portal to Nascence](/guides/locations/nascence-portal). In West Elysium they are level 65 to 68, in
 [The Windblown Gorge](/guides/locations/the-windblown-gorge), and in East Elysium 61 to 65, at
-[Stormshelter](/guides/locations/stormshelter).
+[Stormshelter](/guides/locations/stormshelter). In the [Nero Temple](/guides/locations/nero-temple) in North
+Elysium they are level 60 to 70, and level 90 ones come with
+[Omega Yuan Chi](/guides/encounters/omega-yuan-chi).
 
 ## Drops
 
@@ -29,9 +31,12 @@ In South Elysium they are level 58 to 61, in [Silt Lakes](/guides/locations/silt
 | {{icon:214788}} | {{link:214788}}, in Nascence |
 | {{icon:214781}} | {{link:214781}}, in the dungeons and in Elysium |
 | {{icon:223445}} | {{link:223445}}, in the dungeons |
+| {{icon:231204}} | {{link:231204}}, in the Nero Temple |
+| {{icon:243739}} | {{link:243739}}, in the Nero Temple |
 
 The weapons, armour, nano crystals and gems they also drop are in the tables of
 [Brawl](/guides/locations/brawl), [Steppe of Despair](/guides/locations/steppe-of-despair), the
 [Brawl dungeon](/guides/locations/brawl-dungeon), the
-[Two Mountains dungeon](/guides/locations/two-mountains-dungeon) and the
-[Wetlands dungeon](/guides/locations/wetlands-dungeon).
+[Two Mountains dungeon](/guides/locations/two-mountains-dungeon), the
+[Wetlands dungeon](/guides/locations/wetlands-dungeon) and the
+[Nero Temple](/guides/locations/nero-temple).

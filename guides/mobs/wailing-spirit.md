@@ -1,11 +1,11 @@
 ---
 type: mob
-description: Spirits of six Nascence and seven Elysium dungeons that drop Disturbed Sequences of Novictum and metal ore.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, wall-of-the-enthroned-dungeon, heckler-dungeon, cavity-court-dungeon, ripwell-dungeon]
+description: Spirits of six Nascence and ten Elysium dungeons that drop Disturbed Sequences of Novictum and metal ore.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, wall-of-the-enthroned-dungeon, heckler-dungeon, cavity-court-dungeon, ripwell-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon]
 era: [shadowlands]
 level: 18-108
-items: [214940, 236635, 214941]
-related: [slinking-spirit]
+items: [214940, 236635, 214941, 234907]
+related: [slinking-spirit, pained-spirit, radiant-spirit]
 ---
 
 # Wailing Spirit
@@ -30,13 +30,19 @@ In East Elysium they are level 64 to 70 on the first floor of the
 [Cavity Court dungeon](/guides/locations/cavity-court-dungeon) and 82 to 92 on the second floor of the
 [Ripwell dungeon](/guides/locations/ripwell-dungeon).
 
+In North Elysium they are level 82 to 92 on the third floor of the
+[Domeview dungeon](/guides/locations/domeview-dungeon) and in the
+[Remnans dungeon](/guides/locations/remnans-dungeon), and 81 to 91 on the third floor and in the boss room of
+the [Monopolis dungeon](/guides/locations/monopolis-dungeon).
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:214940}} | {{link:214940}} |
-| {{icon:236635}} | {{link:236635}}, for shades, in the Wetlands, The Core, Nascence Wilds, Silt Lakes, Myriad and Cavity Court dungeons |
-| {{icon:214941}} | {{link:214941}}, in the Cold Rock and Ripwell dungeons |
+| {{icon:236635}} | {{link:236635}}, for shades, in the Wetlands, The Core, Nascence Wilds, Silt Lakes, Myriad, Cavity Court, Monopolis and Remnans dungeons |
+| {{icon:214941}} | {{link:214941}}, in the Cold Rock and Ripwell dungeons and in North Elysium |
+| {{icon:234907}} | {{link:234907}}, in the Remnans dungeon |
 
 The spirits and ore they also drop are in each dungeon's table:
 [Old Frontier (east)](/guides/locations/old-frontier-east-dungeon),
@@ -47,5 +53,6 @@ The spirits and ore they also drop are in each dungeon's table:
 [Silt Lakes](/guides/locations/silt-lakes-dungeon), [Myriad](/guides/locations/myriad-dungeon),
 [Cold Rock](/guides/locations/cold-rock-dungeon),
 [Wall of the Enthroned](/guides/locations/wall-of-the-enthroned-dungeon),
-[Heckler](/guides/locations/heckler-dungeon), [Cavity Court](/guides/locations/cavity-court-dungeon) and
-[Ripwell](/guides/locations/ripwell-dungeon).
+[Heckler](/guides/locations/heckler-dungeon), [Cavity Court](/guides/locations/cavity-court-dungeon),
+[Ripwell](/guides/locations/ripwell-dungeon), [Domeview](/guides/locations/domeview-dungeon),
+[Monopolis](/guides/locations/monopolis-dungeon) and [Remnans](/guides/locations/remnans-dungeon).
