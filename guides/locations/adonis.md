@@ -34,6 +34,13 @@ What the markers mean:
   [Wailing Wastes](/guides/locations/wailing-wastes) on Rubi-Ka. The ones marked
   "landingspot" are where you arrive when you jump off that garden or sanctuary.
 
+## Zones
+
+Adonis is split into two zones: the land, and Adonis Abyss under the water of Lament Lagoon. Each zone is split into
+regions, which the garden statues are named after. The page of [Adonis City](/guides/locations/adonis-city), the
+land, lists its regions, statues, teleporters and dungeons, and each region's page its mobs, dynas and encounters
+with their level, position and loot.
+
 ## Dungeons
 
 Most dungeons end with [Eradicus](/guides/encounters/eradicus) in the boss room.

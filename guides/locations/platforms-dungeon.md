@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: A spirit dungeon at The Platforms in Adonis, with monsters of level 128 to 143 and Eradicus in the boss room.
-parent: adonis
+parent: the-platforms
 era: [shadowlands]
 level: 128-143
 ---

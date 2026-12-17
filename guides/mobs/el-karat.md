@@ -1,11 +1,11 @@
 ---
 type: mob
-description: Redeemed of South, Central and East Elysium, and of The Court and the Approach dungeon in Scheol.
-found_in: [barter, cold-rock-dungeon, utopolis, ripwell, ripwell-dungeon, the-court, scheol-redeemed-temple, approach-dungeon]
+description: Redeemed of South, Central and East Elysium, of The Court and the Approach dungeon in Scheol, and of The Outmost Yard in Adonis City.
+found_in: [barter, cold-rock-dungeon, utopolis, ripwell, ripwell-dungeon, the-court, scheol-redeemed-temple, approach-dungeon, the-outmost-yard]
 era: [shadowlands]
-level: 59-128
-items: [214782, 214855, 223445, 244205, 231204, 243742]
-related: [el-moda]
+level: 59-150
+items: [214782, 214855, 214881, 223445, 244205, 231204, 243742]
+related: [el-moda, el-korat, el-feret]
 ---
 
 # El-Karat
@@ -20,18 +20,21 @@ At [The Court](/guides/locations/the-court) in Upper Scheol they are level 100 t
 [Redeemed Temple](/guides/locations/scheol-redeemed-temple), and in the
 [Approach dungeon](/guides/locations/approach-dungeon) in Lower Scheol 114 to 128.
 
+On the hill of [The Outmost Yard](/guides/locations/the-outmost-yard) in Adonis City they are level 144 to 150.
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:214782}} | {{link:214782}}, at Barter, Utopolis and Ripwell |
 | {{icon:214855}} | {{link:214855}}, in the Cold Rock dungeon and in Scheol |
-| {{icon:223445}} | {{link:223445}}, in the dungeons of Elysium and at The Court |
-| {{icon:244205}} | {{link:244205}}, at The Court |
-| {{icon:231204}} | {{link:231204}}, in the dungeons of Elysium and at The Court |
-| {{icon:243742}} | {{link:243742}}, in the Cold Rock dungeon and at The Court |
+| {{icon:214881}} | {{link:214881}}, in Adonis |
+| {{icon:223445}} | {{link:223445}}, in the dungeons of Elysium, at The Court and in Adonis |
+| {{icon:244205}} | {{link:244205}}, at The Court and in Adonis |
+| {{icon:231204}} | {{link:231204}}, in the dungeons of Elysium, at The Court and in Adonis |
+| {{icon:243742}} | {{link:243742}}, in the Cold Rock dungeon, at The Court and in Adonis |
 
 The weapons and patterns they also drop are in the tables of the
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon), the
-[Ripwell dungeon](/guides/locations/ripwell-dungeon), [The Court](/guides/locations/the-court) and the
-[Approach dungeon](/guides/locations/approach-dungeon).
+[Ripwell dungeon](/guides/locations/ripwell-dungeon), [The Court](/guides/locations/the-court), the
+[Approach dungeon](/guides/locations/approach-dungeon) and [The Outmost Yard](/guides/locations/the-outmost-yard).

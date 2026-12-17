@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Redeemed of Silence and Papagena's Paradise dungeon in Nascence, of Barter, Ripwell and two dungeons in Elysium, and of the Mirador dungeon in Upper Scheol.
-found_in: [silence, papagenas-paradise-dungeon, barter, cold-rock-dungeon, chronos-canyon-dungeon, ripwell, mirador-dungeon]
+description: Redeemed of Silence and Papagena's Paradise dungeon in Nascence, of Barter, Ripwell and two dungeons in Elysium, of the Mirador dungeon in Upper Scheol, and of At the Gates in Adonis City.
+found_in: [silence, papagenas-paradise-dungeon, barter, cold-rock-dungeon, chronos-canyon-dungeon, ripwell, mirador-dungeon, at-the-gates]
 era: [shadowlands]
-level: 22-112
-items: [223445, 214782, 214855, 244205, 231204, 243742]
+level: 22-135
+items: [223445, 214782, 214855, 214880, 244205, 231204, 243742]
 ---
 
 # Or-Mada
@@ -20,6 +20,8 @@ In Elysium they are level 59 to 72 at [Barter](/guides/locations/barter), 61 to 
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon).
 
 In the [Mirador dungeon](/guides/locations/mirador-dungeon) in Upper Scheol they are level 100 to 112.
+In Adonis City they are level 130 [At the Gates](/guides/locations/at-the-gates), and the level 135 ones of the
+Redeemed village in [The Outmost Yard](/guides/locations/the-outmost-yard) are vendors.
 
 ## Drops
 
@@ -28,6 +30,7 @@ In the [Mirador dungeon](/guides/locations/mirador-dungeon) in Upper Scheol they
 | {{icon:223445}} | {{link:223445}}, in the dungeons |
 | {{icon:214782}} | {{link:214782}}, at Barter, Ripwell and in the Chronos Canyon dungeon |
 | {{icon:214855}} | {{link:214855}}, in the Cold Rock and Mirador dungeons |
+| {{icon:214880}} | {{link:214880}}, At the Gates |
 | {{icon:244205}} | {{link:244205}}, in the Mirador dungeon |
 | {{icon:231204}} | {{link:231204}}, in the dungeons of Elysium |
 | {{icon:243742}} | {{link:243742}}, in the Cold Rock dungeon |

@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Level 100 to 130 Redeemed of Mirador, The Court and the Approach dungeon in Scheol.
-found_in: [mirador, the-court, scheol-redeemed-temple, approach-dungeon]
+description: Redeemed of Mirador, The Court and the Approach dungeon in Scheol, and of The Outmost Yard in Adonis City.
+found_in: [mirador, the-court, scheol-redeemed-temple, approach-dungeon, the-outmost-yard]
 era: [shadowlands]
-level: 100-130
-items: [214855, 223445, 244205, 231204, 243742]
+level: 100-145
+items: [214855, 214881, 223445, 244205, 231204, 243742]
 related: [cur-baat, cur-beat]
 ---
 
@@ -15,15 +15,20 @@ Cur-Mans are Redeemed. They are level 100 to 125 at [Mirador](/guides/locations/
 [Redeemed Temple](/guides/locations/scheol-redeemed-temple). In the
 [Approach dungeon](/guides/locations/approach-dungeon) in Lower Scheol they are level 114 to 128.
 
+In [The Outmost Yard](/guides/locations/the-outmost-yard) of Adonis City they are level 145 south of the village and 135
+to 136 on the hill in the north.
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
-| {{icon:214855}} | {{link:214855}} |
-| {{icon:223445}} | {{link:223445}}, in Upper Scheol |
-| {{icon:244205}} | {{link:244205}}, in Upper Scheol |
-| {{icon:231204}} | {{link:231204}}, in Upper Scheol |
-| {{icon:243742}} | {{link:243742}}, in Upper Scheol |
+| {{icon:214855}} | {{link:214855}}, in Scheol |
+| {{icon:214881}} | {{link:214881}}, in Adonis |
+| {{icon:223445}} | {{link:223445}}, in Upper Scheol and Adonis |
+| {{icon:244205}} | {{link:244205}}, in Upper Scheol and Adonis |
+| {{icon:231204}} | {{link:231204}}, in Upper Scheol and Adonis |
+| {{icon:243742}} | {{link:243742}}, in Upper Scheol and Adonis |
 
 The weapons, armour and patterns they also drop are in the tables of [Mirador](/guides/locations/mirador),
-[The Court](/guides/locations/the-court) and the [Approach dungeon](/guides/locations/approach-dungeon).
+[The Court](/guides/locations/the-court), the [Approach dungeon](/guides/locations/approach-dungeon) and
+[The Outmost Yard](/guides/locations/the-outmost-yard).

@@ -1,9 +1,9 @@
 ---
 type: mob
 description: Unredeemed of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence, of Elysium and of Upper Scheol.
-found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, the-windblown-gorge, stormshelter, nero-temple, the-bastion, rochs-keep, scheol-unredeemed-temple]
+found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, the-windblown-gorge, stormshelter, nero-temple, the-bastion, rochs-keep, scheol-unredeemed-temple, the-city-of-adonis, watchers-keep]
 era: [shadowlands]
-level: 36-130
+level: 36-142
 items: [223445, 214788, 214781, 214840, 231204, 243739, 243742]
 related: [mariners-father-redeemed-2]
 ---
@@ -27,6 +27,10 @@ Elysium they are level 60 to 70, and level 90 ones come with
 In Upper Scheol they are level 100 to 130 at [The Bastion](/guides/locations/the-bastion) and 90 to 125 at
 [Roch's Keep](/guides/locations/rochs-keep), outside and inside the
 [Unredeemed Temple](/guides/locations/scheol-unredeemed-temple).
+
+In Adonis City they are level 137 to 142 in the village of
+[the city of Adonis](/guides/locations/the-city-of-adonis), and a single one of level 138 is at
+[Watcher's Keep](/guides/locations/watchers-keep). What they drop there is not known.
 
 ## Drops
 

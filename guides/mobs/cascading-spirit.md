@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Spirits of Old Frontier, the Wetlands dungeon, Elysium and the Marble Orchards dungeon in Upper Scheol, a datadisc target.
-found_in: [old-frontier, wetlands-dungeon, south-elysium, silt-lakes-dungeon, corona-dungeon, cavity-court-dungeon, marble-orchards-dungeon]
+found_in: [old-frontier, wetlands-dungeon, south-elysium, silt-lakes-dungeon, corona-dungeon, cavity-court-dungeon, marble-orchards-dungeon, at-the-gates, the-city-of-adonis, the-outmost-yard]
 era: [shadowlands]
 level: 10-167
 items: [259956, 214940, 236635, 214941, 234907, 40835, 214974, 214942, 238947]
@@ -25,6 +25,10 @@ they are level 151 to 167, and on the first floor of the
 
 In the [Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon) in Upper Scheol they are level 100
 to 112.
+
+In Adonis City they are level 135, in the passage of [At the Gates](/guides/locations/at-the-gates), in
+[the city of Adonis](/guides/locations/the-city-of-adonis) and in
+[The Outmost Yard](/guides/locations/the-outmost-yard). What they drop there is not known.
 
 ## Drops
 

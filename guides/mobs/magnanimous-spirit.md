@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Spirits of the Corona dungeon in Central Elysium and the Marble Orchards dungeon in Upper Scheol.
-found_in: [corona-dungeon, marble-orchards-dungeon]
+found_in: [corona-dungeon, marble-orchards-dungeon, the-hourglass]
 era: [shadowlands]
 level: 100-167
 items: [214974, 214942, 238947, 236635, 214941, 234907, 40835]
@@ -12,7 +12,8 @@ related: [voluminous-spirit, slinking-spirit, cascading-spirit]
 
 Magnanimous Spirits are level 151 to 167 on the first two floors of the
 [Corona dungeon](/guides/locations/corona-dungeon), and level 100 to 112 in the
-[Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon) in Upper Scheol.
+[Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon) in Upper Scheol. At
+[The Hourglass](/guides/locations/the-hourglass) in Adonis City they are level 135. What they drop there is not known.
 
 ## Drops
 

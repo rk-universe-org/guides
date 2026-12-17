@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: A dungeon of spirits at East Pivot in Adonis, with monsters of level 127 to 143 and Eradicus in the boss room.
-parent: adonis
+parent: east-pivot
 era: [shadowlands]
 level: 127-143
 ---

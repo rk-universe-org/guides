@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Residents of three Nascence dungeons, of Elysium and of Scheol, most of which drop insignias and Spirit Baubles.
-found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon, the-outer-isles, the-jagged-coast, stormshelter-dungeon, invertigo, shell-beach, monopolis, northmire, domeview-dungeon, remnans-dungeon, tinker-tower-dungeon, upper-scheol, mirador-dungeon, highlands-dungeon, adieu-dungeon, approach-dungeon, brink-of-madness-dungeon]
+found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon, the-outer-isles, the-jagged-coast, stormshelter-dungeon, invertigo, shell-beach, monopolis, northmire, domeview-dungeon, remnans-dungeon, tinker-tower-dungeon, upper-scheol, mirador-dungeon, highlands-dungeon, adieu-dungeon, approach-dungeon, brink-of-madness-dungeon, the-city-of-adonis, lament-lagoon]
 era: [shadowlands]
 level: 22-163
 items: [214781, 214782, 214855, 214840, 224049, 224052, 238947, 223434, 223436, 223438, 223440, 223442]
@@ -52,6 +52,9 @@ In Lower Scheol they are level 114 to 128, in the [Adieu](/guides/locations/adie
 [Approach](/guides/locations/approach-dungeon) and the
 [Brink of Madness dungeon](/guides/locations/brink-of-madness-dungeon). Kolaana-Tucan joins them in the Adieu
 dungeon.
+
+In Adonis City Kolaana-Behn is level 130 to 140, in [the city of Adonis](/guides/locations/the-city-of-adonis) and
+around [Lament Lagoon](/guides/locations/lament-lagoon). What it drops there is not known.
 
 ## Drops
 

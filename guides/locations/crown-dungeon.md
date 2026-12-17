@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: A Redeemed dungeon at The Crown on Gilthar's Crest in Adonis, with monsters of level 128 to 143 and Eradicus in the boss room.
-parent: adonis
+parent: gilthars-crest
 era: [shadowlands]
 level: 128-143
 ---

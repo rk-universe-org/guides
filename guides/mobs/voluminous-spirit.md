@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Spirits of the Corona dungeon in Central Elysium, some of them Marked by Vanya, and of the Marble Orchards dungeon in Upper Scheol.
-found_in: [corona-dungeon, marble-orchards-dungeon]
+found_in: [corona-dungeon, marble-orchards-dungeon, the-city-of-adonis, the-outmost-yard]
 era: [shadowlands]
 level: 100-167
 items: [214974, 214942, 238947, 236635, 214941, 234907, 40835]
@@ -15,6 +15,9 @@ Voluminous Spirits are level 151 to 167 on the first two floors of the
 
 In the [Marble Orchards dungeon](/guides/locations/marble-orchards-dungeon) in Upper Scheol they are level 100
 to 112.
+
+In Adonis City they are level 135, in [the city of Adonis](/guides/locations/the-city-of-adonis) and in
+[The Outmost Yard](/guides/locations/the-outmost-yard). What they drop there is not known.
 
 ## Drops
 

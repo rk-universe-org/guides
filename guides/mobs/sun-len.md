@@ -1,9 +1,9 @@
 ---
 type: mob
 description: Unredeemed of Brawl in Nascence, of South and East Elysium and of Roch's Keep in Upper Scheol.
-found_in: [brawl, silt-lakes, nascence-portal, stormshelter, rochs-keep, scheol-unredeemed-temple]
+found_in: [brawl, silt-lakes, nascence-portal, stormshelter, rochs-keep, scheol-unredeemed-temple, the-city-of-adonis]
 era: [shadowlands]
-level: 31-125
+level: 31-138
 items: [214788, 214781, 214840, 223445, 231204, 243742]
 related: [mariners-father-redeemed-3]
 ---
@@ -20,7 +20,8 @@ In South Elysium they are level 58 to 61, in [Silt Lakes](/guides/locations/silt
 [Stormshelter](/guides/locations/stormshelter) in East Elysium they are level 61 to 65.
 
 At [Roch's Keep](/guides/locations/rochs-keep) in Upper Scheol they are level 90 to 125, outside and inside the
-[Unredeemed Temple](/guides/locations/scheol-unredeemed-temple).
+[Unredeemed Temple](/guides/locations/scheol-unredeemed-temple). In the village of
+[the city of Adonis](/guides/locations/the-city-of-adonis) they are level 138. What they drop there is not known.
 
 ## Drops
 

@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Redeemed of Central, West and East Elysium, mostly in dungeons, and of The Court and two dungeons in Scheol.
-found_in: [utopolis-temple, chronos-canyon-dungeon, sabres-cradle, sabres-cradle-dungeon, whispervale-east, ripwell-dungeon, the-court, scheol-redeemed-temple, mirador-dungeon, approach-dungeon]
+description: Redeemed of Central, West and East Elysium, mostly in dungeons, of The Court and two dungeons in Scheol, and of The Outmost Yard in Adonis City.
+found_in: [utopolis-temple, chronos-canyon-dungeon, sabres-cradle, sabres-cradle-dungeon, whispervale-east, ripwell-dungeon, the-court, scheol-redeemed-temple, mirador-dungeon, approach-dungeon, the-outmost-yard]
 era: [shadowlands]
-level: 61-128
-items: [214782, 214855, 223445, 244205, 231204, 243739, 243742]
+level: 61-132
+items: [214782, 214855, 214881, 223445, 244205, 231204, 243739, 243742]
 related: [el-moda, or-mada, or-moda-taka]
 ---
 
@@ -23,12 +23,16 @@ At [The Court](/guides/locations/the-court) in Upper Scheol they are level 100 t
 [Mirador dungeon](/guides/locations/mirador-dungeon) 100 to 112. In Lower Scheol they are level 114 to 128, in
 the boss room of the [Approach dungeon](/guides/locations/approach-dungeon).
 
+On the hill of [The Outmost Yard](/guides/locations/the-outmost-yard) in Adonis City they are level 130 to 132. The
+table there lists what they drop, {{item:214881}} included.
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
 | {{icon:214782}} | {{link:214782}}, in Elysium, but not in the Ripwell dungeon |
 | {{icon:214855}} | {{link:214855}}, in Scheol |
+| {{icon:214881}} | {{link:214881}}, in Adonis |
 | {{icon:223445}} | {{link:223445}}, in the dungeons of Elysium, the temples, at The Court and in the Mirador dungeon |
 | {{icon:244205}} | {{link:244205}}, at The Court and in the Mirador dungeon |
 | {{icon:231204}} | {{link:231204}}, in the dungeons of Elysium, the temples and at The Court |

@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: An Unredeemed dungeon of spirits and Kolaanas at West Pivot in Adonis, with monsters of level 128 to 143 and Eradicus in the boss room.
-parent: adonis
+parent: west-pivot
 era: [shadowlands]
 level: 128-143
 ---

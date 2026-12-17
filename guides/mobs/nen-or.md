@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Level 90 to 125 Unredeemed outside and inside the temple of Roch's Keep in Upper Scheol.
-found_in: [rochs-keep, scheol-unredeemed-temple]
+description: Unredeemed outside and inside the temple of Roch's Keep in Upper Scheol, and of the village in the city of Adonis.
+found_in: [rochs-keep, scheol-unredeemed-temple, the-city-of-adonis]
 era: [shadowlands]
-level: 90-125
+level: 90-133
 items: [214840, 223445, 231204, 243742]
 related: [craig-or, son-el]
 ---
@@ -11,7 +11,9 @@ related: [craig-or, son-el]
 # Nen-Or
 
 Nen-Ors are Unredeemed of level 90 to 125 at [Roch's Keep](/guides/locations/rochs-keep) in Upper Scheol,
-outside and inside the [Unredeemed Temple](/guides/locations/scheol-unredeemed-temple).
+outside and inside the [Unredeemed Temple](/guides/locations/scheol-unredeemed-temple). In the village of
+[the city of Adonis](/guides/locations/the-city-of-adonis) they are level 130 to 133. What they drop there is not
+known.
 
 ## Drops
 

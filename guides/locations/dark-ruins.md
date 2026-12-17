@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: A solo quest dungeon in the south of Adonis, where a cult guards an old ruin and worships the Spirit Goddess.
-parent: adonis
+parent: the-city-of-adonis
 era: [shadowlands]
 level: 150-200
 ---

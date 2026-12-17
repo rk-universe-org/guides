@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Redeemed of Barter, The Sink and the Redeemed dungeons of Elysium, and of Mirador and the Approach dungeon in Scheol.
-found_in: [barter, the-sink, cold-rock-dungeon, chronos-canyon-dungeon, utopolis-temple, mirador, approach-dungeon]
+description: Redeemed of Barter, The Sink and the Redeemed dungeons of Elysium, of Mirador and the Approach dungeon in Scheol, and of The Outmost Yard in Adonis City.
+found_in: [barter, the-sink, cold-rock-dungeon, chronos-canyon-dungeon, utopolis-temple, mirador, approach-dungeon, the-outmost-yard]
 era: [shadowlands]
-level: 59-128
-items: [214782, 214855, 223445, 244205, 231204, 243739, 243742]
+level: 59-135
+items: [214782, 214855, 214881, 223445, 244205, 231204, 243739, 243742]
 related: [cur-beat]
 ---
 
@@ -16,7 +16,8 @@ Cur-Baats are Redeemed. They are level 59 to 72 at [Barter](/guides/locations/ba
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon). Level 75 ones live at
 [The Sink](/guides/locations/the-sink), in the north of West Elysium. At
 [Mirador](/guides/locations/mirador) in Upper Scheol they are level 100 to 125, and in the
-[Approach dungeon](/guides/locations/approach-dungeon) in Lower Scheol 114 to 128.
+[Approach dungeon](/guides/locations/approach-dungeon) in Lower Scheol 114 to 128. In
+[The Outmost Yard](/guides/locations/the-outmost-yard) of Adonis City they are level 135.
 
 ## Drops
 
@@ -24,14 +25,16 @@ Cur-Baats are Redeemed. They are level 59 to 72 at [Barter](/guides/locations/ba
 | --- | --- |
 | {{icon:214782}} | {{link:214782}}, in Elysium, but not in the Cold Rock dungeon |
 | {{icon:214855}} | {{link:214855}}, in the Cold Rock dungeon and in Scheol |
-| {{icon:223445}} | {{link:223445}}, in the dungeons of Elysium and at Mirador |
-| {{icon:244205}} | {{link:244205}}, at Mirador |
-| {{icon:231204}} | {{link:231204}}, in the dungeons of Elysium and at Mirador |
+| {{icon:214881}} | {{link:214881}}, in Adonis |
+| {{icon:223445}} | {{link:223445}}, in the dungeons of Elysium, at Mirador and in Adonis |
+| {{icon:244205}} | {{link:244205}}, at Mirador and in Adonis |
+| {{icon:231204}} | {{link:231204}}, in the dungeons of Elysium, at Mirador and in Adonis |
 | {{icon:243739}} | {{link:243739}}, in the Utopolis Temple |
-| {{icon:243742}} | {{link:243742}}, in the Cold Rock dungeon and at Mirador |
+| {{icon:243742}} | {{link:243742}}, in the Cold Rock dungeon, at Mirador and in Adonis |
 
 The weapons and other things they also drop are in the tables of the
 [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon), the
 [Utopolis Temple](/guides/locations/utopolis-temple), the
-[Cold Rock dungeon](/guides/locations/cold-rock-dungeon), [Mirador](/guides/locations/mirador) and the
-[Approach dungeon](/guides/locations/approach-dungeon).
+[Cold Rock dungeon](/guides/locations/cold-rock-dungeon), [Mirador](/guides/locations/mirador), the
+[Approach dungeon](/guides/locations/approach-dungeon) and
+[The Outmost Yard](/guides/locations/the-outmost-yard).

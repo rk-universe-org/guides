@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: A dungeon of Kolaanas at West Pivot in Adonis, with monsters of level 118 to 133 and Eradicus in the boss room.
-parent: adonis
+parent: west-pivot
 era: [shadowlands]
 level: 118-133
 ---

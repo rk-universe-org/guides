@@ -1,18 +1,24 @@
 ---
 type: mob
-description: Level 100 to 130 Unredeemed of The Bastion in Upper Scheol.
-found_in: [the-bastion]
+description: Unredeemed of The Bastion in Upper Scheol and of the two Unredeemed villages in Adonis City.
+found_in: [the-bastion, the-city-of-adonis, watchers-keep]
 era: [shadowlands]
-level: 100-130
+level: 100-148
 items: [214840, 223445, 231204, 243742]
-related: [cama-el, sun-el, son-el]
+related: [cama-el, sun-el, son-el, rawa-el]
 ---
 
 # Coma-El
 
 Coma-Els are Unredeemed of level 100 to 130 at [The Bastion](/guides/locations/the-bastion) in Upper Scheol.
 
+In Adonis City they are level 145 to 148 in the village of
+[the city of Adonis](/guides/locations/the-city-of-adonis) and 144 to 148 at
+[Watcher's Keep](/guides/locations/watchers-keep).
+
 ## Drops
+
+These are from The Bastion; what they drop in Adonis is not known.
 
 | Icon | Drop |
 | --- | --- |

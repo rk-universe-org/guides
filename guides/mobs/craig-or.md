@@ -1,10 +1,10 @@
 ---
 type: mob
 description: Unredeemed fighters and traders of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence, of Elysium and of The Bastion and two dungeons in Scheol.
-found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, black-peaks-west-dungeon, stormshelter, remnans, nero-temple, remnans-dungeon, the-bastion, marble-orchards-dungeon, adieu-dungeon]
+found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, black-peaks-west-dungeon, stormshelter, remnans, nero-temple, remnans-dungeon, the-bastion, marble-orchards-dungeon, adieu-dungeon, at-the-gates, the-city-of-adonis, watchers-keep]
 era: [shadowlands]
-level: 30-130
-items: [223445, 214788, 214781, 214840, 244205, 231204, 243739, 243742]
+level: 30-135
+items: [223445, 214788, 214781, 214840, 214881, 244205, 231204, 243739, 243742]
 related: [mariners-father-redeemed-1]
 ---
 
@@ -28,6 +28,10 @@ level 100 to 112 is in the boss room of the
 [Adieu dungeon](/guides/locations/adieu-dungeon) in Lower Scheol they are level 114 to 128, on floors 2 and 3
 and in the boss room.
 
+In Adonis City they are level 130 to 132 [At the Gates](/guides/locations/at-the-gates), 130 to 133 in the village of
+[the city of Adonis](/guides/locations/the-city-of-adonis) and 130 at
+[Watcher's Keep](/guides/locations/watchers-keep). The level 135 ones in both villages are vendors.
+
 [The Mariner's Father, Chapter 1](/guides/quests/mariners-father-redeemed-1) asks for 5 of them.
 
 ## Drops
@@ -37,6 +41,7 @@ and in the boss room.
 | {{icon:214788}} | {{link:214788}}, in Nascence |
 | {{icon:214781}} | {{link:214781}}, in the dungeons of Nascence and in Elysium |
 | {{icon:214840}} | {{link:214840}}, in Scheol |
+| {{icon:214881}} | {{link:214881}}, At the Gates |
 | {{icon:244205}} | {{link:244205}}, in the dungeons of Scheol |
 | {{icon:223445}} | {{link:223445}}, in the dungeons of Nascence and Elysium and at The Bastion |
 | {{icon:231204}} | {{link:231204}}, in the dungeons of Elysium and at The Bastion |

@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: The Redeemed temple at Acropolis in Adonis, with garden-quest Redeemed, a spirit room and the catacombs below.
-parent: adonis
+parent: acropolis
 era: [shadowlands]
 level: 131-210
 ---
