@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: An Unredeemed dungeon at the White Citadel in Penumbra, with monsters of level 186 to 197 and Rancid in the boss room.
-parent: penumbra
+parent: white-citadel
 era: [shadowlands]
 level: 186-197
 ---

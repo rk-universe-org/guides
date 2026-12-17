@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Level 142 to 145 predators of the frozen north of Adonis City.
-found_in: [piercing-tundra, the-jaws]
+description: Predators of the frozen north of Adonis City and of Penumbra Valley.
+found_in: [piercing-tundra, the-jaws, the-ravine, penumbra-valley]
 era: [shadowlands]
-level: 142-145
+level: 142-170
 related: [stalking-predator, frozen-rafter]
 ---
 
@@ -12,6 +12,9 @@ related: [stalking-predator, frozen-rafter]
 Icy Predators are level 142 to 145 and live in the frozen north of Adonis City, on
 [Piercing Tundra](/guides/locations/piercing-tundra) and at [The Jaws](/guides/locations/the-jaws).
 
+In Penumbra they are level 160 to 167 in [The Ravine](/guides/locations/the-ravine), and 160 to 170 south of the
+incarnator in [Penumbra Valley](/guides/locations/penumbra-valley).
+
 ## Drops
 
-Not known.
+Not known in Adonis. The tables of the two places list their loot in Penumbra.

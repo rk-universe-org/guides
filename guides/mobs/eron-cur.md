@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Level 127 to 143 Unredeemed of the village in the city of Adonis and of two Adonis dungeons.
-found_in: [the-city-of-adonis, west-pivot-unredeemed-dungeon, vortex-dungeon]
+description: Level 127 to 165 Unredeemed of the village in the city of Adonis, of two Adonis dungeons and of Penumbra.
+found_in: [the-city-of-adonis, west-pivot-unredeemed-dungeon, vortex-dungeon, penumbra-fortress, white-citadel]
 era: [shadowlands]
-level: 127-143
+level: 127-165
 items: [223445, 214840, 214880, 231204]
 related: [auram-cur, calan-cur, calun-cur]
 ---
@@ -15,9 +15,13 @@ Eron-Curs are Unredeemed of level 137 to 142 in the village of
 [West Pivot Unredeemed dungeon](/guides/locations/west-pivot-unredeemed-dungeon), at level 128 to 143, and in the
 [Vortex dungeon](/guides/locations/vortex-dungeon), at level 127 to 142.
 
+In Penumbra they are called Leader. They are level 160 to 165 at
+[Penumbra Fortress](/guides/locations/penumbra-fortress) and 164 at the
+[White Citadel](/guides/locations/white-citadel), whose tables list their loot.
+
 ## Drops
 
-In the dungeons:
+In the Adonis dungeons:
 
 | Icon | Drop |
 | --- | --- |

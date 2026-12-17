@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: The Unredeemed temple at the White Citadel in Penumbra, with a spirit room and the catacombs below.
-parent: penumbra
+parent: white-citadel
 era: [shadowlands]
 level: 160-230
 ---

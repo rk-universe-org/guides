@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: The southern of two dungeons in Penumbra Valley, with monsters of level 169 to 189 and Rancid in the boss room.
-parent: penumbra
+parent: penumbra-valley
 era: [shadowlands]
 level: 169-189
 ---

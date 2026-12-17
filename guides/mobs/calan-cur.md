@@ -1,9 +1,9 @@
 ---
 type: mob
 description: Unredeemed of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence, of Elysium and of Upper Scheol.
-found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, the-windblown-gorge, stormshelter, nero-temple, the-bastion, rochs-keep, scheol-unredeemed-temple, the-city-of-adonis, watchers-keep, sacellum-dungeon, vortex-dungeon, adonis-unredeemed-temple]
+found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, the-windblown-gorge, stormshelter, nero-temple, the-bastion, rochs-keep, scheol-unredeemed-temple, the-city-of-adonis, watchers-keep, sacellum-dungeon, vortex-dungeon, adonis-unredeemed-temple, penumbra-fortress, white-citadel]
 era: [shadowlands]
-level: 36-142
+level: 36-169
 items: [223445, 214788, 214781, 214840, 231204, 243739, 243742]
 related: [mariners-father-redeemed-2]
 ---
@@ -35,6 +35,9 @@ In Adonis City they are level 137 to 142 in the village of
 [Vortex dungeon](/guides/locations/vortex-dungeon), at level 127 to 142. Both dungeons' tables list their loot.
 So does the one of the [Adonis Unredeemed Temple](/guides/locations/adonis-unredeemed-temple), where they are level 138
 to 140.
+
+In Penumbra they are level 160 to 165 at [Penumbra Fortress](/guides/locations/penumbra-fortress) and 160 to 169 at the
+[White Citadel](/guides/locations/white-citadel), whose tables list their loot.
 
 ## Drops
 

@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Unredeemed of The Bastion in Upper Scheol and of the two Unredeemed villages in Adonis City.
-found_in: [the-bastion, the-city-of-adonis, watchers-keep]
+description: Unredeemed of The Bastion in Upper Scheol, of the two Unredeemed villages in Adonis City and of the White Citadel in Penumbra.
+found_in: [the-bastion, the-city-of-adonis, watchers-keep, white-citadel]
 era: [shadowlands]
-level: 100-148
+level: 100-169
 items: [214840, 223445, 231204, 243742]
 related: [cama-el, sun-el, son-el, rawa-el]
 ---
@@ -15,6 +15,9 @@ Coma-Els are Unredeemed of level 100 to 130 at [The Bastion](/guides/locations/t
 In Adonis City they are level 145 to 148 in the village of
 [the city of Adonis](/guides/locations/the-city-of-adonis) and 144 to 148 at
 [Watcher's Keep](/guides/locations/watchers-keep).
+
+At the [White Citadel](/guides/locations/white-citadel) in Penumbra they are level 160 to 169 and called Marked by Vanya.
+The table there lists their loot.
 
 ## Drops
 

@@ -1,9 +1,9 @@
 ---
 type: mob
 description: Unredeemed of Central, West and East Elysium, of the Nero Temple in North Elysium and of Upper Scheol.
-found_in: [whispervale-central, the-windblown-gorge, stormshelter, nero-temple, the-bastion, rochs-keep, scheol-unredeemed-temple, the-city-of-adonis, adonis-unredeemed-temple]
+found_in: [whispervale-central, the-windblown-gorge, stormshelter, nero-temple, the-bastion, rochs-keep, scheol-unredeemed-temple, the-city-of-adonis, adonis-unredeemed-temple, penumbra-fortress, white-citadel]
 era: [shadowlands]
-level: 60-148
+level: 60-169
 items: [214781, 214840, 223445, 231204, 243739, 243742]
 related: [cron-or, craz-el, coma-el, cama-eltah]
 ---
@@ -23,6 +23,10 @@ In Upper Scheol they are level 100 to 130 at [The Bastion](/guides/locations/the
 In the village of [the city of Adonis](/guides/locations/the-city-of-adonis) they are level 145 to 148. What they
 drop there is not known. They are the same level in the
 [Adonis Unredeemed Temple](/guides/locations/adonis-unredeemed-temple), whose table lists their loot.
+
+In Penumbra they are called Marked by Vanya. They are level 160 to 165 at
+[Penumbra Fortress](/guides/locations/penumbra-fortress) and 160 to 169 at the
+[White Citadel](/guides/locations/white-citadel), whose tables list their loot.
 
 ## Drops
 

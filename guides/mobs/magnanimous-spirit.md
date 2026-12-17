@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Spirits of the Corona dungeon in Central Elysium, the Marble Orchards dungeon in Upper Scheol and four dungeons in Adonis.
-found_in: [corona-dungeon, marble-orchards-dungeon, the-hourglass, west-pivot-unredeemed-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, platforms-dungeon]
+found_in: [corona-dungeon, marble-orchards-dungeon, the-hourglass, west-pivot-unredeemed-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, platforms-dungeon, penumbra-valley]
 era: [shadowlands]
 level: 100-184
 items: [214974, 214942, 238947, 236635, 214941, 234907, 40835]
@@ -23,6 +23,9 @@ Four dungeons of Adonis have them too, and those tables list their loot:
 | [East Pivot spirit dungeon](/guides/locations/east-pivot-spirit-dungeon) | 127-143 |
 | [Platforms dungeon](/guides/locations/platforms-dungeon) | 128-143 |
 | [West Pivot Unredeemed dungeon](/guides/locations/west-pivot-unredeemed-dungeon) | 128-143 |
+
+In the far north of [Penumbra Valley](/guides/locations/penumbra-valley) they are level 165, and the table there lists
+their loot.
 
 ## Drops
 

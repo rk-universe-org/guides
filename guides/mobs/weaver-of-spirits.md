@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Level 146 to 184 weavers of the Tinker Tower dungeon in North Elysium and of two dungeons in Adonis.
-found_in: [tinker-tower-dungeon, east-pivot-high-spirit-dungeon, adonis-heckler-dungeon]
+description: Weavers of the Tinker Tower dungeon in North Elysium, of two dungeons in Adonis and of Penumbra Valley.
+found_in: [tinker-tower-dungeon, east-pivot-high-spirit-dungeon, adonis-heckler-dungeon, penumbra-valley]
 era: [shadowlands]
-level: 146-184
+level: 146-190
 items: [238947]
 related: [weaver-of-decay, weaver-of-malice]
 ---
@@ -14,6 +14,9 @@ Weavers of Spirits are level 146 to 163 in the [Tinker Tower dungeon](/guides/lo
 Elysium. In Adonis they are level 150 to 163 in the
 [Adonis Heckler dungeon](/guides/locations/adonis-heckler-dungeon) and 164 to 184 in the
 [East Pivot high-level spirit dungeon](/guides/locations/east-pivot-high-spirit-dungeon).
+
+In the open they live in [Penumbra Valley](/guides/locations/penumbra-valley), at level 182 to 188 north of the
+incarnator and 180 to 190 near the White Citadel. The table there lists their loot.
 
 ## Drops
 

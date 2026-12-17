@@ -1,9 +1,9 @@
 ---
 type: mob
 description: Unredeemed of the Black Peaks dungeon in West Elysium and of Roch's Keep in Upper Scheol.
-found_in: [black-peaks-west-dungeon, rochs-keep, scheol-unredeemed-temple, the-city-of-adonis, vortex-dungeon]
+found_in: [black-peaks-west-dungeon, rochs-keep, scheol-unredeemed-temple, the-city-of-adonis, vortex-dungeon, penumbra-fortress, white-citadel]
 era: [shadowlands]
-level: 68-142
+level: 68-165
 items: [214781, 214840, 223445, 231204, 243742]
 related: [calan-cur, craz-cur]
 ---
@@ -18,6 +18,10 @@ Calun-Curs are Unredeemed. They are level 68 to 76 in the
 In the village of [the city of Adonis](/guides/locations/the-city-of-adonis) they are level 137 to 142. What they
 drop there is not known. In the [Vortex dungeon](/guides/locations/vortex-dungeon) they are level 127 to 142, and its
 table lists their loot.
+
+In Penumbra they are called Leader. They are level 160 to 165 at
+[Penumbra Fortress](/guides/locations/penumbra-fortress) and 163 at the
+[White Citadel](/guides/locations/white-citadel), whose tables list their loot.
 
 ## Drops
 

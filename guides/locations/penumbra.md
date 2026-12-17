@@ -35,6 +35,15 @@ What the markers mean:
   are where you arrive when you jump off those gardens and sanctuaries.
 - **White lines:** area borders.
 
+## Zones
+
+Penumbra is split into three zones. The white lines on the map are their borders.
+
+- **[Penumbra Valley](/guides/locations/penumbra-valley)** in the east is where the portal from Adonis comes out. Its page
+  and its regions' pages list the mobs, dynas and encounters with their level, position and loot.
+- **Penumbra Hollows** lies underground in the middle.
+- **Penumbra Forest** is the west.
+
 ## Dungeons
 
 Every dungeon except the two temples and Alappaa ends with

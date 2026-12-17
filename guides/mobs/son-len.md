@@ -1,9 +1,9 @@
 ---
 type: mob
 description: Unredeemed of the Black Peaks dungeon in West Elysium, of Stormshelter in East Elysium, of three places in North Elysium, of The Bastion in Upper Scheol and of Adonis City.
-found_in: [black-peaks-west-dungeon, stormshelter, the-chaos-engine, nero, nero-temple, the-bastion, the-city-of-adonis, watchers-keep, adonis-unredeemed-temple]
+found_in: [black-peaks-west-dungeon, stormshelter, the-chaos-engine, nero, nero-temple, the-bastion, the-city-of-adonis, watchers-keep, adonis-unredeemed-temple, penumbra-fortress, white-citadel]
 era: [shadowlands]
-level: 60-138
+level: 60-165
 items: [214781, 214840, 223445, 231204, 243739, 243742]
 related: [sun-len, dach-len]
 ---
@@ -22,6 +22,10 @@ In Adonis City they are level 138 in the village of [the city of Adonis](/guides
 at [Watcher's Keep](/guides/locations/watchers-keep). What they drop there is not known. In the
 [Adonis Unredeemed Temple](/guides/locations/adonis-unredeemed-temple) they are level 134 to 138, and its table lists
 their loot.
+
+In Penumbra they are called Blessed by Cama, or Marked by Vanya. They are level 160 to 165 at
+[Penumbra Fortress](/guides/locations/penumbra-fortress) and also live on the island of the
+[White Citadel](/guides/locations/white-citadel). The tables there list their loot.
 
 ## Drops
 

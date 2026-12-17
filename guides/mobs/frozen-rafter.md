@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Level 139 rafters of the frozen north of Adonis City.
-found_in: [piercing-tundra, the-jaws]
+description: Rafters of the frozen north of Adonis City and of The Ravine in Penumbra.
+found_in: [piercing-tundra, the-jaws, the-ravine]
 era: [shadowlands]
-level: 139
+level: 139-167
 related: [icy-predator, mist-rafter]
 ---
 
@@ -12,6 +12,8 @@ related: [icy-predator, mist-rafter]
 Frozen Rafters are level 139 and live in the frozen north of Adonis City, on
 [Piercing Tundra](/guides/locations/piercing-tundra) and at [The Jaws](/guides/locations/the-jaws).
 
+In Penumbra they are level 160 to 167, in [The Ravine](/guides/locations/the-ravine).
+
 ## Drops
 
-Not known.
+Not known in Adonis. The table of [The Ravine](/guides/locations/the-ravine) lists their loot in Penumbra.
