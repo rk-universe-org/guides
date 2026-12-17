@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Residents of three Nascence dungeons and of Elysium, most of which drop Insignias of Enel and Shere and Spirit Baubles.
-found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon]
+found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace]
 era: [shadowlands]
 level: 22-108
 items: [214781, 214782, 223434, 223436, 223438, 223440, 223442]
@@ -22,9 +22,14 @@ Kolaana-Behn, Kolaana-Dren and Kolaana-Ana join them, and 96 to 108 in the
 In the [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon) in Central Elysium they are
 level 61 to 68 and drop only gems and hides.
 
+In West Elysium they and Kolaana-Behn are level 70 to 82 in the north, at
+[Archbile](/guides/locations/archbile), in [The Fallen Forest](/guides/locations/the-fallen-forest)
+and at [The Black Peaks](/guides/locations/black-peaks-west). Kolaana-Behn is also at
+[Cauldron Palace](/guides/locations/cauldron-palace), at level 78 to 84.
+
 ## Drops
 
-These come from the Wetlands, the Kolaanas and the Myriad dungeons. On the coast of South Elysium
+These come from the Wetlands, the Kolaanas and the Myriad dungeons. Outdoors in Elysium
 they drop the insignias, and in the Cold Rock dungeon the baubles.
 
 | Icon | Drop |

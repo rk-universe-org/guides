@@ -11,7 +11,7 @@ items: [214781, 226866, 226864, 226862, 226868, 226870, 246274, 231423, 231424, 
 
 The Black Peaks are the mountains along the west of
 [Central Elysium](/guides/locations/central-elysium). They go on into
-[West Elysium](/guides/locations/west-elysium) and
+[West Elysium](/guides/locations/black-peaks-west) and
 [North Elysium](/guides/locations/north-elysium).
 
 ![Map of The Black Peaks in Central Elysium](images/black-peaks-central/map.png)

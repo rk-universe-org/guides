@@ -67,7 +67,7 @@ each place has all four:
 
 | Place | Where |
 | --- | --- |
-| West Elysium | around 745 x 953, in the grassland south-east of Archbile |
+| West Elysium | around 745 x 953, on the grassland of [Sabre's Cradle](/guides/locations/sabres-cradle) and [Catnip Crest](/guides/locations/catnip-crest) |
 | Central Elysium | around 861 x 1919, by the statue in [Shattered Heartlands](/guides/locations/shattered-heartlands-central) |
 
 They come back after about 20 minutes. They are popular, so you may have to share or wait your

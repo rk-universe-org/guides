@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Unredeemed of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence, and of South Elysium.
-found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal]
+description: Unredeemed of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence, and of South and West Elysium.
+found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, the-windblown-gorge]
 era: [shadowlands]
-level: 36-61
+level: 36-68
 items: [223445, 214788, 214781]
 related: [mariners-father-redeemed-2]
 ---
@@ -18,7 +18,8 @@ Calan-Curs are Unredeemed. They are level 36 and 37 in
 [The Mariner's Father, Chapter 2](/guides/quests/mariners-father-redeemed-2) sends you after them.
 
 In South Elysium they are level 58 to 61, in [Silt Lakes](/guides/locations/silt-lakes) and near the
-[portal to Nascence](/guides/locations/nascence-portal).
+[portal to Nascence](/guides/locations/nascence-portal). In West Elysium they are level 65 to 68, in
+[The Windblown Gorge](/guides/locations/the-windblown-gorge).
 
 ## Drops
 

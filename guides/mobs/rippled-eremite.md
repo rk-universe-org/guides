@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Level 65 to 75 Eremites of Chronos Canyon and The Shunpike in Central Elysium.
-found_in: [chronos-canyon, the-shunpike]
+description: Eremites of the west of Central Elysium and the north of West Elysium.
+found_in: [chronos-canyon, the-shunpike, archbile, the-fallen-forest, black-peaks-west]
 era: [shadowlands]
-level: 65-75
+level: 65-82
 related: [fecund-eremite, sparkling-eremite]
 ---
 
@@ -12,7 +12,10 @@ related: [fecund-eremite, sparkling-eremite]
 Rippled Eremites are level 65 to 75 and live in
 [Chronos Canyon](/guides/locations/chronos-canyon) and
 [The Shunpike](/guides/locations/the-shunpike), together with the
-[Fecund Eremites](/guides/mobs/fecund-eremite).
+[Fecund Eremites](/guides/mobs/fecund-eremite). In the north of West Elysium both are level 70 to 82,
+at [Archbile](/guides/locations/archbile), in
+[The Fallen Forest](/guides/locations/the-fallen-forest) and at
+[The Black Peaks](/guides/locations/black-peaks-west).
 
 ## Drops
 

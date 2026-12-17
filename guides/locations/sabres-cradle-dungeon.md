@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: A Redeemed dungeon at Sabre's Cradle in the west of Elysium, with monsters of level 68 to 75 and Abominus in the boss room.
-parent: elysium
+parent: sabres-cradle
 era: [shadowlands]
 level: 68-75
 ---
 
 # Sabre's Cradle dungeon
 
-This Redeemed dungeon opens at 583 x 591, at Sabre's Cradle in the west of
-[Elysium](/guides/locations/elysium). It has three floors and a boss room. Its monsters are
+This Redeemed dungeon opens at 583 x 591, at [Sabre's Cradle](/guides/locations/sabres-cradle) in
+[West Elysium](/guides/locations/west-elysium). It has three floors and a boss room. Its monsters are
 level 68 to 75, and the items they drop are around QL 75.
 
 ## Inside

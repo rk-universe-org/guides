@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Level 65 to 75 rafters all over Central Elysium that drop a root sample.
-found_in: [central-elysium]
+description: Rafters of Central and West Elysium that drop a root sample.
+found_in: [central-elysium, archbile, the-fallen-forest, black-peaks-west]
 era: [shadowlands]
-level: 65-75
+level: 65-82
 items: [259868]
 related: [vow-of-truth-root-samples, coral-rafter, flux-rafter, mire-rafter]
 ---
@@ -13,7 +13,10 @@ related: [vow-of-truth-root-samples, coral-rafter, flux-rafter, mire-rafter]
 ![A Crystal Rafter](../quests/images/vow-of-truth-root-samples/crystal.jpg)
 
 Crystal Rafters are level 65 to 75 and live all over
-[Central Elysium](/guides/locations/central-elysium).
+[Central Elysium](/guides/locations/central-elysium). In the north of West Elysium they are level 70
+to 82, at [Archbile](/guides/locations/archbile), in
+[The Fallen Forest](/guides/locations/the-fallen-forest) and at
+[The Black Peaks](/guides/locations/black-peaks-west).
 
 ## Drops
 

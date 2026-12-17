@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: A level 75 predator of Central and West Elysium, who drops the Predator Armor.
-found_in: [shattered-heartlands-central, west-elysium]
+found_in: [shattered-heartlands-central, sabres-cradle]
 era: [shadowlands]
 level: 75
 items: [246312, 246314, 246316, 246317, 246318, 246319, 226969, 226971, 226973, 226967, 226965, 226329, 231414, 231415, 231416, 231417, 231396, 231397, 231398, 231399]
@@ -18,7 +18,7 @@ the same things. They come back about 20 minutes after they die.
 | Place | Where | Level |
 | --- | --- | --- |
 | [Shattered Heartlands](/guides/locations/shattered-heartlands-central), Central Elysium | 852 x 1893 | 75 |
-| Sabre's Cradle, [West Elysium](/guides/locations/west-elysium) | 692 x 904 | 75 |
+| [Sabre's Cradle](/guides/locations/sabres-cradle), West Elysium | 692 x 904 | 75 |
 
 ## Drops
 

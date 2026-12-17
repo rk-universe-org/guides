@@ -1,7 +1,7 @@
 ---
 type: dynaboss
 description: A level 70 Unredeemed of West Elysium, who also appears in the Utopolis Temple when Ecclesiast Enel Gil dies.
-found_in: [west-elysium, utopolis-temple]
+found_in: [grimwood-glade, utopolis-temple]
 era: [shadowlands]
 level: 70
 items: [225775, 225777, 225779]
@@ -10,8 +10,8 @@ related: [ecclesiast-enel-gil, garden-of-shere]
 
 # Ardent Pi-Shere
 
-Ardent Pi-Shere is an Unredeemed of level 70. He stands at Grimwood Glade in
-[West Elysium](/guides/locations/west-elysium), at 930 x 1480, and is one of the characters of the
+Ardent Pi-Shere is an Unredeemed of level 70. He stands at
+[Grimwood Glade](/guides/locations/grimwood-glade) in [West Elysium](/guides/locations/west-elysium), at 930 x 1480, and is one of the characters of the
 [Garden of Shere](/guides/locations/garden-of-shere) quest. He comes back about 20 minutes after he
 dies.
 

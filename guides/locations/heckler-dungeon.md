@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: A dungeon full of Hecklers at Archbile in the west of Elysium, with monsters of level 74 to 84 and Abominus in the boss room.
-parent: elysium
+parent: archbile
 era: [shadowlands]
 level: 74-84
 ---
 
 # Heckler dungeon
 
-This dungeon opens at 318 x 1348, at Archbile in the west of
-[Elysium](/guides/locations/elysium). Hecklers make up most of it. It has three floors and a
+This dungeon opens at 318 x 1348, at [Archbile](/guides/locations/archbile) in
+[West Elysium](/guides/locations/west-elysium). Hecklers make up most of it. It has three floors and a
 boss room. Its monsters are level 74 to 84, and the items they drop are around QL 82.
 
 ## Inside

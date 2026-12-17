@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Level 65 to 75 rafters all over Central Elysium that drop a root sample.
-found_in: [central-elysium]
+description: Rafters of Central and West Elysium that drop a root sample.
+found_in: [central-elysium, archbile, the-fallen-forest, black-peaks-west, cauldron-palace]
 era: [shadowlands]
-level: 65-75
+level: 65-84
 items: [259866]
 related: [vow-of-truth-root-samples, coral-rafter, crystal-rafter, flux-rafter]
 ---
@@ -13,7 +13,11 @@ related: [vow-of-truth-root-samples, coral-rafter, crystal-rafter, flux-rafter]
 ![A Mire Rafter](../quests/images/vow-of-truth-root-samples/mire.jpg)
 
 Mire Rafters are level 65 to 75 and live all over
-[Central Elysium](/guides/locations/central-elysium).
+[Central Elysium](/guides/locations/central-elysium). In the north of West Elysium they are level 70
+to 82, at [Archbile](/guides/locations/archbile), in
+[The Fallen Forest](/guides/locations/the-fallen-forest) and at
+[The Black Peaks](/guides/locations/black-peaks-west). At
+[Cauldron Palace](/guides/locations/cauldron-palace) in the south of it they are level 78 to 84.
 
 ## Drops
 

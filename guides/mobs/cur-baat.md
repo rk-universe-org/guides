@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Redeemed of Barter in South Elysium and of the Redeemed dungeons of Elysium.
-found_in: [barter, cold-rock-dungeon, chronos-canyon-dungeon, utopolis-temple]
+description: Redeemed of Barter and The Sink, and of the Redeemed dungeons of Elysium.
+found_in: [barter, the-sink, cold-rock-dungeon, chronos-canyon-dungeon, utopolis-temple]
 era: [shadowlands]
 level: 59-108
 items: [214782, 214855, 223445, 231204, 243739, 243742]
@@ -13,7 +13,8 @@ related: [cur-beat]
 Cur-Baats are Redeemed. They are level 59 to 72 at [Barter](/guides/locations/barter), 61 to 68 in the
 [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon), 65 to 70 in the
 [Utopolis Temple](/guides/locations/utopolis-temple) and 96 to 108 in the
-[Cold Rock dungeon](/guides/locations/cold-rock-dungeon).
+[Cold Rock dungeon](/guides/locations/cold-rock-dungeon). Level 75 ones live at
+[The Sink](/guides/locations/the-sink), in the north of West Elysium.
 
 ## Drops
 
