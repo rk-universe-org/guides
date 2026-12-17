@@ -19,7 +19,7 @@ Its monsters are level 81 to 91, and the items they drop are around QL 89.
 | --- | --- | --- |
 | Hoathlans (Cagey and Vivacious among them), Esoteric Hiathlins | | {{item:214781}}, {{item:214782}}, {{item:223445}}, Spirit Baubles, gems, Novictum-spangled hide |
 | Shifty, Wailing, Pained and Radiant Spirits | floor 3 and boss room | spirit siphons, small pieces of metal ore, {{item:214941}}, {{item:214940}}, spirits |
-| Mortiigs, Predators | | gems, jewels, Shadowlands weapons and nanos |
+| [Mortiig Predators](/guides/mobs/mortiig-predator) | | gems, jewels, Shadowlands weapons and nanos |
 | Croakers of Desolation and of Solitude, Icy and Burning Shadows | | gems, monster parts, jewels, Novictum-spangled hide |
 
 ## Named encounters

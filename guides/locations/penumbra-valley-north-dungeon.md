@@ -20,7 +20,7 @@ spindles of QL 157 to 192.
 | Mobs | Where | Drops |
 | --- | --- | --- |
 | Cripplers of Destiny, Icy and Burning Shadows, Hoathlans, Bound Dryads | | gems, monster parts, Novictum-spangled hide, {{item:238947}} |
-| Mortiigs, Predators, Infernal Vortexoids, Malah Fama | | Shadowlands weapons and nanos, Novictum-spangled hide, gems, jewels |
+| [Mortiig Predators](/guides/mobs/mortiig-predator), Infernal Vortexoids, Malah Fama | | Shadowlands weapons and nanos, Novictum-spangled hide, gems, jewels |
 | Wailing Spirits | | {{item:214942}}, {{item:214974}}, {{item:214975}}, {{item:238947}}, small pieces of metal ore |
 
 ## Named encounters

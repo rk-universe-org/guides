@@ -19,7 +19,7 @@ Eile-Len and one Craig-Or. It has three floors and a boss room. Its monsters are
 | Mobs | Where | Drops |
 | --- | --- | --- |
 | Apathic, Slinking, Wailing, Gagging, Piping, Cascading, Fringe, Magnanimous, Voluminous, Lag and Pained Spirits | | spirit siphons, small pieces of metal ore, {{item:214941}}, spirits, {{item:234907}}, {{item:40835}} for Ergo's ring quest for Adonis, Grey Glyphs, patterns |
-| Mortiigs, Predators, Bound Dryads, Weavers of Decay, Panicked and Wandering Coral Rafters, Guard Turrets | | {{item:223262}}, monster parts, Novictum-spangled hide, gems |
+| [Mortiig Predators](/guides/mobs/mortiig-predator), Bound Dryads, Weavers of Decay, Panicked and Wandering Coral Rafters, Guard Turrets | | {{item:223262}}, monster parts, Novictum-spangled hide, gems |
 | Unredeemed: one Eile-Len, one Craig-Or | Eile-Len on floor 2, Craig-Or in the boss room | {{item:214840}}, {{item:244205}}, Shadowlands faction armour and weapons, Sacrosanct weapons |
 
 ## Named encounters

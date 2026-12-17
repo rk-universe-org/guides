@@ -18,7 +18,7 @@ This Redeemed dungeon opens at 2464 x 2204, at The Crown on Gilthar's Crest in
 | Mobs | Where | Drops |
 | --- | --- | --- |
 | Icy and Burning Shadows, Hoathlans, Cripplers of Destiny, Croakers of Solitude and of Desolation, Guard Turrets, Security Cameras | | gems, monster parts, Novictum-spangled hide |
-| Mortiigs, Predators | | Shadowlands weapons and nanos, gems, jewels, Novictum-spangled hide |
+| [Mortiig Predators](/guides/mobs/mortiig-predator) | | Shadowlands weapons and nanos, gems, jewels, Novictum-spangled hide |
 | Conservers Enel Gil-Cama, Enel Yeol-Nuir and Aban Mara-Shan; Watcher Aban Kald-Wei; Acolytes Gil Enel, Aban Nuir and Dan Wei; Sipius Aban Ulma-Kald, Aban Lux-Nuir, Enel Lux-Mara and Enel Gil-Gil; Diviners Aban Gil-Yeol and Aban Hume-Ocra; Or-Moda, Or-Iga, Or-Mada, Or-Nodor, Or-Karat, Or-Jerad | floors 1 and 2 | {{item:223445}}, {{item:259368}}, {{item:259371}}, {{item:231204}}, Shadowlands weapons, Inamorata weapons, Unredeemed Gilthar patterns, gems, jewels |
 
 ## Named encounters

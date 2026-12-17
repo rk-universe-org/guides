@@ -20,7 +20,7 @@ This spirit dungeon opens at 2700 x 2564, at The Platforms in
 | --- | --- | --- |
 | Magnanimous, Slinking, Cascading, Voluminous and Reprobate Spirits | floors 1 and 2 | spirits, spirit siphons, small pieces of metal ore, {{item:214941}}, {{item:214942}}, {{item:214974}} |
 | Bound Dryads, Icy and Burning Shadows, Security Cameras, Guard Turrets, Hoathlans, Croakers of Solitude | | gems, monster parts, Novictum-spangled hide |
-| Malah Fama, Mortiigs, Predators | | Shadowlands weapons and nanos, gems, jewels |
+| Malah Fama, [Mortiig Predators](/guides/mobs/mortiig-predator) | | Shadowlands weapons and nanos, gems, jewels |
 
 ## Named encounters
 

@@ -20,7 +20,7 @@ spindles of QL 126 to 154.
 | Mobs | Where | Drops |
 | --- | --- | --- |
 | Magnanimous, Slinking, Cascading, Voluminous and Reprobate Spirits | floors 2, 3 and 4 | spirits, spirit siphons, small pieces of metal ore, {{item:214941}}, {{item:214942}}, {{item:214974}} |
-| Mortiigs, Predators | | Shadowlands weapons, {{item:259368}}, {{item:259371}}, {{item:259378}}, Novictum-spangled hide, gems, jewels |
+| [Mortiig Predators](/guides/mobs/mortiig-predator) | | Shadowlands weapons, {{item:259368}}, {{item:259371}}, {{item:259378}}, Novictum-spangled hide, gems, jewels |
 | Bound Dryads, Icy and Burning Shadows, Security Cameras, Guard Turrets, Hoathlans, Croakers of Solitude and of Desolation, Wandering and Panicked Coral Rafters | | gems, monster parts, Novictum-spangled hide |
 
 ## Named encounters

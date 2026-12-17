@@ -20,7 +20,7 @@ QL 175 to 214.
 | Mobs | Where | Drops |
 | --- | --- | --- |
 | Croakers of Solitude and of Desolation, Bound Dryads, Kolaanas, Hoathlans, Panicked and Wandering Coral Rafters, Icy and Burning Shadows, Security Cameras, Cripplers of Destiny, Guard Turrets | | gems, monster parts, Novictum-spangled hide, {{item:238947}} |
-| Mortiigs, Predators, Infernal Vortexoids, Malah Fama | | Shadowlands weapons and nanos, Novictum-spangled hide, gems, jewels |
+| [Mortiig Predators](/guides/mobs/mortiig-predator), Infernal Vortexoids, Malah Fama | | Shadowlands weapons and nanos, Novictum-spangled hide, gems, jewels |
 
 ## Named encounters
 

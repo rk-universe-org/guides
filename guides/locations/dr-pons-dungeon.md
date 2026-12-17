@@ -22,7 +22,7 @@ Doctor Fleishman appear after it dies, and you get the {{item:234893}} from them
 | Mobs | Where | Drops |
 | --- | --- | --- |
 | Dusty Golems | entrance | {{item:234892}} |
-| Mortiigs, Predators, Malah Fama, Infernal Vortexoids | | Shadowlands weapons, {{item:259368}}, {{item:259378}}, gems, jewels |
+| [Mortiig Predators](/guides/mobs/mortiig-predator), Malah Fama, Infernal Vortexoids | | Shadowlands weapons, {{item:259368}}, {{item:259378}}, gems, jewels |
 | Wailing Spirits | | small pieces of metal ore, {{item:214941}}, {{item:214942}}, {{item:214974}} |
 | Hecklers of Metals and of Stone | floor 4 and boss room | Heckler weapons, monster parts, half-digested human parts |
 | Rippled Eremites | | {{item:238947}}, {{item:224049}}, {{item:224052}} |
