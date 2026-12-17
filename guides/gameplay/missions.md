@@ -2,7 +2,7 @@
 type: gameplay
 description: How to roll missions at Rubi-Ka's mission terminals, set the sliders, run them, and use the Chosen reward mode to pick the item you want.
 era: [classic]
-related: [prk-differences]
+related: [prk-differences, fixer-credit-farmer]
 ---
 
 # Rolling missions
@@ -65,7 +65,8 @@ Worth knowing:
 - A team mission gives one random reward to each player, even if you finish it alone.
 - The dyna boss of a team mission drops a Nophex Cube one time in five.
 - Missions pay well from level 125. Rolling at a terminal in another city than the
-  mission's pays more.
+  mission's pays more. The [Fixer credit farmer](/guides/gameplay/fixer-credit-farmer) guide
+  lists good routes.
 
 ## Choosing your reward
 
