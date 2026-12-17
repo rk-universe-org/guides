@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Croakers of Two Mountains in Nascence that drop datadiscs for Avatar Urga-Pi Thrak, of Invertigo in North Elysium and of Upper Scheol.
-found_in: [two-mountains, invertigo, western-brink]
+description: Croakers of Two Mountains in Nascence that drop datadiscs for Avatar Urga-Pi Thrak, of Invertigo in North Elysium and of Scheol.
+found_in: [two-mountains, invertigo, western-brink, the-void]
 era: [shadowlands]
 level: 32-145
 items: [259959]
@@ -18,6 +18,7 @@ Croakers of Night are level 32 to 35 and gather in
 
 At [Invertigo](/guides/locations/invertigo) in North Elysium they are level 105 to 110, and on
 the [Western Brink](/guides/locations/western-brink) of Upper Scheol 130 to 145.
+In Lower Scheol they stand in [The Void](/guides/locations/the-void), around the six named croakers there.
 
 ## Drops
 

@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: A Redeemed dungeon at The Approach in Scheol Lower, with monsters of level 114 to 128 and Scorchid in the boss room.
-parent: scheol
+parent: the-approach
 era: [shadowlands]
 level: 114-128
 ---
 
 # Approach dungeon
 
-This Redeemed dungeon opens at 1340 x 1470, at The Approach in Scheol Lower in
-[Scheol](/guides/locations/scheol). It has three floors and a boss room. Its monsters are
+This Redeemed dungeon opens at 1340 x 1470, at [The Approach](/guides/locations/the-approach) in
+[Lower Scheol](/guides/locations/lower-scheol). It has three floors and a boss room. Its monsters are
 level 114 to 128, and the items they drop are QL 112 to 133, mostly around QL 125.
 
 ## Maps

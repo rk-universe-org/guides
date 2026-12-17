@@ -19,7 +19,7 @@ counter.
 
 ![Map of Scheol with its bosses, dungeon doors, garden statues and area borders marked](images/scheol/map.png)
 
-Scheol Lower is the northern half of the map and [Scheol Upper](/guides/locations/upper-scheol) the southern
+[Scheol Lower](/guides/locations/lower-scheol) is the northern half of the map and [Scheol Upper](/guides/locations/upper-scheol) the southern
 half. What the markers mean:
 
 - **Red diamond or triangle:** a boss, with its level in brackets and its drops below the
@@ -40,13 +40,14 @@ half. What the markers mean:
 
 ## Zones
 
-Scheol is split into two zones, and each zone into regions, which the garden statues are named after. The page
-of [Upper Scheol](/guides/locations/upper-scheol) lists its regions, its statues, portals and dungeons, and each
-region's page its mobs, dynas and encounters with their level, position and loot.
+Scheol is split into two zones, and each zone into regions, which the garden statues are named after. Each zone's
+page lists its regions, its statues, portals and dungeons, and each region's page its mobs, dynas and encounters with
+their level, position and loot.
 
 | Zone | Level | Dynas and encounters |
 | --- | --- | --- |
 | [Upper Scheol](/guides/locations/upper-scheol) | 90-200 | eremites, beits, girders, croakers, spiders, chimeras, Arcorashes |
+| [Lower Scheol](/guides/locations/lower-scheol) | 110-220 | spiders, Arcorashes, Hiathlins, shadows, croakers, girders, Soul Dredges, spirits, imps, minxes, the Greek bosses |
 
 ## Dungeons
 

@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Level 81 to 91 Hiathlins of the Monopolis dungeon in North Elysium that drop canisters, Spirit Baubles and insignias.
-found_in: [monopolis-dungeon]
+description: Hiathlins of the Monopolis dungeon in North Elysium and of the Halls of Scheol, a good source of canisters and Spirit Baubles.
+found_in: [monopolis-dungeon, halls-of-scheol]
 era: [shadowlands]
 level: 81-91
 items: [214781, 214782, 223445, 223434, 223436, 223438, 223440, 223442]
@@ -14,12 +14,16 @@ Esoteric Hiathlins are level 81 to 91 and live in the
 [Monopolis dungeon](/guides/locations/monopolis-dungeon) in North Elysium, among the
 [Hoathlans](/guides/mobs/hoathlan).
 
+In Lower Scheol a group of them stands in the [Halls of Scheol](/guides/locations/halls-of-scheol), in the rocky enclosure
+behind two arches near the stairs in the east. It is one of the two best places for {{item:223445}}, with the
+[Chimeran Canines](/guides/mobs/chimeran-canine) of Upper Scheol.
+
 ## Drops
 
 | Icon | Drop |
 | --- | --- |
-| {{icon:214781}} | {{link:214781}} |
-| {{icon:214782}} | {{link:214782}} |
+| {{icon:214781}} | {{link:214781}}, in the dungeon |
+| {{icon:214782}} | {{link:214782}}, in the dungeon |
 | {{icon:223445}} | {{link:223445}} |
 | {{icon:223434}} | {{link:223434}} |
 | {{icon:223436}} | {{link:223436}} |

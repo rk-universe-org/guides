@@ -37,4 +37,4 @@ They come back about 20 minutes after they die.
 
 | Place | Where |
 | --- | --- |
-| Portal to Lower Scheol | 1148 x 2087 |
+| Portal to [Lower Scheol](/guides/locations/lower-scheol) | 1148 x 2087 |

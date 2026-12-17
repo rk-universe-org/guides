@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: A dungeon at the Brink of Madness in Scheol Lower, with Croakers, monsters of level 114 to 128 and Scorchid in the boss room.
-parent: scheol
+parent: the-void
 era: [shadowlands]
 level: 114-128
 ---
 
 # Brink of Madness dungeon
 
-This dungeon opens at 1715 x 1190, at the Brink of Madness by The Void in Scheol Lower in
-[Scheol](/guides/locations/scheol). It has three floors and a boss room. Its monsters are
+This dungeon opens at 1715 x 1190, at [The Void - Brink of Madness](/guides/locations/the-void) in
+[Lower Scheol](/guides/locations/lower-scheol). It has three floors and a boss room. Its monsters are
 level 114 to 128, and the items they drop are QL 112 to 133, mostly around QL 125.
 
 ## Maps

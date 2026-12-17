@@ -1,17 +1,23 @@
 ---
 type: dynaboss
-description: A level 130 spider of Crystal Forest in Upper Scheol, who drops Zealot's Armor, tattoos and a pattern.
-found_in: [crystal-forest]
+description: A level 130 spider of Crystal Forest in Upper and The Twilight Basin in Lower Scheol, who drops Zealot's Armor, tattoos and patterns.
+found_in: [crystal-forest, the-twilight-basin]
 era: [shadowlands]
 level: 130
-items: [227010, 227008, 227006, 227012, 227014, 226693, 226695, 226697, 226691, 226689, 231558, 231559, 231560, 231561]
+items: [227010, 227008, 227006, 227012, 227014, 226693, 226695, 226697, 226691, 226689, 231558, 231559, 231560, 231561, 231540, 231541, 231542, 231543, 231549, 231550, 231551, 231552]
 related: [gross-spider, heavy-spider, obese-spider]
 ---
 
 # Beefy Spider
 
-The Beefy Spider is level 130 and stands at 1380 x 1070 in [Crystal Forest](/guides/locations/crystal-forest),
-Upper Scheol. It comes back about 20 minutes after it dies.
+The Beefy Spider is level 130 and has three spots in Scheol. It comes back about 20 minutes after it dies. Which pattern
+it drops depends on the spot.
+
+| Place | Where | Pattern |
+| --- | --- | --- |
+| [Crystal Forest](/guides/locations/crystal-forest), Upper Scheol | 1380 x 1070 | Borer |
+| [The Twilight Basin](/guides/locations/the-twilight-basin), Lower Scheol | 150 x 1075 | Auger |
+| [The Twilight Basin](/guides/locations/the-twilight-basin), Lower Scheol | 310 x 950 | Awl |
 
 ## Drops
 
@@ -33,3 +39,11 @@ The Zealot's Armor is for meta-physicists and keepers.
 | {{icon:231559}} | {{link:231559}} |
 | {{icon:231560}} | {{link:231560}} |
 | {{icon:231561}} | {{link:231561}} |
+| {{icon:231540}} | {{link:231540}} |
+| {{icon:231541}} | {{link:231541}} |
+| {{icon:231542}} | {{link:231542}} |
+| {{icon:231543}} | {{link:231543}} |
+| {{icon:231549}} | {{link:231549}} |
+| {{icon:231550}} | {{link:231550}} |
+| {{icon:231551}} | {{link:231551}} |
+| {{icon:231552}} | {{link:231552}} |

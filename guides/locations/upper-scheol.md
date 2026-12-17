@@ -11,7 +11,7 @@ items: [214855, 214840, 161518, 161534, 161536, 161550, 161552, 161566]
 # Upper Scheol
 
 Upper Scheol, or Scheol Upper, is the southern half of [Scheol](/guides/locations/scheol). You arrive from
-Elysium at [The Headland](/guides/locations/the-headland) in the south, and leave for Lower Scheol through the
+Elysium at [The Headland](/guides/locations/the-headland) in the south, and leave for [Lower Scheol](/guides/locations/lower-scheol) through the
 portal at [The Plunge](/guides/locations/the-plunge) in the north. The south is open hills, the north narrow
 passages along cliffs. Most mobs are level 100 to 130, the ones on the two brinks 130 to 145 and the Hecklers
 there 200.
