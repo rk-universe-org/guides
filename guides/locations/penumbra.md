@@ -43,7 +43,8 @@ Penumbra is split into three zones. The white lines on the map are their borders
   and its regions' pages list the mobs, dynas and encounters with their level, position and loot.
 - **[Penumbra Hollows](/guides/locations/penumbra-hollows)** lies underground in the middle, between the other two. It is
   the home of the Hiisi.
-- **Penumbra Forest** is the west.
+- **[Penumbra Forest](/guides/locations/penumbra-forest)** is the west, with Purity, Blue Mist and the Main Vein
+  dungeons.
 
 ## Dungeons
 

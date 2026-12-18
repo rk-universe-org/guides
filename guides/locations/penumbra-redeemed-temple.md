@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: The Redeemed temple at Purity in Penumbra, with a spirit room and the catacombs below.
-parent: penumbra
+parent: purity
 era: [shadowlands]
 level: 160-230
 ---
 
 # Penumbra Redeemed Temple
 
-The Redeemed temple stands at 922 x 2054, beside the Purity statue in
-[Penumbra](/guides/locations/penumbra). Kuir-Mare, El-Karat and Cur-Baat of level 160 to 170
+The Redeemed temple stands at 922 x 2054, beside the Cama statue of
+[Purity](/guides/locations/purity) in Penumbra Forest. Kuir-Mare, El-Karat and Cur-Baat of level 160 to 170
 fill it. Below it are a spirit room and the catacombs.
 
 ## Maps

@@ -2,15 +2,15 @@
 type: location
 category: dungeon
 description: A frozen team dungeon in Penumbra, where you free the Old Man's daughter, escort her through five ambushes and fight three bosses.
-parent: penumbra
+parent: penumbra-forest
 era: [shadowlands]
 level: 160-220
 ---
 
 # Alappaa
 
-Alappaa is a team dungeon in the south-west of [Penumbra](/guides/locations/penumbra), near the
-Blue Mist statue. The Yutto Anticipating Six stands by the entrance, at 1201 x 503. It is one
+Alappaa is a team dungeon in the south of [Penumbra Forest](/guides/locations/penumbra-forest), near the
+[Blue Mist](/guides/locations/blue-mist) statue. The Yutto Anticipating Six stands by the entrance, at 1201 x 503. It is one
 long frozen canyon, and every team gets its own copy.
 
 Anyone in a team can go in and do the Old Man's missions. Anticipating Six only talks to

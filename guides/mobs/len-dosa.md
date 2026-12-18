@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Redeemed fighters of Silence in Nascence Swamps, of South and West Elysium, of Mirador in Upper Scheol and of The Outmost Yard in Adonis City.
-found_in: [silence, barter, cold-rock-dungeon, sabres-cradle, mirador, the-outmost-yard]
+description: Redeemed fighters of Silence in Nascence Swamps, of South and West Elysium, of Mirador in Upper Scheol, of The Outmost Yard in Adonis City and of Blue Mist in Penumbra.
+found_in: [silence, barter, cold-rock-dungeon, sabres-cradle, mirador, the-outmost-yard, blue-mist]
 era: [shadowlands]
-level: 35-137
-items: [214789, 214782, 214855, 214881, 223445, 244205, 231204, 243742]
+level: 35-165
+items: [214789, 214782, 214855, 214881, 223445, 244205, 231204, 243742, 238947]
 related: [mariners-father-unredeemed-1, len-we, len-wu]
 ---
 
@@ -21,7 +21,8 @@ In South Elysium they are level 59 to 72 at [Barter](/guides/locations/barter) a
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon). Level 65 ones live in the north of
 [Sabre's Cradle](/guides/locations/sabres-cradle) in West Elysium, just south of Bacilli Basilica.
 At [Mirador](/guides/locations/mirador) in Upper Scheol they are level 100 to 125, and on the hill of
-[The Outmost Yard](/guides/locations/the-outmost-yard) in Adonis City 134 to 137.
+[The Outmost Yard](/guides/locations/the-outmost-yard) in Adonis City 134 to 137. At
+[Blue Mist](/guides/locations/blue-mist) in Penumbra Forest they are level 160 to 165.
 
 ## Drops
 
@@ -35,6 +36,7 @@ At [Mirador](/guides/locations/mirador) in Upper Scheol they are level 100 to 12
 | {{icon:244205}} | {{link:244205}}, at Mirador and in Adonis |
 | {{icon:231204}} | {{link:231204}}, in the dungeon, at Mirador and in Adonis |
 | {{icon:243742}} | {{link:243742}}, in the dungeon, at Mirador and in Adonis |
+| {{icon:238947}} | {{link:238947}}, in Penumbra |
 
 The weapons, armour and nano crystals they also drop are in the tables of
 [Silence](/guides/locations/silence), the

@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: The northern of two dungeons at Main Vein in Penumbra, with spirits on every floor, monsters of level 178 to 199 and Rancid in the boss room.
-parent: penumbra
+parent: penumbra-forest
 era: [shadowlands]
 level: 178-199
 ---
@@ -10,7 +10,7 @@ level: 178-199
 # Main Vein dungeon (north)
 
 Main Vein has two dungeons. This one, the northern, opens at 820 x 1196 in
-[Penumbra](/guides/locations/penumbra); the
+[Penumbra Forest](/guides/locations/penumbra-forest); the
 [southern one](/guides/locations/main-vein-south-dungeon) is at 820 x 882. Wailing Spirits
 are on every floor. It has four floors and a boss room. Its monsters are level 178 to 199, and
 its chests hold coils and spindles of QL 175 to 214.

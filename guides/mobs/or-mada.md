@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Redeemed of Silence and Papagena's Paradise dungeon in Nascence, of Barter, Ripwell and two dungeons in Elysium, of the Mirador dungeon in Upper Scheol, and of At the Gates and two dungeons in Adonis.
-found_in: [silence, papagenas-paradise-dungeon, barter, cold-rock-dungeon, chronos-canyon-dungeon, ripwell, mirador-dungeon, at-the-gates, lament-lagoon-dungeon, crown-dungeon]
+description: Redeemed of Silence and Papagena's Paradise dungeon in Nascence, of Barter, Ripwell and two dungeons in Elysium, of the Mirador dungeon in Upper Scheol, of At the Gates and two dungeons in Adonis, and of Blue Mist and the northern village in Penumbra Forest.
+found_in: [silence, papagenas-paradise-dungeon, barter, cold-rock-dungeon, chronos-canyon-dungeon, ripwell, mirador-dungeon, at-the-gates, lament-lagoon-dungeon, crown-dungeon, blue-mist, penumbra-forest]
 era: [shadowlands]
-level: 22-143
-items: [223445, 214782, 214855, 214880, 244205, 231204, 243742]
+level: 22-170
+items: [223445, 214782, 214855, 214880, 244205, 231204, 243742, 238947]
 ---
 
 # Or-Mada
@@ -25,6 +25,9 @@ Redeemed village in [The Outmost Yard](/guides/locations/the-outmost-yard) are v
 [Lament Lagoon dungeon](/guides/locations/lament-lagoon-dungeon) and 128 to 143 in the
 [Crown dungeon](/guides/locations/crown-dungeon), whose tables list their loot.
 
+In Penumbra Forest the level 170 ones in a house at [Blue Mist](/guides/locations/blue-mist) are vendors, and there are
+vendors in the Redeemed village in the far north of [Penumbra Forest](/guides/locations/penumbra-forest) too.
+
 ## Drops
 
 | Icon | Drop |
@@ -36,6 +39,7 @@ Redeemed village in [The Outmost Yard](/guides/locations/the-outmost-yard) are v
 | {{icon:244205}} | {{link:244205}}, in the Mirador dungeon |
 | {{icon:231204}} | {{link:231204}}, in the dungeons of Elysium |
 | {{icon:243742}} | {{link:243742}}, in the Cold Rock dungeon |
+| {{icon:238947}} | {{link:238947}}, in Penumbra |
 
 The weapons, nano crystals and gems they also drop are in the tables of
 [Papagena's Paradise dungeon](/guides/locations/papagenas-paradise-dungeon), the

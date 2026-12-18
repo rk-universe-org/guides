@@ -10,9 +10,9 @@ items: [238947, 42640, 232008, 232009, 232010, 232011, 232017, 232018, 232019, 2
 # Penumbra Hollows
 
 Penumbra Hollows is the underground zone in the middle of [Penumbra](/guides/locations/penumbra), between
-[Penumbra Valley](/guides/locations/penumbra-valley) and Penumbra Forest. From the valley you come in over the bridge at
-[Penumbra Fortress](/guides/locations/penumbra-fortress). From the forest the entrance is at 1557 x 1069, east of the Pipe
-statue.
+[Penumbra Valley](/guides/locations/penumbra-valley) and [Penumbra Forest](/guides/locations/penumbra-forest). From the valley you come in over the bridge at
+[Penumbra Fortress](/guides/locations/penumbra-fortress). From the forest the entrance is at 1557 x 1069, at the end of
+[The Pipe](/guides/locations/the-pipe).
 
 ![Map of Penumbra Hollows](images/penumbra-hollows/map.png)
 

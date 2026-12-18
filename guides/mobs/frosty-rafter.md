@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Level 160 to 170 rafters of Penumbra Valley that drop the Sampsa patterns and both insignias.
-found_in: [penumbra-valley]
+description: Level 160 to 170 rafters of Penumbra Valley and Penumbra Forest that drop the Sampsa patterns and both insignias.
+found_in: [penumbra-valley, penumbra-forest]
 era: [shadowlands]
 level: 160-170
 items: [238947, 224049, 224052, 42640, 231846, 231847, 231848, 231849]
@@ -11,11 +11,12 @@ related: [frozen-rafter, taigan-stalker, slender-rafter, slight-rafter]
 # Frosty Rafter
 
 Frosty Rafters live all over [Penumbra Valley](/guides/locations/penumbra-valley). South of the incarnator they are level
-160 to 170, and some of them are called Twice Marked. North of it they are level 160 to 168.
+160 to 170, and some of them are called Twice Marked. North of it they are level 160 to 168. In the forest and the south of
+[Penumbra Forest](/guides/locations/penumbra-forest) they are level 160 to 167 and Marked by Vanya.
 
 ## Drops
 
-The insignias and patterns drop south of the incarnator.
+The insignias and patterns drop south of the incarnator of Penumbra Valley.
 
 | Icon | Drop |
 | --- | --- |

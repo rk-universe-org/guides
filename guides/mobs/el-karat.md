@@ -1,11 +1,11 @@
 ---
 type: mob
-description: Redeemed of South, Central and East Elysium, of The Court and the Approach dungeon in Scheol, and of The Outmost Yard and the Redeemed temple in Adonis.
-found_in: [barter, cold-rock-dungeon, utopolis, ripwell, ripwell-dungeon, the-court, scheol-redeemed-temple, approach-dungeon, the-outmost-yard, adonis-redeemed-temple]
+description: Redeemed of South, Central and East Elysium, of The Court and the Approach dungeon in Scheol, of The Outmost Yard and the Redeemed temple in Adonis, and of Purity and the northern village in Penumbra Forest.
+found_in: [barter, cold-rock-dungeon, utopolis, ripwell, ripwell-dungeon, the-court, scheol-redeemed-temple, approach-dungeon, the-outmost-yard, adonis-redeemed-temple, purity, penumbra-forest]
 era: [shadowlands]
-level: 59-150
-items: [214782, 214855, 214881, 223445, 244205, 231204, 243742]
-related: [el-moda, el-korat, el-feret]
+level: 59-170
+items: [214782, 214855, 214881, 223445, 244205, 231204, 243742, 238947]
+related: [el-moda, el-korat, el-feret, el-farat]
 ---
 
 # El-Karat
@@ -23,6 +23,9 @@ At [The Court](/guides/locations/the-court) in Upper Scheol they are level 100 t
 On the hill of [The Outmost Yard](/guides/locations/the-outmost-yard) in Adonis City they are level 144 to 150,
 and in the [Adonis Redeemed Temple](/guides/locations/adonis-redeemed-temple) 147 to 150.
 
+In Penumbra they are level 165 to 170 in [Purity](/guides/locations/purity) and also live in the Redeemed village in the
+far north of [Penumbra Forest](/guides/locations/penumbra-forest).
+
 ## Drops
 
 | Icon | Drop |
@@ -34,6 +37,7 @@ and in the [Adonis Redeemed Temple](/guides/locations/adonis-redeemed-temple) 14
 | {{icon:244205}} | {{link:244205}}, at The Court and in Adonis |
 | {{icon:231204}} | {{link:231204}}, in the dungeons of Elysium, at The Court and in Adonis |
 | {{icon:243742}} | {{link:243742}}, in the Cold Rock dungeon, at The Court and in Adonis |
+| {{icon:238947}} | {{link:238947}}, in Penumbra |
 
 The weapons and patterns they also drop are in the tables of the
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon), the

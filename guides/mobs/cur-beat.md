@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Redeemed fighters of Silence in Nascence Swamps, Barter in South Elysium, The Court and the Approach dungeon in Scheol, and Adonis City.
-found_in: [silence, barter, the-court, scheol-redeemed-temple, approach-dungeon, at-the-gates, the-outmost-yard]
+description: Redeemed fighters of Silence in Nascence Swamps, Barter in South Elysium, The Court and the Approach dungeon in Scheol, Adonis City, and Blue Mist in Penumbra.
+found_in: [silence, barter, the-court, scheol-redeemed-temple, approach-dungeon, at-the-gates, the-outmost-yard, blue-mist]
 era: [shadowlands]
-level: 35-145
-items: [214789, 214782, 214855, 214880, 214881, 223445, 244205, 231204, 243742]
+level: 35-165
+items: [214789, 214782, 214855, 214880, 214881, 223445, 244205, 231204, 243742, 238947]
 related: [mariners-father-unredeemed-2]
 ---
 
@@ -22,7 +22,8 @@ At [Barter](/guides/locations/barter) in South Elysium they are level 59 to 72. 
 [Approach dungeon](/guides/locations/approach-dungeon) in Lower Scheol 114 to 128.
 
 In Adonis City they are level 140 [At the Gates](/guides/locations/at-the-gates) and 140 to 145 in
-[The Outmost Yard](/guides/locations/the-outmost-yard).
+[The Outmost Yard](/guides/locations/the-outmost-yard). At [Blue Mist](/guides/locations/blue-mist) in Penumbra Forest
+they are level 160 to 165.
 
 ## Drops
 
@@ -37,6 +38,7 @@ In Adonis City they are level 140 [At the Gates](/guides/locations/at-the-gates)
 | {{icon:244205}} | {{link:244205}}, at The Court and in The Outmost Yard |
 | {{icon:231204}} | {{link:231204}}, at The Court and in The Outmost Yard |
 | {{icon:243742}} | {{link:243742}}, at The Court and in The Outmost Yard |
+| {{icon:238947}} | {{link:238947}}, in Penumbra |
 
 The weapons, armour and nano crystals they also drop are in the tables of
 [Silence](/guides/locations/silence), [The Court](/guides/locations/the-court), the

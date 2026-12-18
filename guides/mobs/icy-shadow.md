@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Shadows of ice in the static dungeons of Nascence, Elysium, Scheol and Adonis, alongside the Burning Shadows.
-found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, heckler-dungeon, the-jagged-coast, cavity-court-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon, highlands-dungeon, adieu-dungeon, west-pivot-kolaanas-dungeon, east-pivot-spirit-dungeon, crown-dungeon, platforms-dungeon, vortex-dungeon, lament-lagoon-dungeon, penumbra-valley]
+found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, heckler-dungeon, the-jagged-coast, cavity-court-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon, highlands-dungeon, adieu-dungeon, west-pivot-kolaanas-dungeon, east-pivot-spirit-dungeon, crown-dungeon, platforms-dungeon, vortex-dungeon, lament-lagoon-dungeon, penumbra-valley, penumbra-forest]
 era: [shadowlands]
 level: 18-169
 items: [259875]
@@ -45,8 +45,8 @@ In Adonis they are in six dungeons, whose tables list their loot:
 | [Vortex dungeon](/guides/locations/vortex-dungeon) | 127-142 |
 | [West Pivot Kolaanas dungeon](/guides/locations/west-pivot-kolaanas-dungeon) | 118-133 |
 
-Outdoors they are level 163 to 169 around the incarnator of [Penumbra Valley](/guides/locations/penumbra-valley), and
-they are also at [The Jagged Coast](/guides/locations/the-jagged-coast) in East Elysium, at
+Outdoors they are level 163 to 169 around the incarnator of [Penumbra Valley](/guides/locations/penumbra-valley) and
+160 to 167 around the Dryad bosses in the east of [Penumbra Forest](/guides/locations/penumbra-forest). They are also at [The Jagged Coast](/guides/locations/the-jagged-coast) in East Elysium, at
 level 69 to 82. [Frozen artifacts](/guides/quests/vow-of-truth-frozen-artifacts) sends you after them, at
 the mouth of the river around 790 x 1200.
 

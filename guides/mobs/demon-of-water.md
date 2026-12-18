@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Level 180 to 190 demons in and near the White Citadel in Penumbra Valley.
-found_in: [penumbra-valley, white-citadel]
+description: Level 180 to 190 demons in and near the White Citadel in Penumbra Valley and in the north of Penumbra Forest.
+found_in: [penumbra-valley, white-citadel, penumbra-forest]
 era: [shadowlands]
 level: 180-190
 items: [238947, 42640]
@@ -11,9 +11,13 @@ related: [prime-devourer-of-light, weaver-of-spirits]
 # Demon of Water
 
 Demons of Water live in and around the [White Citadel](/guides/locations/white-citadel) in
-[Penumbra Valley](/guides/locations/penumbra-valley). On the way to the citadel they are level 180 to 190.
+[Penumbra Valley](/guides/locations/penumbra-valley). On the way to the citadel they are level 180 to 190. They are
+also level 180 to 190 in the north of [Penumbra Forest](/guides/locations/penumbra-forest), with the
+[Demons of Shadow](/guides/mobs/demon-of-shadow).
 
 ## Drops
+
+The monster parts, gems and human parts drop in Penumbra Valley.
 
 | Icon | Drop |
 | --- | --- |

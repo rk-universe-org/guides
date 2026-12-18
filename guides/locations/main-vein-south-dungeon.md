@@ -2,7 +2,7 @@
 type: location
 category: dungeon
 description: The southern of two dungeons at Main Vein in Penumbra, with monsters of level 178 to 199 and Rancid in the boss room.
-parent: penumbra
+parent: penumbra-forest
 era: [shadowlands]
 level: 178-199
 ---
@@ -10,7 +10,7 @@ level: 178-199
 # Main Vein dungeon (south)
 
 Main Vein has two dungeons. This one, the southern, opens at 820 x 882 in
-[Penumbra](/guides/locations/penumbra); the
+[Penumbra Forest](/guides/locations/penumbra-forest); the
 [northern one](/guides/locations/main-vein-north-dungeon) is at 820 x 1196. It has four floors
 and a boss room. Its monsters are level 178 to 199, and its chests hold coils and spindles of
 QL 175 to 214.

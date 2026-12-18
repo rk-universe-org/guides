@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Redeemed of Barter, Chronos Canyon and four dungeons in Elysium, of Mirador in Upper Scheol and of The Outmost Yard in Adonis City.
-found_in: [barter, cold-rock-dungeon, chronos-canyon, chronos-canyon-dungeon, ripwell-dungeon, domeview-dungeon, mirador, the-outmost-yard]
+description: Redeemed of Barter, Chronos Canyon and four dungeons in Elysium, of Mirador in Upper Scheol, of The Outmost Yard in Adonis City and of Blue Mist in Penumbra.
+found_in: [barter, cold-rock-dungeon, chronos-canyon, chronos-canyon-dungeon, ripwell-dungeon, domeview-dungeon, mirador, the-outmost-yard, blue-mist]
 era: [shadowlands]
-level: 59-138
-items: [214782, 214855, 214881, 223445, 244205, 231204, 243742]
+level: 59-165
+items: [214782, 214855, 214881, 223445, 244205, 231204, 243742, 238947]
 related: [len-dosa, len-we, len-wu]
 ---
 
@@ -17,7 +17,8 @@ Len-Dasas are Redeemed. They are level 59 to 72 at [Barter](/guides/locations/ba
 [Cold Rock dungeon](/guides/locations/cold-rock-dungeon). One more, level 82 to 92, is in the boss room of
 the [Domeview dungeon](/guides/locations/domeview-dungeon) in North Elysium. At
 [Mirador](/guides/locations/mirador) in Upper Scheol they are level 100 to 125, and in
-[The Outmost Yard](/guides/locations/the-outmost-yard) of Adonis City level 138.
+[The Outmost Yard](/guides/locations/the-outmost-yard) of Adonis City level 138. At
+[Blue Mist](/guides/locations/blue-mist) in Penumbra Forest they are level 160 to 165.
 
 ## Drops
 
@@ -30,6 +31,7 @@ the [Domeview dungeon](/guides/locations/domeview-dungeon) in North Elysium. At
 | {{icon:244205}} | {{link:244205}}, at Mirador and in Adonis |
 | {{icon:231204}} | {{link:231204}}, in the dungeons, at Mirador and in Adonis |
 | {{icon:243742}} | {{link:243742}}, in the Cold Rock dungeon, at Mirador and in Adonis |
+| {{icon:238947}} | {{link:238947}}, in Penumbra |
 
 The weapons and other things they also drop are in the tables of the
 [Chronos Canyon dungeon](/guides/locations/chronos-canyon-dungeon), the
