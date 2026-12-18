@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Spirits of Old Frontier, the Wetlands dungeon, Elysium and the Marble Orchards dungeon in Upper Scheol, a datadisc target.
-found_in: [old-frontier, wetlands-dungeon, south-elysium, silt-lakes-dungeon, corona-dungeon, cavity-court-dungeon, marble-orchards-dungeon, at-the-gates, the-city-of-adonis, the-outmost-yard, west-pivot-unredeemed-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, platforms-dungeon, adonis-redeemed-temple, adonis-unredeemed-temple, penumbra-valley]
+found_in: [old-frontier, wetlands-dungeon, south-elysium, silt-lakes-dungeon, corona-dungeon, cavity-court-dungeon, marble-orchards-dungeon, at-the-gates, the-city-of-adonis, the-outmost-yard, west-pivot-unredeemed-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, platforms-dungeon, adonis-redeemed-temple, adonis-unredeemed-temple, penumbra-valley, penumbra-redeemed-temple, penumbra-unredeemed-temple]
 era: [shadowlands]
 level: 10-184
 items: [259956, 214940, 236635, 214941, 234907, 40835, 214974, 214942, 238947]
@@ -42,7 +42,8 @@ Level 135 ones are in the spirit rooms of the [Adonis Redeemed](/guides/location
 [Adonis Unredeemed Temple](/guides/locations/adonis-unredeemed-temple).
 
 In the far north of [Penumbra Valley](/guides/locations/penumbra-valley) they are level 165, and the table there lists
-their loot.
+their loot. They are level 165 in the spirit rooms of the [Redeemed](/guides/locations/penumbra-redeemed-temple) and
+the [Unredeemed Temple](/guides/locations/penumbra-unredeemed-temple) too, whose tables list their loot.
 
 ## Drops
 

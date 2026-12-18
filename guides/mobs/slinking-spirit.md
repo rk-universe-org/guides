@@ -1,7 +1,7 @@
 ---
 type: mob
 description: Spirits of two Nascence dungeons, of South, Central, East and North Elysium, and of Upper Scheol's temples and Marble Orchards dungeon.
-found_in: [the-core-dungeon, nascence-wilds-dungeon, south-elysium, silt-lakes-dungeon, myriad-dungeon, utopolis-temple, corona-dungeon, the-outer-isles, cavity-court-dungeon, nero-temple, scheol-redeemed-temple, scheol-unredeemed-temple, marble-orchards-dungeon, the-city-of-adonis, the-hourglass, lament-lagoon, west-pivot-unredeemed-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, platforms-dungeon, adonis-redeemed-temple, adonis-unredeemed-temple, penumbra-valley]
+found_in: [the-core-dungeon, nascence-wilds-dungeon, south-elysium, silt-lakes-dungeon, myriad-dungeon, utopolis-temple, corona-dungeon, the-outer-isles, cavity-court-dungeon, nero-temple, scheol-redeemed-temple, scheol-unredeemed-temple, marble-orchards-dungeon, the-city-of-adonis, the-hourglass, lament-lagoon, west-pivot-unredeemed-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, platforms-dungeon, adonis-redeemed-temple, adonis-unredeemed-temple, penumbra-valley, penumbra-redeemed-temple, penumbra-unredeemed-temple]
 era: [shadowlands]
 level: 50-184
 items: [214940, 236635, 214941, 234907, 40835, 214974, 214942, 238947]
@@ -46,7 +46,8 @@ Level 135 ones are in the spirit rooms of the [Adonis Redeemed](/guides/location
 [Adonis Unredeemed Temple](/guides/locations/adonis-unredeemed-temple).
 
 In the far north of [Penumbra Valley](/guides/locations/penumbra-valley) they are level 165, and the table there lists
-their loot.
+their loot. They are level 165 in the spirit rooms of the [Redeemed](/guides/locations/penumbra-redeemed-temple) and
+the [Unredeemed Temple](/guides/locations/penumbra-unredeemed-temple) too, whose tables list their loot.
 
 ## Drops
 

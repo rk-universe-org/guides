@@ -1,10 +1,10 @@
 ---
 type: mob
-description: Level 200 to 209 Archaics of the catacombs under the two temples of Adonis.
-found_in: [adonis-redeemed-temple, adonis-unredeemed-temple]
+description: Archaics of the catacombs under the two temples of Adonis and the two temples of Penumbra.
+found_in: [adonis-redeemed-temple, adonis-unredeemed-temple, penumbra-redeemed-temple, penumbra-unredeemed-temple]
 era: [shadowlands]
-level: 200-209
-items: [225997, 231389, 231391, 231394]
+level: 200-230
+items: [225997, 231389, 231391, 231394, 42640]
 related: [archaic-commander, archaic-war-machine, jikininki]
 ---
 
@@ -12,7 +12,9 @@ related: [archaic-commander, archaic-war-machine, jikininki]
 
 Archaic Guardians are level 200 to 209 and live in the catacombs under the
 [Redeemed Temple](/guides/locations/adonis-redeemed-temple) and the
-[Unredeemed Temple](/guides/locations/adonis-unredeemed-temple) of Adonis.
+[Unredeemed Temple](/guides/locations/adonis-unredeemed-temple) of Adonis. In Penumbra they are level 220 to 230,
+in the catacombs under the [Redeemed](/guides/locations/penumbra-redeemed-temple) and the
+[Unredeemed Temple](/guides/locations/penumbra-unredeemed-temple), where they also drop {{item:42640}}.
 
 ## Drops
 

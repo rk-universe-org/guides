@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Guardians of the catacombs under the temples of Elysium and Adonis.
-found_in: [utopolis-temple, nero-temple, adonis-redeemed-temple, adonis-unredeemed-temple]
+description: Guardians of the catacombs under the temples of Elysium, Adonis and Penumbra.
+found_in: [utopolis-temple, nero-temple, adonis-redeemed-temple, adonis-unredeemed-temple, penumbra-redeemed-temple, penumbra-unredeemed-temple]
 era: [shadowlands]
-level: 120-209
+level: 120-230
 items: [239468, 239467, 239466, 231389, 231394, 231391, 225997]
 related: [cwn-annwn, execrable-lifeform, spirit-of-acheron]
 ---
@@ -19,6 +19,10 @@ last corridor of the catacombs under the [Utopolis Temple](/guides/locations/uto
 [Nero Temple](/guides/locations/nero-temple), together with the
 [Cwn Annwn](/guides/mobs/cwn-annwn), [Execrable Lifeforms](/guides/mobs/execrable-lifeform) and
 [Spirits of Acheron](/guides/mobs/spirit-of-acheron).
+
+In Penumbra they are level 220 to 230, in the catacombs under the
+[Redeemed](/guides/locations/penumbra-redeemed-temple) and the
+[Unredeemed Temple](/guides/locations/penumbra-unredeemed-temple), whose tables list their loot.
 
 ## Drops
 

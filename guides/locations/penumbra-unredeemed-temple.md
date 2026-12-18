@@ -5,53 +5,75 @@ description: The Unredeemed temple at the White Citadel in Penumbra, with a spir
 parent: white-citadel
 era: [shadowlands]
 level: 160-230
+items: [231204, 223445, 224049, 225459, 225458, 225390, 225391, 225392, 224522, 236635, 238914, 231389, 231394, 231391, 225997, 42640, 215600, 215602, 215604, 215606, 215608, 215548, 215550, 215552, 215554, 215556, 215535, 215537, 215539, 215541, 215543, 215615, 215617, 215619, 215621, 215623, 215468, 215470, 215472, 215474, 215476, 211191, 211242, 211230, 211209, 211254, 211221, 211215, 211200, 211212, 211197, 211227, 211224, 211248, 211275, 211233, 211257, 211203, 211260, 211263, 211269, 211206, 211245, 211194, 211236, 211218, 211272, 211266, 211280, 211251, 211239, 232726, 232732, 232738, 232744, 232750, 232756, 232762, 232768, 232774, 232780, 232786, 232792, 232798, 232804, 232810, 232816, 232822, 232828, 232834, 232839]
 ---
 
 # Penumbra Unredeemed Temple
 
-The Unredeemed temple stands at 3225 x 2205, by the White Citadel in
-[Penumbra](/guides/locations/penumbra). Below it are a spirit room and the catacombs.
+The Unredeemed temple stands at 3225 x 2205, at the [White Citadel](/guides/locations/white-citadel) in
+[Penumbra Valley](/guides/locations/penumbra-valley). Below it are a spirit room and the catacombs.
 
-Its faction creatures (Cama-El Marked by Vanya, Calan-Cur, Baran-Kuir Leaders and Son-Len
-Blessed by Cama) drop insignias, Shadowlands faction armour and weapons, {{item:223445}}, and
-the no-drop {{item:231204}} for keepers and enforcers.
+The {{item:231204}} that drops from the Unredeemed inside is no-drop, for keepers and enforcers.
 
 ## Maps
 
 The catacombs map marks both entrances from the spirit room, the exit and where each boss
-stands.
+stands. The [Penumbra Redeemed Temple](/guides/locations/penumbra-redeemed-temple) leads into the same catacombs from
+the other side.
 
 ![Penumbra Unredeemed Temple, catacombs](images/penumbra-unredeemed-temple/catacombs.png)
 
-## Inside
+## Quest characters inside
 
-| Encounter | Where | Notes | Drops |
+They are all Unredeemed.
+
+| Name | Level | Where | Drops |
 | --- | --- | --- | --- |
-| Fortuitous Abad-Fes Van | first room | level 171 | Melee Fighter's manuals |
-| Fortuitous Man-Roch Van | second room, left | level 176 | Melee Fighter's manuals |
-| Fortuitous Xum-Gulu Van | second room, right | | Melee Fighter's manuals |
-| Hypnagogic Yutt-Chi Mord | third room, left | level 206 | |
-| Prophet Urga Van | third room, left | level 185 | |
-| Visionist Urga-Hes Van (Marked by Vanya), Hypnagogic Ixi-Lum Van | third room, left | | |
-| Follower Xum-Eckel Van | third room, right | level 177 | tradeskill buff rings |
-| Follower Yutt-Pi Van | third room, right | level 179 | tradeskill buff rings |
-| Patriarch Prophet Nar Van | | level 185. Killing him spawns Acolyte Cama Hume (level 140); give the Acolyte six {{item:224049}} and Omega Carlos Truhillo spawns. | Shadowlands armour and weapons, {{item:225459}}, {{item:225458}} |
-| Omega Carlos Truhillo | | level 190, with adds; killing him spawns Unredeemed Vanya | {{item:225390}}, {{item:225391}}, {{item:225392}}, Shadowlands armour |
-| Unredeemed Vanya | | level 200, with adds | {{item:224522}} |
+| Fortuitous Abad-Fes Van | 171 | first room | [Melee Fighter's manuals](/items?q=Melee+Fighter) |
+| Fortuitous Man-Roch Van | 176 | second room, left | [Melee Fighter's manuals](/items?q=Melee+Fighter) |
+| Fortuitous Xum-Gulu Van | not known | second room, right | [Melee Fighter's manuals](/items?q=Melee+Fighter) |
+| Hypnagogic Yutt-Chi Mord | 206 | third room, left | not known |
+| Prophet Urga Van | 185 | third room, left | not known |
+| Visionist Urga-Hes Van, Marked by Vanya | not known | third room, left | not known |
+| Hypnagogic Ixi-Lum Van | not known | third room, left | not known |
+| Follower Xum-Eckel Van | 177 | third room, right | rings for tradeskills, which ones is not known |
+| Follower Yutt-Pi Van | 179 | third room, right | rings for tradeskills, which ones is not known |
+| Acolyte Cama Hume | 140 | appears when Patriarch Prophet Nar Van dies | not known |
 
-## Spirit room
+## Mobs
 
-Cascading and Slinking Spirits of level 165 drop spirit siphons, small pieces of metal ore,
-Novictum and spirits.
+The first four are Unredeemed. The spirit room is below the temple, and the catacombs below that.
 
-## Catacombs
+| Mob | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Baran-Kuir](/guides/mobs/baran-kuir) | not known | temple | {{item:231204}} {{item:223445}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [insignias](/items?q=Insignia) |
+| [Calan-Cur](/guides/mobs/calan-cur) | not known | temple | {{item:231204}} {{item:223445}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [insignias](/items?q=Insignia) |
+| [Cama-El](/guides/mobs/cama-el) | not known | temple | {{item:231204}} {{item:223445}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [insignias](/items?q=Insignia) |
+| [Son-Len](/guides/mobs/son-len) | not known | temple | {{item:231204}} {{item:223445}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} [insignias](/items?q=Insignia) |
+| [Cascading Spirit](/guides/mobs/cascading-spirit) | 165 | spirit room | {{item:236635}} [metal ore](/items?q=Small+Piece+of) [Novictum](/items?q=Novictum) [spirits](/items?q=Oppressed) |
+| [Slinking Spirit](/guides/mobs/slinking-spirit) | 165 | spirit room | {{item:236635}} [metal ore](/items?q=Small+Piece+of) [Novictum](/items?q=Novictum) [spirits](/items?q=Oppressed) |
+| [Archaic Commander](/guides/mobs/archaic-commander) | 220-230 | catacombs | {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Archaic Drone](/guides/mobs/archaic-drone) | 220-230 | catacombs | {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Archaic Guardian](/guides/mobs/archaic-guardian) | 220-230 | catacombs | {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Archaic War Machine](/guides/mobs/archaic-war-machine) | 220-230 | catacombs | {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Chthonian Guardian](/guides/mobs/chthonian-guardian) | 220-230 | catacombs | {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Chthonian Ravager](/guides/mobs/chthonian-ravager) | 220-230 | catacombs | {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Gallu Champion](/guides/mobs/gallu-champion) | 220-230 | catacombs | {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
 
-The catacombs are level 220 to 230: Archaic Guardians, Commanders, War Machines and Drones,
-Gallu Champions, and Chthonian Guardians and Ravagers. They drop {{item:231389}},
-{{item:231394}}, {{item:231391}}, {{item:225997}}, jewels, gems and monster parts.
+## Dynas and encounters
 
-The catacomb bosses are Sursunabu, Ershkigal, Humbada, Emissary of Arallu, Kur, Blood of
-Eridan and Edimmu, level 210 to 230. They can also drop the {{item:238914}}.
+Killing Patriarch Prophet Nar Van brings out Acolyte Cama Hume. Give him six {{item:224049}} and Omega Carlos Truhillo
+appears with adds; killing him brings out Unredeemed Vanya, again with adds.
 
-The [Penumbra Redeemed Temple](/guides/locations/penumbra-redeemed-temple) leads to the same
-catacombs layout.
+| Name | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Patriarch Prophet Nar Van](/guides/encounters/patriarch-prophet-nar-van) | 185 | temple | {{item:225459}} {{item:225458}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} {{item:211191}} {{item:211242}} {{item:211230}} {{item:211209}} {{item:211254}} {{item:211221}} {{item:211215}} {{item:211200}} {{item:211212}} {{item:211197}} {{item:211227}} {{item:211224}} {{item:211248}} {{item:211275}} {{item:211233}} {{item:211257}} {{item:211203}} {{item:211260}} {{item:211263}} {{item:211269}} {{item:211206}} {{item:211245}} {{item:211194}} {{item:211236}} {{item:211218}} {{item:211272}} {{item:211266}} {{item:211280}} {{item:211251}} {{item:211239}} |
+| [Omega Carlos Truhillo](/guides/encounters/omega-carlos-truhillo) | 190 | temple | {{item:225390}} {{item:225391}} {{item:225392}} {{item:215600}} {{item:215602}} {{item:215604}} {{item:215606}} {{item:215608}} {{item:215548}} {{item:215550}} {{item:215552}} {{item:215554}} {{item:215556}} {{item:215535}} {{item:215537}} {{item:215539}} {{item:215541}} {{item:215543}} {{item:215615}} {{item:215617}} {{item:215619}} {{item:215621}} {{item:215623}} {{item:215468}} {{item:215470}} {{item:215472}} {{item:215474}} {{item:215476}} |
+| [Unredeemed Vanya](/guides/encounters/unredeemed-vanya) | 200 | temple | {{item:224522}} |
+| [Blood of Eridan](/guides/encounters/blood-of-eridan) | 210-230 | catacombs, the north-west corner of the large room | {{item:238914}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Edimmu](/guides/encounters/edimmu) | 210-230 | catacombs, the dead end north-east of the large room | {{item:238914}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Emissary of Arallu](/guides/encounters/emissary-of-arallu) | 210-230 | catacombs, the south-east corner of the large room | {{item:238914}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Ershkigal](/guides/encounters/ershkigal) | 210-230 | catacombs, the dead end south of the middle of the maze | {{item:238914}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Humbada](/guides/encounters/humbada) | 210-230 | catacombs, the east end of the corridor in the middle of the maze | {{item:238914}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Kur](/guides/encounters/kur) | 210-230 | catacombs, the middle of the large room | {{item:238914}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |
+| [Sursunabu](/guides/encounters/sursunabu) | 210-230 | catacombs, the dead end near the western entrance | {{item:238914}} {{item:231389}} {{item:231394}} {{item:231391}} {{item:225997}} {{item:42640}} {{item:232726}} {{item:232732}} {{item:232738}} {{item:232744}} {{item:232750}} {{item:232756}} {{item:232762}} {{item:232768}} {{item:232774}} {{item:232780}} {{item:232786}} {{item:232792}} {{item:232798}} {{item:232804}} {{item:232810}} {{item:232816}} {{item:232822}} {{item:232828}} {{item:232834}} {{item:232839}} |

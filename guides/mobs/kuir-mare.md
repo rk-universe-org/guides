@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Redeemed of the hill in The Outmost Yard of Adonis City and of Purity and the northern village in Penumbra Forest.
-found_in: [the-outmost-yard, purity, penumbra-forest]
+description: Redeemed of the hill in The Outmost Yard of Adonis City and of Purity, its temple and the northern village in Penumbra Forest.
+found_in: [the-outmost-yard, purity, penumbra-forest, penumbra-redeemed-temple]
 era: [shadowlands]
 level: 147-170
 items: [214881, 223445, 244205, 231204, 243742, 238947]
@@ -14,7 +14,9 @@ Kuir-Mares are Redeemed of level 147 to 148. They stand on the hill in the north
 [The Outmost Yard](/guides/locations/the-outmost-yard) in Adonis City.
 
 In Penumbra they are level 165 to 170 in [Purity](/guides/locations/purity) and also live in the Redeemed village in the
-far north of [Penumbra Forest](/guides/locations/penumbra-forest).
+far north of [Penumbra Forest](/guides/locations/penumbra-forest). In the
+[Penumbra Redeemed Temple](/guides/locations/penumbra-redeemed-temple) they are level 160 to 170, where their loot is
+not known.
 
 ## Drops
 

@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Redeemed of South, Central and East Elysium, of The Court and the Approach dungeon in Scheol, of The Outmost Yard and the Redeemed temple in Adonis, and of Purity and the northern village in Penumbra Forest.
-found_in: [barter, cold-rock-dungeon, utopolis, ripwell, ripwell-dungeon, the-court, scheol-redeemed-temple, approach-dungeon, the-outmost-yard, adonis-redeemed-temple, purity, penumbra-forest]
+description: Redeemed of South, Central and East Elysium, of The Court and the Approach dungeon in Scheol, of The Outmost Yard and the Redeemed temple in Adonis, and of Purity, its temple and the northern village in Penumbra Forest.
+found_in: [barter, cold-rock-dungeon, utopolis, ripwell, ripwell-dungeon, the-court, scheol-redeemed-temple, approach-dungeon, the-outmost-yard, adonis-redeemed-temple, purity, penumbra-forest, penumbra-redeemed-temple]
 era: [shadowlands]
 level: 59-170
 items: [214782, 214855, 214881, 223445, 244205, 231204, 243742, 238947]
@@ -24,7 +24,9 @@ On the hill of [The Outmost Yard](/guides/locations/the-outmost-yard) in Adonis 
 and in the [Adonis Redeemed Temple](/guides/locations/adonis-redeemed-temple) 147 to 150.
 
 In Penumbra they are level 165 to 170 in [Purity](/guides/locations/purity) and also live in the Redeemed village in the
-far north of [Penumbra Forest](/guides/locations/penumbra-forest).
+far north of [Penumbra Forest](/guides/locations/penumbra-forest). In the
+[Penumbra Redeemed Temple](/guides/locations/penumbra-redeemed-temple) they are level 160 to 170, where their loot is
+not known.
 
 ## Drops
 
