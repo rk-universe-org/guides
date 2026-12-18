@@ -4,7 +4,7 @@ description: The underground middle zone of Penumbra, home of the Hiisi, with th
 parent: penumbra
 era: [shadowlands]
 level: 161-175
-items: [238947, 42640, 232008, 232009, 232010, 232011, 232017, 232018, 232019, 232020, 226480, 226825, 226827, 226829, 226831, 226833, 226835, 231937, 231938, 231939, 226997, 226999, 227001, 227003, 227005, 227643, 231945, 231946, 231947, 231948, 227026, 227028, 227030, 227032, 227034, 223434, 223436, 223438, 223440, 223442]
+items: [238947, 42640, 232008, 232009, 232010, 232011, 232017, 232018, 232019, 232020, 226480, 226825, 226827, 226829, 226831, 226833, 226835, 242732, 231937, 231938, 231939, 226997, 226999, 227001, 227003, 227005, 227643, 231945, 231946, 231947, 231948, 227026, 227028, 227030, 227032, 227034, 223434, 223436, 223438, 223440, 223442]
 ---
 
 # Penumbra Hollows
@@ -38,8 +38,8 @@ Penumbra's garden.
 | Enemy | Level | Where | Drops |
 | --- | --- | --- | --- |
 | [Chilly Gust](/guides/encounters/chilly-gust) | 175 | 1775 x 605 | {{item:231945}} {{item:231946}} {{item:231947}} {{item:231948}} {{item:227026}} {{item:227028}} {{item:227030}} {{item:227032}} {{item:227034}} {{item:226480}} [gems](/items?q=Pearl) |
-| [Cool](/guides/encounters/cool) | 173 | 1850 x 1260 | {{item:231937}} {{item:231938}} {{item:231939}} {{item:226997}} {{item:226999}} {{item:227001}} {{item:227003}} {{item:227005}} {{item:227643}} |
-| [Crisp](/guides/encounters/crisp) | 175 | 1850 x 1290 | {{item:231937}} {{item:231938}} {{item:231939}} |
+| [Cool](/guides/encounters/cool) | 173 | 1850 x 1260 | {{item:242732}} {{item:231937}} {{item:231938}} {{item:231939}} {{item:226997}} {{item:226999}} {{item:227001}} {{item:227003}} {{item:227005}} {{item:227643}} |
+| [Crisp](/guides/encounters/crisp) | 175 | 1850 x 1290 | {{item:242732}} {{item:231937}} {{item:231938}} {{item:231939}} |
 | [Egres](/guides/encounters/egres) | 175 | 1880 x 830 | {{item:232008}} {{item:232009}} {{item:232010}} {{item:232011}} {{item:232017}} {{item:232018}} {{item:232019}} {{item:232020}} {{item:226480}} {{item:226825}} {{item:226827}} {{item:226829}} {{item:226831}} {{item:226833}} {{item:226835}} |
 | [Esanell](/guides/encounters/esanell) | 171 | 1835 x 570 | {{item:231945}} {{item:231946}} {{item:231947}} {{item:231948}} {{item:227026}} {{item:227028}} {{item:227030}} {{item:227032}} {{item:227034}} {{item:223434}} {{item:223436}} {{item:223438}} {{item:223440}} {{item:223442}} [gems](/items?q=Pearl) [tattoos](/items?q=Tattoo%27s) |
 | [Ilmatar](/guides/encounters/ilmatar) | 173 | 1873 x 1070 | {{item:232008}} {{item:232009}} {{item:232010}} {{item:232011}} {{item:232017}} {{item:232018}} {{item:232019}} {{item:232020}} {{item:226480}} {{item:226825}} {{item:226827}} {{item:226829}} {{item:226831}} {{item:226833}} {{item:226835}} |

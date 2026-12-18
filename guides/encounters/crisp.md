@@ -4,7 +4,7 @@ description: A level 175 boss in the north of Penumbra Hollows, who drops The Dr
 parent: penumbra-hollows
 era: [shadowlands]
 level: 175
-items: [231937, 231938, 231939]
+items: [242732, 231937, 231938, 231939]
 related: [cool, white-dryad]
 ---
 
@@ -17,6 +17,7 @@ Crisp is level 175 and stands at 1850 x 1290, the northernmost boss of
 
 | Icon | Drop |
 | --- | --- |
+| {{icon:242732}} | {{link:242732}} |
 | {{icon:231937}} | {{link:231937}} |
 | {{icon:231938}} | {{link:231938}} |
 | {{icon:231939}} | {{link:231939}} |
