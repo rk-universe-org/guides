@@ -1,9 +1,9 @@
 ---
 type: mob
-description: The Redeemed with names and ranks in Papagena's Paradise dungeon in Nascence and in dungeons of Elysium, Scheol and Adonis.
-found_in: [papagenas-paradise-dungeon, chronos-canyon-dungeon, sabres-cradle-dungeon, ripwell-dungeon, cold-rock-dungeon, mirador-dungeon, approach-dungeon, lament-lagoon-dungeon, crown-dungeon]
+description: The Redeemed with names and ranks in Papagena's Paradise dungeon in Nascence and in dungeons of Elysium, Scheol, Adonis and Penumbra.
+found_in: [papagenas-paradise-dungeon, chronos-canyon-dungeon, sabres-cradle-dungeon, ripwell-dungeon, cold-rock-dungeon, mirador-dungeon, approach-dungeon, lament-lagoon-dungeon, crown-dungeon, penumbra-valley-redeemed-east-dungeon]
 era: [shadowlands]
-level: 22-143
+level: 22-215
 items: [223445, 214855, 244205]
 related: [or-mada, unredeemed-followers]
 ---
@@ -79,6 +79,10 @@ On floors 1 and 2 of the [Crown dungeon](/guides/locations/crown-dungeon) they a
 - **Watcher:** Aban Kald-Wei.
 
 Both Adonis dungeons' tables list their loot.
+
+In Penumbra, Conserver Enel Gil-Cama is level 215 in the
+[eastern Redeemed dungeon of Penumbra Valley](/guides/locations/penumbra-valley-redeemed-east-dungeon). What he drops
+there is not known.
 
 ## Drops
 

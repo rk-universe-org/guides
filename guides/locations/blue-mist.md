@@ -1,6 +1,6 @@
 ---
 type: location
-description: The Redeemed village in the south of Penumbra Forest, by the door of the Icy Temple Tower.
+description: The Redeemed village in the south of Penumbra Forest, by the door of the Blue Mist dungeon.
 parent: penumbra-forest
 era: [shadowlands]
 level: 160-180
@@ -10,7 +10,8 @@ items: [238947, 231963, 231964, 231965, 231966, 231954, 231955, 231956, 231957, 
 # Blue Mist
 
 Blue Mist is the Redeemed village in the south of [Penumbra Forest](/guides/locations/penumbra-forest). The Cama statue
-stands at 1073 x 310. The door of the Icy Temple Tower, a Redeemed dungeon, is at 1015 x 333.
+stands at 1073 x 310. The door of the [Blue Mist dungeon](/guides/locations/blue-mist-dungeon), a Redeemed
+dungeon, is at 1015 x 333.
 
 ![Map of Blue Mist](images/blue-mist/map.png)
 

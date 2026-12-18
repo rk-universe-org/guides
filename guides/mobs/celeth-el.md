@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Unredeemed of three Nascence dungeons, of two dungeons in West and North Elysium, of the Adieu dungeon in Lower Scheol, of two dungeons in Adonis and of the White Citadel dungeon in Penumbra.
-found_in: [brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, black-peaks-west-dungeon, remnans-dungeon, adieu-dungeon, west-pivot-unredeemed-dungeon, sacellum-dungeon, white-citadel-dungeon]
+description: Unredeemed of three Nascence dungeons, of two dungeons in West and North Elysium, of the Adieu dungeon in Lower Scheol, of two dungeons in Adonis and of both White Citadel dungeons in Penumbra.
+found_in: [brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, black-peaks-west-dungeon, remnans-dungeon, adieu-dungeon, west-pivot-unredeemed-dungeon, sacellum-dungeon, white-citadel-dungeon, white-citadel-high-level-dungeon]
 era: [shadowlands]
-level: 45-197
+level: 45-215
 items: [223445, 214788, 214781, 214840, 244205, 231204]
 ---
 
@@ -24,7 +24,8 @@ the [West Pivot Unredeemed dungeon](/guides/locations/west-pivot-unredeemed-dung
 loot.
 
 In Penumbra they are level 186 to 197 in the [White Citadel dungeon](/guides/locations/white-citadel-dungeon), whose
-table lists their loot.
+table lists their loot, and 205 to 215 in the
+[White Citadel high-level dungeon](/guides/locations/white-citadel-high-level-dungeon), where their loot is not known.
 
 ## Drops
 

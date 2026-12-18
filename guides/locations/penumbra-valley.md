@@ -33,7 +33,10 @@ the {{item:238947}}, which the garden quests need.
 | [Penumbra Unredeemed Temple](/guides/locations/penumbra-unredeemed-temple) | 160-230 | 3225 x 2205 |
 | [Penumbra Valley dungeon (north)](/guides/locations/penumbra-valley-north-dungeon) | 160-178 | 2487 x 1183 |
 | [Penumbra Valley dungeon (south)](/guides/locations/penumbra-valley-south-dungeon) | 169-189 | 2383 x 920 |
+| [Penumbra Valley Redeemed dungeon (east)](/guides/locations/penumbra-valley-redeemed-east-dungeon) | 215 | 2620 x 910 |
+| [Penumbra Valley Redeemed dungeon (west)](/guides/locations/penumbra-valley-redeemed-west-dungeon) | 193 | 2300 x 857 |
 | [White Citadel dungeon](/guides/locations/white-citadel-dungeon) | 186-197 | 3124 x 2017 |
+| [White Citadel high-level dungeon](/guides/locations/white-citadel-high-level-dungeon) | 205-215 | 3041 x 2094 |
 
 ## Mobs
 

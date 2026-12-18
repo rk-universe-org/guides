@@ -55,11 +55,15 @@ His level and drops depend on the dungeon, so each dungeon page links its own Ra
   White Citadel and the [Redeemed Temple](/guides/locations/penumbra-redeemed-temple) at
   Purity, each with a spirit room and catacombs (levels 220 to 230).
 - **Penumbra Valley:** the [northern dungeon](/guides/locations/penumbra-valley-north-dungeon)
-  (160 to 178) and the [southern dungeon](/guides/locations/penumbra-valley-south-dungeon)
-  (169 to 189).
+  (160 to 178), the [southern dungeon](/guides/locations/penumbra-valley-south-dungeon)
+  (169 to 189), and the Redeemed dungeons [west](/guides/locations/penumbra-valley-redeemed-west-dungeon) (193) and
+  [east](/guides/locations/penumbra-valley-redeemed-east-dungeon) (215).
 - **White Citadel:** the Unredeemed
-  [White Citadel dungeon](/guides/locations/white-citadel-dungeon) (186 to 197).
+  [White Citadel dungeon](/guides/locations/white-citadel-dungeon) (186 to 197) and the
+  [high-level dungeon](/guides/locations/white-citadel-high-level-dungeon) (205 to 215).
+- **Blue Mist:** the Redeemed [Blue Mist dungeon](/guides/locations/blue-mist-dungeon) (217).
 - **Team:** [Alappaa](/guides/locations/alappaa) near Blue Mist, a quest dungeon for levels 160
   to 220 with bosses of its own.
 - **Main Vein:** the [southern dungeon](/guides/locations/main-vein-south-dungeon) and the
-  [northern dungeon](/guides/locations/main-vein-north-dungeon) (both 178 to 199).
+  [northern dungeon](/guides/locations/main-vein-north-dungeon) (both 178 to 199), and the
+  [Unredeemed dungeon](/guides/locations/main-vein-unredeemed-dungeon) (208 to 214).

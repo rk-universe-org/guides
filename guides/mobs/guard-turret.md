@@ -1,9 +1,9 @@
 ---
 type: mob
 description: Turrets that guard static dungeons of Nascence, Elysium, Scheol, Adonis and Penumbra.
-found_in: [papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, black-peaks-west-dungeon, sabres-cradle-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon, remnans-dungeon, tinker-tower-dungeon, mirador-dungeon, marble-orchards-dungeon, adieu-dungeon, approach-dungeon, west-pivot-kolaanas-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, crown-dungeon, platforms-dungeon, vortex-dungeon, sacellum-dungeon, lament-lagoon-dungeon, dr-pons-dungeon, penumbra-valley-south-dungeon, white-citadel-dungeon, main-vein-north-dungeon, main-vein-south-dungeon]
+found_in: [papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, black-peaks-west-dungeon, sabres-cradle-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon, remnans-dungeon, tinker-tower-dungeon, mirador-dungeon, marble-orchards-dungeon, adieu-dungeon, approach-dungeon, west-pivot-kolaanas-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, crown-dungeon, platforms-dungeon, vortex-dungeon, sacellum-dungeon, lament-lagoon-dungeon, dr-pons-dungeon, penumbra-valley-south-dungeon, white-citadel-dungeon, main-vein-north-dungeon, main-vein-south-dungeon, white-citadel-high-level-dungeon]
 era: [shadowlands]
-level: 22-199
+level: 22-215
 related: [security-camera]
 ---
 
@@ -62,6 +62,9 @@ In Penumbra they guard these dungeons, whose tables list their loot:
 | [Main Vein dungeon (south)](/guides/locations/main-vein-south-dungeon) | 178-199 |
 | [Penumbra Valley dungeon (south)](/guides/locations/penumbra-valley-south-dungeon) | 169-189 |
 | [White Citadel dungeon](/guides/locations/white-citadel-dungeon) | 186-197 |
+
+They also guard the [White Citadel high-level dungeon](/guides/locations/white-citadel-high-level-dungeon) at level 205
+to 215, where their loot is not known.
 
 ## Drops
 

@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Redeemed of the Misty Dreams dungeon in Nascence, the Sabre's Cradle dungeon in West Elysium, Triton Retreat in North Elysium, the Mirador dungeon in Upper Scheol and two dungeons in Adonis.
-found_in: [misty-dreams-dungeon, sabres-cradle-dungeon, triton-retreat, mirador-dungeon, lament-lagoon-dungeon, crown-dungeon]
+description: Redeemed of the Misty Dreams dungeon in Nascence, the Sabre's Cradle dungeon in West Elysium, Triton Retreat in North Elysium, the Mirador dungeon in Upper Scheol, two dungeons in Adonis and a Redeemed dungeon in Penumbra Valley.
+found_in: [misty-dreams-dungeon, sabres-cradle-dungeon, triton-retreat, mirador-dungeon, lament-lagoon-dungeon, crown-dungeon, penumbra-valley-redeemed-west-dungeon]
 era: [shadowlands]
-level: 45-143
+level: 45-193
 items: [223445, 214782, 214855, 244205, 231204]
 related: [el-nodor]
 ---
@@ -19,6 +19,10 @@ Or-Nodors are Redeemed. They are level 45 to 51 in the boss room of the
 
 In Adonis they are level 121 to 136 in the [Lament Lagoon dungeon](/guides/locations/lament-lagoon-dungeon) and 128 to
 143 in the [Crown dungeon](/guides/locations/crown-dungeon), whose tables list their loot.
+
+In Penumbra they are level 193 in the
+[western Redeemed dungeon of Penumbra Valley](/guides/locations/penumbra-valley-redeemed-west-dungeon). What they drop
+there is not known.
 
 ## Drops
 

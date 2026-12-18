@@ -29,8 +29,10 @@ the {{item:238947}}, which the garden quests need.
 | Dungeon | Level | Door |
 | --- | --- | --- |
 | [Alappaa](/guides/locations/alappaa) | 160-220 | 1201 x 503 |
+| [Blue Mist dungeon](/guides/locations/blue-mist-dungeon) | 217 | 1015 x 333 |
 | [Main Vein dungeon (north)](/guides/locations/main-vein-north-dungeon) | 178-199 | 820 x 1196 |
 | [Main Vein dungeon (south)](/guides/locations/main-vein-south-dungeon) | 178-199 | 820 x 882 |
+| [Main Vein Unredeemed dungeon](/guides/locations/main-vein-unredeemed-dungeon) | 208-214 | 1053 x 1112 |
 | [Penumbra Redeemed Temple](/guides/locations/penumbra-redeemed-temple) | 160-230 | 922 x 2054 |
 
 ## Mobs

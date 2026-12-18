@@ -10,8 +10,9 @@ items: [238947]
 # White Citadel
 
 The White Citadel is the stronghold of the Unredeemed in the north-east of
-[Penumbra Valley](/guides/locations/penumbra-valley). Their [temple](/guides/locations/penumbra-unredeemed-temple) and the
-[White Citadel dungeon](/guides/locations/white-citadel-dungeon) open here, and a warp takes you to an island with more of
+[Penumbra Valley](/guides/locations/penumbra-valley). Their [temple](/guides/locations/penumbra-unredeemed-temple), the
+[White Citadel dungeon](/guides/locations/white-citadel-dungeon) and the
+[high-level dungeon](/guides/locations/white-citadel-high-level-dungeon) open here, and a warp takes you to an island with more of
 them.
 
 ![Map of the White Citadel and its island](images/white-citadel/map.png)
@@ -57,3 +58,4 @@ All but the demons are Unredeemed.
 | Warp back to the mainland, on the island | 3320 x 1697 |
 | Warp to the island | 3110 x 2097 |
 | [White Citadel dungeon](/guides/locations/white-citadel-dungeon) | 3124 x 2017 |
+| [White Citadel high-level dungeon](/guides/locations/white-citadel-high-level-dungeon) | 3041 x 2094 |
