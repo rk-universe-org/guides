@@ -5,7 +5,7 @@ parent: inferno
 era: [shadowlands]
 level: 250
 items: [245722]
-related: [nyames-drudge]
+related: [nyames-drudge, anansis-right-hand]
 ---
 
 # Anansi's Left Hand
