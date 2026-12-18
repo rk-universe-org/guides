@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Croakers of static dungeons in Nascence, Elysium, Lower Scheol and Adonis.
-found_in: [old-frontier-east-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, black-peaks-central-dungeon, cavity-court-dungeon, ripwell-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon, adieu-dungeon, brink-of-madness-dungeon, east-pivot-spirit-dungeon, crown-dungeon, platforms-dungeon, vortex-dungeon, lament-lagoon-dungeon, dr-pons-dungeon, adonis-heckler-dungeon]
+description: Croakers of static dungeons in Nascence, Elysium, Lower Scheol, Adonis and Penumbra.
+found_in: [old-frontier-east-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, black-peaks-central-dungeon, cavity-court-dungeon, ripwell-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon, adieu-dungeon, brink-of-madness-dungeon, east-pivot-spirit-dungeon, crown-dungeon, platforms-dungeon, vortex-dungeon, lament-lagoon-dungeon, dr-pons-dungeon, adonis-heckler-dungeon, penumbra-valley-south-dungeon, white-citadel-dungeon, main-vein-north-dungeon, main-vein-south-dungeon]
 era: [shadowlands]
-level: 18-163
+level: 18-199
 related: [croaker-of-desolation]
 ---
 
@@ -39,6 +39,15 @@ known:
 | [Lament Lagoon dungeon](/guides/locations/lament-lagoon-dungeon) | 121-136 |
 | [Platforms dungeon](/guides/locations/platforms-dungeon) | 128-143 |
 | [Vortex dungeon](/guides/locations/vortex-dungeon) | 127-142 |
+
+In Penumbra they live in these dungeons, whose tables list their loot:
+
+| Dungeon | Level |
+| --- | --- |
+| [Main Vein dungeon (north)](/guides/locations/main-vein-north-dungeon) | 178-199 |
+| [Main Vein dungeon (south)](/guides/locations/main-vein-south-dungeon) | 178-199 |
+| [Penumbra Valley dungeon (south)](/guides/locations/penumbra-valley-south-dungeon) | 169-189 |
+| [White Citadel dungeon](/guides/locations/white-citadel-dungeon) | 186-197 |
 
 ## Drops
 

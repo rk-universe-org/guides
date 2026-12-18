@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Cameras that watch static dungeons of Nascence, Elysium and Adonis.
-found_in: [papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, cold-rock-dungeon, heckler-dungeon, stormshelter-dungeon, remnans-dungeon, tinker-tower-dungeon, east-pivot-spirit-dungeon, crown-dungeon, platforms-dungeon, sacellum-dungeon]
+description: Cameras that watch static dungeons of Nascence, Elysium, Adonis and Penumbra.
+found_in: [papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, cold-rock-dungeon, heckler-dungeon, stormshelter-dungeon, remnans-dungeon, tinker-tower-dungeon, east-pivot-spirit-dungeon, crown-dungeon, platforms-dungeon, sacellum-dungeon, white-citadel-dungeon, main-vein-north-dungeon, main-vein-south-dungeon]
 era: [shadowlands]
-level: 22-163
+level: 22-199
 related: [guard-turret]
 ---
 
@@ -28,6 +28,14 @@ In Adonis they are level 118 to 133 in the [Sacellum dungeon](/guides/locations/
 [East Pivot spirit dungeon](/guides/locations/east-pivot-spirit-dungeon), and 128 to 143 in the
 [Crown](/guides/locations/crown-dungeon) and the [Platforms dungeon](/guides/locations/platforms-dungeon). Those
 tables list their loot.
+
+In Penumbra they watch these dungeons, whose tables list their loot:
+
+| Dungeon | Level |
+| --- | --- |
+| [Main Vein dungeon (north)](/guides/locations/main-vein-north-dungeon) | 178-199 |
+| [Main Vein dungeon (south)](/guides/locations/main-vein-south-dungeon) | 178-199 |
+| [White Citadel dungeon](/guides/locations/white-citadel-dungeon) | 186-197 |
 
 ## Drops
 

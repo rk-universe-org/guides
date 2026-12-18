@@ -5,6 +5,7 @@ description: A frozen team dungeon in Penumbra, where you free the Old Man's dau
 parent: penumbra-forest
 era: [shadowlands]
 level: 160-220
+items: [269992, 269800, 269896, 269946, 269961, 269945, 269805, 269937, 269872, 269891, 269893, 269894, 269895, 269884]
 ---
 
 # Alappaa
@@ -56,15 +57,29 @@ Calm the monsters and help Sheila with the one she is fighting. Don't hit her: s
 anyone who does. If that happens, that player should run out of the dungeon until she forgets
 them. She walks back to the last ambush by herself.
 
-## Named encounters
+## Mobs
 
-| Encounter | Where | Notes | Drops |
+The levels of the canyon's monsters are not known.
+
+| Mob | Level | Where | Drops |
 | --- | --- | --- | --- |
-| Cascading Molokh | before the tunnel | above level 250; keeps calling helpers for as long as it lives, so bring crowd control | {{item:269992}}, two {{item:269800}}, sometimes {{item:269896}} |
-| Novictum Blight | the Ice Obelisk | above level 250; attacks whoever used the Bane of Ice or stands closest | {{item:269800}} |
-| Reprogrammed Mezzorash | the entrance | takes the Old Man's place when Sheila reaches him | {{item:269896}}, several {{item:269800}}, sometimes a {{item:269946}}, {{item:269961}} or {{item:269945}} |
+| [Bleeding Shadow](/guides/mobs/bleeding-shadow) | not known | first ambush | {{item:269872}} {{item:269891}} {{item:269893}} {{item:269894}} {{item:269895}} |
+| [Frozen Spinetooth](/guides/mobs/frozen-spinetooth) | not known | the canyon, third ambush | {{item:269872}} {{item:269891}} {{item:269893}} {{item:269894}} {{item:269895}} |
+| [Glacial Spinetooth](/guides/mobs/glacial-spinetooth) | not known | the canyon, fifth ambush | {{item:269872}} {{item:269891}} {{item:269893}} {{item:269894}} {{item:269895}} |
+| [Malah-Efewel](/guides/mobs/malah-efewel) | not known | the canyon, second ambush | {{item:269872}} {{item:269891}} {{item:269893}} {{item:269894}} {{item:269895}} |
+| [Predator Rogue](/guides/mobs/predator-rogue) | not known | the canyon, fourth ambush | {{item:269872}} {{item:269891}} {{item:269893}} {{item:269894}} {{item:269895}} |
 
-The map calls the Novictum Blight the Pulsating Blight.
+## Dynas and encounters
+
+| Name | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Cascading Molokh](/guides/encounters/cascading-molokh) | above 250 | before the tunnel | {{item:269992}} {{item:269800}} {{item:269896}} |
+| [Novictum Blight](/guides/encounters/novictum-blight) | above 250 | the Ice Obelisk | {{item:269800}} |
+| [Reprogrammed Mezzorash](/guides/encounters/reprogrammed-mezzorash) | not known | the entrance | {{item:269896}} {{item:269800}} {{item:269946}} {{item:269961}} {{item:269945}} |
+
+The Molokh keeps calling helpers for as long as it lives, so bring crowd control. The Blight attacks whoever used the
+Bane of Ice or stands closest; the map calls it the Pulsating Blight. The Mezzorash takes the Old Man's place when
+Sheila reaches him.
 
 ## Loot
 

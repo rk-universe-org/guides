@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Unredeemed fighters and traders of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence, of Elysium and of The Bastion and two dungeons in Scheol.
-found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, black-peaks-west-dungeon, stormshelter, remnans, nero-temple, remnans-dungeon, the-bastion, marble-orchards-dungeon, adieu-dungeon, at-the-gates, the-city-of-adonis, watchers-keep, west-pivot-unredeemed-dungeon, sacellum-dungeon, adonis-unredeemed-temple, penumbra-fortress, white-citadel]
+description: Unredeemed fighters and traders of Brawl, Steppe of Despair and the Unredeemed dungeons of Nascence, of Elysium and of The Bastion and two dungeons in Scheol, and of the White Citadel dungeon in Penumbra.
+found_in: [brawl, steppe-of-despair, brawl-dungeon, two-mountains-dungeon, wetlands-dungeon, silt-lakes, nascence-portal, black-peaks-west-dungeon, stormshelter, remnans, nero-temple, remnans-dungeon, the-bastion, marble-orchards-dungeon, adieu-dungeon, at-the-gates, the-city-of-adonis, watchers-keep, west-pivot-unredeemed-dungeon, sacellum-dungeon, adonis-unredeemed-temple, penumbra-fortress, white-citadel, white-citadel-dungeon]
 era: [shadowlands]
-level: 30-170
+level: 30-197
 items: [223445, 214788, 214781, 214840, 214881, 244205, 231204, 243739, 243742]
 related: [mariners-father-redeemed-1]
 ---
@@ -37,7 +37,9 @@ So does the one of the [Adonis Unredeemed Temple](/guides/locations/adonis-unred
 to 133.
 
 The level 170 ones at [Penumbra Fortress](/guides/locations/penumbra-fortress) and on the island of the
-[White Citadel](/guides/locations/white-citadel) in Penumbra are vendors.
+[White Citadel](/guides/locations/white-citadel) in Penumbra are vendors. In the
+[White Citadel dungeon](/guides/locations/white-citadel-dungeon) they are level 186 to 197, and its table lists their
+loot.
 
 [The Mariner's Father, Chapter 1](/guides/quests/mariners-father-redeemed-1) asks for 5 of them.
 

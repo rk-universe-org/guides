@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Residents of three Nascence dungeons, of Elysium and of Scheol, most of which drop insignias and Spirit Baubles.
-found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon, the-outer-isles, the-jagged-coast, stormshelter-dungeon, invertigo, shell-beach, monopolis, northmire, domeview-dungeon, remnans-dungeon, tinker-tower-dungeon, upper-scheol, mirador-dungeon, highlands-dungeon, adieu-dungeon, approach-dungeon, brink-of-madness-dungeon, the-city-of-adonis, lament-lagoon, west-pivot-kolaanas-dungeon, west-pivot-unredeemed-dungeon]
+description: Residents of three Nascence dungeons, of Elysium, of Scheol, of Adonis and of Penumbra's dungeons, most of which drop insignias and Spirit Baubles.
+found_in: [papagenos-paradise-dungeon, wetlands-dungeon, kolaanas-dungeon, south-elysium, myriad-dungeon, cold-rock-dungeon, chronos-canyon-dungeon, archbile, the-fallen-forest, black-peaks-west, cauldron-palace, heckler-dungeon, the-outer-isles, the-jagged-coast, stormshelter-dungeon, invertigo, shell-beach, monopolis, northmire, domeview-dungeon, remnans-dungeon, tinker-tower-dungeon, upper-scheol, mirador-dungeon, highlands-dungeon, adieu-dungeon, approach-dungeon, brink-of-madness-dungeon, the-city-of-adonis, lament-lagoon, west-pivot-kolaanas-dungeon, west-pivot-unredeemed-dungeon, penumbra-valley-south-dungeon, white-citadel-dungeon, main-vein-south-dungeon]
 era: [shadowlands]
-level: 22-163
+level: 22-199
 items: [214781, 214782, 214855, 214840, 224049, 224052, 238947, 223434, 223436, 223438, 223440, 223442]
 ---
 
@@ -58,6 +58,14 @@ around [Lament Lagoon](/guides/locations/lament-lagoon). What it drops there is 
 plain Kolaanas in both dungeons, whose tables list their loot: at level 118 to 133 in the
 [Kolaanas dungeon](/guides/locations/west-pivot-kolaanas-dungeon), with Kolaana-Tucan and four kinds of insignia, and
 at 128 to 143 in the [Unredeemed dungeon](/guides/locations/west-pivot-unredeemed-dungeon).
+
+In Penumbra plain Kolaanas live in these dungeons, whose tables list their loot:
+
+| Dungeon | Level |
+| --- | --- |
+| [Main Vein dungeon (south)](/guides/locations/main-vein-south-dungeon) | 178-199 |
+| [Penumbra Valley dungeon (south)](/guides/locations/penumbra-valley-south-dungeon) | 169-189 |
+| [White Citadel dungeon](/guides/locations/white-citadel-dungeon) | 186-197 |
 
 ## Drops
 

@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Rafters found in static dungeons of Nascence, Elysium, Scheol and Adonis.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, the-weavers-dungeon, brawl-dungeon, misty-dreams-dungeon, kolaanas-dungeon, the-core-dungeon, chronos-canyon-dungeon, black-peaks-central-dungeon, sabres-cradle-dungeon, ripwell-dungeon, marble-orchards-dungeon, brink-of-madness-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, vortex-dungeon, sacellum-dungeon]
+description: Rafters found in static dungeons of Nascence, Elysium, Scheol, Adonis and Penumbra.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, the-weavers-dungeon, brawl-dungeon, misty-dreams-dungeon, kolaanas-dungeon, the-core-dungeon, chronos-canyon-dungeon, black-peaks-central-dungeon, sabres-cradle-dungeon, ripwell-dungeon, marble-orchards-dungeon, brink-of-madness-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, vortex-dungeon, sacellum-dungeon, penumbra-valley-south-dungeon, main-vein-north-dungeon, main-vein-south-dungeon]
 era: [shadowlands]
-level: 18-184
+level: 18-199
 related: [wandering-coral-rafter]
 ---
 
@@ -30,6 +30,14 @@ In Adonis they are level 118 to 133 in the [Sacellum dungeon](/guides/locations/
 [Vortex dungeon](/guides/locations/vortex-dungeon), 127 to 143 in the
 [East Pivot spirit dungeon](/guides/locations/east-pivot-spirit-dungeon) and 164 to 184 in the
 [high-level one](/guides/locations/east-pivot-high-spirit-dungeon). Those tables list their loot.
+
+In Penumbra they live in these dungeons, whose tables list their loot:
+
+| Dungeon | Level |
+| --- | --- |
+| [Main Vein dungeon (north)](/guides/locations/main-vein-north-dungeon) | 178-199 |
+| [Main Vein dungeon (south)](/guides/locations/main-vein-south-dungeon) | 178-199 |
+| [Penumbra Valley dungeon (south)](/guides/locations/penumbra-valley-south-dungeon) | 169-189 |
 
 ## Drops
 

@@ -48,8 +48,8 @@ Penumbra is split into three zones. The white lines on the map are their borders
 
 ## Dungeons
 
-Every dungeon except the two temples and Alappaa ends with
-[Rancid](/guides/encounters/rancid) in the boss room.
+Every dungeon except the two temples and Alappaa ends with a Rancid dynaboss in the boss room.
+His level and drops depend on the dungeon, so each dungeon page links its own Rancid.
 
 - **Temples:** the [Unredeemed Temple](/guides/locations/penumbra-unredeemed-temple) by the
   White Citadel and the [Redeemed Temple](/guides/locations/penumbra-redeemed-temple) at

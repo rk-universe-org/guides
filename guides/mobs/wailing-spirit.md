@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Spirits of dungeons in Nascence, Elysium, Scheol and Adonis, most of which drop Novictum and metal ore.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, wall-of-the-enthroned-dungeon, heckler-dungeon, cavity-court-dungeon, ripwell-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon, marble-orchards-dungeon, approach-dungeon, east-pivot-high-spirit-dungeon, lament-lagoon-dungeon, dr-pons-dungeon]
+description: Spirits of dungeons in Nascence, Elysium, Scheol, Adonis and Penumbra, most of which drop Novictum and metal ore.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, papagenos-paradise-dungeon, wetlands-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, wall-of-the-enthroned-dungeon, heckler-dungeon, cavity-court-dungeon, ripwell-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon, marble-orchards-dungeon, approach-dungeon, east-pivot-high-spirit-dungeon, lament-lagoon-dungeon, dr-pons-dungeon, penumbra-valley-north-dungeon, penumbra-valley-south-dungeon, white-citadel-dungeon, main-vein-north-dungeon]
 era: [shadowlands]
-level: 18-184
+level: 18-199
 items: [214940, 236635, 214941, 234907, 40835]
 related: [slinking-spirit, pained-spirit, radiant-spirit]
 ---
@@ -42,6 +42,15 @@ In Scheol they are level 100 to 112 in the
 In Adonis they are level 121 to 136 in the [Lament Lagoon dungeon](/guides/locations/lament-lagoon-dungeon), 146 to
 163 in the [Dr. Pons dungeon](/guides/locations/dr-pons-dungeon) and 164 to 184 in the
 [East Pivot high-level spirit dungeon](/guides/locations/east-pivot-high-spirit-dungeon), whose tables list their loot.
+
+In Penumbra they haunt these dungeons, whose tables list their loot:
+
+| Dungeon | Level |
+| --- | --- |
+| [Main Vein dungeon (north)](/guides/locations/main-vein-north-dungeon), every floor | 178-199 |
+| [Penumbra Valley dungeon (north)](/guides/locations/penumbra-valley-north-dungeon) | 160-178 |
+| [Penumbra Valley dungeon (south)](/guides/locations/penumbra-valley-south-dungeon), floor 4 | 169-189 |
+| [White Citadel dungeon](/guides/locations/white-citadel-dungeon), floor 4 | 186-197 |
 
 ## Drops
 

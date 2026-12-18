@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Shadows of fire in the static dungeons of Nascence, Elysium, Scheol and Adonis, alongside the Icy Shadows.
-found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, heckler-dungeon, cavity-court-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon, highlands-dungeon, adieu-dungeon, west-pivot-kolaanas-dungeon, east-pivot-spirit-dungeon, crown-dungeon, platforms-dungeon, vortex-dungeon, lament-lagoon-dungeon]
+description: Shadows of fire in the static dungeons of Nascence, Elysium, Scheol, Adonis and Penumbra, alongside the Icy Shadows.
+found_in: [old-frontier-west-dungeon, the-weavers-dungeon, brawl-dungeon, two-mountains-dungeon, misty-dreams-dungeon, kolaanas-dungeon, silt-lakes-dungeon, chronos-canyon-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, heckler-dungeon, cavity-court-dungeon, domeview-dungeon, monopolis-dungeon, remnans-dungeon, highlands-dungeon, adieu-dungeon, west-pivot-kolaanas-dungeon, east-pivot-spirit-dungeon, crown-dungeon, platforms-dungeon, vortex-dungeon, lament-lagoon-dungeon, penumbra-valley-north-dungeon, main-vein-north-dungeon, main-vein-south-dungeon]
 era: [shadowlands]
-level: 18-167
+level: 18-199
 related: [icy-shadow]
 ---
 
@@ -43,6 +43,14 @@ In Adonis they are in six dungeons, whose tables list their loot:
 | [Platforms dungeon](/guides/locations/platforms-dungeon) | 128-143 |
 | [Vortex dungeon](/guides/locations/vortex-dungeon) | 127-142 |
 | [West Pivot Kolaanas dungeon](/guides/locations/west-pivot-kolaanas-dungeon) | 118-133 |
+
+In Penumbra they live in these dungeons, whose tables list their loot:
+
+| Dungeon | Level |
+| --- | --- |
+| [Main Vein dungeon (north)](/guides/locations/main-vein-north-dungeon) | 178-199 |
+| [Main Vein dungeon (south)](/guides/locations/main-vein-south-dungeon) | 178-199 |
+| [Penumbra Valley dungeon (north)](/guides/locations/penumbra-valley-north-dungeon) | 160-178 |
 
 ## Drops
 

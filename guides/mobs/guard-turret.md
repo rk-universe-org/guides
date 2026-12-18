@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Turrets that guard static dungeons of Nascence, Elysium and Scheol.
-found_in: [papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, black-peaks-west-dungeon, sabres-cradle-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon, remnans-dungeon, tinker-tower-dungeon, mirador-dungeon, marble-orchards-dungeon, adieu-dungeon, approach-dungeon, west-pivot-kolaanas-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, crown-dungeon, platforms-dungeon, vortex-dungeon, sacellum-dungeon, lament-lagoon-dungeon, dr-pons-dungeon]
+description: Turrets that guard static dungeons of Nascence, Elysium, Scheol, Adonis and Penumbra.
+found_in: [papagenas-paradise-dungeon, papagenos-paradise-dungeon, brawl-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, cold-rock-dungeon, black-peaks-central-dungeon, wall-of-the-enthroned-dungeon, black-peaks-west-dungeon, sabres-cradle-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon, remnans-dungeon, tinker-tower-dungeon, mirador-dungeon, marble-orchards-dungeon, adieu-dungeon, approach-dungeon, west-pivot-kolaanas-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, crown-dungeon, platforms-dungeon, vortex-dungeon, sacellum-dungeon, lament-lagoon-dungeon, dr-pons-dungeon, penumbra-valley-south-dungeon, white-citadel-dungeon, main-vein-north-dungeon, main-vein-south-dungeon]
 era: [shadowlands]
-level: 22-184
+level: 22-199
 related: [security-camera]
 ---
 
@@ -53,6 +53,15 @@ In Adonis they are in these dungeons, whose tables list their loot:
 | [Sacellum dungeon](/guides/locations/sacellum-dungeon) | 118-133 |
 | [Vortex dungeon](/guides/locations/vortex-dungeon) | 127-142 |
 | [West Pivot Kolaanas dungeon](/guides/locations/west-pivot-kolaanas-dungeon) | 118-133 |
+
+In Penumbra they guard these dungeons, whose tables list their loot:
+
+| Dungeon | Level |
+| --- | --- |
+| [Main Vein dungeon (north)](/guides/locations/main-vein-north-dungeon) | 178-199 |
+| [Main Vein dungeon (south)](/guides/locations/main-vein-south-dungeon) | 178-199 |
+| [Penumbra Valley dungeon (south)](/guides/locations/penumbra-valley-south-dungeon) | 169-189 |
+| [White Citadel dungeon](/guides/locations/white-citadel-dungeon) | 186-197 |
 
 ## Drops
 

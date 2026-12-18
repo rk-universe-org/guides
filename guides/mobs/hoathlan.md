@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Residents of the Chapel of Chants in East Elysium and of dungeons in Nascence, Elysium, Upper Scheol and Adonis.
-found_in: [wetlands-dungeon, cold-rock-dungeon, corona-dungeon, sabres-cradle-dungeon, chapel-of-chants, monopolis-dungeon, tinker-tower-dungeon, highlands-dungeon, west-pivot-kolaanas-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, crown-dungeon, platforms-dungeon, dr-pons-dungeon]
+description: Residents of the Chapel of Chants in East Elysium and of dungeons in Nascence, Elysium, Upper Scheol, Adonis and Penumbra.
+found_in: [wetlands-dungeon, cold-rock-dungeon, corona-dungeon, sabres-cradle-dungeon, chapel-of-chants, monopolis-dungeon, tinker-tower-dungeon, highlands-dungeon, west-pivot-kolaanas-dungeon, east-pivot-spirit-dungeon, east-pivot-high-spirit-dungeon, crown-dungeon, platforms-dungeon, dr-pons-dungeon, penumbra-valley-north-dungeon, white-citadel-dungeon, main-vein-south-dungeon]
 era: [shadowlands]
-level: 45-184
+level: 45-199
 items: [214781, 214782, 223445, 223434, 223436, 223438, 223440, 223442]
 related: [kolaana, brisk-hoathlan, cagey-hoathlan, vivacious-hoathlan, vow-of-truth-soul-feeding]
 ---
@@ -40,6 +40,14 @@ In Adonis they are in six dungeons, whose tables list their loot. The baubles dr
 | [East Pivot spirit dungeon](/guides/locations/east-pivot-spirit-dungeon) | 127-143 |
 | [Platforms dungeon](/guides/locations/platforms-dungeon) | 128-143 |
 | [West Pivot Kolaanas dungeon](/guides/locations/west-pivot-kolaanas-dungeon) | 118-133 |
+
+In Penumbra they live in these dungeons, whose tables list their loot:
+
+| Dungeon | Level |
+| --- | --- |
+| [Main Vein dungeon (south)](/guides/locations/main-vein-south-dungeon) | 178-199 |
+| [Penumbra Valley dungeon (north)](/guides/locations/penumbra-valley-north-dungeon) | 160-178 |
+| [White Citadel dungeon](/guides/locations/white-citadel-dungeon) | 186-197 |
 
 ## Drops
 

@@ -1,7 +1,7 @@
 ---
 type: mob
-description: Weavers of the Tinker Tower dungeon in North Elysium, of two dungeons in Adonis and of Penumbra Valley.
-found_in: [tinker-tower-dungeon, east-pivot-high-spirit-dungeon, adonis-heckler-dungeon, penumbra-valley]
+description: Weavers of the Tinker Tower dungeon in North Elysium, of two dungeons in Adonis and of Penumbra Valley and its southern dungeon.
+found_in: [tinker-tower-dungeon, east-pivot-high-spirit-dungeon, adonis-heckler-dungeon, penumbra-valley, penumbra-valley-south-dungeon]
 era: [shadowlands]
 level: 146-190
 items: [238947]
@@ -16,7 +16,8 @@ Elysium. In Adonis they are level 150 to 163 in the
 [East Pivot high-level spirit dungeon](/guides/locations/east-pivot-high-spirit-dungeon).
 
 In the open they live in [Penumbra Valley](/guides/locations/penumbra-valley), at level 182 to 188 north of the
-incarnator and 180 to 190 near the White Citadel. The table there lists their loot.
+incarnator and 180 to 190 near the White Citadel. The table there lists their loot. They are level 169 to 189 in the
+[southern Penumbra Valley dungeon](/guides/locations/penumbra-valley-south-dungeon), whose table lists their loot too.
 
 ## Drops
 

@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Dryads found in static dungeons of Nascence, Elysium, Scheol and Adonis.
-found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, sabres-cradle-dungeon, tinker-tower-dungeon, marble-orchards-dungeon, highlands-dungeon, brink-of-madness-dungeon, west-pivot-unredeemed-dungeon, east-pivot-spirit-dungeon, platforms-dungeon, vortex-dungeon, sacellum-dungeon, lament-lagoon-dungeon, dr-pons-dungeon]
+description: Dryads found in static dungeons of Nascence, Elysium, Scheol, Adonis and Penumbra.
+found_in: [old-frontier-west-dungeon, papagenos-paradise-dungeon, brawl-dungeon, two-mountains-dungeon, kolaanas-dungeon, the-core-dungeon, nascence-wilds-dungeon, silt-lakes-dungeon, myriad-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, sabres-cradle-dungeon, tinker-tower-dungeon, marble-orchards-dungeon, highlands-dungeon, brink-of-madness-dungeon, west-pivot-unredeemed-dungeon, east-pivot-spirit-dungeon, platforms-dungeon, vortex-dungeon, sacellum-dungeon, lament-lagoon-dungeon, dr-pons-dungeon, penumbra-valley-north-dungeon, penumbra-valley-south-dungeon, white-citadel-dungeon, main-vein-north-dungeon, main-vein-south-dungeon]
 era: [shadowlands]
-level: 18-167
+level: 18-199
 ---
 
 # Bound Dryad
@@ -38,6 +38,16 @@ In Adonis they are in seven dungeons, whose tables list their loot:
 | [Sacellum dungeon](/guides/locations/sacellum-dungeon) | 118-133 |
 | [Vortex dungeon](/guides/locations/vortex-dungeon) | 127-142 |
 | [West Pivot Unredeemed dungeon](/guides/locations/west-pivot-unredeemed-dungeon) | 128-143 |
+
+In Penumbra they live in these dungeons, whose tables list their loot:
+
+| Dungeon | Level |
+| --- | --- |
+| [Main Vein dungeon (north)](/guides/locations/main-vein-north-dungeon) | 178-199 |
+| [Main Vein dungeon (south)](/guides/locations/main-vein-south-dungeon) | 178-199 |
+| [Penumbra Valley dungeon (north)](/guides/locations/penumbra-valley-north-dungeon) | 160-178 |
+| [Penumbra Valley dungeon (south)](/guides/locations/penumbra-valley-south-dungeon) | 169-189 |
+| [White Citadel dungeon](/guides/locations/white-citadel-dungeon) | 186-197 |
 
 ## Drops
 

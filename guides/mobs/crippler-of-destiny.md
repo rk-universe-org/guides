@@ -1,9 +1,9 @@
 ---
 type: mob
-description: Cripplers of static dungeons in Nascence, Elysium, Scheol and Adonis, from level 18 up to 184.
-found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, kolaanas-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon, domeview-dungeon, tinker-tower-dungeon, highlands-dungeon, approach-dungeon, brink-of-madness-dungeon, west-pivot-kolaanas-dungeon, west-pivot-unredeemed-dungeon, east-pivot-high-spirit-dungeon, crown-dungeon, vortex-dungeon]
+description: Cripplers of static dungeons in Nascence, Elysium, Scheol, Adonis and Penumbra, from level 18 up to 199.
+found_in: [old-frontier-east-dungeon, papagenas-paradise-dungeon, kolaanas-dungeon, wall-of-the-enthroned-dungeon, corona-dungeon, cavity-court-dungeon, ripwell-dungeon, stormshelter-dungeon, domeview-dungeon, tinker-tower-dungeon, highlands-dungeon, approach-dungeon, brink-of-madness-dungeon, west-pivot-kolaanas-dungeon, west-pivot-unredeemed-dungeon, east-pivot-high-spirit-dungeon, crown-dungeon, vortex-dungeon, penumbra-valley-north-dungeon, penumbra-valley-south-dungeon, white-citadel-dungeon, main-vein-north-dungeon, main-vein-south-dungeon]
 era: [shadowlands]
-level: 18-184
+level: 18-199
 related: [crippler-of-growth]
 ---
 
@@ -39,6 +39,16 @@ In Adonis they are in five dungeons, whose tables list their loot:
 | [Vortex dungeon](/guides/locations/vortex-dungeon) | 127-142 |
 | [West Pivot Kolaanas dungeon](/guides/locations/west-pivot-kolaanas-dungeon) | 118-133 |
 | [West Pivot Unredeemed dungeon](/guides/locations/west-pivot-unredeemed-dungeon) | 128-143 |
+
+In Penumbra they live in these dungeons, whose tables list their loot:
+
+| Dungeon | Level |
+| --- | --- |
+| [Main Vein dungeon (north)](/guides/locations/main-vein-north-dungeon) | 178-199 |
+| [Main Vein dungeon (south)](/guides/locations/main-vein-south-dungeon) | 178-199 |
+| [Penumbra Valley dungeon (north)](/guides/locations/penumbra-valley-north-dungeon) | 160-178 |
+| [Penumbra Valley dungeon (south)](/guides/locations/penumbra-valley-south-dungeon) | 169-189 |
+| [White Citadel dungeon](/guides/locations/white-citadel-dungeon) | 186-197 |
 
 ## Drops
 
