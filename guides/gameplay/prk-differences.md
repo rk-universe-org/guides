@@ -65,6 +65,14 @@ Spiritech also has:
     the cursor and drag or Shift-click to select.
   - Transparent windows fade only the background, and come back while your mouse is over
     them.
+  - Tabs with unread messages show their name in red.
+- **Item rarity:** nearly every item has a loot rarity that colours its name, its icon and
+  its chat links. Options > Interface & HUD > Item rarity turns the glows and colours off.
+- **Pets:** pet names show their colours on nameplates. `/pet rename` takes colour tags such
+  as `{red}`, `{skyblue}` and `{link}`, for example `/pet rename {red}Re{blue}bel`.
+- **Shortcut bars:** the mouse wheel moves a bar one row at a time.
+- **Info and tooltips:** the Info window for a nano crystal shows the crystal first, then the
+  nano program in it. Item tooltips also show while an item is on the mouse cursor.
 - **NPC trade:** items you put in the trade window leave your inventory until they're
   taken back or refused.
 - **Macros:** `/macro` puts the new macro on your cursor, so you choose where it goes.
@@ -132,9 +140,15 @@ you can run one chain at a time. Find an item's id in the [item database](/items
 - The static dungeons on Rubi-Ka and in the Shadowlands.
 - Pandemonium, and an instanced copy of it for each raid with an 18-hour lockout. All the teams
   in a raid are listed in the Raid window.
-- Battle Stations for levels 20 to 49. The sign-up terminals are in Borealis, Newland
-  City, Newland and Andromeda. A battle there won't mark you for PvP, and a death there
-  loses you no experience. Battles give no Victory Points yet.
+- The Sector 35 raid: hold the service towers through nine waves of Ensigns, then defeat the
+  Generals.
+- Battle Stations for levels 20 to 49 and 215 to 220. The sign-up terminals are in Borealis,
+  Newland City, Newland and Andromeda, and each one serves both stations. The Battle Station
+  window queues you, and during a battle it shows a map of the control points and the scores.
+  A battle there won't mark you for PvP, and a death there loses you no experience. Battles
+  give no Victory Points yet.
+- Christmas: decorations in the cities, Antleets and Iceleets roaming, and Santa Leet in
+  Old Athens.
 - [Dark Ruins](/guides/locations/dark-ruins), the [Biodome](/guides/locations/biodome) and the
   Crypt of Home.
 - The Rubi-Ka placeholder bosses and the Mercs camp.
@@ -147,7 +161,8 @@ you can run one chain at a time. Find an item's id in the [item database](/items
 ## Trading and services
 
 - **GMI:** the Global Marketplace Interface terminals take buy and sell orders, up to 30 of
-  each. Players can also post tradeskill work orders there for a crafter to complete.
+  each. Players can also post tradeskill work orders there for a crafter to complete. In
+  Spiritech, clicking a price under Price levels fills in your offer price.
 - **Buff pills:** Derek Pofier, outside the [Fair Trade](/guides/locations/fair-trade) shop
   in Borealis, sells empty buff pills at 100,000 credits for a stack of 3. Someone who can
   cast the buff right-clicks a pill to fill it. A filled pill holds 3 doses, is unique, and
@@ -259,6 +274,11 @@ cultists attacking you. His hand-ins close after level 65.
 - `.mishroll`: choose a mission reward (see Missions).
 - `.online` lists everyone online by profession; `.online pf` by where they are.
 - `.roll <number>`: roll from 1 to that number, shown to people near you or your team.
+- `/team loot all|leader|alpha|roll`: the team leader picks how loot is shared. In roll mode
+  the whole team or raid rolls Need, Greed or Pass on Enhanced items and better; set the
+  lowest rarity rolled for with `/team loot roll all|white|green|blue|purple`. A won NODROP
+  item can be taken, released, or forfeited to the next highest roller.
+- `/pet rename <name>`: rename your pet, with colour tags (see Clients).
 - `.leaderboard`: the highest-levelled characters on the server.
 - `.morph off`: keep the benefits of shape-changing nanos without the new shape.
 - `/ignore <name>`: blocks that player's tells, chat, invites and duel challenges on all
