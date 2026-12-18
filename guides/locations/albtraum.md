@@ -5,6 +5,7 @@ description: A team dungeon in Inferno full of shadow creatures, with three boss
 parent: inferno
 era: [shadowlands]
 level: 200-220
+items: [260652, 260653, 260654, 260655, 260523, 260525, 260526, 260527, 260660, 260661, 260669, 260670, 260672, 260673, 260675, 260676, 267892, 267800, 267799, 267904, 267880, 267911, 267905, 267907, 267906, 267909, 267709, 267746, 267748, 267735, 267794, 267749, 267737, 267697, 267704, 267708, 267710, 267711, 267713, 267714, 267726, 267728, 267701, 267698, 267677, 267679, 267741, 267742, 267743, 267744, 267745, 267625, 267626]
 ---
 
 # Albtraum
@@ -49,15 +50,6 @@ You have to be in a team to get it. Everyone who wants the reward needs the ques
 6. The Keeper drops the {{item:260661}}. Combine two of them into a {{item:260660}}, add three
    more, and bring the finished necklace to The One that Sees Dead People.
 
-## Named encounters
-
-| Encounter | Where | Notes |
-| --- | --- | --- |
-| Mutant Shadow Eremite | east side, hidden in the ground at an opening | stuns everyone around it. Keep doctors and ranged attackers back, and bring something against stuns and snares. |
-| Wing of Despair | north of the Eremite | drains the nano of everyone around it, from far away. Keep nano stims ready, above all for the doctor. |
-| Overwhelming Horror | west side | hits everyone around it for up to 18,000. Only the tank stays close; the others attack from far back. If it goes wrong, run, so that the copy stays open. |
-| Keeper of Tortured Souls | north end, by the Altar of Summoning | does all of the above, forgets its target and calls Soul Stealers of level 205. Stun and root it. Use the bombs on the Soul Stealers. |
-
 A meta-physicist or engineer who stays out of the Keeper's fight can warp the dead back in.
 
 ## Rewards
@@ -76,17 +68,20 @@ A meta-physicist or engineer who stays out of the Keeper's fight can warp the de
 The bosses, and sometimes other monsters, drop Xan Essence Crystals. Use one on the Altar of
 Summoning at the north end to call its pocket boss, once the area is clear.
 
-| Crystal | Difficulty | Ring |
+Each pocket boss drops its ring, listed under Dynas and encounters.
+
+| Pocket boss | Difficulty | Crystal |
 | --- | --- | --- |
-| {{item:267892}} | easy | {{item:267911}} |
-| {{item:267800}} | easy | {{item:267905}} |
-| {{item:267799}} | medium | {{item:267907}} |
-| {{item:267904}} | hard | {{item:267906}} |
-| {{item:267880}} | hard | {{item:267909}} |
+| [Summoned Terror](/guides/encounters/summoned-terror) | easy | {{item:267892}} |
+| [Divided Loyalty](/guides/encounters/divided-loyalty) | easy | {{item:267800}} |
+| [Sister Merciless](/guides/encounters/sister-merciless) | medium | {{item:267799}} |
+| [Gruesome Misery](/guides/encounters/gruesome-misery) | hard | {{item:267904}} |
+| [Sister Pestilence](/guides/encounters/sister-pestilence) | hard | {{item:267880}} |
 
 ## Loot
 
-The drops are mostly parts for tradeskills. The rarer ones come more often from bosses.
+The drops are mostly parts for tradeskills. The rarer ones come more often from bosses. Which
+monster drops which part is not known, so every row below lists them all.
 
 - **Device shells:** {{item:267709}}, {{item:267746}}, {{item:267748}}, {{item:267735}}.
 - **Power and circuits:** {{item:267794}}, {{item:267749}}, {{item:267737}}.
@@ -97,3 +92,38 @@ The drops are mostly parts for tradeskills. The rarer ones come more often from 
 - **Gland samples** for stims: {{item:267741}}, {{item:267742}}, {{item:267743}},
   {{item:267744}}, {{item:267745}}.
 - **From the Keeper:** {{item:267625}}, {{item:267626}}.
+
+## Mobs
+
+Their levels are not known. The Soul Stealers the Keeper calls are level 205.
+
+| Mob | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Shadow Eremite](/guides/mobs/shadow-eremite) | not known | all over | {{item:260654}} {{item:267892}} {{item:267800}} {{item:267799}} {{item:267904}} {{item:267880}} {{item:267709}} {{item:267746}} {{item:267748}} {{item:267735}} {{item:267794}} {{item:267749}} {{item:267737}} {{item:267697}} {{item:267704}} {{item:267708}} {{item:267710}} {{item:267711}} {{item:267713}} {{item:267714}} {{item:267726}} {{item:267728}} {{item:267701}} {{item:267698}} {{item:267677}} {{item:267679}} {{item:267741}} {{item:267742}} {{item:267743}} {{item:267744}} {{item:267745}} |
+| [Shadowy Wing](/guides/mobs/shadowy-wing) | not known | all over | {{item:260652}} {{item:267892}} {{item:267800}} {{item:267799}} {{item:267904}} {{item:267880}} {{item:267709}} {{item:267746}} {{item:267748}} {{item:267735}} {{item:267794}} {{item:267749}} {{item:267737}} {{item:267697}} {{item:267704}} {{item:267708}} {{item:267710}} {{item:267711}} {{item:267713}} {{item:267714}} {{item:267726}} {{item:267728}} {{item:267701}} {{item:267698}} {{item:267677}} {{item:267679}} {{item:267741}} {{item:267742}} {{item:267743}} {{item:267744}} {{item:267745}} |
+| [Soul Stealer](/guides/mobs/soul-stealer) | not known | all over, and around the Keeper | {{item:260653}} {{item:267892}} {{item:267800}} {{item:267799}} {{item:267904}} {{item:267880}} {{item:267709}} {{item:267746}} {{item:267748}} {{item:267735}} {{item:267794}} {{item:267749}} {{item:267737}} {{item:267697}} {{item:267704}} {{item:267708}} {{item:267710}} {{item:267711}} {{item:267713}} {{item:267714}} {{item:267726}} {{item:267728}} {{item:267701}} {{item:267698}} {{item:267677}} {{item:267679}} {{item:267741}} {{item:267742}} {{item:267743}} {{item:267744}} {{item:267745}} |
+| [Voracious Horror](/guides/mobs/voracious-horror) | not known | all over | {{item:260655}} {{item:267892}} {{item:267800}} {{item:267799}} {{item:267904}} {{item:267880}} {{item:267709}} {{item:267746}} {{item:267748}} {{item:267735}} {{item:267794}} {{item:267749}} {{item:267737}} {{item:267697}} {{item:267704}} {{item:267708}} {{item:267710}} {{item:267711}} {{item:267713}} {{item:267714}} {{item:267726}} {{item:267728}} {{item:267701}} {{item:267698}} {{item:267677}} {{item:267679}} {{item:267741}} {{item:267742}} {{item:267743}} {{item:267744}} {{item:267745}} |
+
+## Dynas and encounters
+
+Each of the first three bosses drops one bomb part; which boss drops which part is not known. The
+pocket bosses' levels and any loot beyond their rings are not known.
+
+| Name | Level | Where | Drops |
+| --- | --- | --- | --- |
+| [Mutant Shadow Eremite](/guides/encounters/mutant-shadow-eremite) | not known | east side, hidden in the ground at an opening | {{item:260525}} {{item:260526}} {{item:260527}} {{item:267892}} {{item:267800}} {{item:267799}} {{item:267904}} {{item:267880}} {{item:267709}} {{item:267746}} {{item:267748}} {{item:267735}} {{item:267794}} {{item:267749}} {{item:267737}} {{item:267697}} {{item:267704}} {{item:267708}} {{item:267710}} {{item:267711}} {{item:267713}} {{item:267714}} {{item:267726}} {{item:267728}} {{item:267701}} {{item:267698}} {{item:267677}} {{item:267679}} {{item:267741}} {{item:267742}} {{item:267743}} {{item:267744}} {{item:267745}} |
+| [Wing of Despair](/guides/encounters/wing-of-despair) | not known | north of the Eremite | {{item:260525}} {{item:260526}} {{item:260527}} {{item:267892}} {{item:267800}} {{item:267799}} {{item:267904}} {{item:267880}} {{item:267709}} {{item:267746}} {{item:267748}} {{item:267735}} {{item:267794}} {{item:267749}} {{item:267737}} {{item:267697}} {{item:267704}} {{item:267708}} {{item:267710}} {{item:267711}} {{item:267713}} {{item:267714}} {{item:267726}} {{item:267728}} {{item:267701}} {{item:267698}} {{item:267677}} {{item:267679}} {{item:267741}} {{item:267742}} {{item:267743}} {{item:267744}} {{item:267745}} |
+| [Overwhelming Horror](/guides/encounters/overwhelming-horror) | not known | west side | {{item:260525}} {{item:260526}} {{item:260527}} {{item:267892}} {{item:267800}} {{item:267799}} {{item:267904}} {{item:267880}} {{item:267709}} {{item:267746}} {{item:267748}} {{item:267735}} {{item:267794}} {{item:267749}} {{item:267737}} {{item:267697}} {{item:267704}} {{item:267708}} {{item:267710}} {{item:267711}} {{item:267713}} {{item:267714}} {{item:267726}} {{item:267728}} {{item:267701}} {{item:267698}} {{item:267677}} {{item:267679}} {{item:267741}} {{item:267742}} {{item:267743}} {{item:267744}} {{item:267745}} |
+| [Keeper of Tortured Souls](/guides/encounters/keeper-of-tortured-souls) | not known | north end, by the Altar of Summoning | {{item:260661}} {{item:267625}} {{item:267626}} {{item:267892}} {{item:267800}} {{item:267799}} {{item:267904}} {{item:267880}} {{item:267709}} {{item:267746}} {{item:267748}} {{item:267735}} {{item:267794}} {{item:267749}} {{item:267737}} {{item:267697}} {{item:267704}} {{item:267708}} {{item:267710}} {{item:267711}} {{item:267713}} {{item:267714}} {{item:267726}} {{item:267728}} {{item:267701}} {{item:267698}} {{item:267677}} {{item:267679}} {{item:267741}} {{item:267742}} {{item:267743}} {{item:267744}} {{item:267745}} |
+| [Divided Loyalty](/guides/encounters/divided-loyalty) | not known | Altar of Summoning | {{item:267905}} |
+| [Gruesome Misery](/guides/encounters/gruesome-misery) | not known | Altar of Summoning | {{item:267906}} |
+| [Sister Merciless](/guides/encounters/sister-merciless) | not known | Altar of Summoning | {{item:267907}} |
+| [Sister Pestilence](/guides/encounters/sister-pestilence) | not known | Altar of Summoning | {{item:267909}} |
+| [Summoned Terror](/guides/encounters/summoned-terror) | not known | Altar of Summoning | {{item:267911}} |
+
+## Quest characters
+
+| Name | Level | Where | Drops |
+| --- | --- | --- | --- |
+| The One that Sees Dead People | not known | outside, at the stairs by the portal | not known |
+| One Whose Courage Fails His Heart | not known | just inside the entrance | not known |
