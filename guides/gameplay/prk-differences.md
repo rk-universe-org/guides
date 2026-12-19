@@ -269,7 +269,8 @@ cultists attacking you. His hand-ins close after level 65.
 - `/tell roz find <search>`: the Player Portal's item search, run from the game.
 - `/tell roz guide <words>`: search AO-Universe guides in the game; `/tell roz guide` alone
   to browse them.
-- `.bug`: report a bug. Check the issue list first, and say exactly how to make it happen.
+- `.bug`: report a bug (see [Reporting bugs](/guides/gameplay/reporting-bugs)). Check
+  Known Issues on the Player Portal first, and say exactly how to make it happen.
 - `.stuck`: go to Newland City, once every 30 minutes.
 - `.mishroll`: choose a mission reward (see Missions).
 - `.online` lists everyone online by profession; `.online pf` by where they are.
