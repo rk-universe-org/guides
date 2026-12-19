@@ -22,3 +22,7 @@ places have a door into it, under the name the game gives the door:
 - [Pleasant Meadows](/guides/locations/pleasant-meadows): Special/Basic Supermarket
 - [Lush Fields](/guides/locations/lush-fields): Special/Basic Supermarket
 - [Borealis](/guides/locations/borealis): Special Quality Supermarket
+
+Its Advanced Cars and Superior Cars terminals can occasionally sell the original Yalmahas. It
+also has the [Trader Shop](/guides/locations/trader-shop) terminal, which the game calls
+Specialist Commerce.

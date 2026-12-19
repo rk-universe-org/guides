@@ -18,4 +18,9 @@ shops have the [Trader Shop](/guides/locations/trader-shop) in its place.
 
 ## Stock
 
-Stock list to come.
+The neutral shops' Toys and Curiosities terminal, as seen on one visit; everything is QL 1.
+Prices are left out, as they change with your skills.
+
+- {{item:156599}}
+- {{item:157277}}
+- {{item:157281}}

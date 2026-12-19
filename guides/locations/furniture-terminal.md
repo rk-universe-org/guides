@@ -19,4 +19,24 @@ shops.
 
 ## Stock
 
-Stock list to come.
+The neutral shops' Furniture terminal, as seen on one visit; everything is QL 1. Prices are left
+out, as they change with your skills.
+
+- {{item:119583}}
+- {{item:119591}}
+- {{item:119099}}
+- {{item:119190}}
+- {{item:119582}}
+- {{item:119205}}
+- {{item:119603}}
+- {{item:119597}}
+- {{item:119102}}
+- {{item:119100}}
+- {{item:119596}}
+- {{item:119218}}
+- {{item:119599}}
+- {{item:119089}}
+- {{item:119595}}
+- {{item:119602}}
+- {{item:119088}}
+- {{item:119087}}
