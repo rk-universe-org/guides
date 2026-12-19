@@ -4,7 +4,6 @@ category: shop
 description: Miir Fashion, the clothes shop with a terminal for each kind of garment, in an omni and a clan version.
 era: [classic]
 related: [shopping, shop-terminals, clothes-terminal]
-found_in: [newland-city]
 sellers:
   - {terminal: miir-female-tops-terminal}
   - {terminal: miir-female-swimwear-terminal}

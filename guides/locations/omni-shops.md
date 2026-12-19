@@ -4,7 +4,6 @@ category: shop
 description: The omni general shops on Rubi-Ka, in Basic, Advanced and Superior (Superb) grades.
 era: [classic]
 faction: Omni
-found_in: [omni-1-trade, clondyke]
 sellers:
   - {terminal: armour-terminal}
   - {terminal: attacks-terminal}

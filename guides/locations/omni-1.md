@@ -1,6 +1,7 @@
 ---
 type: location
 category: city
+world: rubi-ka
 description: Omni-Tek's second city, in three districts on the coast, with Omni-Tek's headquarters on its own island.
 era: [classic]
 faction: Omni

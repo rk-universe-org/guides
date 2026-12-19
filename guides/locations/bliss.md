@@ -1,6 +1,6 @@
 ---
 type: location
-category: city
+category: town
 description: A clan town in The Longest Road, with a whompah to Broken Shores, Avalon and Old Athen.
 parent: the-longest-road
 era: [classic]

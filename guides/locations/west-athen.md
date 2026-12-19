@@ -1,6 +1,7 @@
 ---
 type: location
 category: city
+world: rubi-ka
 description: The clan starting city after ICC Shuttleport, with clan shops and a Condemned Subway entrance between them.
 era: [classic]
 faction: Clan

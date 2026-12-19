@@ -1,6 +1,6 @@
 ---
 type: location
-category: city
+category: town
 parent: perpetual-wastelands
 description: A nearly deserted outpost on the western edge of the Perpetual Wastelands, with the zone's only whom-pah, basic shops and a seller of tank armour.
 era: [classic]

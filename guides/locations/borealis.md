@@ -1,6 +1,7 @@
 ---
 type: location
 category: city
+world: rubi-ka
 description: The neutral starting city after ICC Shuttleport, with a way into the Condemned Subway and the neutral whom-pah to Jobe.
 era: [classic]
 ---

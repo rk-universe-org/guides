@@ -1,6 +1,6 @@
 ---
 type: location
-category: city
+category: town
 description: A mysterious stone city in the south of Broken Shores, built by no faction, with clan and neutral merchants side by side.
 parent: broken-shores
 era: [classic]

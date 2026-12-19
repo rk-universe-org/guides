@@ -1,6 +1,7 @@
 ---
 type: location
 category: city
+world: rubi-ka
 description: Omni-Tek's main city, in three districts, with Omni's whom-pah to Jobe in Rome Green.
 era: [classic]
 faction: Omni

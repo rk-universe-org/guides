@@ -1,6 +1,7 @@
 ---
 type: location
 category: city
+world: rubi-ka
 description: The Clans' second city, close behind Old Athen, with every grade of clan shop.
 era: [classic]
 faction: Clan

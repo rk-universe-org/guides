@@ -10,7 +10,8 @@ related: [fair-trade, clan-shops, omni-shops]
 
 Rubi-Ka's general shops sell through vending terminals, each stocking one kind of goods.
 The same terminals turn up in [clan shops](/guides/locations/clan-shops),
-[omni shops](/guides/locations/omni-shops) and [Fair Trade](/guides/locations/fair-trade),
+[omni shops](/guides/locations/omni-shops), the
+[Neutral Basic shop](/guides/locations/neutral-basic-shop) and [Fair Trade](/guides/locations/fair-trade),
 in a Basic, Advanced or Superior version to match the shop's grade.
 
 Each room of a shop has its own terminals:

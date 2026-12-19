@@ -1,6 +1,6 @@
 ---
 type: location
-category: city
+category: town
 description: A battered neutral town on the northern edge of Newland Desert, with Uncle Bazzit's workshop and the Grid exit closest to Mort.
 parent: newland-desert
 era: [classic]

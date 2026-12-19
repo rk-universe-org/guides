@@ -1,6 +1,7 @@
 ---
 type: location
 category: city
+world: rubi-ka
 description: The Clans' main city, with an avenue of clan shops and the Clans' whom-pah to Jobe.
 era: [classic]
 faction: Clan

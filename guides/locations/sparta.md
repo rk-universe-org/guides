@@ -1,6 +1,6 @@
 ---
 type: location
-category: city
+category: town
 description: The Sentinels' headquarters, a walled compound on an island in the middle of Mort Crater's acid.
 parent: mort-crater
 era: [classic]

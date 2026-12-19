@@ -1,6 +1,6 @@
 ---
 type: location
-category: city
+category: town
 parent: avalon
 description: The clan city of the Knights of Avalon, with Camelot Castle and the dragon Tarasque beneath it.
 era: [classic]

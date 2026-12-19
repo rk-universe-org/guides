@@ -1,6 +1,6 @@
 ---
 type: location
-category: city
+category: town
 parent: stret-east-bank
 description: An Omni-Tek outpost and PvP zone in Stret East Bank, with the whom-pah to the Foreman's Office in The Longest Road.
 era: [classic]
