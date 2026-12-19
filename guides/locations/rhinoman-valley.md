@@ -12,6 +12,8 @@ related: [rhinoman-dynabosses, anti-perspiring-padding]
 
 ![Rhinoman Valley from above](images/rhinoman-valley/valley.jpg)
 
+![Map of Rhinoman Valley](images/rhinoman-valley/map.jpg)
+
 Rhinoman Valley is a green crater in [Newland Desert](/guides/locations/newland-desert), through
 the ravine east of the whompahs, packed with Rhinoman villages. Its best-known resident is
 [Professor Van Horn](/guides/encounters/professor-van-horn), a level 180 Rhinoman that players camp

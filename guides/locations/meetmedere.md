@@ -16,6 +16,8 @@ badly damaged in fighting long ago. Its suppression is 75%.
 [Ruined Omni-Tek Mining Outpost](/guides/locations/ruined-omni-tek-mining-outpost) and its
 cyborgs.
 
+![Map of Meetmedere](images/meetmedere/map.jpg)
+
 ## Getting here
 
 The Grid comes out by the prison, outside the town proper. Reaching Meetmedere through the Grid

@@ -16,6 +16,8 @@ running alongside. The Rhino Cockpit Oasis lies just past the ridge, and around 
 [minibull](/guides/mobs/minibull) camp on Rubi-Ka. The Cockpit is a hunting ground for levels 25 to
 40, with tougher camps for higher levels.
 
+![Map of Rhino Cockpit Oasis](images/rhino-cockpit-oasis/map.jpg)
+
 ## Getting there
 
 - **The tunnel** through the middle of the ridge, at 3248 x 1959. A Clan guardpost stands at its
