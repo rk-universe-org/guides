@@ -6,11 +6,11 @@ era: [classic]
 related: [meetmedere]
 found_in: [meetmedere]
 sellers:
-  - {name: "Uncle Bazzit's Miscellany terminal"}
-  - {name: "Uncle Bazzit's Floorplans terminal"}
-  - {name: "Uncle Bazzit's Furnishings terminal"}
-  - {name: "Uncle Bazzit's Landscaping terminal"}
-  - {name: "Maria's Fashion terminal"}
+  - {terminal: uncle-bazzits-miscellany-terminal}
+  - {terminal: uncle-bazzits-floorplans-terminal}
+  - {terminal: uncle-bazzits-furnishings-terminal}
+  - {terminal: uncle-bazzits-landscaping-terminal}
+  - {terminal: marias-fashion-terminal}
 ---
 
 # Uncle Bazzit's Workshop
