@@ -32,7 +32,8 @@ ammunition usually stays the same.
 
 Other NPC vendors stand out in the open, in towns and in the wilds, sometimes at outposts
 few players visit. They usually pay more than terminals for what you sell them, so note
-where the useful ones are. Tsunayoshi Smith, Zoftig Blimp and the Den Smuggler Broker are
+where the useful ones are. Tsunayoshi Smith, [Zoftig Blimp](/guides/locations/mort#zoftig-blimp)
+and the Den Smuggler Broker are
 a few of the many on Rubi-Ka.
 
 ## Faction

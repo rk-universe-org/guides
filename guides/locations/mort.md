@@ -5,6 +5,8 @@ world: rubi-ka
 description: A vast deep desert north of Newland Desert, full of cyborgs, with the Sentinels' town of Sparta and the cyborg-held mining outpost by the acid crater.
 era: [classic]
 related: [cyborg-death-squad-armor]
+sellers:
+  - {name: Zoftig Blimp, goods: "Arcanum specs, monocles and hats", sells: [205779, 205778, 205777, 207087, 207086, 207085, 205740, 205739, 205738, 205874, 234896]}
 ---
 
 # Mort
@@ -34,3 +36,22 @@ Mort has no normal Grid exit, only Fixer Grid exits. The quickest way in is the 
   with Drills and Aquaans that drop Miy's Armor.
 - **Hope**, in the east: a small town on the neutral whompah network, by one of the terraforming
   machines that still run in Mort.
+
+## Zoftig Blimp
+
+Zoftig Blimp, a vendor in Hope, sells the same goods on every visit. Prices are left out, as
+they change with your skills.
+
+| Item | QL | Needs |
+| --- | --- | --- |
+| {{item:205779}} | 1 | Level 20 |
+| {{item:205778}} | 1 | Level 20 |
+| {{item:205777}} | 1 | Level 20 |
+| {{item:207087}} | 1 | Level 20, Sense 65 |
+| {{item:207086}} | 1 | Level 20, Sense 65 |
+| {{item:207085}} | 1 | Level 20, Sense 65 |
+| {{item:205740}} | 20 | Level 20, Stamina 80 |
+| {{item:205739}} | 20 | Level 20, Agility 80 |
+| {{item:205738}} | 20 | Level 20, Intelligence 80 |
+| {{item:205874}} | 1 | None; sold as a stack |
+| {{item:234896}} | 1 | None |

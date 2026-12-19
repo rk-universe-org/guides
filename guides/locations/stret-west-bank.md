@@ -6,6 +6,8 @@ description: Rocky hills and beaches west of the Stret River for levels 15 to 35
 era: [classic]
 level: 15-35
 related: [missions, insipid-ring-rubi-ka]
+sellers:
+  - {name: Container Supplier, goods: Backpacks and the Book of Knowledge, sells: [99302, 157692, 157683, 157693, 157687, 287427, 287425, 287612, 287614, 287431, 287432, 287433, 287436, 287439, 287618, 287448]}
 ---
 
 # Stret West Bank
@@ -40,6 +42,31 @@ Last Ditch is a walled neutral city in the northwest, guarded by ICC Peacekeeper
   Last Ditch.
 - **Ergo:** the Rubi-Ka Ergo waits in an alcove in the plateau outside the city, at 1500 x 2715.
   He gives the [Insipid Ring](/guides/quests/insipid-ring-rubi-ka).
+
+## Container Supplier
+
+The Container Supplier in Last Ditch sells backpacks, and is the one place known to stock the
+Book of Knowledge reliably. Its other stock changes over time; these have been seen so far.
+Prices are left out, as they change with your skills.
+
+| Item | Adventuring |
+| --- | --- |
+| {{item:157692}} | 200 |
+| {{item:157683}} | 200 |
+| {{item:157693}} | 200 |
+| {{item:157687}} | 200 |
+| {{item:287427}} | 300 |
+| {{item:287425}} | 300 |
+| {{item:287612}} | 300 |
+| {{item:287614}} | 300 |
+| {{item:287431}} | 300 |
+| {{item:287432}} | 300 |
+| {{item:287433}} | 300 |
+| {{item:287436}} | 300 |
+| {{item:287439}} | 300 |
+| {{item:287618}} | 300 |
+| {{item:287448}} | 300 |
+| {{item:99302}} | None |
 
 ## Places
 
