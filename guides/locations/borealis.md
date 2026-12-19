@@ -4,6 +4,8 @@ category: city
 world: rubi-ka
 description: The neutral starting city after ICC Shuttleport, with a way into the Condemned Subway and the neutral whom-pah to Jobe.
 era: [classic]
+sellers:
+  - {terminal: veteran-rewards-vendor}
 ---
 
 # Borealis
@@ -41,6 +43,11 @@ faction meets and hangs out, leaving the faction war outside.
 - **[Uncle Pumpkin Heads](/guides/mobs/uncle-pumpkin-head)** of level 1 to 15 roam outside
   the city's south-eastern, southern and north-western sides. Their drops sell well, so
   they are a good source of credits at low levels.
+
+## Terminals
+
+A [Veteran Rewards Vendor](/guides/locations/veteran-rewards-vendor) terminal sells veteran
+rewards for veteran points.
 
 ## Shops
 
