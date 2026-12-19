@@ -7,6 +7,7 @@ era: [classic]
 level: 15-35
 related: [missions, insipid-ring-rubi-ka]
 sellers:
+  - {name: Eddie, goods: "Ammunition, backpacks, food, tools and low QL clusters", sells: [125219, 27377, 95576, 99302, 130593, 21605, 157277, 130581, 274124, 274122, 274123, 21609, 21601, 31837, 42332, 143832, 126757, 95577, 116656, 99241, 130637, 28564, 130643, 29738, 207254, 27353, 27354, 27355, 21613, 23314, 99228, 130600, 207037, 101424, 101527, 88385, 43552, 25820, 101633, 87810, 25812, 205224, 85367]}
   - {name: Container Supplier, goods: Backpacks and the Book of Knowledge, sells: [99302, 157692, 157683, 157693, 157687, 287427, 287425, 287612, 287614, 287431, 287432, 287433, 287436, 287439, 287618, 287448]}
 ---
 
@@ -67,6 +68,58 @@ Prices are left out, as they change with your skills.
 | {{item:287618}} | 300 |
 | {{item:287448}} | 300 |
 | {{item:99302}} | None |
+
+## Eddie
+
+Eddie sells a little of everything: ammunition, backpacks, food, clothes, tools and a few low
+QL clusters, plus the Book of Knowledge. This was his stock on one visit. Prices are left
+out, as they change with your skills.
+
+| Item | QL | Needs |
+| --- | --- | --- |
+| {{item:125219}} | 1 | |
+| {{item:27377}} | 1 | |
+| {{item:95576}} | 1 | |
+| {{item:99302}} | 1 | |
+| {{item:130593}} | 1 | |
+| {{item:21605}} | 1 | |
+| {{item:157277}} | 1 | |
+| {{item:130581}} | 1 | |
+| {{item:274124}} | 1 | |
+| {{item:274122}} | 1 | |
+| {{item:274123}} | 1 | |
+| {{item:21609}} | 1 | |
+| {{item:21601}} | 1 | |
+| {{item:31837}} | 1 | Electrical Engineering 36 |
+| {{item:42332}} | 1 | |
+| {{item:143832}} | 1 | Adventuring 180 |
+| {{item:126757}} | 1 | |
+| {{item:95577}} | 1 | |
+| {{item:116656}} | 1 | Map Navigation 15 |
+| {{item:99241}} | 1 | Adventuring 100 |
+| {{item:130637}} | 1 | |
+| {{item:28564}} | 1 | |
+| {{item:130643}} | 1 | |
+| {{item:29738}} | 1 | Electrical Engineering 26 |
+| {{item:207254}} | 1 | Adventuring 100 |
+| {{item:27353}} | 1 | |
+| {{item:27354}} | 1 | |
+| {{item:27355}} | 1 | |
+| {{item:21613}} | 1 | |
+| {{item:23314}} | 1 | First Aid 8 |
+| {{item:99228}} | 1 | Adventuring 21 |
+| {{item:130600}} | 1 | |
+| {{item:207037}} | 1 | |
+| {{item:101424}} | 8 | |
+| {{item:101527}} | 12 | |
+| {{item:88385}} | 16 | |
+| {{item:43552}} | 18 | |
+| {{item:25820}} | 22 | |
+| {{item:101633}} | 23 | |
+| {{item:87810}} | 28 | |
+| {{item:25812}} | 51 | Treatment 232 |
+| {{item:205224}} | 56 | |
+| {{item:85367}} | 111 | |
 
 ## Places
 
