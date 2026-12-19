@@ -4,6 +4,7 @@ category: shop
 description: The Luxury Supplies and Finest Edition shops, for vehicles, furniture and the Trader shop.
 era: [classic]
 related: [shopping, shop-terminals]
+found_in: [old-athen, tir, rome-blue, rome-green, lush-fields, omni-1-trade, borealis, newland-city]
 sellers:
   - {terminal: cars-terminal}
   - {terminal: computers-terminal}

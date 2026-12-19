@@ -4,6 +4,7 @@ category: shop
 description: The clan general shops on Rubi-Ka, run by the Vanguards, in Basic, Advanced and Superior grades.
 era: [classic]
 faction: Clan
+found_in: [tir, old-athen, west-athen, wailing-wastes]
 sellers:
   - {terminal: armour-terminal}
   - {terminal: attacks-terminal}
